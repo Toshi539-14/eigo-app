@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "damage",
+    "w": "damage",
+    "pos": "名",
+    "ja": "損害；被害；（動）傷つける",
+    "ex": "The heavy rain last night caused serious damage to the roads near our school.",
+    "exJa": "昨夜の大雨で学校近くの道路に深刻な被害が出た。",
+    "col": [
+      "cause damage（損害を与える）",
+      "serious damage（深刻な被害）",
+      "damage to ~（～への損害）"
+    ],
+    "note": "名詞の damage は不可算。damages と複数にすると「損害賠償金」の意味になる",
+    "lv": 1
+  },
+  {
+    "id": "deal with",
+    "w": "deal with",
+    "pos": "熟",
+    "ja": "（問題などを）処理する；対処する；扱う",
+    "ex": "Learning how to deal with stress is an important skill for students.",
+    "exJa": "ストレスにどう対処するかを学ぶことは、生徒にとって大切な技能だ。",
+    "col": [
+      "deal with a problem（問題に対処する）",
+      "deal with complaints（苦情に対応する）"
+    ],
+    "note": "過去形は dealt。cope with ~ とほぼ同じ意味",
+    "lv": 2
+  },
+  {
+    "id": "decade",
+    "w": "decade",
+    "pos": "名",
+    "ja": "10年間",
+    "ex": "Smartphones have changed the way young people communicate over the past decade.",
+    "exJa": "この10年で、スマートフォンは若者のコミュニケーションの方法を変えてきた。",
+    "col": [
+      "for decades（何十年もの間）",
+      "over the past decade（この10年で）",
+      "a decade ago（10年前）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "decline",
+    "w": "decline",
+    "pos": "動",
+    "ja": "減少する；断る；（名）減少",
+    "ex": "The number of children in this town has declined steadily since the 1990s.",
+    "exJa": "この町の子どもの数は1990年代以降着実に減少している。",
+    "col": [
+      "decline an offer（申し出を断る）",
+      "a sharp decline（急激な減少）",
+      "decline in population（人口の減少）"
+    ],
+    "note": "「断る」の意味では refuse より丁寧。名詞では a decline in ~ の形が頻出",
+    "lv": 2
+  },
+  {
+    "id": "decrease",
+    "w": "decrease",
+    "pos": "動",
+    "ja": "減る；減らす；（名）減少",
+    "ex": "Eating less sugar can decrease the risk of several health problems.",
+    "exJa": "砂糖を控えると、いくつかの健康上の問題のリスクを減らすことができる。",
+    "col": [
+      "decrease by 10%（10%減る）",
+      "a decrease in sales（売上の減少）"
+    ],
+    "note": "反意語は increase。動詞は後ろ、名詞は前にアクセントが来やすい",
+    "lv": 1
+  },
+  {
+    "id": "define",
+    "w": "define",
+    "pos": "動",
+    "ja": "定義する；明確にする",
+    "ex": "It is hard to define success because it means different things to different people.",
+    "exJa": "成功は人によって意味が違うので、定義するのは難しい。",
+    "col": [
+      "define A as B（AをBと定義する）",
+      "clearly define（明確に定める）"
+    ],
+    "note": "名詞 definition（定義）、形容詞 definite（明確な）も合わせて",
+    "lv": 2
+  },
+  {
+    "id": "delay",
+    "w": "delay",
+    "pos": "動",
+    "ja": "遅らせる；延期する；（名）遅れ",
+    "ex": "Our train was delayed for thirty minutes because of the strong wind.",
+    "exJa": "強風のため、私たちの電車は30分遅れた。",
+    "col": [
+      "without delay（すぐに）",
+      "be delayed（遅れる）",
+      "a long delay（長い遅れ）"
+    ],
+    "note": "「遅れる」は be delayed と受け身で表すのが普通",
+    "lv": 1
+  },
+  {
+    "id": "deliver",
+    "w": "deliver",
+    "pos": "動",
+    "ja": "配達する；（演説などを）する",
+    "ex": "The package I ordered on Monday was delivered to my house this morning.",
+    "exJa": "月曜日に注文した荷物が今朝家に届いた。",
+    "col": [
+      "deliver a speech（演説をする）",
+      "deliver a message（メッセージを伝える）"
+    ],
+    "note": "名詞は delivery（配達）",
+    "lv": 1
+  },
+  {
+    "id": "demand",
+    "w": "demand",
+    "pos": "名",
+    "ja": "需要；要求；（動）要求する",
+    "ex": "As more people work from home, the demand for comfortable office chairs has grown.",
+    "exJa": "在宅勤務をする人が増えるにつれ、快適な事務用椅子の需要が高まった。",
+    "col": [
+      "demand for ~（～の需要）",
+      "meet the demand（需要を満たす）",
+      "supply and demand（需要と供給）"
+    ],
+    "note": "動詞 demand that S (should) 原形 の形に注意",
+    "lv": 2
+  },
+  {
+    "id": "democracy",
+    "w": "democracy",
+    "pos": "名",
+    "ja": "民主主義；民主国家",
+    "ex": "In a democracy, it is important for young people to vote in elections.",
+    "exJa": "民主主義では、若者が選挙で投票することが大切だ。",
+    "col": [
+      "a healthy democracy（健全な民主主義）",
+      "democracy and freedom（民主主義と自由）"
+    ],
+    "note": "形容詞 democratic（民主的な）はアクセント位置が変わる",
+    "lv": 2
+  },
+  {
+    "id": "deny",
+    "w": "deny",
+    "pos": "動",
+    "ja": "否定する；与えない",
+    "ex": "The student denied cheating on the test, but the teacher did not believe him.",
+    "exJa": "その生徒はテストでの不正を否定したが、先生は信じなかった。",
+    "col": [
+      "deny the rumor（うわさを否定する）",
+      "deny doing（～したことを否定する）"
+    ],
+    "note": "後ろに動詞を続けるときは動名詞（deny to do は不可）",
+    "lv": 2
+  },
+  {
+    "id": "depend",
+    "w": "depend",
+    "pos": "動",
+    "ja": "頼る；～次第である",
+    "ex": "Whether we go hiking tomorrow depends on the weather in the morning.",
+    "exJa": "明日ハイキングに行くかどうかは朝の天気次第だ。",
+    "col": [
+      "depend on ~（～に頼る；～次第だ）",
+      "It depends.（場合による）"
+    ],
+    "note": "形容詞 dependent（頼っている）、反意語 independent",
+    "lv": 1
+  },
+  {
+    "id": "deserve",
+    "w": "deserve",
+    "pos": "動",
+    "ja": "～に値する",
+    "ex": "After months of hard practice, the team deserved to win the championship.",
+    "exJa": "何か月もの厳しい練習を経て、そのチームは優勝にふさわしかった。",
+    "col": [
+      "deserve to do（～するに値する）",
+      "deserve credit（評価されてしかるべきだ）"
+    ],
+    "note": "進行形にしない状態動詞",
+    "lv": 2
+  },
+  {
+    "id": "determine",
+    "w": "determine",
+    "pos": "動",
+    "ja": "決定する；突き止める",
+    "ex": "Scientists are trying to determine what caused the sudden drop in fish numbers.",
+    "exJa": "科学者たちは魚の数が急に減った原因を突き止めようとしている。",
+    "col": [
+      "be determined to do（～しようと固く決心している）",
+      "determine the cause（原因を特定する）"
+    ],
+    "note": "be determined to do は「決意している」の意味で英作文でも便利",
+    "lv": 2
+  },
+  {
+    "id": "device",
+    "w": "device",
+    "pos": "名",
+    "ja": "装置；機器",
+    "ex": "Many students now use electronic devices instead of paper notebooks in class.",
+    "exJa": "今では多くの生徒が授業で紙のノートの代わりに電子機器を使っている。",
+    "col": [
+      "a mobile device（携帯機器）",
+      "an electronic device（電子機器）"
+    ],
+    "note": "動詞 devise（考案する）とつづり・発音が違う",
+    "lv": 2
+  },
+  {
+    "id": "devote",
+    "w": "devote",
+    "pos": "動",
+    "ja": "（時間・労力を）ささげる",
+    "ex": "She devoted most of her free time to helping elderly people in her neighborhood.",
+    "exJa": "彼女は自由な時間のほとんどを近所の高齢者の手助けにささげた。",
+    "col": [
+      "devote A to B（AをBにささげる）",
+      "be devoted to ~（～に打ち込んでいる）"
+    ],
+    "note": "to の後ろは名詞・動名詞（to help ではなく to helping）",
+    "lv": 3
+  },
+  {
+    "id": "disappear",
+    "w": "disappear",
+    "pos": "動",
+    "ja": "消える；見えなくなる",
+    "ex": "Many small shops have disappeared from the town center since the large mall opened.",
+    "exJa": "大型ショッピングモールができてから、町の中心から多くの小さな店が姿を消した。",
+    "col": [
+      "disappear from ~（～から消える）",
+      "suddenly disappear（突然消える）"
+    ],
+    "note": "自動詞なので受け身にしない（was disappeared は誤り）",
+    "lv": 1
+  },
+  {
+    "id": "disaster",
+    "w": "disaster",
+    "pos": "名",
+    "ja": "災害；大失敗",
+    "ex": "Every family should prepare food and water in case of a natural disaster.",
+    "exJa": "どの家庭も自然災害に備えて食料と水を用意しておくべきだ。",
+    "col": [
+      "a natural disaster（自然災害）",
+      "disaster prevention（防災）"
+    ],
+    "note": "形容詞 disastrous（悲惨な）",
+    "lv": 1
+  },
+  {
+    "id": "discover",
+    "w": "discover",
+    "pos": "動",
+    "ja": "発見する；気づく",
+    "ex": "While cleaning the classroom, we discovered an old photo of the school from 1960.",
+    "exJa": "教室を掃除していて、1960年の学校の古い写真を見つけた。",
+    "col": [
+      "discover that ~（～だと気づく）",
+      "discover a new species（新種を発見する）"
+    ],
+    "note": "invent（発明する）との違い：discover は既にあるものを見つける",
+    "lv": 1
+  },
+  {
+    "id": "distinguish",
+    "w": "distinguish",
+    "pos": "動",
+    "ja": "区別する；見分ける",
+    "ex": "Young children sometimes find it hard to distinguish between fact and fiction.",
+    "exJa": "幼い子どもは事実と作り話を区別するのが難しいことがある。",
+    "col": [
+      "distinguish A from B（AとBを区別する）",
+      "distinguish between A and B（AとBを区別する）"
+    ],
+    "note": "tell A from B とほぼ同じ意味",
+    "lv": 3
+  },
+  {
+    "id": "diverse",
+    "w": "diverse",
+    "pos": "形",
+    "ja": "多様な；さまざまな",
+    "ex": "Our school has a diverse group of students from more than ten countries.",
+    "exJa": "私たちの学校には10か国以上から来た多様な生徒がいる。",
+    "col": [
+      "a diverse society（多様な社会）",
+      "culturally diverse（文化的に多様な）"
+    ],
+    "note": "名詞 diversity（多様性）は長文頻出",
+    "lv": 3
+  },
+  {
+    "id": "do without",
+    "w": "do without",
+    "pos": "熟",
+    "ja": "～なしで済ます",
+    "ex": "Many teenagers say they cannot do without their smartphones for even one day.",
+    "exJa": "多くの10代は、1日たりともスマホなしでは過ごせないと言う。",
+    "col": [
+      "can't do without ~（～なしではやっていけない）",
+      "do without sleep（睡眠なしで済ます）"
+    ],
+    "note": "go without ~ もほぼ同じ意味",
+    "lv": 3
+  },
+  {
+    "id": "domestic",
+    "w": "domestic",
+    "pos": "形",
+    "ja": "国内の；家庭の",
+    "ex": "Domestic flights are often cheaper if you book them a few months in advance.",
+    "exJa": "国内線は数か月前に予約すると安くなることが多い。",
+    "col": [
+      "domestic flights（国内線）",
+      "domestic violence（家庭内暴力）"
+    ],
+    "note": "反意語は international / foreign",
+    "lv": 3
+  },
+  {
+    "id": "donate",
+    "w": "donate",
+    "pos": "動",
+    "ja": "寄付する；提供する",
+    "ex": "Our club collected old books and donated them to a local children's library.",
+    "exJa": "私たちの部は古本を集めて地元の子ども図書館に寄付した。",
+    "col": [
+      "donate A to B（AをBに寄付する）",
+      "donate blood（献血する）"
+    ],
+    "note": "名詞 donation（寄付）",
+    "lv": 2
+  },
+  {
+    "id": "earn",
+    "w": "earn",
+    "pos": "動",
+    "ja": "稼ぐ；（評判などを）得る",
+    "ex": "My brother earns money for his trip by working at a café on weekends.",
+    "exJa": "兄は週末にカフェで働いて旅行のお金を稼いでいる。",
+    "col": [
+      "earn a living（生計を立てる）",
+      "earn respect（尊敬を得る）"
+    ],
+    "lv": 1
+  },
+  {
+    "id": "effect",
+    "w": "effect",
+    "pos": "名",
+    "ja": "影響；効果；結果",
+    "ex": "Lack of sleep can have a negative effect on your ability to concentrate.",
+    "exJa": "睡眠不足は集中力に悪い影響を与えることがある。",
+    "col": [
+      "have an effect on ~（～に影響を与える）",
+      "side effect（副作用）",
+      "cause and effect（原因と結果）"
+    ],
+    "note": "動詞の affect（影響する）と混同しやすい",
+    "lv": 1
+  },
+  {
+    "id": "efficient",
+    "w": "efficient",
+    "pos": "形",
+    "ja": "効率的な；有能な",
+    "ex": "Using a weekly plan is an efficient way to prepare for exams.",
+    "exJa": "週ごとの計画を使うのは、試験の準備をする効率的な方法だ。",
+    "col": [
+      "energy-efficient（省エネの）",
+      "an efficient way（効率的な方法）"
+    ],
+    "note": "effective（効果的な）との違いに注意：efficient は「むだがない」",
+    "lv": 2
+  },
+  {
+    "id": "effort",
+    "w": "effort",
+    "pos": "名",
+    "ja": "努力；試み",
+    "ex": "Thanks to everyone's effort, the school festival was a great success this year.",
+    "exJa": "みんなの努力のおかげで、今年の文化祭は大成功だった。",
+    "col": [
+      "make an effort（努力する）",
+      "in an effort to do（～しようとして）"
+    ],
+    "note": "「努力する」は do an effort ではなく make an effort",
+    "lv": 1
+  },
+  {
+    "id": "eliminate",
+    "w": "eliminate",
+    "pos": "動",
+    "ja": "取り除く；なくす",
+    "ex": "The city hopes to eliminate plastic bags from all supermarkets by next year.",
+    "exJa": "市は来年までにすべてのスーパーからレジ袋をなくしたいと考えている。",
+    "col": [
+      "eliminate waste（むだをなくす）",
+      "eliminate the need for ~（～の必要をなくす）"
+    ],
+    "note": "remove より「完全になくす」ニュアンスが強い",
+    "lv": 3
+  },
+  {
+    "id": "emerge",
+    "w": "emerge",
+    "pos": "動",
+    "ja": "現れる；（事実が）明らかになる",
+    "ex": "New problems often emerge when a society changes quickly, as it is doing now.",
+    "exJa": "今のように社会が急速に変わるとき、新たな問題がしばしば現れる。",
+    "col": [
+      "emerge from ~（～から現れる）",
+      "It emerged that ~（～ということが明らかになった）"
+    ],
+    "note": "emergency（緊急事態）、emerging（新興の）と関連",
+    "lv": 3
+  },
+  {
+    "id": "emphasize",
+    "w": "emphasize",
+    "pos": "動",
+    "ja": "強調する；重視する",
+    "ex": "Our coach always emphasizes the importance of teamwork over individual skill.",
+    "exJa": "コーチはいつも個人の技術よりチームワークの大切さを強調する。",
+    "col": [
+      "emphasize the importance of ~（～の重要性を強調する）",
+      "emphasize that ~（～だと強調する）"
+    ],
+    "note": "名詞 emphasis（put emphasis on ~）",
+    "lv": 2
+  },
+  {
+    "id": "enable",
+    "w": "enable",
+    "pos": "動",
+    "ja": "（人が）～できるようにする",
+    "ex": "Online classes enable students in remote areas to learn from expert teachers.",
+    "exJa": "オンライン授業により、へき地の生徒も専門的な先生から学べるようになる。",
+    "col": [
+      "enable O to do（Oが～できるようにする）"
+    ],
+    "note": "無生物主語構文で頻出。「～によって…できる」と訳すと自然",
+    "lv": 2
+  },
+  {
+    "id": "encounter",
+    "w": "encounter",
+    "pos": "動",
+    "ja": "（偶然）出会う；直面する；（名）出会い",
+    "ex": "Many exchange students encounter difficulties with language during their first month.",
+    "exJa": "多くの留学生は最初の1か月に言葉の面で困難に直面する。",
+    "col": [
+      "encounter a problem（問題に直面する）",
+      "a chance encounter（偶然の出会い）"
+    ],
+    "note": "他動詞なので encounter with ~ とはしない（名詞なら an encounter with ~）",
+    "lv": 3
+  },
+  {
+    "id": "encourage",
+    "w": "encourage",
+    "pos": "動",
+    "ja": "励ます；促す",
+    "ex": "My English teacher encouraged me to enter the speech contest.",
+    "exJa": "英語の先生がスピーチコンテストに出るよう私を励ましてくれた。",
+    "col": [
+      "encourage O to do（Oに～するよう勧める）",
+      "be encouraged by ~（～に励まされる）"
+    ],
+    "note": "反意語 discourage O from doing（Oに～するのを思いとどまらせる）",
+    "lv": 1
+  },
+  {
+    "id": "end up",
+    "w": "end up",
+    "pos": "熟",
+    "ja": "結局～になる",
+    "ex": "We planned to eat outside, but we ended up staying home because of the rain.",
+    "exJa": "外で食べる予定だったが、雨のため結局家にいることになった。",
+    "col": [
+      "end up doing（結局～することになる）",
+      "end up in ~（最後には～に行き着く）"
+    ],
+    "note": "後ろには動名詞（end up to do は不可）",
+    "lv": 2
+  },
+  {
+    "id": "environment",
+    "w": "environment",
+    "pos": "名",
+    "ja": "環境；自然環境",
+    "ex": "We should think about how our daily choices affect the environment.",
+    "exJa": "私たちは日々の選択が環境にどう影響するかを考えるべきだ。",
+    "col": [
+      "protect the environment（環境を守る）",
+      "a learning environment（学習環境）"
+    ],
+    "note": "「自然環境」の意味では the environment と the を付ける",
+    "lv": 1
+  },
+  {
+    "id": "equal",
+    "w": "equal",
+    "pos": "形",
+    "ja": "等しい；平等な；（動）等しい",
+    "ex": "Every student should have an equal chance to take part in club activities.",
+    "exJa": "すべての生徒に部活動に参加する平等な機会があるべきだ。",
+    "col": [
+      "equal rights（平等な権利）",
+      "be equal to ~（～に等しい）"
+    ],
+    "note": "名詞 equality（平等）",
+    "lv": 1
+  },
+  {
+    "id": "essential",
+    "w": "essential",
+    "pos": "形",
+    "ja": "不可欠な；本質的な",
+    "ex": "Good sleep is essential for both physical and mental health.",
+    "exJa": "十分な睡眠は心身両方の健康に不可欠だ。",
+    "col": [
+      "be essential for/to ~（～に不可欠だ）",
+      "essential information（必要不可欠な情報）"
+    ],
+    "note": "It is essential that S (should) 原形 の形もある",
+    "lv": 2
+  },
+  {
+    "id": "establish",
+    "w": "establish",
+    "pos": "動",
+    "ja": "設立する；確立する",
+    "ex": "The volunteer group was established by local high school students in 2015.",
+    "exJa": "そのボランティア団体は2015年に地元の高校生によって設立された。",
+    "col": [
+      "establish a company（会社を設立する）",
+      "establish a relationship（関係を築く）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "estimate",
+    "w": "estimate",
+    "pos": "動",
+    "ja": "見積もる；推定する；（名）見積もり",
+    "ex": "Experts estimate that the population of the city will fall by 20% by 2050.",
+    "exJa": "専門家は2050年までに市の人口が20%減ると推定している。",
+    "col": [
+      "It is estimated that ~（～と推定されている）",
+      "a rough estimate（大まかな見積もり）"
+    ],
+    "note": "動詞は語尾 -mate を「メイト」、名詞は「メット」に近く発音",
+    "lv": 2
+  },
+  {
+    "id": "evaluate",
+    "w": "evaluate",
+    "pos": "動",
+    "ja": "評価する；査定する",
+    "ex": "Teachers evaluate students not only by test scores but also by their effort.",
+    "exJa": "教師はテストの点だけでなく努力によっても生徒を評価する。",
+    "col": [
+      "evaluate the results（結果を評価する）",
+      "evaluate a plan（計画を評価する）"
+    ],
+    "note": "名詞 evaluation",
+    "lv": 3
+  },
+  {
+    "id": "evidence",
+    "w": "evidence",
+    "pos": "名",
+    "ja": "証拠；根拠",
+    "ex": "There is growing evidence that regular exercise improves memory in both children and adults.",
+    "exJa": "定期的な運動が子どもと大人の両方の記憶力を高めるという証拠が増えている。",
+    "col": [
+      "evidence that ~（～という証拠）",
+      "scientific evidence（科学的根拠）"
+    ],
+    "note": "不可算名詞。数えるときは a piece of evidence",
+    "lv": 2
+  },
+  {
+    "id": "evolve",
+    "w": "evolve",
+    "pos": "動",
+    "ja": "進化する；発展する",
+    "ex": "The way people listen to music has evolved from CDs to streaming services.",
+    "exJa": "人々の音楽の聴き方は CD からストリーミングへと進化してきた。",
+    "col": [
+      "evolve into ~（～へと発展する）",
+      "evolve over time（時とともに進化する）"
+    ],
+    "note": "名詞 evolution（進化）",
+    "lv": 3
+  },
+  {
+    "id": "exaggerate",
+    "w": "exaggerate",
+    "pos": "動",
+    "ja": "誇張する；大げさに言う",
+    "ex": "He tends to exaggerate when he talks about how much he studied.",
+    "exJa": "彼はどれだけ勉強したかを話すとき大げさに言いがちだ。",
+    "col": [
+      "exaggerate the danger（危険を誇張する）",
+      "greatly exaggerated（ひどく誇張された）"
+    ],
+    "note": "g が2つのつづりに注意",
+    "lv": 3
+  },
+  {
+    "id": "examine",
+    "w": "examine",
+    "pos": "動",
+    "ja": "調べる；診察する",
+    "ex": "The doctor carefully examined my knee after I fell during the soccer game.",
+    "exJa": "サッカーの試合中に転んだ後、医者が私のひざを注意深く診察した。",
+    "col": [
+      "examine the data（データを調べる）",
+      "examine a patient（患者を診察する）"
+    ],
+    "note": "名詞 examination（試験；検査）",
+    "lv": 2
+  },
+  {
+    "id": "exchange",
+    "w": "exchange",
+    "pos": "名",
+    "ja": "交換；交流；（動）交換する",
+    "ex": "Our school has an exchange program with a high school in Australia.",
+    "exJa": "私たちの学校はオーストラリアの高校と交流プログラムを行っている。",
+    "col": [
+      "exchange A for B（AをBと交換する）",
+      "an exchange student（交換留学生）",
+      "exchange ideas（意見を交わす）"
+    ],
+    "lv": 1
+  },
+  {
+    "id": "exist",
+    "w": "exist",
+    "pos": "動",
+    "ja": "存在する；生き延びる",
+    "ex": "Some customs that existed in my grandparents' time no longer exist today.",
+    "exJa": "祖父母の時代にあった習慣の中には、今ではもう存在しないものもある。",
+    "col": [
+      "exist in ~（～に存在する）",
+      "continue to exist（存続する）"
+    ],
+    "note": "名詞 existence。進行形にしない",
+    "lv": 2
+  },
+  {
+    "id": "expand",
+    "w": "expand",
+    "pos": "動",
+    "ja": "拡大する；広げる",
+    "ex": "The company plans to expand its business into other Asian countries.",
+    "exJa": "その会社は他のアジア諸国へ事業を拡大する予定だ。",
+    "col": [
+      "expand a business（事業を拡大する）",
+      "expand one's knowledge（知識を広げる）"
+    ],
+    "note": "名詞 expansion",
+    "lv": 2
+  },
+  {
+    "id": "expense",
+    "w": "expense",
+    "pos": "名",
+    "ja": "費用；出費",
+    "ex": "Living alone in a big city means you have to pay many daily expenses.",
+    "exJa": "大都市で一人暮らしをすると、日々の多くの出費を払わなければならない。",
+    "col": [
+      "living expenses（生活費）",
+      "at the expense of ~（～を犠牲にして）"
+    ],
+    "note": "形容詞 expensive と関連。cost よりやや改まった語",
+    "lv": 2
+  },
+  {
+    "id": "experiment",
+    "w": "experiment",
+    "pos": "名",
+    "ja": "実験；（動）実験する",
+    "ex": "In science class, we did an experiment to see how plants react to light.",
+    "exJa": "理科の授業で、植物が光にどう反応するかを調べる実験をした。",
+    "col": [
+      "do/conduct an experiment（実験を行う）",
+      "experiment with ~（～を試してみる）"
+    ],
+    "lv": 1
+  },
+  {
+    "id": "explore",
+    "w": "explore",
+    "pos": "動",
+    "ja": "探検する；調査する",
+    "ex": "On the first day of the trip, we explored the old streets of Kyoto on foot.",
+    "exJa": "旅行の初日、私たちは京都の古い通りを歩いて見て回った。",
+    "col": [
+      "explore the possibility（可能性を探る）",
+      "explore a city（町を探索する）"
+    ],
+    "note": "名詞 exploration",
+    "lv": 1
+  },
+  {
+    "id": "expose",
+    "w": "expose",
+    "pos": "動",
+    "ja": "さらす；暴露する",
+    "ex": "Children should not be exposed to strong sunlight for too long in summer.",
+    "exJa": "子どもは夏に強い日差しに長時間さらされるべきではない。",
+    "col": [
+      "be exposed to ~（～にさらされる；触れる）",
+      "expose a secret（秘密を暴く）"
+    ],
+    "note": "be exposed to English（英語に触れる）のようにプラスの意味でも使う",
+    "lv": 3
+  },
+  {
+    "id": "extend",
+    "w": "extend",
+    "pos": "動",
+    "ja": "延長する；広げる",
+    "ex": "The library extended its opening hours during the exam period.",
+    "exJa": "図書館は試験期間中、開館時間を延長した。",
+    "col": [
+      "extend a deadline（締め切りを延ばす）",
+      "extend one's stay（滞在を延ばす）"
+    ],
+    "note": "名詞 extension、形容詞 extensive（広範な）",
+    "lv": 2
+  },
+  {
+    "id": "facility",
+    "w": "facility",
+    "pos": "名",
+    "ja": "施設；設備",
+    "ex": "The new sports facility near the station is open to all residents.",
+    "exJa": "駅の近くにある新しいスポーツ施設は全住民に開放されている。",
+    "col": [
+      "public facilities（公共施設）",
+      "medical facilities（医療施設）"
+    ],
+    "note": "「施設」の意味ではふつう複数形 facilities",
+    "lv": 2
+  },
+  {
+    "id": "factor",
+    "w": "factor",
+    "pos": "名",
+    "ja": "要因；要素",
+    "ex": "Cost is an important factor when students choose which university to attend.",
+    "exJa": "生徒がどの大学に進むかを選ぶとき、費用は重要な要因だ。",
+    "col": [
+      "a key factor（重要な要因）",
+      "a factor in ~（～の一因）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "failure",
+    "w": "failure",
+    "pos": "名",
+    "ja": "失敗；不足；故障",
+    "ex": "You can learn a lot from failure if you think about what went wrong.",
+    "exJa": "何がうまくいかなかったかを考えれば、失敗から多くを学べる。",
+    "col": [
+      "end in failure（失敗に終わる）",
+      "fear of failure（失敗への恐れ）"
+    ],
+    "note": "動詞 fail。fail to do（～しない；できない）も頻出",
+    "lv": 1
+  },
+  {
+    "id": "familiar",
+    "w": "familiar",
+    "pos": "形",
+    "ja": "よく知っている；なじみのある",
+    "ex": "The song sounded familiar, but I could not remember where I had heard it.",
+    "exJa": "その曲は聞き覚えがあったが、どこで聞いたのか思い出せなかった。",
+    "col": [
+      "be familiar with ~（〈人が〉～をよく知っている）",
+      "be familiar to ~（〈物が〉～によく知られている）"
+    ],
+    "note": "with と to で主語が人か物かが逆になる点が頻出",
+    "lv": 1
+  },
+  {
+    "id": "feature",
+    "w": "feature",
+    "pos": "名",
+    "ja": "特徴；機能；（動）特集する",
+    "ex": "One useful feature of this app is that it works without an internet connection.",
+    "exJa": "このアプリの便利な機能の一つは、ネット接続がなくても使えることだ。",
+    "col": [
+      "a key feature（主な特徴）",
+      "be featured in ~（～で特集される）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "figure out",
+    "w": "figure out",
+    "pos": "熟",
+    "ja": "理解する；（答えを）見つけ出す",
+    "ex": "It took me an hour to figure out how to solve the last math problem.",
+    "exJa": "最後の数学の問題の解き方がわかるまで1時間かかった。",
+    "col": [
+      "figure out how to do（～の仕方を考え出す）",
+      "figure out why ~（なぜ～かを理解する）"
+    ],
+    "note": "work out / find out と近い意味",
+    "lv": 2
+  },
+  {
+    "id": "flexible",
+    "w": "flexible",
+    "pos": "形",
+    "ja": "柔軟な；融通のきく",
+    "ex": "Some companies offer flexible working hours so that parents can care for children.",
+    "exJa": "親が子育てできるよう、柔軟な勤務時間を設けている会社もある。",
+    "col": [
+      "flexible working hours（柔軟な勤務時間）",
+      "a flexible approach（柔軟なやり方）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "focus",
+    "w": "focus",
+    "pos": "動",
+    "ja": "集中する；（名）焦点",
+    "ex": "Turn off your phone so that you can focus on your homework.",
+    "exJa": "宿題に集中できるように、スマホの電源を切りなさい。",
+    "col": [
+      "focus on ~（～に集中する）",
+      "the focus of ~（～の焦点）"
+    ],
+    "lv": 1
+  },
+  {
+    "id": "forbid",
+    "w": "forbid",
+    "pos": "動",
+    "ja": "禁止する",
+    "ex": "The school rules forbid students to use their phones during lessons.",
+    "exJa": "校則は生徒が授業中にスマホを使うことを禁じている。",
+    "col": [
+      "forbid O to do（Oが～するのを禁じる）",
+      "be forbidden（禁止されている）"
+    ],
+    "note": "活用 forbid-forbade-forbidden。prohibit O from doing との形の違いに注意",
+    "lv": 3
+  },
+  {
+    "id": "forecast",
+    "w": "forecast",
+    "pos": "名",
+    "ja": "予報；予測；（動）予報する",
+    "ex": "According to the weather forecast, it will snow heavily this weekend.",
+    "exJa": "天気予報によると、今週末は大雪になるそうだ。",
+    "col": [
+      "the weather forecast（天気予報）",
+      "forecast sales（売上を予測する）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "former",
+    "w": "former",
+    "pos": "形",
+    "ja": "前の；元の；（the former）前者",
+    "ex": "Our former principal still visits the school to watch the sports festival.",
+    "exJa": "前の校長先生は今でも体育祭を見に学校を訪れる。",
+    "col": [
+      "a former teacher（元教師）",
+      "the former ... the latter（前者は…後者は）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "fortune",
+    "w": "fortune",
+    "pos": "名",
+    "ja": "財産；運",
+    "ex": "He made a fortune by developing a popular game app.",
+    "exJa": "彼は人気ゲームアプリを開発して一財産を築いた。",
+    "col": [
+      "make a fortune（ひと財産築く）",
+      "good fortune（幸運）"
+    ],
+    "note": "形容詞 fortunate（幸運な）、副詞 fortunately",
+    "lv": 2
+  },
+  {
+    "id": "frequent",
+    "w": "frequent",
+    "pos": "形",
+    "ja": "頻繁な；よく起こる",
+    "ex": "Frequent short breaks help you stay focused during long study sessions.",
+    "exJa": "長時間勉強するときは、こまめに短い休憩をとると集中を保ちやすい。",
+    "col": [
+      "frequent visitors（常連客）",
+      "become more frequent（頻繁になる）"
+    ],
+    "note": "副詞 frequently、名詞 frequency（頻度）",
+    "lv": 2
+  },
+  {
+    "id": "fuel",
+    "w": "fuel",
+    "pos": "名",
+    "ja": "燃料；（動）あおる",
+    "ex": "Rising fuel prices have made it more expensive to travel by car.",
+    "exJa": "燃料価格の上昇で、車での移動にお金がかかるようになった。",
+    "col": [
+      "fossil fuels（化石燃料）",
+      "fuel prices（燃料価格）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "function",
+    "w": "function",
+    "pos": "名",
+    "ja": "機能；働き；（動）機能する",
+    "ex": "The main function of the heart is to pump blood around the body.",
+    "exJa": "心臓の主な働きは、体中に血液を送り出すことだ。",
+    "col": [
+      "function as ~（～として機能する）",
+      "brain function（脳の機能）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "fundamental",
+    "w": "fundamental",
+    "pos": "形",
+    "ja": "根本的な；基本的な",
+    "ex": "Education is a fundamental right that every child should have.",
+    "exJa": "教育はすべての子どもが持つべき基本的な権利だ。",
+    "col": [
+      "a fundamental change（根本的な変化）",
+      "fundamental human rights（基本的人権）"
+    ],
+    "lv": 3
+  },
+  {
+    "id": "gain",
+    "w": "gain",
+    "pos": "動",
+    "ja": "得る；増す；（名）増加",
+    "ex": "Through volunteer work, I gained confidence in speaking to strangers.",
+    "exJa": "ボランティア活動を通して、知らない人と話す自信がついた。",
+    "col": [
+      "gain experience（経験を積む）",
+      "gain weight（体重が増える）"
+    ],
+    "note": "反意語 lose（lose weight）",
+    "lv": 2
+  },
+  {
+    "id": "gather",
+    "w": "gather",
+    "pos": "動",
+    "ja": "集める；集まる",
+    "ex": "Hundreds of people gathered in the park to watch the fireworks.",
+    "exJa": "何百人もの人が花火を見るために公園に集まった。",
+    "col": [
+      "gather information（情報を集める）",
+      "gather together（集まる）"
+    ],
+    "lv": 1
+  },
+  {
+    "id": "generate",
+    "w": "generate",
+    "pos": "動",
+    "ja": "生み出す；発生させる",
+    "ex": "Solar panels on the school roof generate enough electricity for the gym.",
+    "exJa": "校舎の屋上の太陽光パネルは体育館に足りるだけの電気を生み出している。",
+    "col": [
+      "generate electricity（発電する）",
+      "generate interest（関心を生む）"
+    ],
+    "note": "名詞 generation は「世代」と「発生」の両方の意味がある",
+    "lv": 3
+  },
+  {
+    "id": "generous",
+    "w": "generous",
+    "pos": "形",
+    "ja": "気前のよい；寛大な",
+    "ex": "It was generous of you to share your notes with the whole class.",
+    "exJa": "クラス全員にノートを見せてくれるなんて、あなたは気前がいいね。",
+    "col": [
+      "It is generous of 人 to do（～するとは人は気前がよい）",
+      "a generous gift（気前のよい贈り物）"
+    ],
+    "note": "人の性質を表すので It is ~ of 人 to do の形をとる",
+    "lv": 2
+  },
+  {
+    "id": "genuine",
+    "w": "genuine",
+    "pos": "形",
+    "ja": "本物の；心からの",
+    "ex": "The exchange student showed genuine interest in learning about Japanese culture and history.",
+    "exJa": "その留学生は日本の文化と歴史を学ぶことに心からの関心を示した。",
+    "col": [
+      "genuine leather（本革）",
+      "genuine interest（心からの関心）"
+    ],
+    "lv": 3
+  },
+  {
+    "id": "get along with",
+    "w": "get along with",
+    "pos": "熟",
+    "ja": "～とうまくやっていく；仲良くする",
+    "ex": "I get along well with my host family, so my stay in Canada is fun.",
+    "exJa": "ホストファミリーとうまくやっているので、カナダでの滞在は楽しい。",
+    "col": [
+      "get along well with ~（～と仲が良い）",
+      "get along with one's classmates（クラスメートと仲良くする）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "give up",
+    "w": "give up",
+    "pos": "熟",
+    "ja": "あきらめる；やめる",
+    "ex": "Even when the training became hard, she never gave up her dream of becoming a doctor.",
+    "exJa": "訓練がきつくなっても、彼女は医者になる夢を決してあきらめなかった。",
+    "col": [
+      "give up doing（～するのをやめる）",
+      "never give up（決してあきらめない）"
+    ],
+    "note": "目的語に動詞を置くときは動名詞（give up smoking）",
+    "lv": 1
+  },
+  {
+    "id": "global",
+    "w": "global",
+    "pos": "形",
+    "ja": "地球全体の；世界的な",
+    "ex": "Global warming is one of the biggest problems our generation must solve.",
+    "exJa": "地球温暖化は私たちの世代が解決しなければならない最大の問題の一つだ。",
+    "col": [
+      "global warming（地球温暖化）",
+      "a global issue（世界的な問題）"
+    ],
+    "note": "名詞 globe（地球）、globalization（グローバル化）",
+    "lv": 1
+  },
+  {
+    "id": "go through",
+    "w": "go through",
+    "pos": "熟",
+    "ja": "（つらいことを）経験する；通り抜ける；よく調べる",
+    "ex": "Many students go through a difficult time when they move to a new school.",
+    "exJa": "多くの生徒は新しい学校に移るとつらい時期を経験する。",
+    "col": [
+      "go through hardships（苦難を経験する）",
+      "go through the documents（書類に目を通す）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "government",
+    "w": "government",
+    "pos": "名",
+    "ja": "政府；統治",
+    "ex": "The government is planning to support families with young children.",
+    "exJa": "政府は幼い子どものいる家庭を支援する予定だ。",
+    "col": [
+      "the local government（地方自治体）",
+      "government policy（政府の政策）"
+    ],
+    "note": "つづりの n（govern + ment）を落としやすい",
+    "lv": 1
+  },
+  {
+    "id": "gradually",
+    "w": "gradually",
+    "pos": "副",
+    "ja": "徐々に；だんだんと",
+    "ex": "My English improved gradually after I started reading short stories every day.",
+    "exJa": "毎日短い物語を読み始めてから、私の英語は徐々に上達した。",
+    "col": [
+      "gradually increase（徐々に増える）",
+      "gradually change（だんだん変わる）"
+    ],
+    "note": "反意的な語 suddenly（突然）",
+    "lv": 2
+  },
+  {
+    "id": "graduate",
+    "w": "graduate",
+    "pos": "動",
+    "ja": "卒業する；（名）卒業生",
+    "ex": "After she graduates from high school, she wants to study nursing.",
+    "exJa": "高校を卒業したら、彼女は看護を学びたいと思っている。",
+    "col": [
+      "graduate from ~（～を卒業する）",
+      "a college graduate（大卒者）"
+    ],
+    "note": "from を忘れやすい。名詞 graduation（卒業）",
+    "lv": 1
+  },
+  {
+    "id": "grant",
+    "w": "grant",
+    "pos": "動",
+    "ja": "与える；認める；（名）助成金",
+    "ex": "The city granted the students permission to use the hall for their concert.",
+    "exJa": "市は生徒たちがコンサートにホールを使うことを許可した。",
+    "col": [
+      "take ~ for granted（～を当然と思う）",
+      "grant permission（許可を与える）",
+      "a research grant（研究助成金）"
+    ],
+    "note": "take ~ for granted は英作文・長文ともに頻出",
+    "lv": 3
+  },
+  {
+    "id": "grateful",
+    "w": "grateful",
+    "pos": "形",
+    "ja": "感謝している",
+    "ex": "I am grateful to my parents for supporting my dream of studying abroad.",
+    "exJa": "留学という私の夢を支えてくれる両親に感謝している。",
+    "col": [
+      "be grateful to 人 for ~（～のことで人に感謝する）",
+      "deeply grateful（心から感謝して）"
+    ],
+    "note": "人には to、事柄には for を使う",
+    "lv": 2
+  },
+  {
+    "id": "guarantee",
+    "w": "guarantee",
+    "pos": "動",
+    "ja": "保証する；（名）保証",
+    "ex": "Studying hard does not guarantee success, but it certainly increases your chances.",
+    "exJa": "一生懸命勉強しても成功が保証されるわけではないが、可能性は確実に高まる。",
+    "col": [
+      "guarantee that ~（～だと保証する）",
+      "there is no guarantee that ~（～という保証はない）"
+    ],
+    "note": "u を発音しないつづりに注意",
+    "lv": 3
+  },
+  {
+    "id": "guess",
+    "w": "guess",
+    "pos": "動",
+    "ja": "推測する；言い当てる；（名）推測",
+    "ex": "Can you guess how many students in our class have been abroad?",
+    "exJa": "私たちのクラスで何人が海外に行ったことがあるか当てられますか。",
+    "col": [
+      "make a guess（推測する）",
+      "I guess ~（～だと思う）"
+    ],
+    "lv": 1
+  },
+  {
+    "id": "habit",
+    "w": "habit",
+    "pos": "名",
+    "ja": "（個人の）習慣；癖",
+    "ex": "Reading before bed is a good habit that helps me relax.",
+    "exJa": "寝る前の読書は、私をリラックスさせてくれる良い習慣だ。",
+    "col": [
+      "a bad habit（悪い癖）",
+      "break a habit（習慣をやめる）",
+      "eating habits（食習慣）"
+    ],
+    "note": "社会の慣習は custom。habit は個人の習慣",
+    "lv": 1
+  },
+  {
+    "id": "hand in",
+    "w": "hand in",
+    "pos": "熟",
+    "ja": "提出する",
+    "ex": "Please hand in your report by Friday so that I can check it over the weekend.",
+    "exJa": "週末に確認できるよう、金曜日までにレポートを提出してください。",
+    "col": [
+      "hand in homework（宿題を提出する）",
+      "hand in a report（レポートを提出する）"
+    ],
+    "note": "submit / turn in と同じ意味",
+    "lv": 2
+  },
+  {
+    "id": "handle",
+    "w": "handle",
+    "pos": "動",
+    "ja": "扱う；対処する；（名）取っ手",
+    "ex": "When two students had a fight, our homeroom teacher handled the problem calmly.",
+    "exJa": "2人の生徒がけんかをしたとき、担任の先生はその問題を冷静に処理した。",
+    "col": [
+      "handle a situation（状況に対処する）",
+      "handle with care（取り扱い注意）"
+    ],
+    "note": "車の「ハンドル」は steering wheel",
+    "lv": 2
+  },
+  {
+    "id": "hardly",
+    "w": "hardly",
+    "pos": "副",
+    "ja": "ほとんど～ない",
+    "ex": "I was so nervous before the speech that I could hardly eat breakfast.",
+    "exJa": "スピーチの前とても緊張していて、朝食がほとんど食べられなかった。",
+    "col": [
+      "hardly ever（めったに～ない）",
+      "can hardly believe（ほとんど信じられない）"
+    ],
+    "note": "否定の意味を含むので not と一緒に使わない。hard（一生懸命に）とは別の意味",
+    "lv": 3
+  },
+  {
+    "id": "harm",
+    "w": "harm",
+    "pos": "名",
+    "ja": "害；損害；（動）害する",
+    "ex": "Too much screen time may do harm to children's eyes.",
+    "exJa": "画面を見る時間が長すぎると、子どもの目に害を及ぼすかもしれない。",
+    "col": [
+      "do harm to ~（～に害を与える）",
+      "cause harm（害をもたらす）"
+    ],
+    "note": "形容詞 harmful（有害な）、harmless（無害な）",
+    "lv": 2
+  },
+  {
+    "id": "harvest",
+    "w": "harvest",
+    "pos": "名",
+    "ja": "収穫；（動）収穫する",
+    "ex": "The rice harvest was smaller this year because of the hot, dry summer.",
+    "exJa": "暑く乾燥した夏のせいで、今年は米の収穫量が少なかった。",
+    "col": [
+      "a good harvest（豊作）",
+      "harvest crops（作物を収穫する）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "heritage",
+    "w": "heritage",
+    "pos": "名",
+    "ja": "遺産；伝統",
+    "ex": "The old temple was registered as a World Heritage Site in 1994.",
+    "exJa": "その古い寺は1994年に世界遺産に登録された。",
+    "col": [
+      "World Heritage Site（世界遺産）",
+      "cultural heritage（文化遺産）"
+    ],
+    "lv": 3
+  },
+  {
+    "id": "hesitate",
+    "w": "hesitate",
+    "pos": "動",
+    "ja": "ためらう；躊躇する",
+    "ex": "If you have any questions, please do not hesitate to ask me.",
+    "exJa": "質問があれば、遠慮なく私に聞いてください。",
+    "col": [
+      "hesitate to do（～するのをためらう）",
+      "Don't hesitate to ~（遠慮なく～してください）"
+    ],
+    "note": "名詞 hesitation（without hesitation：ためらわずに）",
+    "lv": 2
+  },
+  {
+    "id": "hide",
+    "w": "hide",
+    "pos": "動",
+    "ja": "隠す；隠れる",
+    "ex": "The cat always hides under the bed when guests come to our house.",
+    "exJa": "お客さんが家に来ると、猫はいつもベッドの下に隠れる。",
+    "col": [
+      "hide A from B（AをBから隠す）",
+      "hide one's feelings（感情を隠す）"
+    ],
+    "note": "活用 hide-hid-hidden",
+    "lv": 1
+  },
+  {
+    "id": "highlight",
+    "w": "highlight",
+    "pos": "動",
+    "ja": "強調する；目立たせる；（名）見どころ",
+    "ex": "The report highlights the need for more support for working parents.",
+    "exJa": "その報告書は、働く親へのさらなる支援の必要性を強調している。",
+    "col": [
+      "highlight the importance of ~（～の重要性を浮き彫りにする）",
+      "the highlight of the trip（旅行のいちばんの見どころ）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "hire",
+    "w": "hire",
+    "pos": "動",
+    "ja": "雇う；（料金を払って）借りる",
+    "ex": "The restaurant hired three high school students for the summer vacation.",
+    "exJa": "そのレストランは夏休みの間、高校生を3人雇った。",
+    "col": [
+      "hire staff（スタッフを雇う）",
+      "hire a car（〈英〉車を借りる）"
+    ],
+    "note": "employ よりくだけた語。反意語 fire（解雇する）",
+    "lv": 2
+  },
+  {
+    "id": "honest",
+    "w": "honest",
+    "pos": "形",
+    "ja": "正直な；誠実な",
+    "ex": "To be honest, I did not enjoy the movie as much as I expected.",
+    "exJa": "正直に言うと、その映画は期待したほど楽しめなかった。",
+    "col": [
+      "to be honest（正直に言うと）",
+      "an honest answer（正直な答え）"
+    ],
+    "note": "h を発音しないので an honest ~ となる",
+    "lv": 1
+  },
+  {
+    "id": "host",
+    "w": "host",
+    "pos": "動",
+    "ja": "主催する；（名）主人；主催者",
+    "ex": "Our city will host an international music festival next summer.",
+    "exJa": "私たちの市は来年の夏、国際音楽祭を主催する。",
+    "col": [
+      "host an event（行事を主催する）",
+      "a host family（ホストファミリー）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "household",
+    "w": "household",
+    "pos": "名",
+    "ja": "世帯；家庭；（形）家庭の",
+    "ex": "The number of single-person households in Japan has been increasing for many years.",
+    "exJa": "日本では一人暮らしの世帯数が長年増え続けている。",
+    "col": [
+      "household chores（家事）",
+      "household income（世帯収入）"
+    ],
+    "lv": 2
+  },
+  {
+    "id": "huge",
+    "w": "huge",
+    "pos": "形",
+    "ja": "巨大な；莫大な",
+    "ex": "Winning the contest made a huge difference to my confidence.",
+    "exJa": "コンテストで優勝したことで、私の自信は大きく変わった。",
+    "col": [
+      "a huge amount of ~（莫大な量の～）",
+      "make a huge difference（大きな違いを生む）"
+    ],
+    "lv": 1
+  }
+]

@@ -1,0 +1,358 @@
+{
+  "id": "relative",
+  "no": 8,
+  "title": "関係詞",
+  "goal": "関係代名詞・関係副詞・what・非制限用法・複合関係詞を、「後ろの文が完全か不完全か」「先行詞があるか」という手がかりで選び分け、その理由を説明できるようになる。",
+  "sections": [
+    {
+      "h": "関係代名詞の基本：名詞に後ろから説明を付ける",
+      "body": "関係代名詞は、**名詞（先行詞）に、文の形で説明を付け足す** ための語。同時に、後ろの文の中で主語や目的語の **代わり（代名詞）** もしている。だから関係代名詞の後ろの文は、主語か目的語が1つ欠けた **不完全な文** になる。\n\n・主格（後ろの文の主語の代わり）：人→ who、物・動物→ which、どちらも→ that\n・目的格（後ろの文の目的語の代わり）：人→ who(m)、物→ which、どちらも→ that\n・所有格（「その〜の」）：人・物とも whose\n> I have a friend who lives in Canada.（カナダに住んでいる友人がいる ← He lives in Canada.）\n> This is the cake which my sister made.（これは姉が作ったケーキだ ← My sister made it.）\n> I know a boy whose father is a pilot.（父親がパイロットの男の子を知っている ← His father is a pilot.）\n\n2つの文に分けて「どの語が関係代名詞に置き換わったか」を確認させると、格の選び方が理屈で分かる。"
+    },
+    {
+      "h": "目的格の省略・前置詞＋関係代名詞・that の使い分け",
+      "body": "**目的格の関係代名詞は省略できる**。名詞の後にすぐ「主語＋動詞」が続いたら、間に関係代名詞が隠れていると考える。\n> This is the bag (that) I bought in Paris.\n\n前置詞の目的語になる場合は、前置詞を文末に残すか、関係代名詞の前に出す。**前置詞の直後に that や who は使えない**（which / whom を使う）。\n> This is the house which I lived in.\n> This is the house in which I lived.（× in that）\n\n**that が好まれる場合**：先行詞に the only, the first, 最上級, all, every, any, no などが付くとき、先行詞が「人＋物」のとき。範囲をはっきり限定する語が付くと、限定の働きが強い that が合う。\n> He is the only person that knows the truth.\n\n**that が使えない場合**：非制限用法（コンマの後）と、前置詞の直後。"
+    },
+    {
+      "h": "関係代名詞 what：先行詞を含む",
+      "body": "what は **the thing(s) which（〜すること・もの）** の意味で、先行詞を自分の中に含んでいる。そのため **what の前に先行詞（名詞）は置かない**。what の節は全体で名詞のカタマリになり、主語・目的語・補語になる。\n> What he said was true.（彼が言ったことは本当だった）\n> This is what I wanted.（これが私の欲しかったものだ）\n\nwhat の後ろも、関係代名詞なので **不完全な文**（said の目的語がない）。一方、接続詞 that の後ろは **完全な文**。この違いで what と that を見分ける。\n> I know that he is honest.（彼が正直だということを知っている：完全な文）\n\n慣用表現：what is called（いわゆる）, what is more（さらに）, what he is（今の彼・彼の人柄）, what he was / used to be（昔の彼）, A is to B what C is to D（A と B の関係は C と D の関係と同じ）。"
+    },
+    {
+      "h": "関係副詞 where / when / why / how",
+      "body": "関係副詞は、先行詞が **場所・時・理由・方法** のときに使い、後ろの文の中で **副詞（場所や時を表す語句）の代わり** をする。副詞はもともと文の必須要素ではないので、関係副詞の後ろは **完全な文** になる。\n> This is the town where I was born.（ここが私の生まれた町だ ← I was born in the town.）\n> I remember the day when we first met.（初めて会った日を覚えている）\n> Tell me the reason why you were late.（遅れた理由を教えて）\n> This is how I learned English.（こうやって私は英語を学んだ）\n\n**最重要の見分け方**：先行詞が場所だから where、とは限らない。\n> This is the town which I visited last year.（visited の目的語がない＝不完全→関係代名詞）\n> This is the town where I stayed last year.（stayed で文が完成＝完全→関係副詞）\n\nまた **the way how とは言わない**。the way か how のどちらか一方を使う（the way in which / the way that も可）。"
+    },
+    {
+      "h": "非制限用法：コンマ＋関係詞で「補足説明」",
+      "body": "関係詞の前にコンマを置くと **非制限用法** になり、先行詞を「限定」せずに **補足説明** を加える。日本語にするときは「〜、そしてその人は…」と前から訳すと自然。\n> I have two sisters who live in Tokyo.（東京に住んでいる姉が2人いる：他にも姉がいるかもしれない）\n> I have two sisters, who live in Tokyo.（姉が2人いて、2人とも東京に住んでいる：姉は2人だけ）\n\n非制限用法では **that は使えない**。また which は、直前の名詞だけでなく **前の文の内容全体** を受けることができる。\n> He said he was sick, which was a lie.（彼は病気だと言ったが、それはうそだった）\n\n数量表現＋of whom / of which の形もよく出る。\n> She has three cats, all of which are white.（彼女は猫を3匹飼っていて、すべて白い）"
+    },
+    {
+      "h": "複合関係詞：-ever の2つの意味",
+      "body": "whoever, whatever, whichever, wherever, whenever, however は、**関係詞＋ever** で、大きく2つの使い方がある。\n\n① **名詞節・副詞節「〜する人（もの・ところ・とき）は何でも」**\n> Whoever wants to join is welcome.（参加したい人は誰でも歓迎だ）＝ Anyone who …\n> You can sit wherever you like.（好きなところに座ってよい）\n\n② **譲歩「たとえ〜でも」**（＝ no matter＋疑問詞）\n> Whatever happens, I will support you.（何が起きても、あなたを支える）＝ No matter what happens\n> However tired you are, you must finish this.（どんなに疲れていても、これは終わらせなければならない）\n\n**however は「however＋形容詞・副詞＋S＋V」の語順** になる点が入試の定番。「どれくらい疲れていても」の「どれくらい」が tired にかかるので、tired が however の直後に来る。\n\nwhoever / whomever の選択は、**後ろの節の中での働き** で決める（主語なら whoever）。"
+    },
+    {
+      "h": "【発展】連鎖関係詞節・関係代名詞 as / than",
+      "body": "**連鎖関係詞節**：関係詞の後に I think / I believe などが挟まる形。\n> The man who I thought was honest lied to me.（正直だと思っていた男は私にうそをついた）\nwho の後に I thought が入っているが、元の文は I thought (that) he was honest. で、he（主語）の代わりなので **主格 who** が正しい。I thought の後ろにある was に主語がないことに気づけば、whom は選べない。\n\n**関係代名詞 as / than**：先行詞に such, the same, as が付くと as、比較級が付くと than が関係代名詞として働く。\n> This is the same watch as I lost last week.（これは先週なくしたのと同じ種類の腕時計だ）\n> There is more food than we need.（必要以上の食べ物がある）\n\n非制限用法の as は前後の文全体を受け、文頭にも置ける。\n> As is often the case with him, he was late again.（彼にはよくあることだが、また遅刻した）"
+    }
+  ],
+  "pitfalls": [
+    "先行詞が場所なら必ず where、と覚えてしまう生徒が多い。「後ろの文が完全か不完全か（目的語が欠けているか）」で判断することを、visit と stay のような自動詞・他動詞の対比で繰り返し練習させる。",
+    "what の前に先行詞を置いてしまう（the thing what I want）。what は the thing which を1語にまとめたもの、と分解して見せると、先行詞が二重になることが分かる。",
+    "非制限用法で that を使ったり、日本語訳だけで制限・非制限を区別したりする。「コンマ＝いったん区切って補足」という音読上の間（ま）も含めて教えると感覚がつかみやすい。",
+    "the way how と書いてしまう。日本語の「〜する方法」に引きずられるため、「the way か how のどちらか片方」と板書で強調する。",
+    "連鎖関係詞節で whom を選ぶ（the man whom I thought was …）。I thought を括弧でくくって外すと the man who was … になることを見せると、主格だと納得しやすい。",
+    "however を「しかし」としか知らず、however＋形容詞の語順を崩す（However you are tired）。no matter how＋形容詞＋S＋V への書き換えで、how と形容詞が離れないことを確認させる。"
+  ],
+  "explainTask": "「This is the town which I visited.」と「This is the town where I stayed.」で関係詞が違う理由を、「後ろの文が完全か不完全か」という考え方を使って、高校1年生に例文つきで説明してください。",
+  "questions": [
+    {
+      "id": "relative-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
+      "q": "I have a friend ( ) lives in Canada.",
+      "choices": [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      "answer": 1,
+      "point": "主格の関係代名詞 who",
+      "why": "先行詞 a friend は人で、後ろの lives の主語が欠けているので主格の who。which は物や動物に使う。whose は後ろに名詞が必要。what は先行詞を含むので、前に a friend があると使えない。"
+    },
+    {
+      "id": "relative-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "This is the book ( ) I bought at the station yesterday.",
+      "choices": [
+        "who",
+        "whose",
+        "where",
+        "which"
+      ],
+      "answer": 3,
+      "point": "目的格の関係代名詞 which",
+      "why": "先行詞 the book は物で、bought の目的語が欠けている（不完全な文）ので目的格の which。who は人に使う。whose は後ろに名詞が必要。where は後ろが完全な文のときに使う関係副詞。"
+    },
+    {
+      "id": "relative-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "I know a girl ( ) father is a famous singer.",
+      "choices": [
+        "whose",
+        "who",
+        "which",
+        "that"
+      ],
+      "answer": 0,
+      "point": "所有格の関係代名詞 whose",
+      "why": "「その女の子の父親」という所有の関係なので whose。元の文は Her father is a famous singer.。who / which / that を置くと、father の前に何もなく、文として成り立たない。"
+    },
+    {
+      "id": "relative-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "( ) he told us yesterday was not true.",
+      "choices": [
+        "That",
+        "Which",
+        "What",
+        "Who"
+      ],
+      "answer": 2,
+      "point": "関係代名詞 what",
+      "why": "「彼が昨日私たちに言ったこと」は先行詞を含む what で表す（＝ The thing which he told us）。told us の後に目的語が欠けているので、完全な文を導く接続詞 That は使えない。Which / Who は先行詞がないとこの形では使えない。"
+    },
+    {
+      "id": "relative-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "This is the small town ( ) my father was born.",
+      "choices": [
+        "which",
+        "what",
+        "where",
+        "who"
+      ],
+      "answer": 2,
+      "point": "関係副詞 where",
+      "why": "my father was born は目的語の欠けていない完全な文。場所を表す先行詞 town につなぐので関係副詞 where（＝ in which）。which は後ろが不完全な文のときに使う。what は先行詞を含むので使えず、who は人を表す先行詞に使う。"
+    },
+    {
+      "id": "relative-06",
+      "type": "order",
+      "lv": 1,
+      "diag": false,
+      "q": "これは私が長い間欲しかったかばんです。",
+      "words": [
+        "this",
+        "is",
+        "the",
+        "bag",
+        "I",
+        "have",
+        "wanted",
+        "for",
+        "a",
+        "long",
+        "time"
+      ],
+      "answer": "This is the bag I have wanted for a long time.",
+      "point": "目的格の関係代名詞の省略",
+      "why": "the bag の後に目的格の関係代名詞（which / that）が省略されている形。名詞の直後に「主語＋動詞（I have wanted）」が続き、wanted の目的語が欠けていることがポイント。"
+    },
+    {
+      "id": "relative-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
+      "q": "This is the house ( ) my grandfather built forty years ago.",
+      "choices": [
+        "which",
+        "where",
+        "in which",
+        "when"
+      ],
+      "answer": 0,
+      "point": "関係代名詞と関係副詞の区別",
+      "why": "built は他動詞で、その目的語が欠けている（不完全な文）ので関係代名詞 which。先行詞が場所でも、後ろが不完全なら where / in which は使えない（where を使うと「家の中で何を建てたのか」が欠ける）。when は時を表す先行詞に使う。"
+    },
+    {
+      "id": "relative-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "Can you tell me the reason ( ) you were absent from school yesterday?",
+      "choices": [
+        "which",
+        "what",
+        "how",
+        "why"
+      ],
+      "answer": 3,
+      "point": "関係副詞 why",
+      "why": "先行詞が the reason で、後ろの you were absent from school は完全な文なので関係副詞 why。which は後ろが不完全な文のときに使う。what は先行詞を含むので the reason の後には置けない。how は方法を表し、理由には使わない。"
+    },
+    {
+      "id": "relative-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "He said he had seen a ghost in the school, ( ) nobody believed.",
+      "choices": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 1,
+      "point": "前の文の内容を受ける非制限用法 which",
+      "why": "コンマの後で「彼が幽霊を見たと言ったこと」という前の内容全体を受けるので which。非制限用法では that は使えない。what は先行詞を含むので前に文があると使えない。who は人を受けるので、話の内容は受けられない。"
+    },
+    {
+      "id": "relative-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "Ms. Tanaka has two sons, ( ) are doctors.",
+      "choices": [
+        "both of whom",
+        "both of them",
+        "both of which",
+        "both of who"
+      ],
+      "answer": 0,
+      "point": "数量表現＋of whom",
+      "why": "コンマの後で2つの節をつなぐには関係代名詞が必要。先行詞 two sons は人で、前置詞 of の後なので whom を使い both of whom。both of them は代名詞なので、接続詞なしで2つの文をつなぐことになり誤り。which は人には使わず、前置詞の後に who は置けない。"
+    },
+    {
+      "id": "relative-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "That's not the way ( ) he solved the problem.",
+      "choices": [
+        "how",
+        "which",
+        "in which",
+        "what"
+      ],
+      "answer": 2,
+      "point": "the way と関係詞",
+      "why": "the way の後は in which（または that）を使うか、the way を省いて how だけにする。the way how とは言わないので how は誤り。solved the problem は完全な文なので which 単独は使えない。what は先行詞を含むので the way の後には置けない。"
+    },
+    {
+      "id": "relative-12",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "( ) comes to the party first will get a small present.",
+      "choices": [
+        "Whatever",
+        "Whomever",
+        "However",
+        "Whoever"
+      ],
+      "answer": 3,
+      "point": "複合関係代名詞 whoever",
+      "why": "「パーティーに最初に来た人は誰でも」で、comes の主語になるので主格の Whoever（＝ Anyone who）。Whomever は目的格なので主語にはなれない。Whatever は物事に使い、人には使わない。However は後ろに形容詞・副詞が来る。"
+    },
+    {
+      "id": "relative-13",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
+      "q": "The hotel which we stayed last summer was very comfortable.",
+      "parts": [
+        "The hotel",
+        "which we stayed",
+        "last summer",
+        "was very comfortable"
+      ],
+      "answer": 1,
+      "fix": "where we stayed",
+      "point": "関係代名詞と関係副詞の区別",
+      "why": "stay は自動詞で we stayed で文が完成している（完全な文）ので、関係代名詞 which ではなく関係副詞 where（または at which）を使う。which を使うなら which we stayed at と前置詞が必要。"
+    },
+    {
+      "id": "relative-14",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "私が言いたいのは、あなたにはもっと練習が必要だということです。",
+      "words": [
+        "what",
+        "I",
+        "want",
+        "to",
+        "say",
+        "is",
+        "that",
+        "you",
+        "need",
+        "more",
+        "practice"
+      ],
+      "answer": "What I want to say is that you need more practice.",
+      "point": "what の節が主語になる文",
+      "why": "「私が言いたいこと」を What I want to say という名詞のカタマリにして主語にし、is の補語に「〜ということ」を表す接続詞 that の節を置く。what の後は say の目的語が欠けた不完全な文、that の後は完全な文になっている。"
+    },
+    {
+      "id": "relative-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
+      "q": "Thanks to his friends, he is no longer ( ) he was ten years ago.",
+      "choices": [
+        "which",
+        "what",
+        "that",
+        "whom"
+      ],
+      "answer": 1,
+      "point": "what＋S＋was（昔の〜）",
+      "why": "what he was で「昔の彼（の姿・人柄）」。先行詞がないので what を使う。which / whom は前に先行詞が必要。that を使うと he was の後の補語が欠けたままで、完全な文を導く接続詞としても成り立たない。"
+    },
+    {
+      "id": "relative-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
+      "q": "( ) hard you may try, you cannot master a language in a month.",
+      "choices": [
+        "Whatever",
+        "However",
+        "Whenever",
+        "Although"
+      ],
+      "answer": 1,
+      "point": "however＋形容詞・副詞（譲歩）",
+      "why": "「どんなに一生懸命やっても」は however＋副詞＋S＋V（＝ No matter how hard）。後ろに副詞 hard が続くのは however だけ。Whatever / Whenever の直後に hard は置けない。Although なら Although you may try hard の語順になる。"
+    },
+    {
+      "id": "relative-17",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
+      "q": "The man whom I thought was honest deceived all of us.",
+      "parts": [
+        "The man",
+        "whom I thought",
+        "was honest",
+        "deceived all of us"
+      ],
+      "answer": 1,
+      "fix": "who I thought",
+      "point": "連鎖関係詞節の格",
+      "why": "I thought を外すと The man ( ) was honest となり、関係代名詞は was の主語の働きをしている。したがって主格の who が正しい。I thought の目的語だと考えて whom を選ぶのが典型的な誤り。"
+    },
+    {
+      "id": "relative-18",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
+      "q": "練習と音楽家の関係は、トレーニングとスポーツ選手の関係と同じだ。",
+      "words": [
+        "practice",
+        "is",
+        "to",
+        "a",
+        "musician",
+        "what",
+        "training",
+        "is",
+        "to",
+        "an",
+        "athlete"
+      ],
+      "answer": "Practice is to a musician what training is to an athlete.",
+      "point": "A is to B what C is to D",
+      "why": "A is to B what C is to D は「A と B の関係は、C と D の関係と同じ」という what の慣用表現。what training is to an athlete が is の補語になっている。"
+    }
+  ]
+}

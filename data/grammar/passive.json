@@ -1,0 +1,193 @@
+{
+  "id": "passive",
+  "no": 4,
+  "title": "受動態",
+  "goal": "受動態が「される側」を主語にして話題をそろえる形だと理解し、時制・助動詞・群動詞・第4／第5文型と組み合わせた形を正しく作れるようになる。感情を表す過去分詞や It is said that ～ の構文も説明できるようになる。",
+  "sections": [
+    {
+      "h": "受動態の基本：be ＋過去分詞",
+      "body": "受動態は **be動詞＋過去分詞** で「～される」を表します。能動態の**目的語（O）を主語にした形**です。\n> Many people visit this temple.（能動態）\n> This temple **is visited** by many people.（受動態）\n\n**なぜわざわざ受動態を使うのか**。主な理由は3つです。\n・**行為者が分からない・言う必要がない**\n> This temple **was built** about 400 years ago.（誰が建てたかより、寺の話をしたい）\n・**話題（主語）をそろえたい**：前の文で寺の話をしていれば、次の文も寺を主語にしたほうが流れが自然\n・**行為者を文末に置いて強調したい**（by ～ は文の最後に来るので目立つ）\n\nこのため、実際の英文では **by ～ が省略されることのほうが多い**のです。\n\nまた、受動態は「目的語を主語にする」形なので、**目的語をとらない自動詞（happen, arrive, appear など）は受動態にできません**。"
+    },
+    {
+      "h": "時制・助動詞と組み合わせる",
+      "body": "受動態は be動詞の部分で時制や助動詞を表します。後ろの「過去分詞」は変わりません。\n\n・現在：is built　・過去：was built\n・未来・助動詞：**will be built / must be built**（助動詞の後ろは原形 be）\n・進行形：**is being built**（be ＋ being ＋過去分詞）\n・完了形：**has been built**（have ＋ been ＋過去分詞）\n\n> A new library **is being built** near the station now.（駅の近くで新しい図書館が建設中だ）\n> The problem **must be solved** by the end of this week.（その問題は今週中に解決されなければならない）\n\n「進行形＝be ＋～ing」と「受動態＝be ＋過去分詞」を重ねると、be が2回出てきて being になる、と考えると組み立てられます。"
+    },
+    {
+      "h": "第4文型・第5文型の受動態",
+      "body": "**SVOO** は目的語が2つあるので、受動態も2通り作れます。\n> My aunt gave me this watch.\n> → **I was given** this watch by my aunt.\n> → This watch **was given to me** by my aunt.（物が主語のときは to ＋人）\n\n**SVOC** は O を主語にし、C はそのまま後ろに残ります。\n> They call him Ken. → He **is called** Ken.\n\n**使役・知覚動詞の受動態では to が復活**します。\n> They made him clean the classroom.（能動態では原形 clean）\n> → He **was made to clean** the classroom.（受動態では to clean）\n\nなぜ to が必要になるかというと、受動態にすると made と clean が直接ぶつかり、どこまでが受動態でどこからが次の動詞か分かりにくくなるため、to で区切りを示すと考えるとよいでしょう。see O do も同じで、受動態では **was seen to do** になります。"
+    },
+    {
+      "h": "群動詞の受動態：前置詞を置き去りにしない",
+      "body": "laugh at（～を笑う）, take care of（～の世話をする）, speak to（～に話しかける）など、**動詞＋前置詞などのカタマリで1つの他動詞**として働くものを群動詞といいます。受動態にするときは**カタマリごと移動**させ、前置詞を残します。\n> My classmates laughed at me.\n> → I **was laughed at** by my classmates.\n> A stranger spoke to me. → I **was spoken to** by a stranger.\n> → The baby **is taken care of** by her grandmother.\n\nat by や to by のように前置詞が2つ並ぶので、生徒は「おかしい」と思って片方を消しがちです。でも at や to は動詞の一部なので、消すと意味が変わってしまいます。"
+    },
+    {
+      "h": "by 以外の前置詞を使う受動態",
+      "body": "受動態でも、**行為者ではなく状態・原因・範囲**を表すときは by 以外の前置詞を使います。これらは「動作」というより「状態」を表す熟語に近いものです。\n\n・be interested **in**（～に興味がある）\n・be known **to**（～に知られている）／ be known **for**（～で有名だ）／ be known **as**（～として知られている）\n・be covered **with**（～でおおわれている）\n・be made **of**（材料：見て分かる）／ be made **from**（原料：見て分からない）\n・be surprised **at / by**（～に驚く）\n\n> Kyoto **is known for** its old temples.（京都は古い寺で有名だ）\n> The singer **is known to** people all over the world.（その歌手は世界中の人に知られている）\n\nknown to は「誰に知られているか（範囲）」、known for は「何によって有名か（理由）」、known as は「何として（資格・名前）」と、前置詞の基本イメージから考えると選べます。"
+    },
+    {
+      "h": "感情は「～させられる」：surprised と surprising",
+      "body": "surprise, excite, interest, disappoint などは「**（人を）～させる**」という意味の他動詞です。surprise は「驚く」ではなく「**驚かせる**」なのです。だから、\n\n・人が驚く → 驚かされる → **surprised**（過去分詞）\n・物事が人を驚かせる → **surprising**（現在分詞）\n\n> I **was surprised** at the news.（私はその知らせに驚いた）\n> The news **was surprising**.（その知らせは驚くべきものだった）\n> The movie was so **exciting** that I watched it three times.（その映画はとてもわくわくするものだったので3回見た）\n\n判断の基準は「**主語が感情を持つ側か、感情を与える側か**」です。人が主語でも、He is boring. は「彼は（人を）退屈させる人だ」という意味になります。"
+    },
+    {
+      "h": "【発展】It is said that ～ と受動態の注意点",
+      "body": "**It is said that ～ ／ S is said to ～**（～と言われている）\n> People say that the castle was built about 500 years ago.\n> → **It is said that** the castle was built about 500 years ago.\n> → The old castle **is said to have been built** about 500 years ago.\n\n「言われている」のは今、「建てられた」のは過去なので、時のずれを **to have been ＋過去分詞**（完了不定詞）で表します。同じパターンに be believed, be thought, be reported などがあります。\n\n**受動態にしない他動詞**：have（持っている）, resemble（似ている）などの状態を表す動詞は、目的語があっても受動態にしません。「される」という動作の受け手がいないからです。\n\n**have O ＋過去分詞（被害）**：自分が被害を受けたことは、自分を主語にして have O p.p. で表します。\n> She **had her bag stolen** on the crowded train.（彼女は満員電車でかばんを盗まれた）\nShe was stolen her bag. は×。steal の目的語は「物」なので、人を主語にした受動態は作れません。"
+    }
+  ],
+  "pitfalls": [
+    "happen や appear を受動態にする誤り（was happened）は、日本語の「起こった」「事故が発生された」の感覚や、「過去っぽいから be を付ける」という思い込みから出る。「受動態は目的語を主語にする形。目的語をとらない動詞には作りようがない」と、能動態に戻させて確認させるとよい。",
+    "surprised と surprising の取り違えは、surprise を「驚く」と覚えているのが原因。最初に「surprise ＝驚かせる」と訳を直してあげると、どちらを使うかが論理的に決まる。",
+    "群動詞の受動態で前置詞を消してしまう生徒が多い（I was laughed by ～）。前置詞が2つ並ぶ違和感を先に示し、「laugh at で1つの動詞」とカタマリを丸で囲ませる指導が有効。",
+    "make O do の受動態で to を落とす誤りは非常に多い。能動態と受動態を並べて板書し、「受動になると to が戻ってくる」と視覚的に覚えさせるとよい。",
+    "be known to / for / as や be made of / from は、熟語として暗記させるより、前置詞の基本イメージ（to ＝到達先、for ＝理由、as ＝資格）から説明すると応用がきく。",
+    "受動態を「能動態の書き換え問題」としてだけ教えると、なぜ受動態を使うのかが分からないままになる。行為者が不明・不要な場面や、話題をそろえる場面の例を示し、受動態のほうが自然な文脈があることを伝えたい。"
+  ],
+  "explainTask": "「The accident was happened last night.」がなぜ誤りなのかを、受動態の作り方（能動態の目的語を主語にする）と自動詞・他動詞の区別を使って、高校1年生に例文つきで説明してください。",
+  "questions": [
+    {
+      "id": "passive-01", "type": "mc", "lv": 1, "diag": true,
+      "q": "This temple ( ) about 400 years ago.",
+      "choices": ["built", "was built", "has built", "is built"],
+      "answer": 1,
+      "point": "過去の受動態",
+      "why": "寺は「建てられた」側で、about 400 years ago は過去なので was built。built だと寺が何かを建てたことになる。has built は能動の現在完了、is built は現在で ago と合わない。"
+    },
+    {
+      "id": "passive-02", "type": "mc", "lv": 1, "diag": false,
+      "q": "English is ( ) in many countries.",
+      "choices": ["speak", "spoke", "speaking", "spoken"],
+      "answer": 3,
+      "point": "be ＋過去分詞",
+      "why": "英語は「話される」側なので be ＋過去分詞 spoken。spoke は過去形で be の後ろに置けない。is speaking だと英語が話していることになり意味が通らない。"
+    },
+    {
+      "id": "passive-03", "type": "mc", "lv": 1, "diag": false,
+      "q": "My sister is interested ( ) Japanese history.",
+      "choices": ["at", "in", "with", "by"],
+      "answer": 1,
+      "point": "be interested in",
+      "why": "「～に興味がある」は be interested in。興味の対象は「行為者」ではなく、関心が向かう中身なので in を使う。at・with・by はこの意味では使わない。"
+    },
+    {
+      "id": "passive-04", "type": "mc", "lv": 1, "diag": false,
+      "q": "I was ( ) at the news.",
+      "choices": ["surprising", "surprise", "surprised", "to surprise"],
+      "answer": 2,
+      "point": "感情を表す過去分詞",
+      "why": "surprise は「驚かせる」という意味。私は知らせに「驚かされた」側なので過去分詞 surprised。surprising だと「私が人を驚かせる存在だった」となる。surprise・to surprise は was の後ろで意味をなさない。"
+    },
+    {
+      "id": "passive-05", "type": "mc", "lv": 1, "diag": false,
+      "q": "Was this letter ( ) by your grandmother?",
+      "choices": ["write", "wrote", "written", "writing"],
+      "answer": 2,
+      "point": "受動態の疑問文",
+      "why": "受動態の疑問文は be動詞を文頭に出し、後ろは過去分詞のまま。手紙は「書かれた」側なので written。wrote は過去形、writing だと手紙が書いていることになる。"
+    },
+    {
+      "id": "passive-06", "type": "order", "lv": 1, "diag": false,
+      "q": "このケーキは母によって作られた。",
+      "words": ["this", "cake", "was", "made", "by", "my", "mother"],
+      "answer": "This cake was made by my mother.",
+      "point": "受動態の基本語順",
+      "why": "ケーキが主語で「作られた」ので was made、行為者は by my mother で文末に置く。受動態では行為者を最後に置くことで「誰が作ったか」が目立つ。"
+    },
+    {
+      "id": "passive-07", "type": "mc", "lv": 2, "diag": true,
+      "q": "A new library ( ) near the station now. It will open next spring.",
+      "choices": ["is building", "is being built", "has built", "was built"],
+      "answer": 1,
+      "point": "進行形の受動態",
+      "why": "図書館は「建てられている」最中（now、来春開館）なので進行形の受動態 is being built。is building・has built は図書館が何かを建てていることになる。was built は過去で、now や will open と合わない。"
+    },
+    {
+      "id": "passive-08", "type": "mc", "lv": 2, "diag": false,
+      "q": "I didn't want to be laughed ( ), so I practiced my speech many times.",
+      "choices": ["at", "by", "to", "on"],
+      "answer": 0,
+      "point": "群動詞の受動態（be laughed at）",
+      "why": "laugh at（～を笑う）は2語で1つの他動詞なので、受動態でも at を残して be laughed at にする。by を入れると at が消えて「笑う」の対象が表せない。to・on は laugh と組み合わない。"
+    },
+    {
+      "id": "passive-09", "type": "mc", "lv": 2, "diag": false,
+      "q": "I was spoken ( ) by a stranger on the bus.",
+      "choices": ["by", "with", "to", "at"],
+      "answer": 2,
+      "point": "群動詞の受動態（be spoken to）",
+      "why": "speak to（～に話しかける）を受動態にすると be spoken to。to を残したまま、その後ろに by ～ を続けるので to by と前置詞が並ぶ。with・at は speak to の to の代わりにならない。"
+    },
+    {
+      "id": "passive-10", "type": "mc", "lv": 2, "diag": false,
+      "q": "He was made ( ) the classroom after school.",
+      "choices": ["clean", "cleaning", "to clean", "cleaned"],
+      "answer": 2,
+      "point": "使役 make の受動態で to が復活",
+      "why": "能動態 make him clean（原形）を受動態にすると、was made to clean と to が必要になる。原形 clean は受動態では使えない。cleaning・cleaned もこの形には入らない。"
+    },
+    {
+      "id": "passive-11", "type": "mc", "lv": 2, "diag": false,
+      "q": "Kyoto is known ( ) its old temples.",
+      "choices": ["to", "as", "for", "by"],
+      "answer": 2,
+      "point": "be known for（～で有名だ）",
+      "why": "「古い寺で有名だ」と有名である理由を表すので for。to は「誰に知られているか」、as は「何として知られているか（京都＝古い寺ではない）」。by は行為者で、寺が京都を知っていることになる。"
+    },
+    {
+      "id": "passive-12", "type": "mc", "lv": 2, "diag": false,
+      "q": "The movie was so ( ) that I watched it three times.",
+      "choices": ["exciting", "excited", "excite", "to excite"],
+      "answer": 0,
+      "point": "exciting と excited",
+      "why": "excite は「わくわくさせる」。映画は人をわくわくさせる側なので現在分詞 exciting。excited は「わくわくさせられた」で人の気持ちを表す。excite・to excite は so の後ろに置けない。"
+    },
+    {
+      "id": "passive-13", "type": "error", "lv": 2, "diag": false,
+      "q": "The accident was happened on the highway late last night.",
+      "parts": ["The accident", "was happened", "on the highway", "late last night"],
+      "answer": 1,
+      "fix": "happened",
+      "point": "自動詞は受動態にできない",
+      "why": "happen は目的語をとらない自動詞なので、受動態にはできない。「事故が起こった」は The accident happened。on the highway と late last night は修飾語で正しい。"
+    },
+    {
+      "id": "passive-14", "type": "order", "lv": 2, "diag": false,
+      "q": "その歌手は世界中の人々に知られている。",
+      "words": ["the", "singer", "is", "known", "to", "people", "all", "over", "the", "world"],
+      "answer": "The singer is known to people all over the world.",
+      "point": "be known to（～に知られている）",
+      "why": "「誰に知られているか」という範囲は be known to で表す。by ではなく to を使うのは、行為者ではなく「知られている範囲・相手」を示しているから。all over the world は people を後ろから説明する。"
+    },
+    {
+      "id": "passive-15", "type": "mc", "lv": 3, "diag": true,
+      "q": "The old castle is said ( ) about 500 years ago.",
+      "choices": ["to build", "to be built", "to have been built", "having built"],
+      "answer": 2,
+      "point": "be said to have been p.p.",
+      "why": "「言われている」のは今、「建てられた」のは500年前で時がずれているので、完了形の受動不定詞 to have been built。to be built では言われている今と建てられた時が同じになり ago と合わない。to build・having built は城が建てる側になってしまう。"
+    },
+    {
+      "id": "passive-16", "type": "mc", "lv": 3, "diag": false,
+      "q": "She had her bag ( ) on the crowded train.",
+      "choices": ["steal", "stolen", "stealing", "to steal"],
+      "answer": 1,
+      "point": "have O ＋過去分詞（被害）",
+      "why": "have O p.p. で「O を～される」という被害を表す。かばんは「盗まれる」側なので過去分詞 stolen。原形 steal だと「かばんが盗む」ことになり、stealing・to steal も同じく意味が通らない。"
+    },
+    {
+      "id": "passive-17", "type": "error", "lv": 3, "diag": false,
+      "q": "The rumor is said that the shop will close next month.",
+      "parts": ["The rumor", "is said", "that the shop", "will close next month"],
+      "answer": 0,
+      "fix": "It",
+      "point": "It is said that ～",
+      "why": "「～と言われている」は形式主語を使った It is said that ～ の形。The rumor を主語にすると「うわさが言われている」となり、that 節の働きが宙に浮く。The shop is said to close next month. と書きかえることもできる。"
+    },
+    {
+      "id": "passive-18", "type": "order", "lv": 3, "diag": false,
+      "q": "その赤ちゃんは祖母に面倒を見てもらっている。",
+      "words": ["the", "baby", "is", "being", "taken", "care", "of", "by", "her", "grandmother"],
+      "answer": "The baby is being taken care of by her grandmother.",
+      "point": "進行形＋群動詞の受動態",
+      "why": "take care of（～の世話をする）はカタマリで1つの他動詞なので、受動態でも of を残す。今まさに世話をされている途中なので進行形の受動態 is being taken care of。of by と前置詞が並ぶが誤りではない。"
+    }
+  ]
+}

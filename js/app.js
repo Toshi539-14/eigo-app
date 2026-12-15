@@ -1,0 +1,873 @@
+// 画面の表示と操作
+import * as store from './store.js';
+import * as C from './content.js';
+import * as srs from './srs.js';
+import * as sync from './sync.js';
+
+const $main = document.getElementById('main');
+const $title = document.getElementById('title');
+const $sync = document.getElementById('sync');
+
+// ---------- 小さな道具 ----------
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const bold = s => s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+
+function md(text) {
+  return String(text || '').split(/\n\s*\n/).map(block => {
+    const lines = block.split('\n');
+    return lines.map(l => {
+      if (l.startsWith('> ')) return `<div class="ex">${bold(esc(l.slice(2)))}</div>`;
+      return l.trim() ? `<p>${bold(esc(l))}</p>` : '';
+    }).join('');
+  }).join('');
+}
+
+function toast(msg) {
+  const t = document.createElement('div');
+  t.className = 'toast';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  setTimeout(() => t.remove(), 2200);
+}
+
+function speak(text) {
+  if (!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+}
+window.__speak = speak;
+
+function lvbar(n) {
+  return `<span class="lvbar">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
+}
+const markTag = m => `<span class="mark ${m || 'null'}">${C.MARK[m || null]}</span>`;
+
+function render(title, html, nav) {
+  $title.textContent = title;
+  $main.innerHTML = html;
+  window.scrollTo(0, 0);
+  document.querySelectorAll('nav.bottom a').forEach(a => a.classList.toggle('active', a.dataset.nav === nav));
+}
+
+function go(hash) { location.hash = hash; }
+
+// ---------- 学習時間の計測（操作が続いている間だけ数える） ----------
+let lastActivity = Date.now();
+let studying = false; // 学習画面にいるときだけ true
+['click', 'keydown', 'touchstart', 'input'].forEach(ev => document.addEventListener(ev, () => { lastActivity = Date.now(); }, { passive: true }));
+setInterval(() => {
+  if (studying && document.visibilityState === 'visible' && Date.now() - lastActivity < 90000) store.addSeconds(15);
+}, 15000);
+
+// ---------- 同期の表示 ----------
+sync.onStatus(s => {
+  $sync.textContent = s.state === 'busy' ? '⟳ 同期中' : s.state === 'ok' ? '✓ 同期済み' : s.state === 'error' ? '⚠ 未同期' : '';
+  $sync.className = 'sync-dot' + (s.state === 'error' ? ' error' : '');
+  $sync.title = s.text;
+});
+$sync.addEventListener('click', () => {
+  if (!sync.configured()) return go('#/settings');
+  if (sync.lastStatus.state === 'error') toast(sync.lastStatus.text);
+  sync.syncNow();
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') sync.syncNow();
+  else sync.syncSoon(500);
+});
+
+// ---------- ルーティング ----------
+const routes = {
+  '': home,
+  'diag': diag,
+  'grammar': grammarList,
+  'unit': unitPage,
+  'explain': explainPage,
+  'notes': notesPage,
+  'quiz': quizPage,
+  'vocab': vocabHome,
+  'vocab-session': vocabSession,
+  'words': wordList,
+  'stats': stats,
+  'settings': settings,
+  'help': help,
+};
+
+function route() {
+  const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
+  const [name, arg] = path.split('/');
+  const params = Object.fromEntries(new URLSearchParams(query || ''));
+  studying = ['diag', 'unit', 'explain', 'quiz', 'vocab-session'].includes(name);
+  (routes[name] || home)(decodeURIComponent(arg || ''), params);
+}
+window.addEventListener('hashchange', route);
+
+// =====================================================
+// ホーム（今日のメニュー）
+// =====================================================
+function home() {
+  const s = store.get();
+  const d = s.days[store.today()] || { sec: 0, n: 0, done: {} };
+  const done = d.done || {};
+  const mode = localStorage.getItem('eigo.mode') || 'normal';
+  const lastDiag = s.diag[s.diag.length - 1];
+  let banner = '';
+  if (!lastDiag) {
+    banner = s.diagProgress
+      ? `<div class="banner"><b>診断テストの途中です</b>（${Object.keys(s.diagProgress.ans).length}/${s.diagProgress.qids.length}問）<a class="btn block" href="#/diag">続きから</a></div>`
+      : `<div class="banner"><b>まず診断テストを受けましょう</b><br><span class="small">16単元×3問（約15分）。途中でやめても続きから再開できます。結果から学習の順番を決めます。</span><a class="btn block" href="#/diag">診断テストを始める</a></div>`;
+  } else {
+    const ago = store.daysBetween(lastDiag.date, store.today());
+    if (ago >= 30) banner = `<div class="banner"><b>前回の診断から${ago}日たちました</b><br><span class="small">受け直して伸びを確認しましょう。</span><a class="btn block" href="#/diag">診断テストを受け直す</a></div>`;
+  }
+  if (!sync.configured()) banner += `<div class="banner info small">記録はこのスマホの中だけに保存されています。<a href="#/settings">設定</a>で GitHub と同期すると、Mac の Claude Code からも見られるようになり、バックアップにもなります。</div>`;
+
+  const uid = C.pickUnit();
+  const u = C.unitById[uid];
+  const isNext = (s.settings.nextUnits || []).includes(uid);
+  const st = C.unitStats(uid);
+  const vq = C.vocabQueue(mode);
+  const grammarHref = st.read ? `#/quiz?unit=${uid}&n=8&flow=1` : `#/unit/${uid}?flow=1`;
+
+  let steps;
+  if (mode === 'normal') {
+    steps = `
+      ${step(1, done.vocab, '単語（約5分）', `復習 ${vq.reviews.length}語 ＋ 新しい語 ${vq.fresh.length}語`, '#/vocab-session?flow=1', vq.reviews.length + vq.fresh.length === 0 ? '今日の単語はありません' : '始める')}
+      ${step(2, done.grammar, `文法（5〜10分）：${esc(u.title)}`, `${isNext ? '<span class="star">★授業の予習</span>　' : ''}${st.read ? '確認問題 8問' : '解説を読む → 確認問題 8問'}　${markTag(st.mark)} ${lvbar(st.level)}`, grammarHref, '始める')}
+      ${step(3, done.explain, '生徒に説明する練習（約5分）', `「${esc(u.title)}」を自分の言葉で説明して保存します`, `#/explain/${uid}`, '書く')}
+      <p class="muted small">※ ライティング・スピーキングは段階2・3で、この3番目に追加されます。</p>`;
+  } else {
+    const wq = C.wrongQuestions(5);
+    steps = `
+      <p class="muted small">どちらか1つでOK。連続日数はこれでも記録されます。</p>
+      ${step('A', done.short && done.vocab, '単語の復習だけ', `期限が来た単語 ${vq.reviews.length}語（最大20語）`, '#/vocab-session?mode=short', vq.reviews.length ? '始める' : '復習はありません')}
+      ${step('B', done.short && done.grammar, '文法5問だけ', wq.length >= 3 ? '前にまちがえた問題から5問' : `${esc(u.title)}から5問`, wq.length >= 3 ? '#/quiz?wrong=1&n=5' : `#/quiz?unit=${uid}&n=5`, '始める')}`;
+  }
+
+  render('今日のメニュー', `
+    ${banner}
+    <div class="card stats">
+      <div><div class="num">${store.streak()}</div><div class="lbl">連続日数</div></div>
+      <div><div class="num">${Math.round((d.sec || 0) / 60)}</div><div class="lbl">今日（分）</div></div>
+      <div><div class="num">${store.totalMinutes()}</div><div class="lbl">累計（分）</div></div>
+    </div>
+    <div class="seg">
+      <button data-mode="normal" class="${mode === 'normal' ? 'on' : ''}">通常版 15〜20分</button>
+      <button data-mode="short" class="${mode === 'short' ? 'on' : ''}">5分だけ版</button>
+    </div>
+    ${steps}
+  `, 'home');
+
+  $main.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { localStorage.setItem('eigo.mode', b.dataset.mode); home(); });
+}
+
+function step(no, isDone, title, sub, href, label) {
+  const disabled = /ありません/.test(label);
+  return `<div class="card step ${isDone ? 'done' : ''}">
+    <div class="no">${isDone ? '✓' : no}</div>
+    <div class="body">
+      <div class="title">${title}</div>
+      <div class="muted small">${sub}</div>
+      ${disabled ? `<div class="muted small" style="margin-top:6px">${label}</div>` : `<a class="btn ${isDone ? 'sub' : ''} block" href="${href}">${isDone ? 'もう一度' : label}</a>`}
+    </div>
+  </div>`;
+}
+
+// =====================================================
+// 診断テスト
+// =====================================================
+function diag(_, params) {
+  const s = store.get();
+  const all = C.diagQuestions();
+  if (!s.diagProgress || params.restart) {
+    if (!params.start) {
+      const prev = s.diag[s.diag.length - 1];
+      render('診断テスト', `
+        <div class="card">
+          <h2>高校文法 診断テスト</h2>
+          <p>16単元から3問ずつ、全${all.length}問です（約15分）。各単元の「基本・標準・発展」を1問ずつ出します。</p>
+          <ul class="small">
+            <li>答えるとすぐに正解が出ます。解説は「解説を見る」で開けます</li>
+            <li>途中でやめても、次に開いたとき続きから再開できます</li>
+            <li>単元ごとに ○できている／△あいまい／×分かっていない を判定します</li>
+            <li>1か月ごとに受け直すと、伸びを比べられます</li>
+          </ul>
+          ${prev ? `<p class="muted small">前回：${prev.date}</p>` : ''}
+          <a class="btn block" href="#/diag?start=1">始める</a>
+        </div>`, 'home');
+      return;
+    }
+    s.diagProgress = { t: Date.now(), qids: all.map(q => q.id), idx: 0, ans: {} };
+    store.save();
+    history.replaceState(null, '', '#/diag');
+  }
+  runDiagQuestion();
+}
+
+function runDiagQuestion() {
+  const s = store.get();
+  const p = s.diagProgress;
+  if (!p) return go('#/diag');
+  if (p.idx >= p.qids.length) return finishDiag();
+  const q = C.questionById[p.qids[p.idx]];
+  if (!q) { p.idx++; store.save(); return runDiagQuestion(); }
+  const u = C.unitById[q.unit];
+  render('診断テスト', `
+    <div class="row between small muted"><span>${p.idx + 1} / ${p.qids.length}</span><span>${esc(u.title)}・${['', '基本', '標準', '発展'][q.lv]}</span></div>
+    <div class="progress"><div style="width:${(p.idx / p.qids.length) * 100}%"></div></div>
+    <div id="q"></div>
+    <a class="btn ghost block" href="#/" style="margin-top:20px">中断する（続きは後で）</a>
+  `, 'home');
+  renderQuestion(document.getElementById('q'), q, ok => {
+    p.ans[q.id] = ok;
+    p.t = Date.now();
+    store.recordAnswer(q.id, q.unit, ok, 'diag');
+  }, () => {
+    p.idx++;
+    store.save();
+    runDiagQuestion();
+  }, { collapseWhy: true });
+}
+
+function finishDiag() {
+  const s = store.get();
+  const p = s.diagProgress;
+  if (!p) return;
+  const sc = {};
+  for (const qid of p.qids) {
+    const q = C.questionById[qid];
+    if (!q) continue;
+    sc[q.unit] = sc[q.unit] || [0, 0];
+    sc[q.unit][1]++;
+    if (p.ans[qid]) sc[q.unit][0]++;
+  }
+  const res = C.judgeDiag(sc);
+  const prev = s.diag[s.diag.length - 1];
+  s.diag.push({ id: store.uid(), date: store.today(), t: Date.now(), res, sc });
+  s.diagProgress = null;
+  store.save();
+  sync.syncSoon();
+  history.replaceState(null, '', '#/diag-result');
+  showDiagResult(prev);
+}
+
+function showDiagResult(prev) {
+  const s = store.get();
+  const last = s.diag[s.diag.length - 1];
+  const total = Object.values(last.sc).reduce((a, [c]) => a + c, 0);
+  const n = Object.values(last.sc).reduce((a, [, t]) => a + t, 0);
+  const order = C.units.filter(u => last.res[u.id] !== 'ok')
+    .sort((a, b) => ({ ng: 0, vague: 1 }[last.res[a.id]] - { ng: 0, vague: 1 }[last.res[b.id]]) || a.no - b.no);
+  render('診断結果', `
+    <div class="card center">
+      <div class="muted">${last.date} の結果</div>
+      <div class="big">${total} / ${n}</div>
+      ${prev ? `<div class="muted small">前回（${prev.date}）：${Object.values(prev.sc).reduce((a, [c]) => a + c, 0)}問正解</div>` : ''}
+    </div>
+    <div class="card">
+      <table>
+        <tr><th>単元</th><th class="c">正解</th><th class="c">判定</th>${prev ? '<th class="c">前回</th>' : ''}</tr>
+        ${C.units.map(u => `<tr><td>${esc(u.title)}</td><td class="c">${last.sc[u.id]?.[0] ?? '-'}/${last.sc[u.id]?.[1] ?? '-'}</td><td class="c">${markTag(last.res[u.id])}</td>${prev ? `<td class="c">${markTag(prev.res[u.id])}</td>` : ''}</tr>`).join('')}
+      </table>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">これからの学習の順番</h3>
+      ${order.length ? `<ol>${order.map(u => `<li>${esc(u.title)} ${markTag(last.res[u.id])}</li>`).join('')}</ol>
+        <p class="muted small">「今日のメニュー」の文法は、この順番で出ます（授業の予習に登録した単元があれば、そちらが先です）。</p>`
+        : '<p>全単元 ○ でした！ 文法は発展問題中心に復習していきましょう。</p>'}
+    </div>
+    <a class="btn block" href="#/">今日のメニューへ</a>
+  `, 'home');
+}
+routes['diag-result'] = () => showDiagResult(store.get().diag[store.get().diag.length - 2]);
+
+// =====================================================
+// 問題の表示（選択・並べ替え・誤り指摘）
+// =====================================================
+function norm(s) {
+  return s.toLowerCase().replace(/[.,!?;:"“”]/g, '').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
+}
+
+function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
+  const typeLabel = { mc: /\( ?\)/.test(q.q) ? '空所に入るものを選んでください' : '正しいものを選んでください', order: '日本語に合うように並べかえてください', error: '誤りのある部分を選んでください' }[q.type];
+  let body = '';
+  if (q.type === 'mc') {
+    body = `<div class="qtext">${esc(q.q).replace(/\( ?\)/g, '(　　　)')}</div>
+      <div class="choices">${q.choices.map((c, i) => `<button data-i="${i}">${esc(c)}</button>`).join('')}</div>`;
+  } else if (q.type === 'order') {
+    const shuffled = C.shuffle(q.words.map((w, i) => ({ w, i })));
+    body = `<div class="qtext">${esc(q.q)}</div>
+      <div class="chips answer" id="ans"></div>
+      <div class="chips" id="pool">${shuffled.map(x => `<button data-i="${x.i}">${esc(x.w)}</button>`).join('')}</div>
+      <div class="row" style="margin-top:12px"><button class="ghost" id="clear">やり直す</button><button class="grow" id="check" disabled>答え合わせ</button></div>`;
+  } else if (q.type === 'error') {
+    body = `<div class="parts">${q.parts.map((p, i) => `<button data-i="${i}"><span class="n">${'①②③④⑤'[i]}</span>${esc(p)}</button>`).join(' ')}</div>`;
+  }
+  el.innerHTML = `<div class="muted small">${typeLabel}</div>${body}<div id="res"></div>`;
+
+  let answered = false;
+  const showResult = (ok, correctText) => {
+    answered = true;
+    onAnswer(ok);
+    const why = `<div class="small" style="margin-top:6px"><b>ポイント：</b>${esc(q.point)}</div><div style="margin-top:4px">${esc(q.why)}</div>`;
+    el.querySelector('#res').innerHTML = `
+      <div class="result ${ok ? 'ok' : 'ng'}">
+        <div class="head">${ok ? '○ 正解' : '× 不正解'}</div>
+        ${ok && opts.collapseWhy ? '' : `<div>正解：<b>${esc(correctText)}</b></div>`}
+        ${opts.collapseWhy ? `<details><summary>解説を見る</summary>${why}</details>` : why}
+      </div>
+      <button class="block" id="next">次へ</button>`;
+    el.querySelector('#next').onclick = e => { e.target.disabled = true; onNext(); };
+    el.querySelector('#next').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
+  if (q.type === 'mc') {
+    el.querySelectorAll('.choices button').forEach(b => b.onclick = () => {
+      if (answered) return;
+      const i = +b.dataset.i;
+      el.querySelectorAll('.choices button').forEach(x => {
+        if (+x.dataset.i === q.answer) x.classList.add('correct');
+        else if (x === b) x.classList.add('wrong');
+      });
+      showResult(i === q.answer, q.choices[q.answer]);
+    });
+  } else if (q.type === 'order') {
+    const picked = [];
+    const $ans = el.querySelector('#ans'), $pool = el.querySelector('#pool'), $check = el.querySelector('#check');
+    const draw = () => {
+      $ans.innerHTML = picked.map((i, k) => `<button data-k="${k}">${esc(q.words[i])}</button>`).join('');
+      $pool.querySelectorAll('button').forEach(b => b.classList.toggle('used', picked.includes(+b.dataset.i)));
+      $check.disabled = picked.length !== q.words.length;
+      $ans.querySelectorAll('button').forEach(b => b.onclick = () => { if (!answered) { picked.splice(+b.dataset.k, 1); draw(); } });
+    };
+    $pool.querySelectorAll('button').forEach(b => b.onclick = () => { if (!answered && !picked.includes(+b.dataset.i)) { picked.push(+b.dataset.i); draw(); } });
+    el.querySelector('#clear').onclick = () => { if (!answered) { picked.length = 0; draw(); } };
+    $check.onclick = () => {
+      if (answered) return;
+      const mine = picked.map(i => q.words[i]).join(' ');
+      $check.disabled = true;
+      el.querySelector('#clear').disabled = true;
+      showResult(norm(mine) === norm(q.answer), q.answer);
+    };
+  } else if (q.type === 'error') {
+    el.querySelectorAll('.parts button').forEach(b => b.onclick = () => {
+      if (answered) return;
+      const i = +b.dataset.i;
+      el.querySelectorAll('.parts button').forEach(x => {
+        if (+x.dataset.i === q.answer) x.classList.add('correct');
+        else if (x === b) x.classList.add('wrong');
+      });
+      showResult(i === q.answer, `${'①②③④⑤'[q.answer]} ${q.parts[q.answer]} → ${q.fix}`);
+    });
+  }
+}
+
+// =====================================================
+// 文法
+// =====================================================
+function grammarList() {
+  const s = store.get();
+  const next = s.settings.nextUnits || [];
+  render('文法', `
+    <div class="card list">
+      ${C.units.map(u => {
+        const st = C.unitStats(u.id);
+        return `<a class="item" href="#/unit/${u.id}">
+          <span class="muted small" style="width:20px">${u.no}</span>
+          <span class="grow">${esc(u.title)} ${next.includes(u.id) ? '<span class="star">★</span>' : ''}<br>
+            <span class="muted small">${st.answered ? `解答${st.answered}回・直近正答率${Math.round((st.acc || 0) * 100)}%` : st.read ? '解説を読んだ' : '未学習'}</span></span>
+          ${lvbar(st.level)} ${markTag(st.mark)}
+        </a>`;
+      }).join('')}
+    </div>
+    <div class="card">
+      <div class="title"><b>前にまちがえた問題をまとめて復習</b></div>
+      <div class="muted small">全単元から、最後に間違えたままの問題を出します。</div>
+      <a class="btn sub block" href="#/quiz?wrong=1&n=10">復習する（${C.wrongQuestions(999).length}問）</a>
+    </div>
+    <p class="muted small">★＝授業の予習に登録した単元（今日のメニューで優先して出ます）。○△× は直近の正答率（解答が少ないうちは診断テストの結果）、5つの四角は単元レベルです。</p>
+  `, 'grammar');
+}
+
+function unitTabs(uid, on) {
+  const t = [['unit', '解説'], ['quiz', '確認問題'], ['explain', '生徒に説明'], ['notes', 'つまずきメモ']];
+  return `<div class="tabs">${t.map(([k, l]) => `<a class="${k === on ? 'on' : ''}" href="${k === 'quiz' ? `#/quiz?unit=${uid}&n=8` : `#/${k}/${uid}`}">${l}</a>`).join('')}</div>`;
+}
+
+function unitPage(uid, params) {
+  const u = C.unitById[uid];
+  if (!u) return go('#/grammar');
+  const s = store.get();
+  const isNext = (s.settings.nextUnits || []).includes(uid);
+  const st = C.unitStats(uid);
+  render(u.title, `
+    ${unitTabs(uid, 'unit')}
+    <div class="card">
+      <div class="row between"><span>${markTag(st.mark)} ${lvbar(st.level)} <span class="muted small">Lv.${st.level}/5</span></span>
+        <button class="ghost small" id="nextBtn" style="padding:6px 10px;font-size:13px">${isNext ? '★ 予習に登録中' : '☆ 授業の予習に登録'}</button></div>
+      <p style="margin-bottom:0"><b>この単元のゴール：</b>${esc(u.goal)}</p>
+    </div>
+    <div class="card lesson">
+      ${u.sections.map(sec => `<h3>${esc(sec.h)}</h3>${md(sec.body)}`).join('')}
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">👩‍🏫 生徒がつまずきやすいポイント</h3>
+      <ul class="pitfall">${u.pitfalls.map(p => `<li>${bold(esc(p))}</li>`).join('')}</ul>
+    </div>
+    <a class="btn block" href="#/quiz?unit=${uid}&n=8${params.flow ? '&flow=1' : ''}">確認問題へ（8問）</a>
+    <a class="btn sub block" href="#/quiz?unit=${uid}&n=99">全${u.questions.length}問に挑戦</a>
+  `, 'grammar');
+  s.unitRead[uid] = Date.now();
+  store.save();
+  document.getElementById('nextBtn').onclick = () => {
+    const list = s.settings.nextUnits || [];
+    s.settings.nextUnits = list.includes(uid) ? list.filter(x => x !== uid) : [...list, uid];
+    s.settings.t = Date.now();
+    store.save();
+    toast(list.includes(uid) ? '予習の登録を外しました' : '授業の予習に登録しました。今日のメニューで優先して出ます');
+    unitPage(uid, params);
+  };
+}
+
+function explainPage(uid) {
+  const u = C.unitById[uid];
+  if (!u) return go('#/grammar');
+  const s = store.get();
+  const cur = s.explains[uid];
+  render(u.title, `
+    ${unitTabs(uid, 'explain')}
+    <div class="card">
+      <h3 style="margin-top:0">生徒に説明する練習</h3>
+      <p>${esc(u.explainTask)}</p>
+      <p class="muted small">解説を見ずに、授業で話すつもりで書いてみましょう。例文も1つ入れると◎。<br>保存した説明は、段階2から Claude Code に「添削して」と頼むと正確さをチェックしてもらえます。</p>
+      <textarea id="tx" placeholder="例：現在完了は「過去のことが今とつながっている」ときに使います。たとえば…">${esc(cur?.text || '')}</textarea>
+      ${cur ? `<div class="muted small">最終保存：${new Date(cur.t).toLocaleString('ja-JP')}</div>` : ''}
+      <button class="block" id="save">保存する</button>
+    </div>
+  `, 'grammar');
+  document.getElementById('save').onclick = () => {
+    const text = document.getElementById('tx').value.trim();
+    if (!text) return toast('説明を書いてから保存してください');
+    s.explains[uid] = { text, t: Date.now() };
+    store.countItem();
+    store.markDone('explain');
+    sync.syncSoon();
+    toast('保存しました');
+    go('#/');
+  };
+}
+
+function notesPage(uid) {
+  const u = C.unitById[uid];
+  if (!u) return go('#/grammar');
+  const s = store.get();
+  const notes = s.notes.filter(n => n.u === uid && !n.del).reverse();
+  render(u.title, `
+    ${unitTabs(uid, 'notes')}
+    <div class="card">
+      <h3 style="margin-top:0">つまずきメモ</h3>
+      <p class="muted small">授業で生徒がつまずいたこと、自分が間違えたこと、うまく伝わった説明などを残しておきましょう。</p>
+      <textarea id="tx" style="min-height:100px" placeholder="例：2年B組で「since と for」の区別で混乱する生徒が多かった。数直線を書くと伝わった。"></textarea>
+      <button class="block" id="add">メモを追加</button>
+    </div>
+    ${notes.map(n => `<div class="card"><div style="white-space:pre-wrap">${esc(n.text)}</div>
+      <div class="row between"><span class="muted small">${new Date(n.t).toLocaleDateString('ja-JP')}</span>
+      <button class="ghost" data-del="${n.id}" style="padding:4px 10px;font-size:13px">削除</button></div></div>`).join('')}
+  `, 'grammar');
+  document.getElementById('add').onclick = () => {
+    const text = document.getElementById('tx').value.trim();
+    if (!text) return;
+    s.notes.push({ id: store.uid(), u: uid, text, t: Date.now() });
+    store.save();
+    sync.syncSoon();
+    notesPage(uid);
+  };
+  $main.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
+    if (!confirm('このメモを削除しますか？')) return;
+    const n = s.notes.find(x => x.id === b.dataset.del);
+    n.del = true; n.t = Date.now();
+    store.save();
+    notesPage(uid);
+  });
+}
+
+// ---- 問題演習 ----
+function quizPage(_, params) {
+  const n = Number(params.n || 8);
+  let qs, title, uid = params.unit;
+  if (params.wrong) {
+    qs = C.wrongQuestions(n);
+    title = 'まちがえた問題の復習';
+    if (qs.length === 0 && !params.ids) {
+      render(title, `<div class="card">今は復習する問題がありません。🎉</div><a class="btn block" href="#/">戻る</a>`, 'grammar');
+      return;
+    }
+  } else if (params.ids) {
+    qs = params.ids.split(',').map(id => C.questionById[id]).filter(Boolean);
+    title = '間違えた問題をもう一度';
+  } else {
+    if (!C.unitById[uid]) return go('#/grammar');
+    qs = C.pickQuestions(uid, n);
+    title = C.unitById[uid].title;
+  }
+  const results = [];
+  let i = 0;
+  const next = () => {
+    if (i >= qs.length) return finish();
+    const q = qs[i];
+    render(title, `
+      ${uid && !params.wrong && !params.ids ? unitTabs(uid, 'quiz') : ''}
+      <div class="row between small muted"><span>${i + 1} / ${qs.length}</span><span>${esc(C.unitById[q.unit].title)}・${['', '基本', '標準', '発展'][q.lv]}</span></div>
+      <div class="progress"><div style="width:${(i / qs.length) * 100}%"></div></div>
+      <div id="q"></div>
+    `, 'grammar');
+    renderQuestion(document.getElementById('q'), q, ok => {
+      results.push({ q, ok });
+      store.recordAnswer(q.id, q.unit, ok);
+    }, () => { i++; next(); });
+  };
+  const finish = () => {
+    const ok = results.filter(r => r.ok).length;
+    const wrong = results.filter(r => !r.ok);
+    if (results.length >= 5) {
+      store.markDone('grammar');
+      if (localStorage.getItem('eigo.mode') === 'short') store.markDone('short');
+    }
+    sync.syncSoon();
+    render(title, `
+      <div class="card center">
+        <div class="big">${ok} / ${results.length}</div>
+        <div class="muted">${ok === results.length ? '全問正解！' : ok / results.length >= 0.7 ? 'よくできました' : '間違えた問題の解説を読み直しましょう'}</div>
+      </div>
+      ${wrong.length ? `<div class="card"><h3 style="margin-top:0">間違えた問題</h3>
+        ${wrong.map(r => `<details style="margin-bottom:8px"><summary>${esc(r.q.point)}（${esc(C.unitById[r.q.unit].title)}）</summary>
+          <div class="small" style="margin:6px 0">${esc(r.q.q)}</div>
+          <div class="small"><b>正解：</b>${esc(r.q.type === 'mc' ? r.q.choices[r.q.answer] : r.q.type === 'order' ? r.q.answer : r.q.fix)}</div>
+          <div class="small">${esc(r.q.why)}</div></details>`).join('')}
+        <a class="btn sub block" href="#/quiz?ids=${wrong.map(r => r.q.id).join(',')}">間違えた問題をもう一度</a></div>` : ''}
+      ${params.flow ? `<a class="btn block" href="#/explain/${uid}">次：生徒に説明する練習へ</a>` : ''}
+      ${uid && !params.flow ? `<a class="btn sub block" href="#/unit/${uid}">解説に戻る</a>` : ''}
+      <a class="btn ${params.flow ? 'ghost' : ''} block" href="#/">今日のメニューへ</a>
+    `, 'grammar');
+  };
+  next();
+}
+
+// =====================================================
+// 単語
+// =====================================================
+function vocabHome() {
+  const s = store.get();
+  const counts = { new: 0, learning: 0, young: 0, mature: 0 };
+  for (const w of C.words) counts[srs.stage(s.srs[w.id])]++;
+  const q = C.vocabQueue('normal');
+  render('単語', `
+    <div class="card stats">
+      <div><div class="num">${q.dueTotal}</div><div class="lbl">今日の復習</div></div>
+      <div><div class="num">${counts.learning + counts.young + counts.mature}</div><div class="lbl">学習した語</div></div>
+      <div><div class="num">${counts.mature}</div><div class="lbl">定着した語</div></div>
+    </div>
+    <div class="card">
+      <div class="bar"><div style="width:${((C.words.length - counts.new) / C.words.length) * 100}%"></div></div>
+      <div class="muted small" style="margin-top:6px">全${C.words.length}語中 ${C.words.length - counts.new}語に着手（学習中 ${counts.learning}・覚えかけ ${counts.young}・定着 ${counts.mature}）</div>
+      <a class="btn block" href="#/vocab-session">学習する（復習 ${q.reviews.length}・新しい語 ${q.fresh.length}）</a>
+      <a class="btn sub block" href="#/words">単語一覧</a>
+    </div>
+    <div class="card small">
+      <b>しくみ</b><br>
+      「覚えた」を押した語は 1日後 → 3日後 → 約1週間後 → … と間隔をあけて出ます。<br>
+      「忘れた」を押した語は、今日の最後にもう一度出て、明日また出ます。<br>
+      1日の新しい語の数は<a href="#/settings">設定</a>で変えられます（今：${s.settings.newPerDay ?? 10}語）。
+    </div>
+  `, 'vocab');
+}
+
+function vocabSession(_, params) {
+  const mode = params.mode === 'short' ? 'short' : 'normal';
+  const { reviews, fresh } = C.vocabQueue(mode);
+  const queue = [...reviews.map(w => ({ w, isNew: false })), ...fresh.map(w => ({ w, isNew: true }))];
+  const again = new Set();
+  let i = 0, shown = false, count = 0;
+  if (!queue.length) {
+    render('単語', `<div class="card">今日の単語はもうありません。🎉</div><a class="btn block" href="#/">今日のメニューへ</a>`, 'vocab');
+    return;
+  }
+  const draw = () => {
+    if (i >= queue.length) return finish();
+    const { w, isNew } = queue[i];
+    const exHtml = esc(w.ex).replace(new RegExp(`\\b(${w.w.split(' ')[0].replace(/[^a-zA-Z]/g, '').slice(0, Math.max(3, w.w.split(' ')[0].length - 2))}\\w*)`, 'i'), '<b>$1</b>');
+    render('単語', `
+      <div class="row between small muted"><span>${i + 1} / ${queue.length}</span><span>${isNew ? '🆕 新しい語' : '復習'}</span></div>
+      <div class="progress"><div style="width:${(i / queue.length) * 100}%"></div></div>
+      <div class="card wcard">
+        <div class="w">${esc(w.w)} <button class="speak" onclick="__speak(${esc(JSON.stringify(w.w))})">🔊</button></div>
+        <div class="pos">${esc(w.pos)}</div>
+        ${shown ? `<div class="wback">
+          <div class="ja">${esc(w.ja)}</div>
+          <div class="ex">${exHtml} <button class="speak" onclick="__speak(${esc(JSON.stringify(w.ex))})">🔊</button></div>
+          <div class="muted small">${esc(w.exJa)}</div>
+          <ul class="col">${(w.col || []).map(c => `<li>${esc(c)}</li>`).join('')}</ul>
+          ${w.note ? `<div class="small" style="margin-top:6px">💡 ${esc(w.note)}</div>` : ''}
+        </div>` : '<p class="muted small" style="margin-top:18px">意味を思い出してから「答えを見る」</p>'}
+      </div>
+      ${shown ? `<div class="grades">
+          <button class="g0" data-g="0">忘れた</button>
+          <button class="g1" data-g="1">あやしい</button>
+          <button class="g2" data-g="2">覚えた</button>
+        </div>` : '<button class="block" id="show">答えを見る</button>'}
+      <a class="btn ghost block" href="#/" style="margin-top:16px">中断する</a>
+    `, 'vocab');
+    if (!shown) document.getElementById('show').onclick = () => { shown = true; draw(); };
+    $main.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
+      const g = +b.dataset.g;
+      const s = store.get();
+      s.srs[w.id] = srs.review(s.srs[w.id], g);
+      store.countItem();
+      store.save();
+      count++;
+      if (g === 0 && !again.has(w.id)) { again.add(w.id); queue.push({ w, isNew: false }); }
+      i++; shown = false; draw();
+    });
+  };
+  const finish = () => {
+    store.markDone('vocab');
+    if (mode === 'short') store.markDone('short');
+    sync.syncSoon();
+    render('単語', `
+      <div class="card center"><div class="big">${count}</div><div class="muted">語を学習しました</div></div>
+      ${params.flow ? '<a class="btn block" href="#/">次：文法へ（今日のメニュー）</a>' : '<a class="btn block" href="#/">今日のメニューへ</a>'}
+    `, 'vocab');
+  };
+  draw();
+}
+
+function wordList(_, params) {
+  const s = store.get();
+  const label = { new: '未', learning: '学習中', young: '覚えかけ', mature: '定着' };
+  const qy = (params.q || '').toLowerCase();
+  const list = C.words.filter(w => !qy || w.w.toLowerCase().includes(qy) || w.ja.includes(qy))
+    .sort((a, b) => a.w.localeCompare(b.w));
+  render('単語一覧', `
+    <input type="text" id="q" placeholder="検索（英語・日本語）" value="${esc(params.q || '')}">
+    <div class="card list" style="margin-top:10px">
+      ${list.map(w => `<details style="padding:8px 0;border-bottom:1px solid var(--line)">
+        <summary><b>${esc(w.w)}</b> <span class="muted small">${esc(w.pos)} ${esc(w.ja)}</span> <span class="small" style="float:right">${label[srs.stage(s.srs[w.id])]}</span></summary>
+        <div class="small" style="margin-top:6px">${esc(w.ex)}<br><span class="muted">${esc(w.exJa)}</span><br>${(w.col || []).map(esc).join(' / ')}${w.note ? `<br>💡 ${esc(w.note)}` : ''}</div>
+      </details>`).join('')}
+    </div>
+  `, 'vocab');
+  const input = document.getElementById('q');
+  input.onchange = () => go(`#/words?q=${encodeURIComponent(input.value)}`);
+}
+
+// =====================================================
+// 記録
+// =====================================================
+function stats() {
+  const s = store.get();
+  const now = store.today();
+  // カレンダー（直近5週）
+  const start = store.addDays(now, -34);
+  const cal = [];
+  for (let k = 0; k < 35; k++) {
+    const d = store.addDays(start, k);
+    const min = Math.round((s.days[d]?.sec || 0) / 60);
+    const lv = !store.isStudied(d) ? '' : min >= 15 ? 'l3' : min >= 5 ? 'l2' : 'l1';
+    cal.push(`<div class="${lv} ${d === now ? 'today' : ''}">${Number(d.slice(8))}</div>`);
+  }
+  const counts = { new: 0, learning: 0, young: 0, mature: 0 };
+  for (const w of C.words) counts[srs.stage(s.srs[w.id])]++;
+  const started = C.words.length - counts.new;
+
+  // ミスの傾向（直近30日）
+  const since = Date.now() - 30 * 86400000;
+  const recent = s.answers.filter(a => a.t >= since);
+  const byUnit = {}, byPoint = {};
+  for (const a of recent) {
+    byUnit[a.u] = byUnit[a.u] || [0, 0];
+    byUnit[a.u][1]++;
+    if (!a.ok) {
+      byUnit[a.u][0]++;
+      const q = C.questionById[a.q];
+      if (q) { const k = `${q.point}（${C.unitById[q.unit].title}）`; byPoint[k] = (byPoint[k] || 0) + 1; }
+    }
+  }
+  const topPoints = Object.entries(byPoint).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  const correctRate = recent.length ? Math.round(recent.filter(a => a.ok).length / recent.length * 100) : null;
+  const first = s.diag[0], last = s.diag[s.diag.length - 1];
+
+  render('記録', `
+    <div class="card stats">
+      <div><div class="num">${store.streak()}</div><div class="lbl">連続日数</div></div>
+      <div><div class="num">${store.longestStreak()}</div><div class="lbl">最長連続</div></div>
+      <div><div class="num">${store.totalMinutes()}</div><div class="lbl">累計（分）</div></div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">学習カレンダー（直近5週）</h3>
+      <div class="cal">${cal.join('')}</div>
+      <div class="muted small" style="margin-top:6px">色が濃いほど長く学習した日（5分・15分で変わります）</div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">単語の定着</h3>
+      <div class="bar"><div style="width:${started ? counts.mature / C.words.length * 100 : 0}%"></div></div>
+      <div class="small" style="margin-top:6px">定着 ${counts.mature}語 ／ 覚えかけ ${counts.young}語 ／ 学習中 ${counts.learning}語 ／ 未学習 ${counts.new}語</div>
+      <div class="muted small">定着＝次の復習が3週間以上先の語</div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">文法の単元別</h3>
+      <div class="muted small">直近30日の正答率：${correctRate === null ? '－' : correctRate + '%'}</div>
+      <table>
+        <tr><th>単元</th><th class="c">レベル</th><th class="c">今</th>${first ? '<th class="c">初回診断</th>' : ''}${first && last !== first ? '<th class="c">最新診断</th>' : ''}</tr>
+        ${C.units.map(u => {
+          const st = C.unitStats(u.id);
+          return `<tr><td><a href="#/unit/${u.id}">${esc(u.title)}</a></td><td class="c">${lvbar(st.level)}</td><td class="c">${markTag(st.mark)}</td>
+            ${first ? `<td class="c">${markTag(first.res[u.id])}</td>` : ''}${first && last !== first ? `<td class="c">${markTag(last.res[u.id])}</td>` : ''}</tr>`;
+        }).join('')}
+      </table>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">ミスの傾向（直近30日）</h3>
+      ${topPoints.length ? `<ol class="small">${topPoints.map(([k, n]) => `<li>${esc(k)} … ${n}回</li>`).join('')}</ol>` : '<p class="muted small">まだデータがありません。</p>'}
+      ${Object.keys(byUnit).length ? `<h3>単元ごとの間違い</h3>
+        ${Object.entries(byUnit).sort((a, b) => b[1][0] - a[1][0]).slice(0, 6).map(([u, [w, t]]) => `
+        <div class="small">${esc(C.unitById[u]?.title || u)}　${w}/${t}問まちがい</div>
+        <div class="bar" style="margin-bottom:6px"><div style="width:${w / t * 100}%;background:var(--ng)"></div></div>`).join('')}` : ''}
+    </div>
+    ${s.diag.length ? `<div class="card"><h3 style="margin-top:0">診断テストの履歴</h3>
+      ${s.diag.map(d => `<div class="small">${d.date}：${Object.values(d.sc).reduce((a, [c]) => a + c, 0)} / ${Object.values(d.sc).reduce((a, [, t]) => a + t, 0)}問</div>`).join('')}
+      <a class="btn sub block" href="#/diag?restart=1">診断テストを受け直す</a></div>` : ''}
+  `, 'stats');
+}
+
+// =====================================================
+// 設定
+// =====================================================
+function settings() {
+  const s = store.get();
+  const cfg = sync.config();
+  const next = s.settings.nextUnits || [];
+  const last = sync.lastSyncAt();
+  render('設定', `
+    <div class="card">
+      <h3 style="margin-top:0">授業で次に扱う単元（予習）</h3>
+      <p class="muted small">チェックした単元が「今日のメニュー」の文法で優先して出ます。授業が終わったら外してください。</p>
+      ${C.units.map(u => `<label class="check"><input type="checkbox" data-next="${u.id}" ${next.includes(u.id) ? 'checked' : ''}> ${u.no}. ${esc(u.title)}</label>`).join('')}
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">単語</h3>
+      <label>1日に覚える新しい語の数</label>
+      <select id="newPerDay">${[0, 5, 8, 10, 12, 15, 20].map(n => `<option ${n === (s.settings.newPerDay ?? 10) ? 'selected' : ''}>${n}</option>`).join('')}</select>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">GitHub と同期</h3>
+      <p class="muted small">記録を GitHub の非公開リポジトリに保存します。Mac の Claude Code が読めるようになり、スマホを替えても記録が残ります。設定方法は <a href="#/help">使い方</a> を見てください。</p>
+      <label>GitHub のユーザー名</label>
+      <input type="text" id="owner" value="${esc(cfg.owner || '')}" autocapitalize="off" autocorrect="off" placeholder="例：taro-eigo">
+      <label>データ用リポジトリ名</label>
+      <input type="text" id="repo" value="${esc(cfg.repo || 'eigo-data')}" autocapitalize="off" autocorrect="off">
+      <label>鍵（Fine-grained personal access token）</label>
+      <input type="password" id="token" value="${esc(cfg.token || '')}" autocapitalize="off" autocorrect="off" placeholder="github_pat_…">
+      <p class="muted small">鍵はこのスマホの中だけに保存され、GitHub 以外には送られません。</p>
+      <button class="block" id="saveSync">保存して同期する</button>
+      <div class="muted small" style="margin-top:6px">最終同期：${last ? new Date(last).toLocaleString('ja-JP') : 'まだありません'}</div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">バックアップ</h3>
+      <button class="sub block" id="export">記録をファイルに書き出す</button>
+      <label>ファイルから読み込む（今の記録と統合します）</label>
+      <input type="file" id="import" accept="application/json">
+    </div>
+    <a class="btn ghost block" href="#/help">使い方</a>
+    <p class="muted small center" style="margin-top:16px">英語トレーニング 段階1</p>
+  `, 'settings');
+
+  $main.querySelectorAll('[data-next]').forEach(cb => cb.onchange = () => {
+    const id = cb.dataset.next;
+    const list = (s.settings.nextUnits || []).filter(x => x !== id);
+    s.settings.nextUnits = cb.checked ? [...list, id] : list;
+    s.settings.t = Date.now();
+    store.save();
+    sync.syncSoon();
+  });
+  document.getElementById('newPerDay').onchange = e => {
+    s.settings.newPerDay = Number(e.target.value);
+    s.settings.t = Date.now();
+    store.save();
+    sync.syncSoon();
+  };
+  document.getElementById('saveSync').onclick = async () => {
+    sync.setConfig({
+      owner: document.getElementById('owner').value.trim(),
+      repo: document.getElementById('repo').value.trim(),
+      token: document.getElementById('token').value.trim(),
+    });
+    if (!sync.configured()) return toast('3つとも入力してください');
+    const ok = await sync.syncNow();
+    toast(ok ? '同期できました' : sync.lastStatus.text);
+    if (ok) settings();
+  };
+  document.getElementById('export').onclick = () => {
+    const blob = new Blob([JSON.stringify(store.get(), null, 1)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `eigo-backup-${store.today()}.json`;
+    a.click();
+  };
+  document.getElementById('import').onchange = async e => {
+    const f = e.target.files[0];
+    if (!f) return;
+    try {
+      const data = JSON.parse(await f.text());
+      store.replace(store.merge(store.get(), data));
+      toast('読み込みました');
+    } catch { toast('読み込めませんでした'); }
+  };
+}
+
+function help() {
+  render('使い方', `
+    <div class="card">
+      <h3 style="margin-top:0">毎日の使い方</h3>
+      <ol>
+        <li>「今日」タブを開くと、今日やることが出ます</li>
+        <li>上から順に：単語 → 文法 → 生徒に説明する練習</li>
+        <li>時間がない日は「5分だけ版」に切り替え</li>
+        <li>授業で次に扱う単元は、文法の単元ページの「☆授業の予習に登録」か設定から</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">GitHub 同期の設定（最初に1回だけ）</h3>
+      <ol class="small">
+        <li>GitHub で <b>eigo-data</b> という名前の <b>Private（非公開）</b>リポジトリを作る</li>
+        <li>GitHub の Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token</li>
+        <li>Repository access：<b>Only select repositories</b> で eigo-data だけを選ぶ</li>
+        <li>Permissions → Repository permissions → <b>Contents を Read and write</b> にする</li>
+        <li>できた鍵（github_pat_ で始まる文字）をコピーして、このアプリの設定に貼る</li>
+      </ol>
+      <p class="muted small">鍵には期限があります。期限が切れたら同じ手順で作り直して貼り替えてください。</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">ホーム画面に追加（iPhone）</h3>
+      <p class="small">Safari でこのページを開き、下の共有ボタン（□に↑）→「ホーム画面に追加」。以後はアイコンから開けます。</p>
+    </div>
+  `, 'settings');
+}
+
+// =====================================================
+// 起動
+// =====================================================
+(async function start() {
+  try {
+    await C.loadAll();
+  } catch (e) {
+    $main.innerHTML = `<div class="card">教材の読み込みに失敗しました。電波の良い場所で開き直してください。<br><span class="muted small">${esc(e.message)}</span></div>`;
+    return;
+  }
+  route();
+  sync.syncNow().then(ok => { if (ok && !studying) route(); });
+  if ('serviceWorker' in navigator && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+    navigator.serviceWorker.register('sw.js');
+  }
+})();

@@ -1,0 +1,5 @@
+{
+  "grammar": ["basics", "tense", "modal", "passive", "infinitive", "gerund", "participle", "relative",
+              "comparison", "subjunctive", "speech", "article", "preposition", "conjunction", "inversion", "question"],
+  "vocab": ["v1", "v2", "v3", "v4"]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "question",
+  "no": 16,
+  "title": "疑問文・否定",
+  "goal": "間接疑問の語順、付加疑問の作り方、否定疑問への答え方、部分否定と全体否定、準否定語の扱いを、理由とともに説明できるようになる。",
+  "sections": [
+    {
+      "h": "間接疑問：文の部品になると「普通の語順」に戻る",
+      "body": "**ルール**：疑問文が別の文の中に入る（間接疑問）と、**疑問詞＋S＋V** の普通の語順になる。\n\n> Where does he live?（直接の疑問文）\n> Do you know **where he lives**?（間接疑問）\n\n**なぜ語順が戻るのか**：where he lives は「彼が住んでいる場所」という**名詞のかたまり**（know の目的語）になっている。質問しているのは文全体（Do you know ...?）なので、中の部品まで疑問文の形にする必要はない。疑問文の語順は「文全体で1回」と考えるとよい。\n\nYes / No で答える疑問文が入るときは **if / whether** を使う。\n> Is she at home? → I wonder **if she is** at home.\n\n**疑問詞が主語のとき**は、もともと「疑問詞＋V」の語順なので形は変わらない。\n> Who broke the vase? → I don't know **who broke** the vase."
+    },
+    {
+      "h": "think 型の動詞では疑問詞が文頭に出る",
+      "body": "**Do you know where he went?**（Yes / No で答える）\n**Where do you think he went?**（場所で答える）\n\nthink, believe, suppose, guess などを使って「どこに行ったと**思う？**」と聞くときは、相手に求めている答えが Yes / No ではなく**疑問詞の内容**。だから疑問詞を文頭に出す。\n\n**見分け方**：Yes / No で答えられる質問か考える。\n- 「彼がどこに行ったか知っていますか」→「はい、知っています」と答えられる → Do you know where ...?\n- 「彼はどこに行ったと思いますか」→「はい」では答えにならない → Where do you think ...?\n\n疑問詞が主語のときは think の後に動詞が直接続く。\n> **Who do you think** painted this picture?（誰がこの絵を描いたと思う？）"
+    },
+    {
+      "h": "付加疑問：肯定には否定、否定には肯定",
+      "body": "**付加疑問**は文の最後に「〜ですよね？」と確認を付ける形。\n\n**作り方**：\n1. 前の文の**助動詞・be動詞**を使う（一般動詞なら do / does / did）\n2. 前が肯定なら否定、否定なら肯定\n3. 主語は**代名詞**にする\n\n> You are a nurse, **aren't you**?\n> Ken didn't come, **did he**?\n> There is a bank near here, **isn't there**?\n\n**なぜ肯定と否定を逆にするのか**：「〜だよね、違う？」と、反対の可能性を示して相手に確認を求めるから。\n\n**特別な形**：\n- 命令文 → **will you?**（Open the window, will you?）\n- Let's 〜 → **shall we?**（Let's go, shall we?）\n- 準否定語（hardly, seldom, little, few）を含む文は**否定文あつかい**なので、付加疑問は**肯定**。\n> He can **hardly** swim, **can he**?"
+    },
+    {
+      "h": "否定疑問への答え方：答えの中身で Yes / No を決める",
+      "body": "**ルール**：英語では、質問の形が肯定でも否定でも、**答えの内容が肯定なら Yes、否定なら No**。\n\n> A: **Don't** you like coffee?（コーヒーは好きじゃないの？）\n> B: **Yes**, I do.（いいえ、好きです）\n> B: **No**, I don't.（はい、好きではありません）\n\n**なぜ日本語と逆になるのか**：日本語の「はい／いいえ」は**相手の言ったことが正しいかどうか**に反応する。英語の Yes / No は**後ろに続く文（I do / I don't）が肯定か否定か**を先に示している。だから Yes の後には必ず肯定、No の後には必ず否定が来る。\n\n**教え方のコツ**：「Yes, I don't. や No, I do. という組み合わせは絶対にない」と教え、まず後ろの文を作ってから Yes / No を決めさせる。"
+    },
+    {
+      "h": "部分否定と全体否定",
+      "body": "**部分否定**＝「全部が〜というわけではない」。not＋**全部を表す語**（all, every, both, always, necessarily, completely）。\n\n> **Not all** the students passed the test.（全員が合格したわけではない＝合格しなかった人もいる）\n> The rich are **not always** happy.（金持ちがいつも幸せとは限らない）\n> I don't know **both** of them.（2人とも知っているわけではない）\n\n**全体否定**＝「どれも〜ない」。no, none, never, neither、または not＋any / either。\n\n> **None** of the students passed the test.（誰も合格しなかった）\n> I don't know **either** of them.（2人のどちらも知らない）\n\n**なぜ not all が「一部否定」になるのか**：not は直後の all を打ち消している。「全員が合格」を打ち消すと「全員ではない」になり、合格者が1人もいないとまでは言っていない。"
+    },
+    {
+      "h": "準否定語と【発展】否定を含む慣用表現",
+      "body": "**準否定語**：not を使わずに「ほとんど〜ない」を表す。\n- **hardly / scarcely**＝程度が「ほとんど〜ない」\n- **seldom / rarely**＝頻度が「めったに〜ない」\n- **few**（数）／**little**（量）＝「ほとんどない」\n\n> I could **hardly** hear him.（ほとんど聞こえなかった）\n> She **seldom** eats breakfast.（めったに食べない）\n\nこれらはすでに否定の意味を含むので、**not や no と一緒に使わない**（×hardly nobody → ○hardly anybody）。\n\n**【発展】否定語を使わない否定表現**：\n- **anything but** 〜＝決して〜ではない（〜以外なら何でも）\n- **nothing but** 〜＝〜にすぎない、〜だけ（＝only）\n- **far from** 〜＝〜からほど遠い、決して〜ではない\n- **the last** 〜 **to** do＝最も〜しそうにない、決して〜しない\n- **cannot** 〜 **too** ...＝いくら〜してもしすぎることはない\n\n> His room was **anything but** clean.（決してきれいではなかった）\n> She is **the last person to** break a promise.（約束を破るような人では決してない）\n> You **cannot** be **too** careful when you drive.（運転にはいくら注意してもしすぎることはない）\n\nanything but と nothing but は形が似ているが意味が**正反対**なので、入試でよくねらわれる。"
+    }
+  ],
+  "pitfalls": [
+    "間接疑問で Do you know where does he live? と疑問文の語順を残してしまう誤りが非常に多い。「疑問文の語順は文全体で1回だけ」「中は名詞のかたまり」と説明すると、理屈で納得できる。",
+    "Do you think where he went? という誤りは、日本語の「どこに行ったと思う？」の語順につられて起きる。「Yes / No で答えられる質問かどうか」をテストさせると、疑問詞を前に出す理由が分かる。",
+    "否定疑問への答えで、日本語の感覚から Yes, I don't. のような組み合わせを作る生徒がいる。「Yes の後は肯定、No の後は否定、例外なし」と形で教え、後ろの文から先に作らせる。",
+    "Not all ... を「全員〜ない」と全体否定で訳してしまう。not が打ち消しているのは all だけ、と矢印を書いて示すと、部分否定の意味がイメージしやすい。",
+    "hardly を hard（一生懸命）の副詞と思い込み、「一生懸命に」と訳す生徒がいる。hardly は準否定語でまったく別の意味であること、また付加疑問が肯定になることも合わせて確認する。",
+    "anything but と nothing but を取り違えやすい。but を「〜以外」と訳し、「〜以外の何でもある（＝〜ではない）」「〜以外は何もない（＝〜だけ）」と分解して考えさせると混乱しにくい。"
+  ],
+  "explainTask": "Don't you like coffee? と聞かれたときの答え方（Yes, I do. / No, I don't.）を、日本語の「はい／いいえ」との違いが分かるように、中学から上がったばかりの高校1年生に説明してください。",
+  "questions": [
+    {
+      "id": "question-01", "type": "mc", "lv": 1, "diag": true,
+      "q": "Do you know where ( )?",
+      "choices": ["does he live", "did he live", "he lives", "lives he"],
+      "answer": 2,
+      "point": "間接疑問の語順",
+      "why": "where 以下は know の目的語になる間接疑問なので、疑問詞＋S＋V の普通の語順 where he lives になる。does he live・did he live は疑問文の語順が残っていて不可。lives he は語順として成り立たない。"
+    },
+    {
+      "id": "question-02", "type": "mc", "lv": 1, "diag": false,
+      "q": "You are Ms. Kato's son, ( )?",
+      "choices": ["are you", "aren't you", "don't you", "isn't it"],
+      "answer": 1,
+      "point": "付加疑問（be動詞）",
+      "why": "前の文は be動詞 are を使った肯定文なので、付加疑問は否定の aren't you。are you は肯定のままで不可。don't you は一般動詞の文に使う形。isn't it は主語が you と合わない。"
+    },
+    {
+      "id": "question-03", "type": "mc", "lv": 1, "diag": false,
+      "q": "She didn't go to the party last night, ( )?",
+      "choices": ["did she", "didn't she", "does she", "was she"],
+      "answer": 0,
+      "point": "付加疑問（否定文）",
+      "why": "前の文は didn't を使った否定文なので、付加疑問は肯定の did she。didn't she は否定が重なり不可。does she は時制が合わず、was she は be動詞の文に使う形。"
+    },
+    {
+      "id": "question-04", "type": "mc", "lv": 1, "diag": false,
+      "q": "A: Don't you like coffee?  B: ( ). I drink it every morning.",
+      "choices": ["No, I don't", "No, I do", "Yes, I don't", "Yes, I do"],
+      "answer": 3,
+      "point": "否定疑問への答え方",
+      "why": "毎朝飲んでいるので答えの内容は「好き」という肯定。英語では内容が肯定なら Yes を使い Yes, I do となる。No, I don't は「好きではない」という意味。No, I do と Yes, I don't は Yes / No と後ろの文が食い違っていて、英語ではありえない組み合わせ。"
+    },
+    {
+      "id": "question-05", "type": "mc", "lv": 1, "diag": false,
+      "q": "Let's take a short break, ( )?",
+      "choices": ["shall we", "will you", "don't we", "won't you"],
+      "answer": 0,
+      "point": "Let's の付加疑問",
+      "why": "Let's 〜 の付加疑問は shall we? と決まっている。「〜しましょうね」と相手を誘う形。will you? は命令文の付加疑問。don't we・won't you は Let's の文には使わない。"
+    },
+    {
+      "id": "question-06", "type": "mc", "lv": 1, "diag": false,
+      "q": "Not all the students passed the test. の意味として正しいものはどれか。",
+      "choices": ["生徒は全員合格しなかった", "合格した生徒は一人もいなかった", "すべての生徒が合格したわけではない", "生徒は全員合格した"],
+      "answer": 2,
+      "point": "部分否定 not all",
+      "why": "not all は「全員が〜というわけではない」という部分否定で、合格した生徒もしなかった生徒もいる。「誰も合格しなかった」（全体否定）は None of the students passed the test. で表す。"
+    },
+    {
+      "id": "question-07", "type": "mc", "lv": 2, "diag": true,
+      "q": "Where do you ( ) he went after school?",
+      "choices": ["know", "wonder", "ask", "think"],
+      "answer": 3,
+      "point": "疑問詞＋do you think ...?",
+      "why": "「放課後に彼がどこに行ったと思う？」と場所を答えさせる質問なので、Where do you think ...? の形になる。know の場合は Yes / No で答える質問になるので Do you know where he went? の語順になり、where を文頭に出せない。wonder・ask もこの形はとらない。"
+    },
+    {
+      "id": "question-08", "type": "mc", "lv": 2, "diag": false,
+      "q": "He can hardly swim, ( )?",
+      "choices": ["can't he", "can he", "does he", "doesn't he"],
+      "answer": 1,
+      "point": "準否定語と付加疑問",
+      "why": "hardly は「ほとんど〜ない」という準否定語で、文は否定文あつかいになる。だから付加疑問は肯定の can he。can't he にすると否定が重なる。助動詞 can の文なので does / doesn't は使わない。"
+    },
+    {
+      "id": "question-09", "type": "mc", "lv": 2, "diag": false,
+      "q": "There is little milk left in the fridge, ( )?",
+      "choices": ["is it", "isn't there", "isn't it", "is there"],
+      "answer": 3,
+      "point": "There is 構文＋準否定語の付加疑問",
+      "why": "There is 〜 の付加疑問は there を主語として使う。さらに little（ほとんどない）は準否定語で文は否定あつかいなので、肯定の is there になる。isn't there は否定が重なり、it を使う2つは There is 構文と合わない。"
+    },
+    {
+      "id": "question-10", "type": "mc", "lv": 2, "diag": false,
+      "q": "A: Didn't you see my email?  B: ( ), I didn't. I was out all day.",
+      "choices": ["Yes", "No", "Not", "Never"],
+      "answer": 1,
+      "point": "否定疑問への答え方",
+      "why": "後ろが I didn't という否定なので No を使う（日本語では「はい、見ていません」となる）。Yes の後に否定文は続けられない。Not・Never は Yes / No の答えの位置には使わない。"
+    },
+    {
+      "id": "question-11", "type": "mc", "lv": 2, "diag": false,
+      "q": "I have two cousins in Osaka, but I haven't met ( ) of them yet. I've never even talked to them.",
+      "choices": ["both", "neither", "either", "none"],
+      "answer": 2,
+      "point": "全体否定 not ... either",
+      "why": "「話したことさえない」ので、2人のどちらにも会っていない全体否定。not ... either で「どちらも〜ない」。not ... both は「両方に会ったわけではない」という部分否定で文脈と合わない。neither・none は not と一緒に使うと否定が重なる。"
+    },
+    {
+      "id": "question-12", "type": "mc", "lv": 2, "diag": false,
+      "q": "He ( ) comes to school late; he is almost always on time.",
+      "choices": ["seldom", "often", "usually", "always"],
+      "answer": 0,
+      "point": "準否定語 seldom",
+      "why": "後半に「ほとんどいつも時間どおり」とあるので、「めったに遅刻しない」の seldom が入る。often・usually・always では「よく遅刻する」となり後半と矛盾する。"
+    },
+    {
+      "id": "question-13", "type": "order", "lv": 2, "diag": false,
+      "q": "彼が何時に来るか知っていますか。",
+      "words": ["do", "you", "know", "what", "time", "he", "will", "come"],
+      "answer": "Do you know what time he will come?",
+      "point": "間接疑問の語順",
+      "why": "「知っていますか」と Yes / No で答える質問なので Do you know で始め、what time 以下は間接疑問で疑問詞＋S＋V（he will come）の普通の語順にする。間接疑問は名詞節なので未来の will を使える。"
+    },
+    {
+      "id": "question-14", "type": "error", "lv": 2, "diag": false,
+      "q": "I wonder what is he doing now.",
+      "parts": ["I wonder", "what is he", "doing", "now"],
+      "answer": 1,
+      "fix": "what he is",
+      "point": "間接疑問の語順",
+      "why": "what 以下は wonder の目的語になる間接疑問なので、疑問詞＋S＋V の普通の語順 what he is doing にする。文全体は疑問文ではないので、中を疑問文の語順にする理由はない。"
+    },
+    {
+      "id": "question-15", "type": "mc", "lv": 3, "diag": true,
+      "q": "Mr. Ito is the last person ( ) a lie to his students.",
+      "choices": ["tell", "to tell", "for telling", "tells"],
+      "answer": 1,
+      "point": "the last＋名詞＋to do",
+      "why": "the last person to do は「〜する最後の人」から「最も〜しそうにない人、決して〜しない人」という意味になる。person を後ろから修飾するのは to不定詞。tell・tells は動詞の形のまま名詞を修飾できず、for telling ではこの意味にならない。"
+    },
+    {
+      "id": "question-16", "type": "mc", "lv": 3, "diag": false,
+      "q": "Her explanation was ( ) clear; nobody in the class understood it.",
+      "choices": ["nothing but", "all but", "anything but", "none but"],
+      "answer": 2,
+      "point": "anything but（決して〜ではない）",
+      "why": "後半に「誰も理解できなかった」とあるので、「決して分かりやすくなかった」の anything but。nothing but は「〜にすぎない、まったく〜だ」、all but は「ほとんど〜」で、どちらも「分かりやすい」寄りの意味になり後半と矛盾する。none but は「〜以外誰も…ない」で形容詞の前には使わない。"
+    },
+    {
+      "id": "question-17", "type": "order", "lv": 3, "diag": false,
+      "q": "あなたは誰がこの絵を描いたと思いますか。",
+      "words": ["who", "do", "you", "think", "painted", "this", "picture"],
+      "answer": "Who do you think painted this picture?",
+      "point": "疑問詞が主語のときの do you think",
+      "why": "「誰だと思う？」と Yes / No ではなく人を答えさせるので、疑問詞 who を文頭に出す。who はもともと painted の主語なので、do you think の直後に painted が続く（he や she を入れない）。"
+    },
+    {
+      "id": "question-18", "type": "error", "lv": 3, "diag": false,
+      "q": "Hardly nobody came to the meeting because of the heavy snow.",
+      "parts": ["Hardly nobody", "came to the meeting", "because of", "the heavy snow"],
+      "answer": 0,
+      "fix": "Hardly anybody",
+      "point": "準否定語と否定語の重複",
+      "why": "hardly はすでに「ほとんど〜ない」という否定の意味を含むので、nobody と一緒に使うと否定が重なる。hardly anybody で「ほとんど誰も〜ない」になる。Almost nobody と言いかえることもできる。"
+    }
+  ]
+}

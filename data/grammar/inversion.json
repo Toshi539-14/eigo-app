@@ -1,0 +1,194 @@
+{
+  "id": "inversion",
+  "no": 15,
+  "title": "倒置・強調・省略",
+  "goal": "否定語が文頭に来たときの倒置、It is ... that の強調構文と形式主語の見分け方、do による強調、よく出る省略の形を、なぜその形になるのかとともに説明できるようになる。",
+  "sections": [
+    {
+      "h": "否定語が文頭に来ると「疑問文の語順」になる",
+      "body": "**ルール**：never, little, not only, hardly, no sooner, only＋副詞句 などの**否定・限定の語句を文頭に出す**と、後ろが**疑問文と同じ語順**（助動詞／be動詞＋S＋V）になる。\n\n> I have never seen such a view. → **Never have I seen** such a view.\n> He little knew the truth. → **Little did he know** the truth.\n\n**なぜ語順が変わるのか**：否定語を文頭に出すのは「強く言いたい」ため。そのとき語順もあえて普通と違う形にすることで、「ここは特別な文だ」というサインを聞き手に送っている。一般動詞の文では do / does / did を出して疑問文の形を作る。\n\n**よく出る形**：\n- **Not only** did she sing, but she (also) played the piano.\n- **Only then** did I understand the problem.（そのとき初めて）\n- **Not until** he left did I notice his bag.（彼が去って初めて）\n\n**注意**：倒置するのは**主節**。Only after the game ended **did the players** realize ... のように、only after 〜 の中（the game ended）は普通の語順のまま。"
+    },
+    {
+      "h": "So / Neither＋V＋S と、場所の副詞による倒置",
+      "body": "**So＋助動詞＋S**＝「Sもそうだ」（肯定の文を受ける）\n**Neither / Nor＋助動詞＋S**＝「Sもそうではない」（否定の文を受ける）\n\n> A: I like jazz. B: **So do I**.\n> A: I can't cook. B: **Neither can I**.\n\n**なぜ do / can が来るのか**：前の文の動詞をくり返す代わりに、その文の「助動詞の種類」だけを受け継いでいる。like なら do、can't cook なら can、is なら is。\n\n**So＋S＋助動詞**（語順が普通）は「本当にそうだ」という**同意**で、意味が違う。\n> A: You look tired. B: **So I am**.（確かにそうだ）\n\n**場所・方向の副詞が文頭**に来ると、**動詞＋S**の倒置が起きることがある（主語が名詞のとき）。\n> **Here comes the bus**.（ほらバスが来た）\n> **On the hill stands** an old castle.\n\nただし主語が代名詞なら倒置しない：Here it comes.（×Here comes it.）"
+    },
+    {
+      "h": "It is ... that の強調構文と形式主語の見分け方",
+      "body": "**強調構文**：It is[was] ＋**強調したい語句**＋that ...。文の一部を取り出して「ほかでもない〜が」と強調する。\n\n> Ken broke the window yesterday.\n> → **It was Ken that** broke the window yesterday.（窓を割ったのはケンだ）\n> → **It was yesterday that** Ken broke the window.（割ったのは昨日だ）\n\n強調するのが人なら that の代わりに who、物なら which も使える。\n\n**形式主語**：It is＋**形容詞・名詞**＋that 節。長い that 節を後ろに回し、仮の主語 It を置いている。\n\n> **It is important that** we keep our promises.\n\n**見分け方**：**It is と that を消してみる**。残りを並べ直して完全な文になれば強調構文。\n\n- It was **in this room** that the meeting was held. → The meeting was held in this room.（完成する＝強調構文）\n- It is **important** that we keep our promises. → Important we keep our promises.（文にならない＝形式主語）\n\n**It is not until ... that ...**＝「…して初めて〜する」も強調構文の一種。\n> **It was not until** I lost my phone **that** I realized how much I used it."
+    },
+    {
+      "h": "動詞を強める do、語句を強めることば",
+      "body": "**do / does / did＋動詞の原形**で「本当に〜する」と動詞を強める。\n\n> I **do** like your idea.（本当にいいと思っている）\n> He said he would come, and he **did** come.（実際に来た）\n\n**なぜ使うのか**：相手が疑っていることや、予想と違う事実を「いや、本当に」と打ち消して伝えたいときに使う。時制と人称は do が引き受けるので、後ろの動詞は必ず**原形**（×does likes）。\n\n**その他の強調**：\n- 名詞の強調：the **very** book I wanted（まさにその本）\n- 否定の強調：not ... **at all**（まったく〜ない）、**by no means**\n- 疑問詞の強調：What **on earth[in the world]** are you doing?（いったい何を）"
+    },
+    {
+      "h": "省略：分かることは言わない",
+      "body": "英語は**くり返しを嫌い**、文脈で分かる部分を省略する。\n\n**① 副詞節の「S＋be動詞」の省略**：when, while, if, though などの後で、主節と同じ主語＋be動詞は省略できる。\n> **While (I was) in Tokyo**, I visited many museums.\n> **When (she was) young**, she lived in Canada.\n\n**② 慣用的な省略**：if necessary（必要なら）、if possible（できれば）、if any（もしあれば）\n> Please contact me **if necessary**.\n\n**③ 共通部分・くり返しの省略**：\n> Some students chose English, and others (chose) math.\n\n**④ 代不定詞**：to だけ残して後ろの動詞を省く。\n> A: Will you come with us? B: I'd love **to**.（＝to come with you）\n\n**なぜ省略できるのか**：聞き手が前後から確実に復元できるから。逆に言えば、主語が主節と違うときなど、**復元できない場合は省略できない**。"
+    },
+    {
+      "h": "【発展】仮定法の倒置と so ... that の倒置",
+      "body": "**仮定法の if の省略**：if を省くと、**疑問文の語順**になる。書き言葉や改まった会話で使われる。\n\n> If I had known → **Had I known** about the test, I would have studied harder.\n> If I were you → **Were I** you, I would accept the offer.\n> If you should need help → **Should you need** help, please call me.\n\n**なぜ倒置で if の代わりになるのか**：疑問文の語順は「〜か？」という**まだ確定していない内容**を表す形。それが「もし〜なら」という仮定の気持ちとつながっている。\n\n**So＋形容詞＋be＋S＋that**：so ... that の so ... を文頭に出すと倒置になる。\n> **So tired was he that** he fell asleep at once.（＝He was so tired that ...）\n\n**No sooner had S＋過去分詞 ... than ...／Hardly[Scarcely] had S＋過去分詞 ... when[before] ...**＝「〜するとすぐに…」\n> **No sooner had I arrived** at the station **than** the train left."
+    }
+  ],
+  "pitfalls": [
+    "否定語の倒置で、一般動詞の文に did を入れ忘れる（Little he knew → Little knew he）。「一般動詞の疑問文を作るときと同じ」と、生徒がすでに知っている疑問文の作り方に結びつけると定着しやすい。",
+    "Only after 〜 / Not until 〜 の倒置で、only after の中まで倒置してしまう生徒が多い。「倒置するのはカンマの後の主節だけ」と、どこが主節かを線で区切らせて確認させる。",
+    "強調構文と形式主語の区別は、訳で判断させるとブレる。「It is と that を消して文が完成するか」という機械的な手順を教えると、テストで安定して判断できる。",
+    "So do I と Neither do I の使い分けで、前の文の動詞（be動詞か一般動詞か助動詞か）を見ずに、いつも do を使ってしまう。前の文の動詞に下線を引かせてから答えさせる。",
+    "do の強調の後ろを三単現や過去形にしてしまう（does likes, did came）。「時制は do が引き受けるから、後ろは原形」という役割分担で説明する。",
+    "Had I known を「私は知っていた」と過去完了の普通の文と読み違える生徒が多い。文頭が Had / Were / Should で始まり、後ろにカンマと would があれば仮定法の倒置だと、形で見抜かせる。"
+  ],
+  "explainTask": "It was in this room that the meeting was held. と It is important that we keep our promises. の違い（強調構文と形式主語）を、見分け方の手順も含めて高校2年生に説明してください。",
+  "questions": [
+    {
+      "id": "inversion-01", "type": "mc", "lv": 1, "diag": true,
+      "q": "A: I like science fiction movies.  B: So ( ) I.",
+      "choices": ["am", "do", "like", "have"],
+      "answer": 1,
+      "point": "So＋助動詞＋S",
+      "why": "前の文の動詞は一般動詞 like なので、So do I（私もそうだ）となる。am は be動詞の文、have は完了形の文を受けるときに使う。like は動詞そのものをくり返していて、この形では使わない。"
+    },
+    {
+      "id": "inversion-02", "type": "mc", "lv": 1, "diag": false,
+      "q": "A: I can't swim very well.  B: ( ) can I.",
+      "choices": ["So", "Either", "Neither", "Too"],
+      "answer": 2,
+      "point": "Neither＋助動詞＋S",
+      "why": "否定の文を受けて「私もできない」と言うときは Neither can I。So は肯定の文を受けるときに使う。Either と Too は文頭でこの形をとらない（I can't, either. の形なら可能）。"
+    },
+    {
+      "id": "inversion-03", "type": "mc", "lv": 1, "diag": false,
+      "q": "He said he would come, and he ( ) come, but very late.",
+      "choices": ["does", "did", "was", "is"],
+      "answer": 1,
+      "point": "動詞を強める do",
+      "why": "「実際に来た」と過去の動作を強めるので did＋原形 come。does は現在形で話の時制（過去）と合わない。was・is は be動詞で、後ろに原形 come を続けられない。"
+    },
+    {
+      "id": "inversion-04", "type": "mc", "lv": 1, "diag": false,
+      "q": "It was Ken ( ) broke the window in the music room.",
+      "choices": ["what", "that", "which", "where"],
+      "answer": 1,
+      "point": "強調構文 It was ... that",
+      "why": "Ken broke the window ... の Ken を強調した強調構文なので that を使う（人なので who も可）。which は人を強調するときには使わない。what は先行詞をとれず、where は場所を表す。"
+    },
+    {
+      "id": "inversion-05", "type": "mc", "lv": 1, "diag": false,
+      "q": "Look! Here ( ) the bus.",
+      "choices": ["come", "comes", "coming", "to come"],
+      "answer": 1,
+      "point": "Here＋V＋S の倒置",
+      "why": "Here が文頭に出て、動詞＋主語（comes the bus）の倒置になっている。主語は the bus（単数）なので comes。coming や to come は文の動詞として使えない。"
+    },
+    {
+      "id": "inversion-06", "type": "mc", "lv": 1, "diag": false,
+      "q": "( ) in Tokyo, I visited many museums and galleries.",
+      "choices": ["While", "During", "Because of", "Since"],
+      "answer": 0,
+      "point": "副詞節の S＋be の省略",
+      "why": "While (I was) in Tokyo の I was が省略された形。主節と主語が同じなので省略できる。During と Because of は前置詞で in Tokyo を直接続けられない。Since の後で S＋be を省略すると意味があいまいになり、ふつうこの形では使わない。"
+    },
+    {
+      "id": "inversion-07", "type": "mc", "lv": 2, "diag": true,
+      "q": "Never ( ) such a beautiful sunset.",
+      "choices": ["have I seen", "I have seen", "I saw", "seen I have"],
+      "answer": 0,
+      "point": "否定語の倒置",
+      "why": "否定語 Never が文頭に出ると、後ろは疑問文の語順（have＋I＋seen）になる。I have seen・I saw は普通の語順なので不可。seen I have は語順として成り立たない。"
+    },
+    {
+      "id": "inversion-08", "type": "mc", "lv": 2, "diag": false,
+      "q": "Not only ( ) English, but she also speaks Chinese.",
+      "choices": ["she speaks", "speaks she", "does she speak", "she does speak"],
+      "answer": 2,
+      "point": "Not only の倒置",
+      "why": "Not only が文頭に出ると倒置が起き、一般動詞 speak の文なので does she speak となる。she speaks・she does speak は普通の語順。speaks she のように一般動詞を主語の前に出すことはできない。"
+    },
+    {
+      "id": "inversion-09", "type": "mc", "lv": 2, "diag": false,
+      "q": "Little ( ) that he was being watched by the police.",
+      "choices": ["he knew", "knew he", "he did know", "did he know"],
+      "answer": 3,
+      "point": "Little の倒置（少しも〜ない）",
+      "why": "文頭の Little は「少しも〜ない」という否定の意味で、倒置が起きる。一般動詞なので did he know。knew he は一般動詞を主語の前に出していて不可。he knew・he did know は普通の語順。"
+    },
+    {
+      "id": "inversion-10", "type": "mc", "lv": 2, "diag": false,
+      "q": "次のうち、強調構文（It is ... that）の文はどれか。",
+      "choices": [
+        "It is important that we keep our promises.",
+        "It is clear that she is right.",
+        "It was in this room that the meeting was held.",
+        "It is a pity that you can't come."
+      ],
+      "answer": 2,
+      "point": "強調構文と形式主語の見分け方",
+      "why": "It was と that を消すと The meeting was held in this room. という完全な文になるので強調構文。ほかの3つは It is と that を消すと文が成り立たない（important / clear / a pity が浮く）ので、It が that 節を指す形式主語の文。"
+    },
+    {
+      "id": "inversion-11", "type": "mc", "lv": 2, "diag": false,
+      "q": "It was not until midnight ( ) my brother came home.",
+      "choices": ["what", "that", "which", "since"],
+      "answer": 1,
+      "point": "It is not until ... that ...",
+      "why": "It was not until 〜 that ... は「〜になって初めて…した」という強調構文の決まった形で、that を使う。what・which はこの位置で使えず、since は「〜以来」で意味が合わない。"
+    },
+    {
+      "id": "inversion-12", "type": "mc", "lv": 2, "diag": false,
+      "q": "Please contact me again if ( ).",
+      "choices": ["necessary", "necessarily", "it necessary", "need"],
+      "answer": 0,
+      "point": "if necessary（省略）",
+      "why": "if (it is) necessary の it is が省略された慣用的な形。necessarily は副詞で「必ず」の意味。it necessary は be動詞だけが抜けた不完全な形で使わない。need だけを if の後に置く形はない。"
+    },
+    {
+      "id": "inversion-13", "type": "order", "lv": 2, "diag": false,
+      "q": "私は一度もそんなことを言ったことはない。",
+      "words": ["never", "have", "I", "said", "such", "a", "thing"],
+      "answer": "Never have I said such a thing.",
+      "point": "否定語の倒置",
+      "why": "Never を文頭に出して強調すると、後ろは疑問文の語順（have I said）になる。such a thing は such＋a＋名詞の語順。"
+    },
+    {
+      "id": "inversion-14", "type": "order", "lv": 2, "diag": false,
+      "q": "私が昨日会ったのはトムだった。",
+      "words": ["it", "was", "Tom", "that", "I", "met", "yesterday"],
+      "answer": "It was Tom that I met yesterday.",
+      "point": "強調構文（目的語の強調）",
+      "why": "I met Tom yesterday. の目的語 Tom を It was と that ではさんで強調している。It was と that を消すと Tom I met yesterday → I met Tom yesterday. と元の文に戻せる。"
+    },
+    {
+      "id": "inversion-15", "type": "mc", "lv": 3, "diag": true,
+      "q": "No sooner ( ) at the station than the train left.",
+      "choices": ["I had arrived", "I arrived", "have I arrived", "had I arrived"],
+      "answer": 3,
+      "point": "No sooner had S＋過去分詞 ... than",
+      "why": "No sooner が文頭に来ると倒置が起き、had I arrived ... than ...（〜するとすぐに…した）の形になる。I had arrived・I arrived は倒置していない。have I arrived は現在完了で、過去の出来事 the train left と時制が合わない。"
+    },
+    {
+      "id": "inversion-16", "type": "mc", "lv": 3, "diag": false,
+      "q": "( ) I known about the test, I would have studied harder.",
+      "choices": ["If", "Were", "Had", "Have"],
+      "answer": 2,
+      "point": "仮定法過去完了の倒置",
+      "why": "If I had known の if を省略し、had を主語の前に出した倒置の形。If だと If I known となり had が足りない。Were は were＋known で受け身の形になってしまい意味が合わず、Have は仮定法の倒置では使わない。"
+    },
+    {
+      "id": "inversion-17", "type": "error", "lv": 3, "diag": false,
+      "q": "Hardly I had sat down when the phone rang.",
+      "parts": ["Hardly", "I had sat down", "when", "the phone rang"],
+      "answer": 1,
+      "fix": "had I sat down",
+      "point": "Hardly had S＋過去分詞 ... when",
+      "why": "否定語 Hardly が文頭に出ているので、後ろは倒置して had I sat down にする。「座るとすぐに電話が鳴った」という意味の決まった形で、when の後（the phone rang）は普通の語順のまま。"
+    },
+    {
+      "id": "inversion-18", "type": "error", "lv": 3, "diag": false,
+      "q": "Only after the game ended the players realized how tired they were.",
+      "parts": ["Only after the game ended", "the players realized", "how tired", "they were"],
+      "answer": 1,
+      "fix": "did the players realize",
+      "point": "Only＋副詞節の後の倒置",
+      "why": "Only after 〜 が文頭に出ると、主節が倒置して did the players realize になる。倒置するのは主節だけで、only after の中（the game ended）と how tired they were は普通の語順のまま。"
+    }
+  ]
+}

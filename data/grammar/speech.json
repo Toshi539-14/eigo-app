@@ -1,0 +1,350 @@
+{
+  "id": "speech",
+  "no": 11,
+  "title": "話法",
+  "goal": "直接話法と間接話法の書き換えを「誰の視点で、いつの時点から語るか」で理解し、時制の一致・代名詞・時や場所の語の変化、疑問文・命令文の伝え方を説明できるようになる。",
+  "sections": [
+    {
+      "h": "直接話法と間接話法：視点が「話した人」から「伝える人」へ",
+      "body": "**直接話法**は人の言葉を \" \" でそのまま引用する。**間接話法**は、伝える人（私）が自分の言葉に置き換えて伝える。\n\n書き換えで変わるのは次の3つ。すべて「**伝える人の視点に立ち直す**」ことから起こる。\n1. 代名詞（I → he / she、you → me など）\n2. 動詞の時制（時制の一致）\n3. 時・場所を表す語（today → that day、here → there など）\n\n伝達動詞も変わる。**say to 人 → tell 人**。say は「言葉を口にする」ことに重点があり、人を直接目的語に取れない（said me は誤り）。tell は「人に内容を伝える」動詞なので tell 人 that ～ の形をとる。\n> Kenji said, \"I am hungry.\"\n> → Kenji said that he was hungry.（ケンジはおなかがすいたと言った）"
+    },
+    {
+      "h": "時制の一致：「言ったその時」から1つずつ過去へ",
+      "body": "主節の動詞（said, told など）が過去のとき、従属節の時制も1つ過去へずらす。\n- 現在形 → 過去形（am → was）\n- 過去形・現在完了 → 過去完了（bought / have been → had bought / had been）\n- will / can / may → would / could / might\n\nなぜずらすのか：伝える時点から見ると、その発言は「過去に言われたこと」。発言の中の「今」は、伝える人にとってはもう過去なので、時制もそれに合わせて過去へ動く。\n> Tom said to me, \"I will help you.\"\n> → Tom told me that he would help me.\n> He said, \"I have been to Paris twice.\"\n> → He said that he had been to Paris twice."
+    },
+    {
+      "h": "時・場所を表す語の変化",
+      "body": "時制と同じく、時や場所の語も「話した時・話した場所」を基準にした語から、伝える人から見た語に置き換える。\n- now → then\n- today → that day\n- yesterday → the day before / the previous day\n- tomorrow → the next day / the following day\n- ～ ago → ～ before\n- last night → the night before\n- this → that、here → there\n\n理由：yesterday は「今日」が基準の語。後日伝えるときに yesterday と言うと、伝えている日の前日を指してしまい、意味がずれる。\n> She said to me, \"I bought this bag yesterday.\"\n> → She told me that she had bought that bag the day before.\n\nただし、同じ日・同じ場所で伝えるなら変えなくてよい。機械的な変換ではなく、「伝える時点から見て正しいか」で判断するのが本質。"
+    },
+    {
+      "h": "疑問文・命令文・Let's の伝え方",
+      "body": "**疑問文** → 伝達動詞は ask。\n- Yes/No 疑問文：**ask ＋ 人 ＋ if / whether ＋ S＋V**\n- 疑問詞の疑問文：**ask ＋ 人 ＋ 疑問詞 ＋ S＋V**\n語順が**平叙文の S＋V** になる点が最重要。疑問文の語順（do / did や倒置）は「直接たずねる」ときの形で、間接話法では文の一部（名詞節）になるため普通の語順に戻る。\n> He said to me, \"Do you like sushi?\" → He asked me if I liked sushi.\n> He said to me, \"Where did you put my key?\" → He asked me where I had put his key.\n\n**命令文** → **tell ＋ 人 ＋ to do**（依頼なら ask ＋ 人 ＋ to do）。否定は **not to do**。\n> My father said to me, \"Don't stay up late.\" → My father told me not to stay up late.\n\n**Let's ～** → **suggest (to 人) that we (should) ～** または **propose that ～**。\n> She said, \"Let's go shopping.\" → She suggested that we go shopping."
+    },
+    {
+      "h": "時制の一致の例外",
+      "body": "次の場合は、主節が過去でも時制をずらさなくてよい。\n- **今も変わらない真理・事実**：The teacher told us that light travels faster than sound.\n- **今も続いている習慣・状態**：My grandfather said that he gets up at five every morning.\n- **歴史上の出来事**（過去形のままで、過去完了にしなくてよい）：We learned that the Second World War ended in 1945.\n- **仮定法**：仮定法はもともと「現実との距離」を表すための過去形なので、それ以上ずらさない。\n> She said to me, \"If I were rich, I would buy a house.\"\n> → She told me that if she were rich, she would buy a house.\n\n理由はどれも同じで、ずらす目的は「伝える時点から見た正しい時」にすること。今でも正しい内容なら、現在形のままで正確に伝わる。"
+    },
+    {
+      "h": "【発展】Shall I ～? / 複数の文 / 描出話法",
+      "body": "**Shall I ～?（～しましょうか）** は相手の意向をたずねる表現なので、**ask ＋ 人 ＋ if 主語 should ～** とする。\n> He said to me, \"Shall I open the window?\" → He asked me if he should open the window.\n\n**Will you ～?（依頼）** は ask ＋ 人 ＋ to do で表すことが多い。\n> She said to me, \"Will you help me?\" → She asked me to help her.\n\n**種類の違う文が続く場合**は、文ごとに伝達動詞を変えて and でつなぐ。\n> He said, \"I'm tired. Can I go home?\" → He said that he was tired and asked if he could go home.\n\n**描出話法**：小説などで、間接話法の時制・代名詞を使いながら、伝達動詞を省いて登場人物の心の声をそのまま書く手法。\n> She looked at the clock. Was she really going to be late again?（彼女は時計を見た。また遅刻してしまうのだろうか）\n長文読解で「誰の考えか」を読み取るときに役立つ。"
+    }
+  ],
+  "pitfalls": [
+    "said me / said to me that ... を tell と混同する。say は「言葉を言う」、tell は「人に伝える」と、目的語に人を取れるかどうかで区別させる。",
+    "間接疑問で疑問文の語順を残す（He asked me where did I live）。日本語には語順の変化がないので気づきにくい。「文の中に入った疑問文は普通の文に戻る」を、Do you know where he lives? など身近な例で先に練習させるとよい。",
+    "時・場所の語の変換を丸暗記させると、同じ日に伝える場合でも機械的に the day before にしてしまう。「伝える人がいつ・どこにいるか」を毎回確認させる。",
+    "命令文の否定を don't to do / to not doing とする誤り。not は to の直前に置く、と形を固定して練習させる。",
+    "時制の一致の例外（真理・習慣・仮定法）を知らず、すべて過去にずらしてしまう。「ずらす目的は、伝える時点から見て正しい時にすること」と目的から説明すると、例外も自然に理解できる。"
+  ],
+  "explainTask": "「Kenji said to me, \"I will call you tomorrow.\"」を間接話法に書き換える手順を、代名詞・時制・時を表す語がなぜ変わるのかという理由も含めて高校1年生に説明してください。",
+  "questions": [
+    {
+      "id": "speech-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
+      "q": "Kenji said, \"I am hungry.\" → Kenji said that he ( ) hungry.",
+      "choices": [
+        "am",
+        "was",
+        "were",
+        "be"
+      ],
+      "answer": 1,
+      "point": "時制の一致（現在 → 過去）",
+      "why": "主節が said（過去）なので、従属節の am も1つ過去にずらし、主語 he に合わせて was にする。am は主語 he と合わない。were は複数や you の主語に使う形。be は原形で、ここでは使えない。"
+    },
+    {
+      "id": "speech-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "Tom said to me, \"I will help you.\" → Tom told me that he ( ) help me.",
+      "choices": [
+        "is",
+        "shall",
+        "must",
+        "would"
+      ],
+      "answer": 3,
+      "point": "時制の一致（will → would）",
+      "why": "主節が過去の told なので、will は過去形の would にずらす。shall は「～しましょうか」などの意味で will の代わりにならない。must は「～しなければならない」で意味が変わる。is は後ろに help（原形）を続けられない。"
+    },
+    {
+      "id": "speech-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "My mother ( ) me to clean my room.",
+      "choices": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "answer": 0,
+      "point": "tell ＋ 人 ＋ to do",
+      "why": "「人に～するように言う」は tell ＋ 人 ＋ to do。say は人を直接目的語に取れないので said me とは言えない。speak・talk も人を目的語にして to do を続ける形はない。"
+    },
+    {
+      "id": "speech-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "He asked me ( ) I liked sushi.",
+      "choices": [
+        "that",
+        "what",
+        "if",
+        "which"
+      ],
+      "answer": 2,
+      "point": "Yes/No 疑問文の間接話法 ask if",
+      "why": "「すしが好きかどうか」とたずねる Yes/No 疑問文なので、ask ＋ 人 ＋ if（whether）＋ S＋V。ask の後に that 節は続けない。what・which は後ろに名詞が欠けた文が必要だが、I liked sushi は完全な文なので入らない。"
+    },
+    {
+      "id": "speech-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "Do you know where ( )?",
+      "choices": [
+        "does he live",
+        "lives he",
+        "he lives",
+        "did he live"
+      ],
+      "answer": 2,
+      "point": "間接疑問の語順",
+      "why": "疑問文が文の一部（know の目的語）になると、疑問詞の後は普通の S＋V の語順に戻るので where he lives。does he live・did he live は疑問文の語順のまま。lives he は英語にない語順。"
+    },
+    {
+      "id": "speech-06",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "My father said to me, \"Don't stay up late.\" → My father told me ( ) up late.",
+      "choices": [
+        "not to stay",
+        "not stay",
+        "to not staying",
+        "don't stay"
+      ],
+      "answer": 0,
+      "point": "否定の命令文 → tell 人 not to do",
+      "why": "否定の命令文は tell ＋ 人 ＋ not to do。not は to の直前に置く。not stay は to がない。to not staying は to の後が -ing で誤り。don't stay は命令文の形のままで、told me の後に続けられない。"
+    },
+    {
+      "id": "speech-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
+      "q": "(1週間後に伝えて) She said to me, \"I bought this bag yesterday.\" → She told me that she had bought that bag ( ).",
+      "choices": [
+        "yesterday",
+        "tomorrow",
+        "the next day",
+        "the day before"
+      ],
+      "answer": 3,
+      "point": "時を表す語の変化 yesterday → the day before",
+      "why": "1週間後に伝えるので、yesterday のままだと伝えている日の前日を指してしまう。発言した日の前日は the day before（the previous day）。the next day・tomorrow は「後」の日で意味が逆になる。"
+    },
+    {
+      "id": "speech-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "He said to me, \"Where did you put my key?\" → He asked me where ( ) his key.",
+      "choices": [
+        "did I put",
+        "I had put",
+        "had I put",
+        "I have put"
+      ],
+      "answer": 1,
+      "point": "疑問詞疑問文の間接話法（語順と時制）",
+      "why": "間接疑問は疑問詞＋S＋V の語順。さらに主節が過去なので、過去形 put は1つ前の過去完了 had put にする。did I put・had I put は疑問文の語順のまま。I have put は現在完了で時制の一致に合わない。"
+    },
+    {
+      "id": "speech-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "She said, \"Let's go shopping.\" → She ( ) that we go shopping.",
+      "choices": [
+        "suggested",
+        "spoke",
+        "told",
+        "talked"
+      ],
+      "answer": 0,
+      "point": "Let's ～ → suggest that we (should) ～",
+      "why": "Let's ～ は提案なので suggest that we (should) ～。that 節の動詞が原形 go になっているのも提案を表す仮定法現在の形。told は人の目的語がなく、that 節だけを続けられない。spoke・talked は that 節を目的語に取らない。"
+    },
+    {
+      "id": "speech-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "The teacher told us that light ( ) faster than sound.",
+      "choices": [
+        "has traveled",
+        "had traveled",
+        "travels",
+        "would travel"
+      ],
+      "answer": 2,
+      "point": "時制の一致の例外（不変の真理）",
+      "why": "光が音より速いのは今も変わらない事実なので、主節が過去でも現在形 travels でよい。had traveled は「その時より前に進んだ」という意味になり事実の説明にならない。has traveled は完了の意味になり、would travel は推量・仮定の意味になって不適切。"
+    },
+    {
+      "id": "speech-11",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "彼は私に、どこでその本を買ったのかと尋ねた。",
+      "words": [
+        "he",
+        "asked",
+        "me",
+        "where",
+        "I",
+        "had",
+        "bought",
+        "the",
+        "book"
+      ],
+      "answer": "He asked me where I had bought the book.",
+      "point": "疑問詞疑問文の間接話法",
+      "why": "ask ＋ 人 ＋ 疑問詞 ＋ S＋V の語順。「買った」のは尋ねた時より前なので過去完了 had bought になる。where did I buy のような疑問文の語順にしないことがポイント。"
+    },
+    {
+      "id": "speech-12",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "先生は私たちに、教室で走らないように言った。",
+      "words": [
+        "the",
+        "teacher",
+        "told",
+        "us",
+        "not",
+        "to",
+        "run",
+        "in",
+        "the",
+        "classroom"
+      ],
+      "answer": "The teacher told us not to run in the classroom.",
+      "point": "tell 人 not to do",
+      "why": "否定の命令文を伝えるときは tell ＋ 人 ＋ not to do。not は to の前に置く。直接話法なら The teacher said to us, \"Don't run in the classroom.\" となる。"
+    },
+    {
+      "id": "speech-13",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
+      "q": "He asked me where did I park my car.",
+      "parts": [
+        "He asked me",
+        "where",
+        "did I park",
+        "my car"
+      ],
+      "answer": 2,
+      "fix": "I had parked",
+      "point": "間接疑問の語順",
+      "why": "間接話法では疑問詞の後を普通の S＋V の語順にするので did I park は誤り。主節が過去なので、尋ねた時より前に止めたことを表す過去完了 I had parked にする。He asked me と where は正しい。"
+    },
+    {
+      "id": "speech-14",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "He said, \"I have been to Paris twice.\" → He said that he ( ) to Paris twice.",
+      "choices": [
+        "has been",
+        "have been",
+        "was",
+        "had been"
+      ],
+      "answer": 3,
+      "point": "時制の一致（現在完了 → 過去完了）",
+      "why": "主節が過去の said なので、現在完了 have been は過去完了 had been にずらす。has been は時制がずれていない。was では「2回行ったことがある」という経験の意味が出ない。have been は主語 he と合わず時制もずれていない。"
+    },
+    {
+      "id": "speech-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
+      "q": "She said to me, \"If I were rich, I would buy a house.\" → She told me that if she ( ) rich, she would buy a house.",
+      "choices": [
+        "is",
+        "were",
+        "had been",
+        "has been"
+      ],
+      "answer": 1,
+      "point": "仮定法は時制の一致を受けない",
+      "why": "仮定法過去の were はもともと「現実との距離」を表すための過去形なので、間接話法にしてもずらさず were のまま。had been にすると「過去の事実と反対」という別の意味になる。is・has been は直説法で、主節の would buy と合わない。"
+    },
+    {
+      "id": "speech-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
+      "q": "He said to me, \"Shall I open the window?\" → He asked me ( ) open the window.",
+      "choices": [
+        "if he should",
+        "that he would",
+        "if I should",
+        "whether I shall"
+      ],
+      "answer": 0,
+      "point": "Shall I ～? の間接話法",
+      "why": "Shall I ～? は「（私が）～しましょうか」と相手の意向をたずねる表現。窓を開けるのは彼なので主語は he、shall は should にして if he should とする。ask の後に that 節は続けない。if I should・whether I shall は主語が「私」になり意味が変わってしまう。"
+    },
+    {
+      "id": "speech-17",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
+      "q": "彼は、その前の晩はよく眠れなかったと言った。",
+      "words": [
+        "he",
+        "said",
+        "that",
+        "he",
+        "had",
+        "not",
+        "slept",
+        "well",
+        "the",
+        "night",
+        "before"
+      ],
+      "answer": "He said that he had not slept well the night before.",
+      "point": "時制の一致と last night → the night before",
+      "why": "直接話法なら He said, \"I did not sleep well last night.\"。間接話法では、言った時より前のことなので過去完了 had not slept、last night は「言った日の前の晩」を表す the night before に変える。"
+    },
+    {
+      "id": "speech-18",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
+      "q": "He said me that he wanted to become a pilot.",
+      "parts": [
+        "He said me",
+        "that he",
+        "wanted to become",
+        "a pilot"
+      ],
+      "answer": 0,
+      "fix": "He told me",
+      "point": "say と tell の語法",
+      "why": "say は人を直接目的語に取れないので said me は誤り。「人に～と言う」は tell ＋ 人 ＋ that 節（または said to me）。wanted は時制の一致で過去形になっていて正しい。"
+    }
+  ]
+}

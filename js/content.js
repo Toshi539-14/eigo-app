@@ -1,0 +1,135 @@
+// 教材（文法・単語）の読み込みと、出題の組み立て
+import * as store from './store.js';
+
+export const units = [];      // 文法単元（no 順）
+export const unitById = {};
+export const questionById = {};
+export const words = [];
+export const wordById = {};
+
+export async function loadAll() {
+  const idx = await (await fetch('data/index.json')).json();
+  const us = await Promise.all(idx.grammar.map(id => fetch(`data/grammar/${id}.json`).then(r => r.json())));
+  us.sort((a, b) => a.no - b.no);
+  for (const u of us) {
+    units.push(u);
+    unitById[u.id] = u;
+    for (const q of u.questions) { q.unit = u.id; questionById[q.id] = q; }
+  }
+  const vs = await Promise.all(idx.vocab.map(f => fetch(`data/vocab/${f}.json`).then(r => r.json())));
+  for (const list of vs) for (const w of list) {
+    if (wordById[w.id]) continue;
+    words.push(w);
+    wordById[w.id] = w;
+  }
+}
+
+// ---- 文法の成績 ----
+function latestAnswers() {
+  const latest = {};
+  for (const a of store.get().answers) latest[a.q] = a;
+  return latest;
+}
+
+export function unitStats(uid) {
+  const u = unitById[uid];
+  const s = store.get();
+  const mine = s.answers.filter(a => a.u === uid);
+  const recent = mine.slice(-10);
+  const acc = recent.length ? recent.filter(a => a.ok).length / recent.length : null;
+  const latest = latestAnswers();
+  const correctDistinct = u.questions.filter(q => latest[q.id]?.ok).length;
+  const level = Math.floor((correctDistinct / u.questions.length) * 5); // 0〜5
+  const lastDiag = [...s.diag].reverse().find(d => d.res[uid]);
+  const diagRes = lastDiag?.res[uid] || null;
+  let mark;
+  if (recent.length >= 6) mark = acc >= 0.8 ? 'ok' : acc >= 0.5 ? 'vague' : 'ng';
+  else mark = diagRes;
+  return {
+    answered: mine.length, recent: recent.length, acc, level, correctDistinct,
+    total: u.questions.length, diag: diagRes, mark,
+    read: !!s.unitRead[uid],
+    wrongNow: u.questions.filter(q => latest[q.id] && !latest[q.id].ok).length,
+  };
+}
+
+export const MARK = { ok: '○', vague: '△', ng: '×', null: '－' };
+export const MARK_TEXT = { ok: 'できている', vague: 'あいまい', ng: '分かっていない', null: '未判定' };
+
+// 今日の文法の単元を選ぶ：授業の予習 → ×の単元 → △ → 未判定 → ○
+export function pickUnit() {
+  const s = store.get();
+  const next = (s.settings.nextUnits || []).filter(id => unitById[id]);
+  if (next.length) return next[0];
+  const rank = { ng: 0, vague: 1, null: 2, undefined: 2, ok: 3 };
+  const sorted = units
+    .map(u => ({ u, st: unitStats(u.id) }))
+    .sort((a, b) => (rank[a.st.mark] - rank[b.st.mark]) || (a.st.level - b.st.level) || (a.u.no - b.u.no));
+  // 今日すでにこの単元で8問以上解いていたら次の候補へ
+  const t0 = new Date(); t0.setHours(0, 0, 0, 0);
+  const doneToday = uid => s.answers.filter(a => a.u === uid && a.t >= t0.getTime()).length >= 8;
+  return (sorted.find(x => !doneToday(x.u.id)) || sorted[0]).u.id;
+}
+
+// 単元の練習問題を選ぶ：前回まちがえた問題 → まだ解いていない問題（易しい順） → 古い順
+export function pickQuestions(uid, n = 8) {
+  const u = unitById[uid];
+  const latest = latestAnswers();
+  const wrong = u.questions.filter(q => latest[q.id] && !latest[q.id].ok);
+  const fresh = u.questions.filter(q => !latest[q.id]).sort((a, b) => a.lv - b.lv);
+  const old = u.questions.filter(q => latest[q.id]?.ok).sort((a, b) => latest[a.id].t - latest[b.id].t);
+  return [...shuffle(wrong), ...fresh, ...old].slice(0, n);
+}
+
+// 全単元から「前回まちがえた問題」を集める
+export function wrongQuestions(n = 10) {
+  const latest = latestAnswers();
+  return shuffle(Object.values(latest).filter(a => !a.ok).map(a => questionById[a.q]).filter(Boolean)).slice(0, n);
+}
+
+export function diagQuestions() {
+  return units.flatMap(u => u.questions.filter(q => q.diag).sort((a, b) => a.lv - b.lv));
+}
+
+export function judgeDiag(sc) {
+  const res = {};
+  for (const [uid, [c, t]] of Object.entries(sc)) {
+    const r = c / t;
+    res[uid] = r >= 0.99 ? 'ok' : r >= 0.6 ? 'vague' : 'ng';
+  }
+  return res;
+}
+
+// ---- 単語 ----
+export function vocabQueue(mode = 'normal') {
+  const s = store.get();
+  const now = store.today();
+  const due = words.filter(w => s.srs[w.id] && s.srs[w.id].due <= now)
+    .sort((a, b) => s.srs[a.id].due.localeCompare(s.srs[b.id].due));
+  const reviewMax = mode === 'short' ? 20 : 40;
+  const reviews = due.slice(0, reviewMax);
+  let fresh = [];
+  if (mode !== 'short') {
+    const introducedToday = Object.values(s.srs).filter(c => c.first === now).length;
+    const nNew = Math.max(0, (s.settings.newPerDay ?? 10) - introducedToday);
+    // 易しい語から。同じレベル内はアルファベット順にならないよう、決まった順でばらす
+    fresh = words.filter(w => !s.srs[w.id])
+      .sort((a, b) => (a.lv - b.lv) || (hash(a.id) - hash(b.id))).slice(0, nNew);
+  }
+  return { reviews, fresh, dueTotal: due.length };
+}
+
+function hash(s) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+
+export function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}

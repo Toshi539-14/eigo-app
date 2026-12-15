@@ -1,0 +1,347 @@
+{
+  "id": "comparison",
+  "no": 9,
+  "title": "比較",
+  "goal": "原級・比較級・最上級の使い分けを「何と何を、どの物差しで比べているか」という視点で理解し、書き換えや比較対象のそろえ方、no more than などの慣用表現まで説明できるようになる。",
+  "sections": [
+    {
+      "h": "原級比較 as ～ as：「同じくらい」の物差し",
+      "body": "**as ＋ 原級 ＋ as** は「同じくらい～」。否定の **not as(so) ～ as** は「…ほど～ではない」。\n\nなぜ原級なのか：as ～ as は「どちらが上か」ではなく「同じ目盛りに並ぶか」を言う表現なので、形容詞・副詞は変化させずそのまま使う。前の as は「同じくらい」という副詞、後ろの as は「～と比べて」という接続詞（または前置詞）と考えると、後ろの as の後に S＋V が来られる理由も分かる。\n\n倍数は **X times as ～ as**（2倍は twice、半分は half）。倍数を as の前に置くのは「同じ量 × X」という掛け算のイメージ。\n> My brother is not as tall as my father.（兄は父ほど背が高くない）\n> This box is twice as heavy as that one.（この箱はあの箱の2倍重い）\n> Please answer as soon as you can.（できるだけ早く答えてください）"
+    },
+    {
+      "h": "比較級 ～er than / more ～ than と強調",
+      "body": "2つを比べて「より～」と言うときは比較級。短い語は -er、長い語（多くは3音節以上や -ful, -ous などで終わる語）は more を付ける。**more older** のように両方付けるのは誤り。\n\n比較級を強めるときは **much / far / even / still / a lot** を使う。**very は使えない**。理由：very は「程度そのものが高い」ことを言う語で、「差の大きさ」を言う比較級とはかみ合わない。much や far は「差がずっと大きい」と差を測る語なので比較級と相性がよい。\n\n2つのうち「より～なほう」と特定するときは **the ＋ 比較級 ＋ of the two** と the が付く。2つしかなければ「より～なほう」は1つに決まるからである。\n> This question is much more difficult than the last one.（この問題は前の問題よりずっと難しい）\n> Which do you like better, tea or coffee?（紅茶とコーヒーではどちらが好きですか）\n> Ken is the taller of the two boys.（ケンは2人のうち背が高いほうだ）"
+    },
+    {
+      "h": "最上級と書き換え表現",
+      "body": "3つ以上の中で一番なら **the ＋ 最上級**。範囲は **in ＋ 場所・集団**（in Japan, in the class）、**of ＋ 複数のもの**（of the five, of all）で表す。the が付くのは「一番」は1つに決まるから。\n\n**one of the ＋ 最上級 ＋ 複数名詞** は「最も～なものの1つ」。複数の中の1つなので名詞は必ず複数形。\n\n最上級の意味は比較級・原級でも言える。共通テスト・英検でよく問われる書き換え：\n> Lake Biwa is the largest lake in Japan.\n> Lake Biwa is larger than any other lake in Japan.（any other の後は**単数**名詞）\n> No other lake in Japan is larger than Lake Biwa.\n> No other lake in Japan is as large as Lake Biwa.\n\nany other ＋ 単数 になるのは、「ほかのどの1つを取り出してきても」と1つずつ比べるイメージだから。"
+    },
+    {
+      "h": "the ＋ 比較級, the ＋ 比較級",
+      "body": "「～すればするほど、ますます…」。前半が条件、後半が結果。\n\nなぜ the が付くのか：この the は冠詞ではなく「その分だけ」という副詞。「（前半が）その分だけ～なら、（後半も）その分だけ…」と、2つの変化が連動していることを示す。\n\n語順に注意。もとの文の形容詞・副詞（＋名詞）を比較級にして前に出し、残りは S＋V の順。\n> You practice more. → The more you practice, the better you will become.（練習すればするほど上手になる）\n> The older we get, the more careful we should be about our health.（年をとるほど健康に気をつけるべきだ）"
+    },
+    {
+      "h": "比べる対象をそろえる・ラテン比較級",
+      "body": "比較では「同じ種類のもの」どうしを比べる。\n**The climate of Sendai is cooler than Kagoshima.** は「仙台の気候」と「鹿児島（という町）」を比べてしまっているので不自然。名詞の繰り返しを避ける **that of**（複数なら **those of**）を使う。\n> The climate of Sendai is cooler than that of Kagoshima.\n> The prices here are lower than those in the city center.\n\nsuperior（より優れた）、inferior（より劣った）、senior（年上の）、junior（年下の）、prefer A to B などは、もともとラテン語の比較級なので than ではなく **to** を使う。\n> This model is superior to the old one.（このモデルは旧型より優れている）"
+    },
+    {
+      "h": "【発展】no more than / no less than / クジラ構文",
+      "body": "**no は「差がゼロ」**、**not は「それより上（下）ではない」** と考えると整理できる。\n- **no more than 5** ＝「5より多いという差はゼロ」→ only 5（たった5、少ないという気持ち）\n- **no less than 5** ＝「5より少ないという差はゼロ」→ as many/much as 5（5も、多いという気持ち）\n- **not more than 5** ＝ at most（多くても5）、**not less than 5** ＝ at least（少なくとも5）\n\n**A is no more B than C is D**（クジラ構文）は「C が D でないのと同様に A も B ではない」。明らかにありえないこと（C is D）を引き合いに出して、A is B を強く否定する。\n> She is no more a child than you are.（君が子どもでないのと同様に、彼女も子どもではない）\n\n否定文の後で「まして～ない」は **much less / still less**。\n> He can't speak French, much less Russian.（彼はフランス語が話せない。ましてロシア語はなおさらだ）\n\n数の多さを強調する **as many as**（可算）／**as much as**（不可算・金額）も頻出。"
+    }
+  ],
+  "pitfalls": [
+    "比較級の強調に very を使う誤り（very taller）。「very は高さ、much は差」と、程度と差の違いで説明すると定着しやすい。",
+    "any other の後を複数形にする誤り（any other lakes）。日本語の「他のどの湖」に数の感覚がないため起こる。「1つずつ取り出して比べる」イメージを示すとよい。",
+    "比較対象がずれる誤り（The population of Tokyo is larger than Osaka）。日本語では「東京の人口は大阪より多い」で自然なので気づきにくい。「人口と人口を比べているか？」と毎回問いかける習慣をつけさせる。",
+    "the 比較級, the 比較級 で語順を崩す（The more you practice hard...）。もとの文を先に書かせ、比較級にする部分だけを前に移す手順を見せると間違いが減る。",
+    "no more than と not more than の混同。数直線を描いて、no は「差がゼロ＝ぴったりその数で、気持ちが入る」、not は「上限・下限の範囲」と視覚的に区別させる。",
+    "more older / more easier のような二重比較。-er の語にもう一度 more を付けてしまうので、「比較の印は1つだけ」と確認させる。"
+  ],
+  "explainTask": "「Lake Biwa is the largest lake in Japan.」を比較級と原級を使って書き換える方法を、any other の後が単数になる理由も含めて高校2年生に説明してください。",
+  "questions": [
+    {
+      "id": "comparison-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
+      "q": "This bag is ( ) than that one.",
+      "choices": [
+        "heavy",
+        "heavier",
+        "heaviest",
+        "more heavy"
+      ],
+      "answer": 1,
+      "point": "比較級 -er than",
+      "why": "than があるので2つを比べる比較級が必要。heavy は -y を i に変えて -er を付け heavier になる。heavy は原級、heaviest は最上級で than と合わない。more heavy は短い語に more を付けた誤った形。"
+    },
+    {
+      "id": "comparison-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "My brother is not as ( ) as my father.",
+      "choices": [
+        "more tall",
+        "taller",
+        "tallest",
+        "tall"
+      ],
+      "answer": 3,
+      "point": "not as 原級 as",
+      "why": "as ～ as の間には原級が入る。「同じ目盛りに並ぶか」を言う表現なので形を変えない。taller・tallest は比較級・最上級で as ～ as の中には入らない。more tall はそもそも誤った形。"
+    },
+    {
+      "id": "comparison-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "Lake Biwa is the ( ) lake in Japan.",
+      "choices": [
+        "largest",
+        "larger",
+        "large",
+        "most large"
+      ],
+      "answer": 0,
+      "point": "the 最上級 in 範囲",
+      "why": "the と in Japan（範囲）があるので「日本で一番」の最上級 largest。large は原級、larger は比較級で than がない。most large は短い語に most を付けた誤った形。"
+    },
+    {
+      "id": "comparison-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "This question is ( ) more difficult than the last one.",
+      "choices": [
+        "very",
+        "more",
+        "much",
+        "so"
+      ],
+      "answer": 2,
+      "point": "比較級の強調",
+      "why": "比較級を強めて「ずっと～」と言うのは much（far, even なども可）。very は程度の高さを表す語で比較級は修飾できない。more more は二重比較になり、so も比較級を修飾しない。"
+    },
+    {
+      "id": "comparison-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "This is one of the most popular ( ) in our town.",
+      "choices": [
+        "restaurant",
+        "a restaurant",
+        "restaurants",
+        "the restaurant"
+      ],
+      "answer": 2,
+      "point": "one of the 最上級 複数名詞",
+      "why": "「最も人気のある店の1つ」は複数ある中の1つなので、one of the の後は複数名詞 restaurants。単数の restaurant では「1つの中の1つ」になり意味が成り立たない。a や the を付けた形も of の後に来る形として誤り。"
+    },
+    {
+      "id": "comparison-06",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "Which do you like ( ), tea or coffee?",
+      "choices": [
+        "better",
+        "well",
+        "good",
+        "best"
+      ],
+      "answer": 0,
+      "point": "2つの選択と比較級 better",
+      "why": "tea or coffee の2つから選ぶので比較級 better（well の比較級）。best は3つ以上から選ぶときの最上級。good・well は原級で比べる意味が出ない。"
+    },
+    {
+      "id": "comparison-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
+      "q": "The population of Tokyo is larger than ( ) of Osaka.",
+      "choices": [
+        "one",
+        "it",
+        "those",
+        "that"
+      ],
+      "answer": 3,
+      "point": "比較対象をそろえる that of",
+      "why": "比べているのは「東京の人口」と「大阪の人口」。不可算・単数の population の繰り返しを避けるのは that。those は複数名詞の代わり、one は数えられる名詞の代わりで population には使わない。it は特定の同じものを指すため「東京の人口」そのものになってしまう。"
+    },
+    {
+      "id": "comparison-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "The more you practice, ( ) you will become.",
+      "choices": [
+        "the best",
+        "the better",
+        "better",
+        "more better"
+      ],
+      "answer": 1,
+      "point": "the 比較級, the 比較級",
+      "why": "前半が The more ～ なので、後半も「the ＋ 比較級」で「その分だけ上手に」と連動させる。the best は最上級で連動の意味にならない。the のない better では構文が成立しない。more better は二重比較で誤り。"
+    },
+    {
+      "id": "comparison-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "This room is three times as ( ) as mine.",
+      "choices": [
+        "large",
+        "larger",
+        "largest",
+        "largely"
+      ],
+      "answer": 0,
+      "point": "倍数表現 X times as 原級 as",
+      "why": "倍数は「X times ＋ as 原級 as」。as ～ as の間なので原級 large。larger・largest は as の間に入らない。largely は「主に」という副詞で、部屋の大きさを表す補語にならない。"
+    },
+    {
+      "id": "comparison-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "No other student in the class studies ( ) than Yui.",
+      "choices": [
+        "hard",
+        "hardest",
+        "harder",
+        "hardly"
+      ],
+      "answer": 2,
+      "point": "No other ～ 比較級 than（最上級の意味）",
+      "why": "than があるので比較級 harder。「ユイより熱心に勉強するほかの生徒はいない」＝ユイが一番熱心、という最上級の書き換え。hard は原級、hardest は than と合わない。hardly は「ほとんど～ない」で意味が違い、比較級でもない。"
+    },
+    {
+      "id": "comparison-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "This smartphone is superior ( ) the old model in many ways.",
+      "choices": [
+        "than",
+        "over",
+        "for",
+        "to"
+      ],
+      "answer": 3,
+      "point": "ラテン比較級 superior to",
+      "why": "superior はもともとラテン語の比較級なので、比べる相手は than ではなく to で示す。than は -er / more の比較級に使うもの。for や over は superior と組む比較の前置詞としては使わない。"
+    },
+    {
+      "id": "comparison-12",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "この湖は日本のほかのどの湖よりも深い。",
+      "words": [
+        "this",
+        "lake",
+        "is",
+        "deeper",
+        "than",
+        "any",
+        "other",
+        "lake",
+        "in",
+        "Japan"
+      ],
+      "answer": "This lake is deeper than any other lake in Japan.",
+      "point": "比較級 than any other 単数名詞",
+      "why": "最上級の意味を比較級で表す形。any other の後は「ほかのどの1つと比べても」という意味なので単数 lake になる。lakes と複数にするのはよくある誤り。"
+    },
+    {
+      "id": "comparison-13",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "彼女はできるだけ早く返事をくれた。",
+      "words": [
+        "she",
+        "replied",
+        "as",
+        "quickly",
+        "as",
+        "she",
+        "could"
+      ],
+      "answer": "She replied as quickly as she could.",
+      "point": "as ～ as S can（できるだけ）",
+      "why": "「できるだけ～」は as ～ as S can。過去の文なので can は could になる。as quickly as possible と言い換えることもできる。動詞 replied を修飾するので形容詞 quick ではなく副詞 quickly を使う。"
+    },
+    {
+      "id": "comparison-14",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
+      "q": "The climate of Sendai is cooler than Kagoshima.",
+      "parts": [
+        "The climate of Sendai",
+        "is cooler",
+        "than",
+        "Kagoshima"
+      ],
+      "answer": 3,
+      "fix": "that of Kagoshima",
+      "point": "比較対象のずれ",
+      "why": "比べるべきは「仙台の気候」と「鹿児島の気候」。Kagoshima だけだと気候と町を比べることになる。climate の繰り返しを that で受けて that of Kagoshima とする。is cooler や than には誤りはない。"
+    },
+    {
+      "id": "comparison-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
+      "q": "I have ( ) 1,000 yen now, so I can't buy that book.",
+      "choices": [
+        "no less than",
+        "no more than",
+        "as much as",
+        "not less than"
+      ],
+      "answer": 1,
+      "point": "no more than ＝ only",
+      "why": "「本が買えない」につながるのは「たった1,000円しかない」という少なさを強調する no more than（＝only）。no less than と as much as は「1,000円も」と多さを強調するので後半と合わない。not less than は「少なくとも」で、買えない理由にならない。"
+    },
+    {
+      "id": "comparison-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
+      "q": "He can't speak French, ( ) Russian.",
+      "choices": [
+        "much less",
+        "still more",
+        "much more",
+        "no less"
+      ],
+      "answer": 0,
+      "point": "否定文 ＋ much less（まして～ない）",
+      "why": "前半が否定文なので「ましてロシア語は（話せない）」と否定を引き継ぐ much less（still less も可）。still more / much more は肯定文の後で「まして～だ」と言うときの古い表現で、否定文の後には合わない。no less は「～に劣らず」で意味が通らない。"
+    },
+    {
+      "id": "comparison-17",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
+      "q": "君が子どもでないのと同様に、彼女も子どもではない。",
+      "words": [
+        "she",
+        "is",
+        "no",
+        "more",
+        "a",
+        "child",
+        "than",
+        "you",
+        "are"
+      ],
+      "answer": "She is no more a child than you are.",
+      "point": "A is no more B than C is D",
+      "why": "no more ～ than … は「…でないのと同様に～でない」。明らかに違うこと（you are a child）を引き合いに出して「彼女も子どもではない」を強く言う。than の後の you are は you are a child の省略で、否定語を入れないのがポイント。"
+    },
+    {
+      "id": "comparison-18",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
+      "q": "There were as much as 300 people at the concert.",
+      "parts": [
+        "There were",
+        "as much as",
+        "300 people",
+        "at the concert"
+      ],
+      "answer": 1,
+      "fix": "as many as",
+      "point": "as many as と as much as",
+      "why": "数の多さを強調する「～も」は、数えられる名詞なら as many as、量・金額なら as much as。people は数えられるので as many as が正しい。There were は people が複数なので正しい。"
+    }
+  ]
+}

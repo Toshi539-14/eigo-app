@@ -1,0 +1,348 @@
+{
+  "id": "infinitive",
+  "no": 5,
+  "title": "不定詞",
+  "goal": "to不定詞の3つの用法（名詞・形容詞・副詞）を「to＝これから向かう先」というイメージで見分け、意味上の主語・原形不定詞・完了不定詞まで理由をつけて説明できるようになる。",
+  "sections": [
+    {
+      "h": "to不定詞の基本イメージと3つの用法",
+      "body": "to不定詞は「to＋動詞の原形」。前置詞 to が「〜へ向かって」という方向を表すのと同じで、不定詞の to にも **「これからその動作に向かう」＝未来・目的・まだ実現していないこと** というイメージがある。\n\n文の中での働きによって、次の3つに分ける。\n・**名詞的用法**：「〜すること」。主語・目的語・補語になる。\n・**形容詞的用法**：「〜するための／〜すべき」。直前の名詞を後ろから説明する。\n・**副詞的用法**：「〜するために」「〜して（感情の原因）」など。動詞や形容詞、文全体を説明する。\n\n見分け方のコツは「to不定詞を取り去ったとき、何が欠けるか」。目的語が欠ければ名詞的、名詞の説明が欠ければ形容詞的、文としては完成していれば副詞的、と考えると生徒にも伝わりやすい。\n> I want to become a nurse.（看護師になりたい：名詞的・want の目的語）\n> I have a lot of homework to do today.（今日やるべき宿題がたくさんある：形容詞的）\n> She got up early to catch the first train.（始発に乗るために早起きした：副詞的・目的）"
+    },
+    {
+      "h": "名詞的用法と形式主語 it・形式目的語 it",
+      "body": "To learn a foreign language is fun. は正しい文だが、英語は **「頭でっかち（主語が長い文）」を嫌う**。そこで主語の位置に仮の it を置き、本当の主語（to不定詞）を後ろに回す。これが **形式主語 it** 。\n\n同じ理由で、SVOC の O に不定詞が来るときも、仮の it を置いて不定詞を後ろに回す（**形式目的語 it**）。find / think / make などでよく使う。ここは目的語の位置に to不定詞をそのまま置けないので、it が必須になる。\n> It is fun to learn a foreign language.（外国語を学ぶのは楽しい）\n> I found it difficult to wake up early in winter.（冬に早起きするのは難しいと分かった）\n\nまた「疑問詞＋to不定詞」は名詞のカタマリになり、「何を〜すべきか」「どう〜すべきか」を表す。\n> I didn't know which bus to take.（どのバスに乗ればいいか分からなかった）"
+    },
+    {
+      "h": "形容詞的用法：名詞を後ろから説明する",
+      "body": "形容詞的用法は、名詞の後ろに置いて「〜するための」「〜すべき」と説明する。英語では **長い説明は名詞の後ろに置く** のが基本なので、不定詞も後ろに来る。\n\nポイントは、**名詞と不定詞の間に「動詞と目的語」などの関係が隠れている** こと。a house to live in は live in a house（家に住む）が元なので、in が必要になる。in を落とすと「家を住む」のような関係になってしまう。\n> I need a friend to talk with.（話し相手が欲しい ← talk with a friend）\n> Give me a pen to write with.（書くためのペンをください ← write with a pen）\n\nまた the first / the last / the only などの後ろにも不定詞がよく来る。「〜した最初の人」も、英語では to不定詞で表すのが自然。\n> He was the last person to leave the office.（彼はオフィスを最後に出た人だった）"
+    },
+    {
+      "h": "副詞的用法：目的・感情の原因・判断の根拠・結果",
+      "body": "副詞的用法は意味がいくつかあるが、**前にどんな語があるか** で判断できる。\n・目的「〜するために」：動作を表す動詞の後。in order to / so as to でよりはっきり示せる。\n・感情の原因「〜して」：glad, surprised, sorry など感情の形容詞の後。感情が先にあって、その原因を to 以下で説明する。\n・判断の根拠「〜するなんて」：must be や careless, kind などの判断の後。\n・結果「（その結果）〜する」：grow up to be / only to do / never to do。\n> I was glad to hear from you.（あなたから便りがあってうれしかった）\n> He must be tired to sleep so long.（そんなに長く眠るなんて、疲れているに違いない）\n> She hurried to the gate, only to find that it was already closed.（急いで門に行ったが、結局もう閉まっていた）\n\n**only to do** は「〜したが、結局…だった」という残念な結果を表す。目的ではないので注意。"
+    },
+    {
+      "h": "意味上の主語（for / of）と不定詞の否定",
+      "body": "不定詞の動作をする人が文の主語と違うときは、**for＋人** を to の前に置く。\n> It is hard for me to get up at five.（私が5時に起きるのは難しい）\n\nただし kind, nice, careless, foolish など **人の性質・性格を評価する形容詞** のときは **of＋人** になる。理由は「その人自身がそういう性質だ」と言っているから。You are kind. と言えるなら of、と覚えると判断しやすい（It is hard for me … を *I am hard. とは言えない）。\n> It was careless of you to leave the door unlocked.（ドアに鍵をかけずに出かけるなんて、不注意だったね）\n\n不定詞を否定するときは **not を to の直前** に置く。not が否定したい部分の前に来る、という英語の基本どおり。\n> My parents told me not to stay out late.（両親は私に夜遅くまで外出しないように言った）"
+    },
+    {
+      "h": "原形不定詞：使役動詞・知覚動詞",
+      "body": "to を付けない動詞の原形を **原形不定詞** という。使役動詞 make / have / let と、知覚動詞 see / hear / feel などの「O の後」で使う。\n\nなぜ to がいらないのか。to は「これから向かう」という距離感を表すが、使役や知覚では **O がその動作をするのと同時に・直接** 起こっているので、間に「距離」を置く必要がない、とイメージさせるとよい。\n> The coach made us run ten laps.（コーチは私たちに10周走らせた）\n> I saw a cat cross the road.（猫が道を渡るのを見た）\n\nただし **受動態にすると to が復活する**。be made to do / be seen to do。これは入試の定番。\n> We were made to run ten laps by the coach.\n\nなお help は help me (to) carry のように to があってもなくてもよい。"
+    },
+    {
+      "h": "【発展】完了不定詞・be to 構文・独立不定詞",
+      "body": "**完了不定詞 to have done** は、不定詞の内容が **述語動詞より前の時** であることを表す。\n> She seems to have been sick last week.（彼女は先週病気だったようだ）\n＝ It seems that she was sick last week.\nseems は現在、病気だったのは過去。時がずれるので to have been になる。\n\n**be to 構文** は「これから〜することになっている」という to のイメージがそのまま出た形で、予定・義務・可能・運命・意図を表す。\n> The president is to visit Japan next month.（大統領は来月来日する予定だ）\n> If you are to succeed, you must work harder.（成功するつもりなら、もっと努力しなければならない）\n\n**独立不定詞** は文全体を修飾する決まり文句。to tell the truth（実を言うと）, to be honest（正直に言うと）, so to speak（いわば）, needless to say（言うまでもなく）, to make matters worse（さらに悪いことに）。"
+    }
+  ],
+  "pitfalls": [
+    "形容詞的用法で前置詞を落とす（a house to live / a friend to talk）。日本語の「住む家」「話す友達」には前置詞に当たる語がないため。「live a house とは言わないよね、live in a house だよね」と、元の動詞＋目的語の形に戻して確認させると定着する。",
+    "It is kind for you … のように for / of を取り違える。「You are kind. と言えるなら of」というテストを毎回やらせると、暗記に頼らず判断できるようになる。",
+    "使役・知覚動詞の受動態で to を付け忘れる（was made clean）。能動では原形、受動では to が復活する、という「セット」で教えないと、片方だけ覚えて混乱する。",
+    "副詞的用法の「目的」と「結果（only to / never to）」を区別できず、only to find を「見つけるために」と訳してしまう。only の「ただ〜しただけ」という意味から「がっかりな結果」とつなげて説明するとよい。",
+    "不定詞の否定で to not / don't to などと書く。not は否定したい内容の直前に置く、という原則を確認する。",
+    "seem to と seem to have done の時のずれが分からない。It seems that … の書き換えをさせ、that 節の時制が「現在か過去か」を比べさせると理解しやすい。"
+  ],
+  "explainTask": "to不定詞の名詞的・形容詞的・副詞的用法の見分け方を、高校1年生に「to不定詞を取り去ると何が欠けるか」という視点で、例文を3つ使って説明してください。",
+  "questions": [
+    {
+      "id": "infinitive-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
+      "q": "I went to the city library ( ) some books about Japanese history.",
+      "choices": [
+        "borrow",
+        "to borrow",
+        "borrowed",
+        "borrows"
+      ],
+      "answer": 1,
+      "point": "副詞的用法（目的）",
+      "why": "「本を借りるために図書館に行った」という目的を表すので to borrow。went の後に原形 borrow や過去形 borrowed、三単現の borrows をそのまま続けると、動詞が2つ並んでしまい文にならない。"
+    },
+    {
+      "id": "infinitive-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "It's so hot today. Can I have something cold ( )?",
+      "choices": [
+        "drink",
+        "drunk",
+        "to drinking",
+        "to drink"
+      ],
+      "answer": 3,
+      "point": "形容詞的用法",
+      "why": "something cold を後ろから説明する形容詞的用法で、「何か冷たい飲み物」。drink は原形のままでは名詞を修飾できず、drunk は「飲まれた」という過去分詞で意味が合わない。to の後は動詞の原形なので to drinking も誤り。"
+    },
+    {
+      "id": "infinitive-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "It is important ( ) enough sleep before an exam.",
+      "choices": [
+        "to get",
+        "get",
+        "gets",
+        "got"
+      ],
+      "answer": 0,
+      "point": "形式主語 it と to不定詞",
+      "why": "It は形式主語で、本当の主語は「十分な睡眠をとること」。これを to get で表す。get / gets / got は動詞の形なので、is の後にさらに動詞を置くことになり文が成り立たない。"
+    },
+    {
+      "id": "infinitive-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "My mother made me ( ) my room before dinner.",
+      "choices": [
+        "to clean",
+        "cleaning",
+        "clean",
+        "cleaned"
+      ],
+      "answer": 2,
+      "point": "使役動詞 make＋O＋原形",
+      "why": "使役動詞 make は「make＋O＋動詞の原形」で「O に〜させる」。能動態では to を付けないので to clean は誤り。cleaning は進行中の動作、cleaned は「掃除された」という受け身の意味になり、ここでは使えない。"
+    },
+    {
+      "id": "infinitive-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "I was surprised ( ) that our teacher was going to leave the school.",
+      "choices": [
+        "hear",
+        "heard",
+        "to hear",
+        "to hearing"
+      ],
+      "answer": 2,
+      "point": "副詞的用法（感情の原因）",
+      "why": "surprised という感情の原因を「〜を聞いて」と説明する副詞的用法なので to hear。hear / heard は be surprised の後に直接続けられない。to の後は原形なので to hearing も誤り。"
+    },
+    {
+      "id": "infinitive-06",
+      "type": "order",
+      "lv": 1,
+      "diag": false,
+      "q": "何と言えばいいのか分からなかった。",
+      "words": [
+        "I",
+        "didn't",
+        "know",
+        "what",
+        "to",
+        "say"
+      ],
+      "answer": "I didn't know what to say.",
+      "point": "疑問詞＋to不定詞",
+      "why": "「what＋to不定詞」で「何を〜すべきか」という名詞のカタマリを作り、know の目的語にする。what to say の語順を崩さないことがポイント。"
+    },
+    {
+      "id": "infinitive-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
+      "q": "It was very kind ( ) you to help me with my homework.",
+      "choices": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "answer": 0,
+      "point": "意味上の主語 of と for",
+      "why": "kind は人の性質をほめる形容詞なので、意味上の主語は of＋人で表す（You were kind. と言えるので of）。for は difficult や important のように「行為」について評価する形容詞のときに使う。to や with は意味上の主語を表せない。"
+    },
+    {
+      "id": "infinitive-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "The teacher told us ( ) late for class again.",
+      "choices": [
+        "to not being",
+        "be not to",
+        "not be",
+        "not to be"
+      ],
+      "answer": 3,
+      "point": "不定詞の否定",
+      "why": "tell＋O＋to do「O に〜するように言う」の否定は、not を to の直前に置いて tell＋O＋not to do。to の後に being は来ないので to not being は誤り。be not to や not be は tell の形に合わない。"
+    },
+    {
+      "id": "infinitive-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "He was made ( ) for two hours at the station.",
+      "choices": [
+        "wait",
+        "to wait",
+        "waiting",
+        "waited"
+      ],
+      "answer": 1,
+      "point": "使役動詞の受動態",
+      "why": "能動態 They made him wait. では原形だが、受動態 be made にすると to が復活して be made to do になる。原形 wait は受動態では使えない。waiting / waited は make の受動態の形として誤り。"
+    },
+    {
+      "id": "infinitive-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "This river is too dangerous ( ).",
+      "choices": [
+        "to swim in",
+        "swim in",
+        "to swim in it",
+        "swimming"
+      ],
+      "answer": 0,
+      "point": "不定詞と前置詞の関係",
+      "why": "元の関係は swim in the river なので、in が必要で to swim in が正解。swim in は to がないので too … to の形にならない。主語 This river が不定詞の目的語の役割をしているので、to swim in it と it を重ねるのは誤り。swimming は too … to の形に合わない。"
+    },
+    {
+      "id": "infinitive-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "She was the first woman in her town ( ) a medal at the Olympics.",
+      "choices": [
+        "won",
+        "has won",
+        "to win",
+        "win"
+      ],
+      "answer": 2,
+      "point": "the first＋名詞＋to不定詞",
+      "why": "the first / the last / the only などが付いた名詞は、to不定詞で後ろから説明するのが基本で「〜した最初の女性」は the first woman to win。won / has won / win は動詞の形なので、名詞 woman の後に直接置くと文に動詞が2つになり成り立たない（関係代名詞 who があれば別）。"
+    },
+    {
+      "id": "infinitive-12",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "彼はその試験に合格するために、一生懸命勉強した。",
+      "words": [
+        "he",
+        "studied",
+        "hard",
+        "so",
+        "as",
+        "to",
+        "pass",
+        "the",
+        "exam"
+      ],
+      "answer": "He studied hard so as to pass the exam.",
+      "point": "so as to（目的）",
+      "why": "so as to do は in order to do と同じく「〜するために」という目的をはっきり示す形。so as to をひとまとまりで覚え、その後に原形 pass を置く。"
+    },
+    {
+      "id": "infinitive-13",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
+      "q": "I had no friends to play when I moved to this town.",
+      "parts": [
+        "I had",
+        "no friends",
+        "to play",
+        "when I moved to this town"
+      ],
+      "answer": 2,
+      "fix": "to play with",
+      "point": "形容詞的用法と前置詞",
+      "why": "元の関係は play with friends（友達と遊ぶ）なので、friends を説明する不定詞にも with が必要。to play だけだと「友達を遊ぶ」という関係になってしまう。"
+    },
+    {
+      "id": "infinitive-14",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "Could you tell me how ( ) to the city hall?",
+      "choices": [
+        "get",
+        "getting",
+        "got",
+        "to get"
+      ],
+      "answer": 3,
+      "point": "how＋to不定詞",
+      "why": "「how＋to不定詞」で「どのように〜すればよいか」＝「行き方」。how の後に原形 get や -ing 形、過去形 got を直接置くと、主語がないので文法的に成り立たない。"
+    },
+    {
+      "id": "infinitive-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
+      "q": "He seems ( ) ill last week, but he looks fine now.",
+      "choices": [
+        "to be",
+        "to have been",
+        "being",
+        "having been"
+      ],
+      "answer": 1,
+      "point": "完了不定詞（時のずれ）",
+      "why": "seems は現在、病気だったのは last week で過去。述語動詞より前の時を表すので完了不定詞 to have been を使う（＝ It seems that he was ill last week.）。to be だと「今病気のようだ」となり last week と合わない。being / having been は seem の後に続けられない。"
+    },
+    {
+      "id": "infinitive-16",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
+      "q": "It is necessary of you to submit the report by Friday.",
+      "parts": [
+        "It is necessary",
+        "of you",
+        "to submit the report",
+        "by Friday"
+      ],
+      "answer": 1,
+      "fix": "for you",
+      "point": "意味上の主語 of と for",
+      "why": "necessary は人の性質ではなく「その行為が必要だ」という評価なので、意味上の主語は for you。*You are necessary to submit … とは言えないことから、of は使えないと判断できる。"
+    },
+    {
+      "id": "infinitive-17",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
+      "q": "実を言うと、その映画は退屈だった。",
+      "words": [
+        "to",
+        "tell",
+        "the",
+        "truth",
+        "the",
+        "movie",
+        "was",
+        "boring"
+      ],
+      "answer": "To tell the truth, the movie was boring.",
+      "point": "独立不定詞",
+      "why": "to tell the truth は文全体にかかる独立不定詞で「実を言うと」。文頭に置き、コンマの後に主節 the movie was boring を続ける。"
+    },
+    {
+      "id": "infinitive-18",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
+      "q": "He ran all the way to the station, ( ) find that the last train had already left.",
+      "choices": [
+        "so as to",
+        "only to",
+        "in order to",
+        "enough to"
+      ],
+      "answer": 1,
+      "point": "結果の不定詞 only to",
+      "why": "「駅まで走ったが、結局最終電車はもう出てしまっていた」という残念な結果を表すので only to。so as to / in order to は「〜するために」という目的なので、「出発したと知るために走った」という不自然な意味になる。enough to は直前に形容詞・副詞が必要。"
+    }
+  ]
+}

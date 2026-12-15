@@ -1,0 +1,1383 @@
+[
+ {
+  "id": "abandon",
+  "w": "abandon",
+  "pos": "動",
+  "ja": "捨てる；断念する",
+  "ex": "The town had to abandon its plan for a new stadium because of rising costs.",
+  "exJa": "費用が上がったため、その町は新しい競技場の計画を断念しなければならなかった。",
+  "col": [
+   "abandon a plan（計画を断念する）",
+   "abandon hope（希望を捨てる）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "ability",
+  "w": "ability",
+  "pos": "名",
+  "ja": "能力；才能",
+  "ex": "Reading widely can improve your ability to express complex ideas clearly.",
+  "exJa": "幅広く読書をすると、複雑な考えを明確に表現する能力が高まる。",
+  "col": [
+   "the ability to do（〜する能力）",
+   "natural ability（生まれつきの才能）"
+  ],
+  "note": "be able to do と結びつけて覚える",
+  "lv": 1
+ },
+ {
+  "id": "absorb",
+  "w": "absorb",
+  "pos": "動",
+  "ja": "吸収する；夢中にさせる",
+  "ex": "Forests absorb large amounts of carbon dioxide from the air every year.",
+  "exJa": "森林は毎年、大気中から大量の二酸化炭素を吸収している。",
+  "col": [
+   "absorb water（水を吸収する）",
+   "be absorbed in A（Aに夢中になる）"
+  ],
+  "note": "be absorbed in は be interested in より「没頭」の意味が強い",
+  "lv": 3
+ },
+ {
+  "id": "abstract",
+  "w": "abstract",
+  "pos": "形",
+  "ja": "抽象的な",
+  "ex": "Many students find abstract ideas easier to grasp when teachers give concrete examples.",
+  "exJa": "具体例があると、多くの生徒は抽象的な考えを理解しやすくなる。",
+  "col": [
+   "abstract concept（抽象的な概念）",
+   "abstract art（抽象芸術）"
+  ],
+  "note": "反意語は concrete（具体的な）",
+  "lv": 3
+ },
+ {
+  "id": "academic",
+  "w": "academic",
+  "pos": "形",
+  "ja": "学問の；学業の",
+  "ex": "Her academic performance improved after she joined the study group at the library.",
+  "exJa": "図書館の勉強会に参加してから、彼女の学業成績は向上した。",
+  "col": [
+   "academic achievement（学業成績）",
+   "academic year（学年度）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "accept",
+  "w": "accept",
+  "pos": "動",
+  "ja": "受け入れる；受け取る",
+  "ex": "After thinking it over for a week, he decided to accept the job offer.",
+  "exJa": "1週間よく考えた後、彼はその仕事の申し出を受け入れることにした。",
+  "col": [
+   "accept an invitation（招待に応じる）",
+   "accept responsibility（責任を認める）"
+  ],
+  "note": "receive は「物理的に受け取る」、accept は「同意して受け入れる」",
+  "lv": 1
+ },
+ {
+  "id": "access",
+  "w": "access",
+  "pos": "名",
+  "ja": "利用する権利；接近",
+  "ex": "Not every student at the school has access to a computer at home.",
+  "exJa": "その学校の生徒全員が家でコンピューターを使えるわけではない。",
+  "col": [
+   "have access to A（Aを利用できる）",
+   "internet access（インターネット接続）"
+  ],
+  "note": "名詞は不可算で access to A の形が頻出。動詞は他動詞（access the site）",
+  "lv": 2
+ },
+ {
+  "id": "accompany",
+  "w": "accompany",
+  "pos": "動",
+  "ja": "同行する；伴う",
+  "ex": "Children under twelve must be accompanied by an adult when visiting the museum.",
+  "exJa": "12歳未満の子どもは、博物館に来る際に大人の同伴が必要だ。",
+  "col": [
+   "be accompanied by A（Aに付き添われる）",
+   "accompany A to B（AについてBへ行く）"
+  ],
+  "note": "他動詞なので accompany with A としない",
+  "lv": 3
+ },
+ {
+  "id": "accomplish",
+  "w": "accomplish",
+  "pos": "動",
+  "ja": "成し遂げる",
+  "ex": "We accomplished more in one afternoon of teamwork than in a week alone.",
+  "exJa": "チームで取り組んだ午後だけで、1人で1週間やるより多くを成し遂げた。",
+  "col": [
+   "accomplish a goal（目標を達成する）",
+   "accomplish a task（任務を果たす）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "accurate",
+  "w": "accurate",
+  "pos": "形",
+  "ja": "正確な",
+  "ex": "Weather forecasts have become far more accurate thanks to satellite data.",
+  "exJa": "衛星データのおかげで、天気予報ははるかに正確になった。",
+  "col": [
+   "accurate information（正確な情報）",
+   "accurate description（正確な描写）"
+  ],
+  "note": "名詞は accuracy",
+  "lv": 2
+ },
+ {
+  "id": "achieve",
+  "w": "achieve",
+  "pos": "動",
+  "ja": "達成する；成し遂げる",
+  "ex": "She worked part-time for two years to achieve her dream of studying abroad.",
+  "exJa": "彼女は留学の夢をかなえるため、2年間アルバイトをした。",
+  "col": [
+   "achieve a goal（目標を達成する）",
+   "achieve success（成功を収める）"
+  ],
+  "note": "名詞 achievement（達成；業績）",
+  "lv": 1
+ },
+ {
+  "id": "acquire",
+  "w": "acquire",
+  "pos": "動",
+  "ja": "獲得する；身につける",
+  "ex": "Children acquire their first language naturally without studying grammar rules.",
+  "exJa": "子どもは文法規則を学ばずに、自然に母語を身につける。",
+  "col": [
+   "acquire a skill（技能を身につける）",
+   "acquire knowledge（知識を得る）"
+  ],
+  "note": "名詞 acquisition（習得）。language acquisition は頻出",
+  "lv": 3
+ },
+ {
+  "id": "adapt",
+  "w": "adapt",
+  "pos": "動",
+  "ja": "適応する；適応させる",
+  "ex": "It took the exchange student a few months to adapt to life in Japan.",
+  "exJa": "その交換留学生が日本の生活に慣れるのに数か月かかった。",
+  "col": [
+   "adapt to A（Aに適応する）",
+   "adapt oneself to A（Aに順応する）"
+  ],
+  "note": "adopt（採用する）と混同しやすい",
+  "lv": 2
+ },
+ {
+  "id": "adequate",
+  "w": "adequate",
+  "pos": "形",
+  "ja": "十分な；適切な",
+  "ex": "Many elderly people living alone do not get adequate nutrition.",
+  "exJa": "一人暮らしの高齢者の多くは十分な栄養をとれていない。",
+  "col": [
+   "adequate sleep（十分な睡眠）",
+   "adequate support（適切な支援）"
+  ],
+  "note": "enough に近いが、より硬い語。「必要を満たす程度に」の感じ",
+  "lv": 3
+ },
+ {
+  "id": "adjust",
+  "w": "adjust",
+  "pos": "動",
+  "ja": "調整する；慣れる",
+  "ex": "You can adjust the height of the chair to suit your desk.",
+  "exJa": "机に合わせて椅子の高さを調整できる。",
+  "col": [
+   "adjust to A（Aに慣れる）",
+   "adjust the volume（音量を調整する）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "admit",
+  "w": "admit",
+  "pos": "動",
+  "ja": "認める；入ることを許す",
+  "ex": "He finally admitted that he had not read the book before the test.",
+  "exJa": "彼はテスト前にその本を読んでいなかったとついに認めた。",
+  "col": [
+   "admit doing（〜したことを認める）",
+   "admit a mistake（誤りを認める）"
+  ],
+  "note": "admit の後は不定詞ではなく動名詞",
+  "lv": 2
+ },
+ {
+  "id": "advantage",
+  "w": "advantage",
+  "pos": "名",
+  "ja": "利点；有利な点",
+  "ex": "One advantage of living near the station is that you can sleep a little longer.",
+  "exJa": "駅の近くに住む利点の1つは、少し長く眠れることだ。",
+  "col": [
+   "take advantage of A（Aを利用する）",
+   "have an advantage over A（Aより有利だ）"
+  ],
+  "note": "英作文の「利点」で頻出。反意語 disadvantage",
+  "lv": 1
+ },
+ {
+  "id": "affect",
+  "w": "affect",
+  "pos": "動",
+  "ja": "影響を与える",
+  "ex": "Lack of sleep can affect students' concentration in class.",
+  "exJa": "睡眠不足は授業中の生徒の集中力に影響を与えることがある。",
+  "col": [
+   "seriously affect A（Aに深刻な影響を与える）",
+   "be affected by A（Aの影響を受ける）"
+  ],
+  "note": "名詞の effect（影響；効果）と混同注意。affect on とは言わない",
+  "lv": 2
+ },
+ {
+  "id": "afford",
+  "w": "afford",
+  "pos": "動",
+  "ja": "〜する余裕がある",
+  "ex": "Many young people cannot afford to buy a house in the city center.",
+  "exJa": "多くの若者は都心に家を買う余裕がない。",
+  "col": [
+   "can afford to do（〜する余裕がある）",
+   "can't afford A（Aを買う余裕がない）"
+  ],
+  "note": "通例 can / can't と共に使う",
+  "lv": 2
+ },
+ {
+  "id": "aggressive",
+  "w": "aggressive",
+  "pos": "形",
+  "ja": "攻撃的な；積極的な",
+  "ex": "The dog became aggressive whenever strangers came near its owner.",
+  "exJa": "その犬は見知らぬ人が飼い主に近づくといつも攻撃的になった。",
+  "col": [
+   "aggressive behavior（攻撃的な行動）",
+   "aggressive marketing（強引な販売戦略）"
+  ],
+  "note": "文脈により「積極的な」という良い意味にもなる",
+  "lv": 3
+ },
+ {
+  "id": "alternative",
+  "w": "alternative",
+  "pos": "名",
+  "ja": "代わりのもの；選択肢",
+  "ex": "Taking the bus is a cheaper alternative to driving to work every day.",
+  "exJa": "バスに乗るのは、毎日車で通勤するより安い代わりの手段だ。",
+  "col": [
+   "an alternative to A（Aの代わりのもの）",
+   "alternative energy（代替エネルギー）"
+  ],
+  "note": "形容詞「代わりの」としても使う",
+  "lv": 2
+ },
+ {
+  "id": "ambiguous",
+  "w": "ambiguous",
+  "pos": "形",
+  "ja": "あいまいな；二通りに取れる",
+  "ex": "The instructions were so ambiguous that half the class misunderstood the task.",
+  "exJa": "指示があいまいだったので、クラスの半分が課題を誤解した。",
+  "col": [
+   "ambiguous answer（あいまいな答え）",
+   "ambiguous expression（あいまいな表現）"
+  ],
+  "note": "vague は「ぼんやりした」、ambiguous は「複数の意味に取れる」",
+  "lv": 3
+ },
+ {
+  "id": "analyze",
+  "w": "analyze",
+  "pos": "動",
+  "ja": "分析する",
+  "ex": "The researchers analyzed data from over two thousand high school students.",
+  "exJa": "研究者たちは2000人以上の高校生のデータを分析した。",
+  "col": [
+   "analyze data（データを分析する）",
+   "carefully analyze A（Aを入念に分析する）"
+  ],
+  "note": "名詞 analysis（複数形 analyses）",
+  "lv": 2
+ },
+ {
+  "id": "anxious",
+  "w": "anxious",
+  "pos": "形",
+  "ja": "心配して；切望して",
+  "ex": "Many students feel anxious before their first presentation in English.",
+  "exJa": "多くの生徒は初めての英語のプレゼンの前に不安を感じる。",
+  "col": [
+   "be anxious about A（Aを心配する）",
+   "be anxious to do（しきりに〜したがる）"
+  ],
+  "note": "about は「心配」、to do / for は「切望」",
+  "lv": 2
+ },
+ {
+  "id": "apparent",
+  "w": "apparent",
+  "pos": "形",
+  "ja": "明らかな；見かけ上の",
+  "ex": "It soon became apparent that nobody had prepared for the meeting.",
+  "exJa": "誰も会議の準備をしていなかったことがすぐに明らかになった。",
+  "col": [
+   "It is apparent that ...（…は明らかだ）",
+   "for no apparent reason（はっきりした理由もなく）"
+  ],
+  "note": "副詞 apparently は「どうやら〜らしい」の意味が多い",
+  "lv": 3
+ },
+ {
+  "id": "appreciate",
+  "w": "appreciate",
+  "pos": "動",
+  "ja": "感謝する；正しく評価する",
+  "ex": "I really appreciate your help with the school festival preparations.",
+  "exJa": "文化祭の準備を手伝ってくれて本当に感謝しています。",
+  "col": [
+   "appreciate A's help（Aの助けに感謝する）",
+   "appreciate the value of A（Aの価値を理解する）"
+  ],
+  "note": "感謝の対象は「人」ではなく「行為」。appreciate you は不可",
+  "lv": 1
+ },
+ {
+  "id": "approach",
+  "w": "approach",
+  "pos": "名",
+  "ja": "取り組み方；接近",
+  "ex": "Our teacher tried a new approach to teaching vocabulary this year.",
+  "exJa": "私たちの先生は今年、語彙指導に新しい方法を試した。",
+  "col": [
+   "approach to A（Aへの取り組み方）",
+   "take a different approach（違う方法をとる）"
+  ],
+  "note": "動詞「近づく」は他動詞：approach the station（approach to としない）",
+  "lv": 2
+ },
+ {
+  "id": "appropriate",
+  "w": "appropriate",
+  "pos": "形",
+  "ja": "適切な",
+  "ex": "Jeans are not appropriate clothing for a job interview.",
+  "exJa": "ジーンズは就職の面接にふさわしい服装ではない。",
+  "col": [
+   "appropriate for A（Aにふさわしい）",
+   "appropriate action（適切な措置）"
+  ],
+  "note": "反意語 inappropriate",
+  "lv": 2
+ },
+ {
+  "id": "approve",
+  "w": "approve",
+  "pos": "動",
+  "ja": "承認する；賛成する",
+  "ex": "The city council approved the plan to build a new public library.",
+  "exJa": "市議会は新しい公立図書館を建てる計画を承認した。",
+  "col": [
+   "approve of A（Aに賛成する）",
+   "approve a plan（計画を承認する）"
+  ],
+  "note": "「賛成する」は approve of A の形",
+  "lv": 2
+ },
+ {
+  "id": "argue",
+  "w": "argue",
+  "pos": "動",
+  "ja": "議論する；主張する",
+  "ex": "Some experts argue that homework should be reduced in elementary schools.",
+  "exJa": "小学校の宿題を減らすべきだと主張する専門家もいる。",
+  "col": [
+   "argue that ...（…と主張する）",
+   "argue with A about B（AとBのことで言い争う）"
+  ],
+  "note": "名詞 argument（議論；口論）",
+  "lv": 1
+ },
+ {
+  "id": "arrange",
+  "w": "arrange",
+  "pos": "動",
+  "ja": "手配する；並べる",
+  "ex": "The teacher arranged a video call with a school in Australia.",
+  "exJa": "先生はオーストラリアの学校とのビデオ通話を手配した。",
+  "col": [
+   "arrange a meeting（会合を手配する）",
+   "arrange for A to do（Aが〜するよう手配する）"
+  ],
+  "lv": 1
+ },
+ {
+  "id": "assume",
+  "w": "assume",
+  "pos": "動",
+  "ja": "思い込む；（責任を）引き受ける",
+  "ex": "Don't assume that everyone in the class understands the rules.",
+  "exJa": "クラスの全員がルールを理解していると思い込んではいけない。",
+  "col": [
+   "assume that ...（…と思い込む）",
+   "assume responsibility（責任を引き受ける）"
+  ],
+  "note": "根拠なく当然と考えるニュアンス",
+  "lv": 2
+ },
+ {
+  "id": "attempt",
+  "w": "attempt",
+  "pos": "名",
+  "ja": "試み",
+  "ex": "His first attempt to climb the mountain failed because of bad weather.",
+  "exJa": "彼の最初の登山の試みは悪天候のため失敗した。",
+  "col": [
+   "make an attempt to do（〜しようと試みる）",
+   "in an attempt to do（〜しようとして）"
+  ],
+  "note": "動詞としても使う：attempt to do",
+  "lv": 2
+ },
+ {
+  "id": "attitude",
+  "w": "attitude",
+  "pos": "名",
+  "ja": "態度；考え方",
+  "ex": "A positive attitude toward mistakes helps students learn languages faster.",
+  "exJa": "間違いに対して前向きな態度をもつと、生徒は言語を早く習得できる。",
+  "col": [
+   "attitude toward A（Aに対する態度）",
+   "positive attitude（前向きな姿勢）"
+  ],
+  "lv": 1
+ },
+ {
+  "id": "attract",
+  "w": "attract",
+  "pos": "動",
+  "ja": "引きつける",
+  "ex": "The new aquarium attracts thousands of visitors every weekend.",
+  "exJa": "新しい水族館は毎週末何千人もの来館者を集めている。",
+  "col": [
+   "attract attention（注目を集める）",
+   "attract tourists（観光客を呼び込む）"
+  ],
+  "note": "形容詞 attractive（魅力的な）",
+  "lv": 1
+ },
+ {
+  "id": "authority",
+  "w": "authority",
+  "pos": "名",
+  "ja": "権威；権限；当局",
+  "ex": "Only the principal has the authority to cancel classes.",
+  "exJa": "授業を中止する権限は校長だけにある。",
+  "col": [
+   "have the authority to do（〜する権限がある）",
+   "the local authorities（地方自治体）"
+  ],
+  "note": "「当局」の意味では複数形 authorities",
+  "lv": 3
+ },
+ {
+  "id": "available",
+  "w": "available",
+  "pos": "形",
+  "ja": "利用できる；手が空いている",
+  "ex": "Free Wi-Fi is available in all classrooms and the library.",
+  "exJa": "すべての教室と図書館で無料のWi-Fiが使える。",
+  "col": [
+   "be available to A（Aが利用できる）",
+   "readily available（すぐに手に入る）"
+  ],
+  "note": "人に使うと「手が空いている」：Are you available tomorrow?",
+  "lv": 1
+ },
+ {
+  "id": "avoid",
+  "w": "avoid",
+  "pos": "動",
+  "ja": "避ける",
+  "ex": "Try to avoid using your phone for an hour before going to bed.",
+  "exJa": "寝る前の1時間はスマホを使わないようにしなさい。",
+  "col": [
+   "avoid doing（〜するのを避ける）",
+   "avoid a problem（問題を回避する）"
+  ],
+  "note": "後ろは動名詞。avoid to do は誤り",
+  "lv": 1
+ },
+ {
+  "id": "aware",
+  "w": "aware",
+  "pos": "形",
+  "ja": "気づいて；意識して",
+  "ex": "Few people were aware of the risks of the new app at first.",
+  "exJa": "最初、その新しいアプリの危険性に気づいている人はほとんどいなかった。",
+  "col": [
+   "be aware of A（Aに気づいている）",
+   "become aware that ...（…に気づく）"
+  ],
+  "note": "名詞 awareness（意識）：raise awareness（意識を高める）",
+  "lv": 1
+ },
+ {
+  "id": "account for",
+  "w": "account for",
+  "pos": "熟",
+  "ja": "説明する；（割合を）占める",
+  "ex": "Young people account for about a third of the town's population.",
+  "exJa": "若者はその町の人口の約3分の1を占めている。",
+  "col": [
+   "account for A percent（Aパーセントを占める）",
+   "account for the difference（違いを説明する）"
+  ],
+  "note": "グラフ問題で「占める」の意味が頻出",
+  "lv": 2
+ },
+ {
+  "id": "a variety of",
+  "w": "a variety of",
+  "pos": "熟",
+  "ja": "さまざまな",
+  "ex": "The club offers a variety of activities, from hiking to cooking.",
+  "exJa": "そのクラブはハイキングから料理まで、さまざまな活動を提供している。",
+  "col": [
+   "a wide variety of A（実に多様なA）",
+   "for a variety of reasons（さまざまな理由で）"
+  ],
+  "note": "後ろの名詞は通例複数形",
+  "lv": 1
+ },
+ {
+  "id": "balance",
+  "w": "balance",
+  "pos": "名",
+  "ja": "釣り合い；バランス",
+  "ex": "It is hard for many students to keep a balance between club activities and study.",
+  "exJa": "多くの生徒にとって、部活動と勉強の両立は難しい。",
+  "col": [
+   "balance between A and B（AとBの釣り合い）",
+   "lose one's balance（バランスを崩す）"
+  ],
+  "lv": 1
+ },
+ {
+  "id": "bear",
+  "w": "bear",
+  "pos": "動",
+  "ja": "耐える；（子を）産む；持つ",
+  "ex": "I can't bear the noise from the construction site next door.",
+  "exJa": "隣の工事現場の騒音には耐えられない。",
+  "col": [
+   "can't bear A（Aに耐えられない）",
+   "bear in mind that ...（…を心に留める）"
+  ],
+  "note": "活用 bear-bore-born(e)。be born は「生まれる」",
+  "lv": 2
+ },
+ {
+  "id": "behave",
+  "w": "behave",
+  "pos": "動",
+  "ja": "振る舞う",
+  "ex": "The children behaved very well during the long train ride.",
+  "exJa": "子どもたちは長い列車の旅の間、とても行儀よくしていた。",
+  "col": [
+   "behave oneself（行儀よくする）",
+   "behave badly（行儀が悪い）"
+  ],
+  "note": "名詞 behavior（行動）",
+  "lv": 1
+ },
+ {
+  "id": "benefit",
+  "w": "benefit",
+  "pos": "名",
+  "ja": "利益；恩恵",
+  "ex": "Regular exercise has many benefits for both the body and the mind.",
+  "exJa": "定期的な運動には、心と体の両方に多くの恩恵がある。",
+  "col": [
+   "benefit from A（Aから恩恵を受ける）",
+   "for the benefit of A（Aのために）"
+  ],
+  "note": "動詞としても使う。形容詞 beneficial（有益な）",
+  "lv": 1
+ },
+ {
+  "id": "bias",
+  "w": "bias",
+  "pos": "名",
+  "ja": "偏見；偏り",
+  "ex": "News reports sometimes show a bias toward one side of the debate.",
+  "exJa": "ニュース報道は議論の一方の側に偏ることがある。",
+  "col": [
+   "bias against A（Aに対する偏見）",
+   "without bias（偏りなく）"
+  ],
+  "note": "prejudice より「判断の偏り」の意味が広い",
+  "lv": 3
+ },
+ {
+  "id": "boost",
+  "w": "boost",
+  "pos": "動",
+  "ja": "高める；押し上げる",
+  "ex": "Winning the first game of the season boosted the whole team's confidence.",
+  "exJa": "シーズン初戦に勝ったことでチーム全体の自信が高まった。",
+  "col": [
+   "boost the economy（経済を押し上げる）",
+   "boost sales（売上を伸ばす）"
+  ],
+  "note": "名詞「後押し」としても使う",
+  "lv": 2
+ },
+ {
+  "id": "bother",
+  "w": "bother",
+  "pos": "動",
+  "ja": "悩ませる；わざわざ〜する",
+  "ex": "Sorry to bother you, but could you tell me the way to the station?",
+  "exJa": "お手数をかけてすみませんが、駅への道を教えていただけますか。",
+  "col": [
+   "Sorry to bother you（お邪魔してすみません）",
+   "don't bother to do（わざわざ〜しなくてよい）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "brief",
+  "w": "brief",
+  "pos": "形",
+  "ja": "短い；簡潔な",
+  "ex": "The principal gave a brief speech before the sports day began.",
+  "exJa": "体育祭が始まる前に、校長が短いあいさつをした。",
+  "col": [
+   "a brief summary（簡潔な要約）",
+   "in brief（要するに）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "budget",
+  "w": "budget",
+  "pos": "名",
+  "ja": "予算",
+  "ex": "Our club has a small budget, so we have to share the equipment.",
+  "exJa": "私たちの部は予算が少ないので、用具を共有しなければならない。",
+  "col": [
+   "on a tight budget（限られた予算で）",
+   "budget for A（Aの予算）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "burden",
+  "w": "burden",
+  "pos": "名",
+  "ja": "重荷；負担",
+  "ex": "Caring for elderly parents can be a heavy burden on working families.",
+  "exJa": "高齢の親の介護は、共働きの家庭にとって重い負担になりうる。",
+  "col": [
+   "a heavy burden（重い負担）",
+   "burden on A（Aへの負担）"
+  ],
+  "lv": 3
+ },
+ {
+  "id": "break down",
+  "w": "break down",
+  "pos": "熟",
+  "ja": "故障する；（体調・交渉が）だめになる",
+  "ex": "Our car broke down on the highway, so we were late for the concert.",
+  "exJa": "車が高速道路で故障したので、コンサートに遅れた。",
+  "col": [
+   "the car breaks down（車が故障する）",
+   "talks break down（交渉が決裂する）"
+  ],
+  "note": "名詞 breakdown（故障；内訳）",
+  "lv": 2
+ },
+ {
+  "id": "bring about",
+  "w": "bring about",
+  "pos": "熟",
+  "ja": "引き起こす；もたらす",
+  "ex": "The internet has brought about huge changes in the way we learn.",
+  "exJa": "インターネットは私たちの学び方に大きな変化をもたらした。",
+  "col": [
+   "bring about change（変化をもたらす）",
+   "bring about a result（結果を生む）"
+  ],
+  "note": "cause とほぼ同じ意味。受動態 be brought about by A",
+  "lv": 3
+ },
+ {
+  "id": "calculate",
+  "w": "calculate",
+  "pos": "動",
+  "ja": "計算する；見積もる",
+  "ex": "The app calculates how many calories you burn while walking.",
+  "exJa": "そのアプリは歩いている間に消費したカロリーを計算する。",
+  "col": [
+   "calculate the cost（費用を計算する）",
+   "carefully calculated（慎重に計算された）"
+  ],
+  "note": "名詞 calculation",
+  "lv": 2
+ },
+ {
+  "id": "candidate",
+  "w": "candidate",
+  "pos": "名",
+  "ja": "候補者；志願者",
+  "ex": "Three candidates are running for student council president this year.",
+  "exJa": "今年は3人の候補者が生徒会長に立候補している。",
+  "col": [
+   "candidate for A（Aの候補者）",
+   "a strong candidate（有力候補）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "capable",
+  "w": "capable",
+  "pos": "形",
+  "ja": "能力がある；有能な",
+  "ex": "Most high school students are capable of managing their own schedules.",
+  "exJa": "ほとんどの高校生は自分の予定を管理する能力がある。",
+  "col": [
+   "be capable of doing（〜する能力がある）",
+   "a capable leader（有能なリーダー）"
+  ],
+  "note": "be able to do と書き換え可能。of の後は動名詞",
+  "lv": 2
+ },
+ {
+  "id": "capacity",
+  "w": "capacity",
+  "pos": "名",
+  "ja": "収容能力；能力",
+  "ex": "The new hall has a seating capacity of five hundred people.",
+  "exJa": "新しいホールの座席数は500人だ。",
+  "col": [
+   "seating capacity（座席数）",
+   "at full capacity（フル稼働で；満員で）"
+  ],
+  "lv": 3
+ },
+ {
+  "id": "career",
+  "w": "career",
+  "pos": "名",
+  "ja": "職業；経歴",
+  "ex": "She wants to pursue a career in medicine after graduating.",
+  "exJa": "彼女は卒業後、医療の道に進みたいと思っている。",
+  "col": [
+   "pursue a career（職業の道を進む）",
+   "career choice（進路選択）"
+  ],
+  "note": "発音は［kəríər］。第2音節にアクセント",
+  "lv": 1
+ },
+ {
+  "id": "cause",
+  "w": "cause",
+  "pos": "動",
+  "ja": "引き起こす",
+  "ex": "Heavy rain caused the train to stop for over an hour.",
+  "exJa": "大雨で電車が1時間以上止まった。",
+  "col": [
+   "cause damage（被害をもたらす）",
+   "cause A to do（Aに〜させる）"
+  ],
+  "note": "名詞「原因」：the cause of the accident",
+  "lv": 1
+ },
+ {
+  "id": "cease",
+  "w": "cease",
+  "pos": "動",
+  "ja": "やめる；終わる",
+  "ex": "The factory ceased production after the earthquake damaged its machines.",
+  "exJa": "地震で機械が壊れた後、その工場は生産を停止した。",
+  "col": [
+   "cease to exist（存在しなくなる）",
+   "cease operations（営業を停止する）"
+  ],
+  "note": "stop より硬い語",
+  "lv": 3
+ },
+ {
+  "id": "challenge",
+  "w": "challenge",
+  "pos": "名",
+  "ja": "課題；挑戦",
+  "ex": "Finding enough time to sleep is a real challenge for busy students.",
+  "exJa": "忙しい生徒にとって、十分な睡眠時間を確保するのは大きな課題だ。",
+  "col": [
+   "face a challenge（課題に直面する）",
+   "meet a challenge（課題に対処する）"
+  ],
+  "note": "日本語の「チャレンジ（挑戦する）」は try の方が近いことが多い",
+  "lv": 1
+ },
+ {
+  "id": "character",
+  "w": "character",
+  "pos": "名",
+  "ja": "性格；登場人物；文字",
+  "ex": "The main character of the novel is a girl who loves astronomy.",
+  "exJa": "その小説の主人公は天文学が大好きな少女だ。",
+  "col": [
+   "main character（主人公）",
+   "Chinese characters（漢字）"
+  ],
+  "lv": 1
+ },
+ {
+  "id": "circumstance",
+  "w": "circumstance",
+  "pos": "名",
+  "ja": "状況；事情",
+  "ex": "Under these circumstances, we have no choice but to postpone the trip.",
+  "exJa": "こうした状況では、旅行を延期するしかない。",
+  "col": [
+   "under any circumstances（どんな状況でも）",
+   "under the circumstances（こういう事情なので）"
+  ],
+  "note": "通例複数形で使う",
+  "lv": 3
+ },
+ {
+  "id": "claim",
+  "w": "claim",
+  "pos": "動",
+  "ja": "主張する；要求する",
+  "ex": "The company claims that its new drink improves memory.",
+  "exJa": "その会社は新しい飲料が記憶力を高めると主張している。",
+  "col": [
+   "claim that ...（…と主張する）",
+   "claim a prize（賞品を受け取る）"
+  ],
+  "note": "日本語の「クレーム（苦情）」は complaint",
+  "lv": 2
+ },
+ {
+  "id": "climate",
+  "w": "climate",
+  "pos": "名",
+  "ja": "気候",
+  "ex": "Climate change is affecting the harvest of rice in many parts of Japan.",
+  "exJa": "気候変動は日本の多くの地域で米の収穫に影響している。",
+  "col": [
+   "climate change（気候変動）",
+   "a mild climate（温暖な気候）"
+  ],
+  "note": "weather は「日々の天気」、climate は「長期的な気候」",
+  "lv": 1
+ },
+ {
+  "id": "collapse",
+  "w": "collapse",
+  "pos": "動",
+  "ja": "崩壊する；倒れる",
+  "ex": "The old bridge collapsed after days of heavy rain.",
+  "exJa": "何日も続いた大雨の後、古い橋が崩れ落ちた。",
+  "col": [
+   "the building collapses（建物が崩れる）",
+   "collapse from exhaustion（疲労で倒れる）"
+  ],
+  "note": "名詞としても使う：the collapse of the economy",
+  "lv": 3
+ },
+ {
+  "id": "combine",
+  "w": "combine",
+  "pos": "動",
+  "ja": "組み合わせる；結びつける",
+  "ex": "The course combines classroom lessons with hands-on work at local farms.",
+  "exJa": "その講座は教室での授業と地元農場での実習を組み合わせている。",
+  "col": [
+   "combine A with B（AとBを組み合わせる）",
+   "combined effect（相乗効果）"
+  ],
+  "note": "名詞 combination",
+  "lv": 2
+ },
+ {
+  "id": "comfortable",
+  "w": "comfortable",
+  "pos": "形",
+  "ja": "快適な；気楽な",
+  "ex": "I feel more comfortable speaking English in small groups.",
+  "exJa": "少人数のグループの方が気楽に英語を話せる。",
+  "col": [
+   "feel comfortable（くつろぐ）",
+   "comfortable with A（Aに抵抗がない）"
+  ],
+  "lv": 1
+ },
+ {
+  "id": "commit",
+  "w": "commit",
+  "pos": "動",
+  "ja": "（罪を）犯す；専念させる",
+  "ex": "The city is committed to reducing plastic waste by half.",
+  "exJa": "その市はプラスチックごみを半減させることに力を注いでいる。",
+  "col": [
+   "commit a crime（罪を犯す）",
+   "be committed to doing（〜に専念している）"
+  ],
+  "note": "be committed to の to は前置詞なので後ろは動名詞",
+  "lv": 3
+ },
+ {
+  "id": "communicate",
+  "w": "communicate",
+  "pos": "動",
+  "ja": "意思を伝える；連絡する",
+  "ex": "Using simple words helps you communicate with people from other countries.",
+  "exJa": "簡単な語を使うと、他国の人々と意思疎通しやすくなる。",
+  "col": [
+   "communicate with A（Aと意思疎通する）",
+   "communicate an idea（考えを伝える）"
+  ],
+  "lv": 1
+ },
+ {
+  "id": "community",
+  "w": "community",
+  "pos": "名",
+  "ja": "地域社会；共同体",
+  "ex": "Volunteers from the local community cleaned the beach on Sunday.",
+  "exJa": "日曜日に地域のボランティアが海岸を清掃した。",
+  "col": [
+   "local community（地域社会）",
+   "community center（公民館）"
+  ],
+  "lv": 1
+ },
+ {
+  "id": "compare",
+  "w": "compare",
+  "pos": "動",
+  "ja": "比較する；たとえる",
+  "ex": "If you compare the two maps, you can see how much the city has grown.",
+  "exJa": "2枚の地図を比べると、その都市がどれほど大きくなったかが分かる。",
+  "col": [
+   "compare A with B（AとBを比べる）",
+   "compared to A（Aと比べると）"
+  ],
+  "note": "compare A to B は「AをBにたとえる」の意味もある",
+  "lv": 1
+ },
+ {
+  "id": "compete",
+  "w": "compete",
+  "pos": "動",
+  "ja": "競争する",
+  "ex": "Small shops find it hard to compete with large online stores.",
+  "exJa": "小さな店は大手のネット通販と競争するのが難しい。",
+  "col": [
+   "compete with A（Aと競争する）",
+   "compete for A（Aを求めて争う）"
+  ],
+  "note": "名詞 competition、形容詞 competitive",
+  "lv": 2
+ },
+ {
+  "id": "complain",
+  "w": "complain",
+  "pos": "動",
+  "ja": "不平を言う",
+  "ex": "My neighbor complained about the noise from our party.",
+  "exJa": "隣人は私たちのパーティーの騒音に苦情を言った。",
+  "col": [
+   "complain about A（Aについて不平を言う）",
+   "complain to A（Aに苦情を言う）"
+  ],
+  "note": "自動詞なので about / of が必要。名詞 complaint",
+  "lv": 1
+ },
+ {
+  "id": "complex",
+  "w": "complex",
+  "pos": "形",
+  "ja": "複雑な",
+  "ex": "Climate change is a complex issue with no single solution.",
+  "exJa": "気候変動は、ただ1つの解決策がない複雑な問題だ。",
+  "col": [
+   "complex problem（複雑な問題）",
+   "a complex system（複雑な仕組み）"
+  ],
+  "note": "名詞「複合施設；コンプレックス」の意味もある",
+  "lv": 2
+ },
+ {
+  "id": "concentrate",
+  "w": "concentrate",
+  "pos": "動",
+  "ja": "集中する",
+  "ex": "It is difficult to concentrate on homework with the TV on.",
+  "exJa": "テレビがついていると宿題に集中するのは難しい。",
+  "col": [
+   "concentrate on A（Aに集中する）",
+   "be concentrated in A（Aに集中している）"
+  ],
+  "note": "focus on と同じ形で使える",
+  "lv": 2
+ },
+ {
+  "id": "concern",
+  "w": "concern",
+  "pos": "名",
+  "ja": "心配；関心事",
+  "ex": "There is growing concern about the safety of old school buildings.",
+  "exJa": "古い校舎の安全性について懸念が高まっている。",
+  "col": [
+   "concern about A（Aについての懸念）",
+   "be concerned with A（Aに関係している）"
+  ],
+  "note": "be concerned about（心配する）と be concerned with（関係する）を区別",
+  "lv": 2
+ },
+ {
+  "id": "conclude",
+  "w": "conclude",
+  "pos": "動",
+  "ja": "結論を下す；終える",
+  "ex": "After reviewing the survey, the team concluded that students needed more rest.",
+  "exJa": "調査を検討した後、チームは生徒にもっと休養が必要だと結論づけた。",
+  "col": [
+   "conclude that ...（…と結論づける）",
+   "conclude a speech（話を締めくくる）"
+  ],
+  "note": "名詞 conclusion：in conclusion（結論として）",
+  "lv": 2
+ },
+ {
+  "id": "condition",
+  "w": "condition",
+  "pos": "名",
+  "ja": "状態；条件",
+  "ex": "The bicycle was old, but it was still in good condition.",
+  "exJa": "その自転車は古かったが、まだ状態が良かった。",
+  "col": [
+   "in good condition（良い状態で）",
+   "on condition that ...（…という条件で）"
+  ],
+  "note": "「状況」の意味では複数形：working conditions",
+  "lv": 1
+ },
+ {
+  "id": "conduct",
+  "w": "conduct",
+  "pos": "動",
+  "ja": "行う；指揮する",
+  "ex": "Our class conducted a survey on how much time students spend online.",
+  "exJa": "私たちのクラスは生徒がネットにどれだけ時間を使うか調査を行った。",
+  "col": [
+   "conduct a survey（調査を行う）",
+   "conduct an experiment（実験を行う）"
+  ],
+  "note": "名詞は「行い」。名詞は前、動詞は後ろにアクセント",
+  "lv": 3
+ },
+ {
+  "id": "confidence",
+  "w": "confidence",
+  "pos": "名",
+  "ja": "自信；信頼",
+  "ex": "Speaking in front of the class helped her gain confidence.",
+  "exJa": "クラスの前で話すことで、彼女は自信をつけた。",
+  "col": [
+   "gain confidence（自信をつける）",
+   "have confidence in A（Aを信頼している）"
+  ],
+  "note": "形容詞 confident",
+  "lv": 2
+ },
+ {
+  "id": "confirm",
+  "w": "confirm",
+  "pos": "動",
+  "ja": "確認する；裏づける",
+  "ex": "Please call the hotel a few days before the trip to confirm your reservation.",
+  "exJa": "旅行の数日前にホテルに電話して、予約を確認してください。",
+  "col": [
+   "confirm a reservation（予約を確認する）",
+   "confirm that ...（…であることを確かめる）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "conflict",
+  "w": "conflict",
+  "pos": "名",
+  "ja": "対立；衝突",
+  "ex": "The two countries finally settled the conflict through talks.",
+  "exJa": "両国は話し合いによってついに対立を解決した。",
+  "col": [
+   "conflict between A and B（AとBの対立）",
+   "resolve a conflict（対立を解決する）"
+  ],
+  "lv": 2
+ },
+ {
+  "id": "consider",
+  "w": "consider",
+  "pos": "動",
+  "ja": "よく考える；みなす",
+  "ex": "Have you ever considered studying abroad after high school?",
+  "exJa": "高校卒業後に留学することを考えたことはありますか。",
+  "col": [
+   "consider doing（〜することを検討する）",
+   "consider A (to be) B（AをBとみなす）"
+  ],
+  "note": "後ろは動名詞。名詞 consideration",
+  "lv": 1
+ },
+ {
+  "id": "consist",
+  "w": "consist",
+  "pos": "動",
+  "ja": "成り立つ；ある",
+  "ex": "The committee consists of five teachers and three parents.",
+  "exJa": "その委員会は5人の教員と3人の保護者で構成されている。",
+  "col": [
+   "consist of A（Aから成る）",
+   "consist in A（Aにある）"
+  ],
+  "note": "自動詞なので進行形・受動態にしない",
+  "lv": 2
+ },
+ {
+  "id": "constant",
+  "w": "constant",
+  "pos": "形",
+  "ja": "絶え間ない；一定の",
+  "ex": "The constant noise from the road made it hard to study.",
+  "exJa": "道路からの絶え間ない騒音で勉強しにくかった。",
+  "col": [
+   "constant change（絶え間ない変化）",
+   "at a constant speed（一定の速度で）"
+  ],
+  "note": "副詞 constantly（絶えず）",
+  "lv": 2
+ },
+ {
+  "id": "consume",
+  "w": "consume",
+  "pos": "動",
+  "ja": "消費する",
+  "ex": "Older refrigerators consume much more electricity than newer models.",
+  "exJa": "古い冷蔵庫は新しい型よりはるかに多くの電気を消費する。",
+  "col": [
+   "consume energy（エネルギーを消費する）",
+   "time-consuming（時間のかかる）"
+  ],
+  "note": "名詞 consumption、consumer（消費者）",
+  "lv": 2
+ },
+ {
+  "id": "contain",
+  "w": "contain",
+  "pos": "動",
+  "ja": "含む",
+  "ex": "This snack contains a lot of sugar, so don't eat too much.",
+  "exJa": "このお菓子は砂糖をたくさん含んでいるので、食べすぎないように。",
+  "col": [
+   "contain sugar（砂糖を含む）",
+   "contain information（情報を含む）"
+  ],
+  "note": "「中身として含む」。include は「全体の一部として含む」",
+  "lv": 2
+ },
+ {
+  "id": "contribute",
+  "w": "contribute",
+  "pos": "動",
+  "ja": "貢献する；寄付する；一因となる",
+  "ex": "Everyone in the group contributed ideas to the final presentation.",
+  "exJa": "グループの全員が最終発表にアイデアを出した。",
+  "col": [
+   "contribute to A（Aに貢献する；Aの一因となる）",
+   "contribute money（お金を寄付する）"
+  ],
+  "note": "contribute to は悪い結果の「一因となる」にも使う",
+  "lv": 2
+ },
+ {
+  "id": "convenient",
+  "w": "convenient",
+  "pos": "形",
+  "ja": "便利な；都合のよい",
+  "ex": "Would Friday afternoon be convenient for you, or should we meet next week?",
+  "exJa": "金曜の午後はご都合よろしいですか、それとも来週会いましょうか。",
+  "col": [
+   "convenient for A（Aにとって都合がよい）",
+   "a convenient location（便利な場所）"
+  ],
+  "note": "人を主語にしない：I am convenient は誤り",
+  "lv": 1
+ },
+ {
+  "id": "convince",
+  "w": "convince",
+  "pos": "動",
+  "ja": "納得させる；確信させる",
+  "ex": "She convinced her parents to let her join the band.",
+  "exJa": "彼女は両親を説得してバンドに入ることを認めてもらった。",
+  "col": [
+   "convince A of B（AにBを確信させる）",
+   "be convinced that ...（…と確信している）"
+  ],
+  "note": "persuade との違い：convince は「納得させる」が中心",
+  "lv": 2
+ },
+ {
+  "id": "cooperate",
+  "w": "cooperate",
+  "pos": "動",
+  "ja": "協力する",
+  "ex": "Students and teachers cooperated to make the festival a success.",
+  "exJa": "生徒と教員が協力して文化祭を成功させた。",
+  "col": [
+   "cooperate with A（Aと協力する）",
+   "cooperate in A（Aに協力する）"
+  ],
+  "note": "名詞 cooperation",
+  "lv": 2
+ },
+ {
+  "id": "cope",
+  "w": "cope",
+  "pos": "動",
+  "ja": "うまく対処する",
+  "ex": "Talking with friends helped me cope with the stress of exams.",
+  "exJa": "友達と話すことで試験のストレスにうまく対処できた。",
+  "col": [
+   "cope with A（Aに対処する）",
+   "cope with stress（ストレスに対処する）"
+  ],
+  "note": "自動詞。必ず with を伴う",
+  "lv": 2
+ },
+ {
+  "id": "crisis",
+  "w": "crisis",
+  "pos": "名",
+  "ja": "危機",
+  "ex": "The region faced a water crisis after months without rain.",
+  "exJa": "何か月も雨が降らず、その地域は水不足の危機に直面した。",
+  "col": [
+   "economic crisis（経済危機）",
+   "in crisis（危機に陥って）"
+  ],
+  "note": "複数形 crises",
+  "lv": 3
+ },
+ {
+  "id": "crucial",
+  "w": "crucial",
+  "pos": "形",
+  "ja": "極めて重要な",
+  "ex": "Getting enough sleep is crucial for memory and learning.",
+  "exJa": "十分な睡眠は記憶と学習にとって極めて重要だ。",
+  "col": [
+   "crucial role（極めて重要な役割）",
+   "crucial to A（Aにとって不可欠な）"
+  ],
+  "note": "important より強い。essential, vital と同義",
+  "lv": 3
+ },
+ {
+  "id": "curious",
+  "w": "curious",
+  "pos": "形",
+  "ja": "好奇心の強い；奇妙な",
+  "ex": "Young children are curious about everything around them and ask endless questions.",
+  "exJa": "幼い子どもは身の回りのあらゆるものに好奇心をもち、際限なく質問する。",
+  "col": [
+   "be curious about A（Aに興味をもつ）",
+   "curious to know（知りたがる）"
+  ],
+  "note": "名詞 curiosity",
+  "lv": 1
+ },
+ {
+  "id": "call off",
+  "w": "call off",
+  "pos": "熟",
+  "ja": "中止する",
+  "ex": "The baseball game was called off because of the typhoon.",
+  "exJa": "台風のため野球の試合は中止になった。",
+  "col": [
+   "call off a meeting（会議を中止する）",
+   "call off the event（行事を中止する）"
+  ],
+  "note": "cancel とほぼ同義",
+  "lv": 2
+ },
+ {
+  "id": "carry out",
+  "w": "carry out",
+  "pos": "熟",
+  "ja": "実行する；行う",
+  "ex": "The students carried out an experiment to test their idea.",
+  "exJa": "生徒たちは自分たちの考えを確かめるために実験を行った。",
+  "col": [
+   "carry out a plan（計画を実行する）",
+   "carry out research（研究を行う）"
+  ],
+  "note": "conduct と同じく survey / experiment と結びつく",
+  "lv": 2
+ },
+ {
+  "id": "come up with",
+  "w": "come up with",
+  "pos": "熟",
+  "ja": "思いつく；考え出す",
+  "ex": "Our group came up with a new way to reduce food waste in the cafeteria.",
+  "exJa": "私たちのグループは食堂の食品ロスを減らす新しい方法を考え出した。",
+  "col": [
+   "come up with an idea（考えを思いつく）",
+   "come up with a solution（解決策を考え出す）"
+  ],
+  "note": "think of より「考え出す・提案する」感じが強い",
+  "lv": 2
+ },
+ {
+  "id": "catch up with",
+  "w": "catch up with",
+  "pos": "熟",
+  "ja": "追いつく",
+  "ex": "After missing a week of school, he studied hard to catch up with his classmates.",
+  "exJa": "1週間学校を休んだ後、彼はクラスメートに追いつくため懸命に勉強した。",
+  "col": [
+   "catch up with A（Aに追いつく）",
+   "catch up on A（遅れたAを取り戻す）"
+  ],
+  "note": "keep up with（遅れずについていく）と区別",
+  "lv": 2
+ }
+]

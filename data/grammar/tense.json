@@ -1,0 +1,192 @@
+{
+  "id": "tense",
+  "no": 2,
+  "title": "時制",
+  "goal": "現在・過去・未来と、進行形・完了形の使い分けを「いつの話か」「今とつながっているか」というイメージで説明できるようになる。入試頻出の「時・条件の副詞節」や「状態動詞」の理由も分かるようになる。",
+  "sections": [
+    {
+      "h": "現在形は「いつもそう」、現在進行形は「今まさに」",
+      "body": "**現在形**は「今この瞬間」ではなく、**昨日も今日も明日もそうである**こと（習慣・変わらない事実・性質）を表します。名前は「現在」ですが、実際には時間の幅が広いのです。\n> My brother usually **goes** to school by bike.（兄はふだん自転車で通学している）\n> The sun **rises** in the east.（太陽は東から昇る）\n\n**現在進行形**（am / is / are ＋～ing）は「**今、動作の途中**」を表します。始まりと終わりがある一時的な動作を、その途中で切り取るイメージです。\n> Look! The children **are swimming** in the river.（見て！子どもたちが川で泳いでいる）\n\nなぜ usually や every day と一緒に現在形を使うのかというと、それらの語自体が「いつもの習慣」を表しているからです。"
+    },
+    {
+      "h": "進行形にしない動詞（状態動詞）",
+      "body": "know, like, belong, resemble, contain, have（持っている）などは、ふつう進行形にしません。これらは**動作ではなく状態**を表す動詞だからです。\n\n進行形は「動作の途中」を表す形でした。ところが「知っている」「所属している」はすでにずっと続いている状態で、始まりと終わりのある動作として途中を切り取れません。だから進行形にする意味がないのです。\n> This bag **belongs** to my sister.（このかばんは姉のものだ）← is belonging は×\n> I **know** his phone number.（私は彼の電話番号を知っている）\n\nただし、同じ動詞でも**動作の意味なら進行形にできます**。\n> We **are having** lunch now.（今、昼食を食べている）← have ＝「食べる」という動作\n> I **have** two brothers.（兄弟が2人いる）← have ＝「持っている」という状態"
+    },
+    {
+      "h": "現在完了は「過去と今がつながっている」",
+      "body": "現在完了（have / has ＋過去分詞）は、**過去に起きたことが今とつながっている**ことを表す、あくまで「今」の文です。\n\n・**継続**：過去から今までずっと → for, since と相性が良い\n> I **have lived** in this town since I was ten.（10歳のときからずっとこの町に住んでいる）\n・**経験**：今までに～したことがある → ever, never, once, before\n・**完了・結果**：～したところだ／～してしまった（今その結果がある） → just, already, yet\n> I **have just finished** my homework.（ちょうど宿題を終えたところだ）\n\n**なぜ yesterday や ～ ago と一緒に使えないのか**：それらは「今と切り離された過去の一点」をはっきり示す語です。現在完了は「今とつながっている」文なので、意味がぶつかります。同じ理由で、**When ～? の疑問文**（いつ？＝過去の一点を尋ねる）にも現在完了は使いません。\n> I **lost** my umbrella two days ago.（○） ／ I have lost my umbrella two days ago.（×）\n\nhave gone と have been の違いも頻出です。have gone to は「行ってしまって今ここにいない」（結果）、have been to は「行ったことがある」（経験）です。"
+    },
+    {
+      "h": "過去完了は「過去のある時点よりさらに前」",
+      "body": "過去完了（had ＋過去分詞）は、**過去のある時点を基準にして、それより前のこと**を表します。現在完了の「基準点」を、今から過去のある時点へずらしたものと考えると分かりやすいです。\n\n> By the time we got to the theater, the movie **had already started**.\n> （私たちが劇場に着いたときには、映画はもう始まっていた）\n\n基準点は got to the theater（過去）。映画が始まったのはそれより前なので had started です。\n\n**過去完了進行形**（had been ～ing）は、過去の基準点まで動作がずっと続いていたことを表します。\n> She **had been practicing** the piano for two hours when her mother came home.\n> （母親が帰宅したとき、彼女は2時間ピアノを練習し続けていた）"
+    },
+    {
+      "h": "時・条件を表す副詞節では、未来のことも現在形",
+      "body": "when, if, before, after, until, as soon as などで始まる「**時・条件の副詞節**」の中では、未来のことでも **will を使わず現在形** で表します。\n> I will call you when I **arrive** at the station.（駅に着いたら電話します）\n> If it **rains** tomorrow, the game will be put off.（明日雨なら試合は延期される）\n\n**なぜか**：これらの節は「～したら」「～のとき」という**条件や前提**を設定する部分です。「駅に着く」ことを予想しているのではなく、「着くという状況が成り立ったとして」と、**事実として仮に置いている**ので現在形になる、と考えると納得しやすいです。\n\nただし、**名詞節**（「～かどうか」「いつ～か」で、動詞の目的語になる部分）なら will を使います。こちらは未来を予想する内容そのものだからです。\n> I don't know if it **will rain** tomorrow.（明日雨が降るかどうか分からない）← know の目的語＝名詞節\n\n見分け方は「その節を取り去っても文が成り立つか」。成り立てば副詞節（現在形）、成り立たなければ名詞節（will OK）です。"
+    },
+    {
+      "h": "未来の表し方：will / be going to / 現在進行形",
+      "body": "・**will**：その場で決めたこと・単純な予想\n> It's cold. I **will** close the window.（寒いね。窓を閉めるよ）\n・**be going to**：前から決めていた予定・今の状況から見える予測\n> Look at those clouds. It's **going to** rain.（あの雲を見て。雨が降りそうだ）\n・**現在進行形**：すでに手配済みの近い予定\n> I'**m meeting** Ms. Sato at three tomorrow.（明日3時に佐藤さんと会うことになっている）\n\nbe going to と進行形が「予定」を表せるのは、**その出来事に向けた動きがもう始まっている**イメージがあるからです。"
+    },
+    {
+      "h": "【発展】未来完了と時制の一致",
+      "body": "**未来完了**（will have ＋過去分詞）は、**未来のある時点を基準**にした完了形です。現在完了の基準点を未来にずらしたものです。\n> By next March, I **will have taught** English here for five years.\n> （来年の3月で、ここで英語を教えて5年になる）\n\n**時制の一致**：主節の動詞が過去形のとき、that 節の中の時制も1つ過去にずれます。\n> She told me that she **had already read** the book.（彼女はその本をもう読んだと私に言った）\n\n話した時点（told）よりも読んだのが前なので、過去完了になります。ただし、**変わらない真理**や、**今もそうである事実**は現在形のままでもかまいません。\n> Our teacher told us that light **travels** faster than sound.\n\nもう一つ、**It has been ～ since ...**（…してから～になる）も頻出です。\n> It **has been** ten years since we first met.（初めて会ってから10年になる）\n\nsince の後ろは「始まりの一点」なので過去形、主節は「その時から今まで」なので現在完了です。"
+    }
+  ],
+  "pitfalls": [
+    "「現在形＝今のこと」と思い込んでいる生徒が多い。現在形は「昨日も今日も明日も」と幅のある時間を表すと、時間軸の図で示すと理解が早い。",
+    "現在完了と yesterday・～ago を一緒に使う誤りは、日本語の「～した」が過去形にも完了形にも対応するために起こる。「現在完了は『今』の文。過去の一点を指す語とは住む世界が違う」と説明すると伝わりやすい。",
+    "時・条件の副詞節で will を使ってしまう誤りは、理屈を教えずに暗記させると名詞節（I don't know if it will rain）まで現在形にしてしまう。「取り去っても文が成り立つかどうか」の判定法とセットで教えたい。",
+    "状態動詞を一覧で丸暗記させると、have lunch のように動作の意味なら進行形にできることを見落とす。「途中を切り取れる動作かどうか」というイメージで判断させるとよい。",
+    "過去完了を「過去より前」とだけ教えると、出来事を順番どおりに述べる文（I got up and had breakfast.）にまで過去完了を使う生徒が出る。過去完了は「基準となる過去の一点」があるときに使うものだと強調したい。"
+  ],
+  "explainTask": "「I have lost my umbrella two days ago.」がなぜ誤りなのかを、現在完了と過去形の違いを使って、高校1年生に例文つきで説明してください。",
+  "questions": [
+    {
+      "id": "tense-01", "type": "mc", "lv": 1, "diag": true,
+      "q": "I ( ) in this town since I was ten.",
+      "choices": ["live", "lived", "have lived", "am living"],
+      "answer": 2,
+      "point": "since と現在完了（継続）",
+      "why": "since I was ten は「10歳のときから今まで」なので、過去から今まで続く現在完了 have lived。live は現在形で過去からの継続を表せず、lived は過去で今と切れている。am living も since と一緒に継続を表すことはできない。"
+    },
+    {
+      "id": "tense-02", "type": "mc", "lv": 1, "diag": false,
+      "q": "My brother usually ( ) to school by bike, but today he is taking the bus.",
+      "choices": ["is going", "goes", "went", "has gone"],
+      "answer": 1,
+      "point": "習慣を表す現在形",
+      "why": "usually は「ふだん」という習慣を表すので現在形 goes。is going は「今まさに」の一時的な動作で usually と合わない。went は過去で、後半の today he is taking と時がずれる。has gone は「行ってしまった」で意味が合わない。"
+    },
+    {
+      "id": "tense-03", "type": "mc", "lv": 1, "diag": false,
+      "q": "Look! The children ( ) in the river.",
+      "choices": ["swim", "are swimming", "swam", "have swum"],
+      "answer": 1,
+      "point": "現在進行形",
+      "why": "Look!（見て！）があるので「今まさに泳いでいる」最中の動作。現在進行形 are swimming を使う。swim は習慣、swam は過去、have swum は完了・経験で、今目の前の様子を表さない。"
+    },
+    {
+      "id": "tense-04", "type": "mc", "lv": 1, "diag": false,
+      "q": "When ( ) you finish your homework last night?",
+      "choices": ["have", "had", "do", "did"],
+      "answer": 3,
+      "point": "When の疑問文と過去形",
+      "why": "last night は過去の一点なので過去形の疑問文 did。When ～? は「いつ」という一点を尋ねるので現在完了（have）とは一緒に使えない。had は過去完了で基準となる過去の時点がなく、do は現在形で last night と合わない。"
+    },
+    {
+      "id": "tense-05", "type": "mc", "lv": 1, "diag": false,
+      "q": "I will call you when I ( ) at the station.",
+      "choices": ["arrive", "will arrive", "arrived", "would arrive"],
+      "answer": 0,
+      "point": "時の副詞節の中は現在形",
+      "why": "when I ～ は「～したら」という時の副詞節なので、未来のことでも現在形 arrive。will arrive・would arrive は副詞節の中では使わない。arrived は過去形で、主節の will call（未来）と合わない。"
+    },
+    {
+      "id": "tense-06", "type": "order", "lv": 1, "diag": false,
+      "q": "私はちょうど宿題を終えたところだ。",
+      "words": ["I", "have", "just", "finished", "my", "homework"],
+      "answer": "I have just finished my homework.",
+      "point": "現在完了（完了）と just の位置",
+      "why": "「ちょうど～したところだ」は今とつながる完了なので現在完了。just は have と過去分詞の間に置く。過去形 I just finished も口語では使うが、ここは have が与えられているので現在完了で組み立てる。"
+    },
+    {
+      "id": "tense-07", "type": "mc", "lv": 2, "diag": true,
+      "q": "By the time we got to the theater, the movie ( ).",
+      "choices": ["already started", "has already started", "had already started", "starts"],
+      "answer": 2,
+      "point": "過去の基準点と過去完了",
+      "why": "基準点は got to the theater（過去）で、映画が始まったのはそれより前なので過去完了 had already started。has already started は今が基準なので過去の文に合わない。already started は前後関係がはっきりせず、starts は現在形で不適切。"
+    },
+    {
+      "id": "tense-08", "type": "mc", "lv": 2, "diag": false,
+      "q": "This bag ( ) to my sister.",
+      "choices": ["is belonging", "is belonged", "belongs", "belong"],
+      "answer": 2,
+      "point": "状態動詞は進行形にしない",
+      "why": "belong は「所属している」という状態を表す動詞なので、進行形にせず現在形 belongs。is belonging は×。belong は自動詞なので受動態 is belonged も作れない。主語 This bag は3人称単数なので belong では s が抜けている。"
+    },
+    {
+      "id": "tense-09", "type": "mc", "lv": 2, "diag": false,
+      "q": "I don't know if it ( ) tomorrow.",
+      "choices": ["rains", "will rain", "rained", "has rained"],
+      "answer": 1,
+      "point": "名詞節の if では will を使う",
+      "why": "この if 節は know の目的語（「明日雨が降るかどうか」）になる名詞節。副詞節ではないので、未来のことは will rain で表す。rains は「～なら」の副詞節で使う形。rained・has rained は tomorrow と合わない。"
+    },
+    {
+      "id": "tense-10", "type": "mc", "lv": 2, "diag": false,
+      "q": "Ken has ( ) to Australia, so he isn't in Japan now.",
+      "choices": ["gone", "been", "went", "going"],
+      "answer": 0,
+      "point": "have gone と have been",
+      "why": "has gone to は「行ってしまって今ここにいない」という結果を表すので、後半の he isn't in Japan now と合う。has been to は「行ったことがある」という経験で、今いない理由にならない。went は過去形なので has の後ろに置けず、going も現在完了の形にならない。"
+    },
+    {
+      "id": "tense-11", "type": "mc", "lv": 2, "diag": false,
+      "q": "It ( ) ten years since we first met, and we are still good friends.",
+      "choices": ["was", "has been", "had been", "has passed"],
+      "answer": 1,
+      "point": "It has been ～ since ...",
+      "why": "「初めて会ってから今まで10年」なので、今とつながる現在完了 It has been。was や had been は過去が基準になり、後半の are still と合わない。pass を使うなら Ten years have passed since ～ の形になり、It has passed とは言わない。"
+    },
+    {
+      "id": "tense-12", "type": "mc", "lv": 2, "diag": false,
+      "q": "I ( ) dinner when the phone rang.",
+      "choices": ["have", "was having", "have had", "am having"],
+      "answer": 1,
+      "point": "過去進行形（過去のある時点で～していた）",
+      "why": "電話が鳴った過去の一点で「夕食を食べている途中だった」ので過去進行形 was having。have・am having は現在で rang と合わず、have had は今が基準の現在完了なので過去の場面には使えない。"
+    },
+    {
+      "id": "tense-13", "type": "error", "lv": 2, "diag": false,
+      "q": "I have lost my umbrella two days ago, so I need a new one.",
+      "parts": ["I have lost", "my umbrella", "two days ago", "so I need a new one"],
+      "answer": 0,
+      "fix": "I lost",
+      "point": "現在完了と ago",
+      "why": "two days ago は今と切れた過去の一点を表すので、現在完了とは一緒に使えない。過去形 I lost にする。I need a new one は今の状態なので現在形で正しい。"
+    },
+    {
+      "id": "tense-14", "type": "order", "lv": 2, "diag": false,
+      "q": "明日雨が降ったら、試合は延期されるだろう。",
+      "words": ["if", "it", "rains", "tomorrow", "the", "game", "will", "be", "put", "off"],
+      "answer": "If it rains tomorrow, the game will be put off.",
+      "point": "条件の副詞節の中は現在形",
+      "why": "if ～ は「～なら」という条件の副詞節なので、未来のことでも rains（現在形）。主節は未来の予想なので will be put off（put off ＝延期する、の受動態）。"
+    },
+    {
+      "id": "tense-15", "type": "mc", "lv": 3, "diag": true,
+      "q": "She ( ) the piano for two hours when her mother came home.",
+      "choices": ["practiced", "has been practicing", "had been practicing", "is practicing"],
+      "answer": 2,
+      "point": "過去完了進行形",
+      "why": "母親が帰宅した過去の一点まで「2時間ずっと練習し続けていた」ので過去完了進行形 had been practicing。has been practicing は今が基準で過去の文に合わない。practiced では帰宅時点までの継続が表せず、is practicing は現在で時制が合わない。"
+    },
+    {
+      "id": "tense-16", "type": "mc", "lv": 3, "diag": false,
+      "q": "By next March, I ( ) English here for five years.",
+      "choices": ["teach", "will have taught", "have taught", "will teach"],
+      "answer": 1,
+      "point": "未来完了（継続）",
+      "why": "By next March（来年の3月までに）という未来の基準点までの継続なので未来完了 will have taught。have taught は今が基準、will teach は未来の単純な予定で「5年になる」という継続を表せない。teach は現在形で未来の時点と合わない。"
+    },
+    {
+      "id": "tense-17", "type": "error", "lv": 3, "diag": false,
+      "q": "I have known her since we have been small children.",
+      "parts": ["I have known her", "since", "we have been", "small children"],
+      "answer": 2,
+      "fix": "we were",
+      "point": "since の後ろは過去形",
+      "why": "since の後ろは「いつから」という始まりの一点を表すので過去形 we were にする。主節の I have known her は「知り合ってから今まで」の継続で正しい。know は状態動詞なので進行形にしない点も確認しておきたい。"
+    },
+    {
+      "id": "tense-18", "type": "order", "lv": 3, "diag": false,
+      "q": "彼女はその本をもう読んだと私に言った。",
+      "words": ["she", "told", "me", "that", "she", "had", "already", "read", "the", "book"],
+      "answer": "She told me that she had already read the book.",
+      "point": "時制の一致と過去完了",
+      "why": "主節が told（過去）で、本を読んだのは言った時点より前なので、that 節は過去完了 had already read。現在完了 has read は今が基準なので、過去の発言の中身には使わない。"
+    }
+  ]
+}

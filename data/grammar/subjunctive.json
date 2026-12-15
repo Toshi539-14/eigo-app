@@ -1,0 +1,349 @@
+{
+  "id": "subjunctive",
+  "no": 10,
+  "title": "仮定法",
+  "goal": "仮定法が「時制を1つ過去にずらして、現実から距離を置く」しくみだと理解し、仮定法過去・過去完了・I wish・as if・without／but for・It's time・仮定法現在（should の省略）を使い分けて説明できるようになる。",
+  "sections": [
+    {
+      "h": "仮定法とは：時制をずらして「現実から距離を置く」",
+      "body": "**仮定法**は「事実とは違うこと」「ありえそうにないこと」を想像して言う形。ポイントは**時制を1つ過去にずらす**こと。\n\nなぜ過去形なのか：過去形はもともと「今から離れている」ことを表す形。その「距離」を時間ではなく**現実からの距離**に使っているのが仮定法。だから「今の話なのに過去形」になる。\n\nまず直説法の if（ただの条件）と区別する。\n> If it rains tomorrow, we will cancel the picnic.（明日雨なら中止する：雨は十分ありうる → 直説法）\n> If I had more time, I would learn to play the guitar.（もっと時間があればギターを習うのに：実際は時間がない → 仮定法）\n\n直説法の if 節では未来のことでも現在形を使う（will rain としない）点も合わせて確認する。"
+    },
+    {
+      "h": "仮定法過去と仮定法過去完了",
+      "body": "**仮定法過去**＝今の事実と反対の想像。\n形：**If ＋ S ＋ 過去形, S ＋ would / could / might ＋ 原形**\nbe 動詞は主語に関係なく **were** が基本（口語では I/he was もあるが、試験では were）。\n> If I were you, I would apologize to her right away.（私があなたなら、すぐ彼女に謝るのに）\n\n**仮定法過去完了**＝過去の事実と反対の想像。過去からさらに1つずらして過去完了にする。\n形：**If ＋ S ＋ had ＋ 過去分詞, S ＋ would / could / might ＋ have ＋ 過去分詞**\n> If we had left earlier, we would have caught the train.（もっと早く出ていたら電車に間に合ったのに）\n\n主節の would have done は「助動詞の後は原形」というルールのため、had done の代わりに have done を使っている、と説明すると形が覚えやすい。"
+    },
+    {
+      "h": "I wish と as if：願望・たとえにも同じずらし",
+      "body": "**I wish ＋ 仮定法**は「（実際はそうでないが）～ならいいのに」。\n- 今の事実と反対 → 過去形：I wish I could speak Chinese.（中国語が話せたらなあ）\n- 過去の事実と反対 → 過去完了：I wish I had studied harder in high school.（高校でもっと勉強しておけばよかった）\n\n**as if ＋ 仮定法**は「まるで～かのように」。\n- 主節と同じ時のこと → 過去形：He talks as if he knew everything.（何でも知っているかのように話す）\n- 主節より前のこと → 過去完了：She looked as if she had seen a ghost.（幽霊でも見たかのような顔をしていた）\n\nなぜ I wish I can ではいけないのか：can は「できる」という現実の話になってしまい、「できないけれど」という現実との距離が出ないから。"
+    },
+    {
+      "h": "if を使わない仮定：without / but for / 主語・副詞句",
+      "body": "「～がなければ」は **without ～** または **but for ～**（やや硬い）で言える。これらは時制を持たないので、今の話か過去の話かは**主節の形**で判断する。\n> Without your help, I could not have finished the report.（あなたの助けがなかったら、報告書を終えられなかった：主節が could have done → 過去の話）\n\nif を使って言うと：\n- 今の話：**If it were not for ～**\n- 過去の話：**If it had not been for ～**\n> If it had not been for the map, we would have gotten lost.（地図がなかったら道に迷っていただろう）\n\n主語や副詞句に仮定が隠れていることもある。\n> A true friend would not say such a thing.（本当の友達ならそんなことは言わないだろう）\n> With a little more effort, you could pass the test.（もう少し努力すれば合格できるのに）"
+    },
+    {
+      "h": "It's time ＋ 過去形 と 仮定法現在（should の省略）",
+      "body": "**It's time S ＋ 過去形**は「もう～してよい時間だ（なのにまだしていない）」。まだしていない＝現実と違うので仮定法過去を使う。about や high を入れると「とっくに」という気持ちが強まる。\n> It's about time you went to bed.（もう寝る時間ですよ）\n\n**仮定法現在**：提案・要求・命令・必要を表す語の後の that 節では、動詞を**原形**にする（イギリス英語では should ＋ 原形）。\n- 動詞：suggest, propose, demand, insist, require, recommend, order\n- 形容詞：necessary, essential, important\n> The coach demanded that every player be on time.（コーチは全員が時間を守るよう要求した）\n> It is important that she see a doctor soon.（彼女がすぐ医者に診てもらうことが大切だ）\n\nなぜ原形なのか：まだ実現していない「こうあるべき」という内容なので、現実の時制（三単現の -s や過去形）を付けない。should が省略されて原形だけ残った、と説明すると生徒は納得しやすい。主節が過去でも、that 節は原形のまま。"
+    },
+    {
+      "h": "【発展】if の省略と倒置・混合仮定法・should / were to",
+      "body": "**if の省略と倒置**：if を省くと、were / had / should が主語の前に出る。書き言葉や難関校の整序で頻出。\n> Had I known about the meeting, I would have attended it.（＝ If I had known）\n> Were it not for water, no living thing could survive.（＝ If it were not for）\n> Should it rain, the game will be postponed.（＝ If it should rain）\n\n**混合仮定法**：if 節は過去、主節は今、のように時がずれるパターン。手がかりは now や today などの語。\n> If I had taken the medicine last night, I would feel better now.（昨夜薬を飲んでいたら、今ごろ気分がよいのに）\n\n**If S should ～**は「万一～なら」（可能性は低いがゼロではない）。主節は命令文や will も可。**If S were to ～**は「仮に～だとしたら」（実現性を問わない純粋な仮定）。"
+    }
+  ],
+  "pitfalls": [
+    "「仮定法＝if の文」と覚えている生徒は、If it rains tomorrow ... のような直説法の条件文まで would を使ってしまう。「話し手が現実にありうると思っているか」で判断させ、直説法と仮定法の例文を並べて比べさせるとよい。",
+    "仮定法過去完了の主節を would had done と書く誤りが多い。「助動詞の後は原形 → had の原形は have」と形の理由を示すと防げる。",
+    "I wish の後に can / will を入れる誤り。日本語の「～できたらなあ」の「たら」に引っ張られず、「事実と違う＝1つ過去へ」と機械的に確認させる習慣をつける。",
+    "without / but for の文で、今の話か過去の話かを without の部分で判断しようとする。without には時制がないので、主節の would / would have を見るように指導する。",
+    "suggest that he goes / demanded that she was のように that 節に三単現や過去形を使う誤り。「まだ起きていない『べき』の内容だから原形」と意味から説明する。",
+    "混合仮定法を見落とし、now があるのに would have done を選んでしまう。時を表す語に必ず印を付けさせると正答率が上がる。"
+  ],
+  "explainTask": "「If it rains tomorrow, we will ...」と「If I had more time, I would ...」の違いを、仮定法でなぜ過去形を使うのかという理由も含めて高校2年生に説明してください。",
+  "questions": [
+    {
+      "id": "subjunctive-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
+      "q": "If I ( ) more time, I would learn to play the guitar.",
+      "choices": [
+        "have",
+        "had",
+        "will have",
+        "would have"
+      ],
+      "answer": 1,
+      "point": "仮定法過去の if 節",
+      "why": "主節が would learn なので、今の事実と反対の想像を言う仮定法過去。if 節は過去形 had。have は直説法で主節の would と合わない。if 節に will have や would have は使わない。"
+    },
+    {
+      "id": "subjunctive-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "If it ( ) tomorrow, we will cancel the picnic.",
+      "choices": [
+        "would rain",
+        "rained",
+        "had rained",
+        "rains"
+      ],
+      "answer": 3,
+      "point": "直説法の条件（時・条件の副詞節）",
+      "why": "主節が will cancel なので、雨は十分ありうると考える直説法の条件文。条件を表す if 節では未来のことも現在形で表すので rains。rained・had rained は仮定法の形で主節の will と合わない。would rain は if 節に使わない。"
+    },
+    {
+      "id": "subjunctive-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "I wish I ( ) speak Chinese.",
+      "choices": [
+        "could",
+        "can",
+        "will",
+        "am able"
+      ],
+      "answer": 0,
+      "point": "I wish ＋ 仮定法過去",
+      "why": "I wish は「実際はそうでないが～ならいいのに」なので、今の事実と反対を表す過去形 could を使う。can・will は現実の話の形で I wish の後には合わない。am able は to がなく、形の上でも誤り。"
+    },
+    {
+      "id": "subjunctive-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "If I ( ) you, I would apologize to her right away.",
+      "choices": [
+        "am",
+        "be",
+        "were",
+        "will be"
+      ],
+      "answer": 2,
+      "point": "仮定法過去の were",
+      "why": "「私があなたなら」は現実にはありえない想像なので仮定法過去。be 動詞は主語が I でも were が基本。am・will be は直説法、be は原形で if 節の動詞として使えない。"
+    },
+    {
+      "id": "subjunctive-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "If we had left earlier, we ( ) the train.",
+      "choices": [
+        "caught",
+        "would catch",
+        "would have caught",
+        "will catch"
+      ],
+      "answer": 2,
+      "point": "仮定法過去完了の主節",
+      "why": "if 節が had left なので、過去の事実と反対の想像（仮定法過去完了）。主節は would have ＋ 過去分詞。caught は事実を述べる過去形、would catch は今の話になる、will catch は直説法で合わない。"
+    },
+    {
+      "id": "subjunctive-06",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
+      "q": "He talks as if he ( ) everything about cars.",
+      "choices": [
+        "knew",
+        "known",
+        "know",
+        "knowing"
+      ],
+      "answer": 0,
+      "point": "as if ＋ 仮定法過去",
+      "why": "「（実際は知らないのに）まるで何でも知っているかのように」と、主節と同じ時のことを想像しているので過去形 knew。know は主語 he に対して -s がなく誤り。known・knowing は単独では動詞として使えない。"
+    },
+    {
+      "id": "subjunctive-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
+      "q": "( ) your help, I could not have finished the report.",
+      "choices": [
+        "Except",
+        "Unless",
+        "If",
+        "Without"
+      ],
+      "answer": 3,
+      "point": "without ～（～がなければ）",
+      "why": "後ろが名詞 your help だけなので、前置詞 without で「あなたの助けがなかったら」。主節が could not have finished なので過去の話。Unless と If は接続詞で後ろに S＋V が必要。Except は「～を除いて」で仮定の意味にならない。"
+    },
+    {
+      "id": "subjunctive-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "( ) for the rain, the game would have been a great success.",
+      "choices": [
+        "Without",
+        "But",
+        "If",
+        "Unless"
+      ],
+      "answer": 1,
+      "point": "but for ～（～がなければ）",
+      "why": "空所の後に for が続くので、but for ～ で「雨がなければ」。without は直後に名詞が来るので without for とは言わない。If・Unless は接続詞で、for the rain のような前置詞句を続けられない。"
+    },
+    {
+      "id": "subjunctive-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "The coach demanded that every player ( ) on time.",
+      "choices": [
+        "be",
+        "is",
+        "was",
+        "being"
+      ],
+      "answer": 0,
+      "point": "要求の動詞 ＋ that S（should）原形",
+      "why": "demand（要求する）の後の that 節は「まだ実現していない、こうあるべき内容」なので原形 be（should be も可）。主節が過去でも原形のまま。is・was は現実の時制を付けた形、being は動詞として単独で使えない。"
+    },
+    {
+      "id": "subjunctive-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "I wish I ( ) harder when I was in high school.",
+      "choices": [
+        "studied",
+        "have studied",
+        "had studied",
+        "would study"
+      ],
+      "answer": 2,
+      "point": "I wish ＋ 仮定法過去完了",
+      "why": "when I was in high school は過去の話なので、過去の事実と反対を表す過去完了 had studied。studied は今の事実と反対（仮定法過去）の形でずらしが足りない。have studied は現在完了で when 節と合わず、would study は未来への願いを表し過去の後悔にならない。"
+    },
+    {
+      "id": "subjunctive-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
+      "q": "If it ( ) for the map, we would have gotten lost.",
+      "choices": [
+        "were not",
+        "has not been",
+        "is not",
+        "had not been"
+      ],
+      "answer": 3,
+      "point": "If it had not been for ～",
+      "why": "主節が would have gotten lost なので過去の話。過去について「～がなかったら」は If it had not been for。were not は今の話（仮定法過去）で主節と時がずれる。is not・has not been は直説法で仮定の意味にならない。"
+    },
+    {
+      "id": "subjunctive-12",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "もし彼の電話番号を知っていれば、今すぐ電話するのに。",
+      "words": [
+        "if",
+        "I",
+        "knew",
+        "his",
+        "phone",
+        "number",
+        "I",
+        "would",
+        "call",
+        "him",
+        "now"
+      ],
+      "answer": "If I knew his phone number, I would call him now.",
+      "point": "仮定法過去の基本形",
+      "why": "実際には電話番号を知らないので、今の事実と反対の仮定法過去。if 節は過去形 knew、主節は would ＋ 原形 call。「今」の話でも if 節は過去形にする点がポイント。"
+    },
+    {
+      "id": "subjunctive-13",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
+      "q": "彼女はまるで幽霊を見たかのような顔をしていた。",
+      "words": [
+        "she",
+        "looked",
+        "as",
+        "if",
+        "she",
+        "had",
+        "seen",
+        "a",
+        "ghost"
+      ],
+      "answer": "She looked as if she had seen a ghost.",
+      "point": "as if ＋ 仮定法過去完了",
+      "why": "「見た」のは顔をしていた時（looked）より前のことなので、as if の後は過去完了 had seen。主節と同じ時なら過去形、それより前なら過去完了、と主節を基準に考える。"
+    },
+    {
+      "id": "subjunctive-14",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
+      "q": "If I had had enough money, I would buy the car last year.",
+      "parts": [
+        "If I had had",
+        "enough money,",
+        "I would buy",
+        "the car last year"
+      ],
+      "answer": 2,
+      "fix": "I would have bought",
+      "point": "仮定法過去完了の主節",
+      "why": "last year があり、if 節も had had なので過去の事実と反対の話。主節は would have ＋ 過去分詞にする。If I had had は「had（持っていた）の過去完了」で正しい形。"
+    },
+    {
+      "id": "subjunctive-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
+      "q": "( ) I known about the meeting, I would have attended it.",
+      "choices": [
+        "If",
+        "Had",
+        "Should",
+        "Were"
+      ],
+      "answer": 1,
+      "point": "if の省略と倒置",
+      "why": "主節が would have attended なので仮定法過去完了。If I had known の if を省くと had が前に出て Had I known になる。If I known は had がなく形が成り立たない。Should・Were は known（過去分詞）と組み合わせられない。"
+    },
+    {
+      "id": "subjunctive-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
+      "q": "If I had taken the medicine last night, I ( ) better now.",
+      "choices": [
+        "would feel",
+        "would have felt",
+        "felt",
+        "had felt"
+      ],
+      "answer": 0,
+      "point": "混合仮定法",
+      "why": "if 節は last night の話（過去完了）だが、主節は now の話。今の事実と反対なので主節は would ＋ 原形の would feel。would have felt は過去の話になり now と合わない。felt・had felt は主節に助動詞がなく仮定の帰結にならない。"
+    },
+    {
+      "id": "subjunctive-17",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
+      "q": "万一雨が降ったら、試合は延期されます。",
+      "words": [
+        "should",
+        "it",
+        "rain",
+        "the",
+        "game",
+        "will",
+        "be",
+        "postponed"
+      ],
+      "answer": "Should it rain, the game will be postponed.",
+      "point": "If S should の倒置",
+      "why": "「万一～なら」は If it should rain。if を省くと should が主語の前に出て Should it rain となる。If S should の文は主節に will や命令文を使ってもよい。"
+    },
+    {
+      "id": "subjunctive-18",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
+      "q": "It's high time the government takes action on this problem.",
+      "parts": [
+        "It's high time",
+        "the government",
+        "takes action",
+        "on this problem"
+      ],
+      "answer": 2,
+      "fix": "took action",
+      "point": "It's (high) time ＋ 仮定法過去",
+      "why": "It's high time ～ は「とっくに～すべき時なのに、まだしていない」という意味で、現実と違うことを言うので後ろは過去形 took にする。high は「とっくに」と気持ちを強める語で正しい。"
+    }
+  ]
+}
