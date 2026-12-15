@@ -141,6 +141,8 @@ export function merge(a, b) {
       n: Math.max(x.n || 0, y.n || 0),
       done: { ...(x.done || {}), ...(y.done || {}) },
     };
+    const sx = x.speak, sy = y.speak;
+    if (sx || sy) out.days[d].speak = !sx ? sy : !sy ? sx : ((sy.t || 0) > (sx.t || 0) ? sy : sx);
   }
 
   const byId = (arr1, arr2) => {

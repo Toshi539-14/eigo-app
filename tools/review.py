@@ -74,10 +74,12 @@ def check_feedback(s, fb):
     errs = []
     if not isinstance(fb.get('summary'), str) or not fb['summary'].strip():
         errs.append('summary（総評）がない')
-    if s['type'] == 'writing':
+    cat = (s.get('meta') or {}).get('cat')
+    needs_score = s['type'] == 'writing' or (s['type'] == 'speaking' and cat in ('interview', 'speech'))
+    if needs_score:
         sc = fb.get('score')
         if not sc or not isinstance(sc.get('total'), (int, float)) or not isinstance(sc.get('max'), (int, float)):
-            errs.append('writing には score {total, max, items} が必要')
+            errs.append('writing / スピーキング（面接・スピーチ）には score {total, max, items} が必要')
         else:
             items = sc.get('items', [])
             if not items:
@@ -87,10 +89,10 @@ def check_feedback(s, fb):
             if items and abs(sum(i.get('max', 0) for i in items) - sc['max']) > 0.01:
                 errs.append('score.items の満点の合計が max と合わない')
         if not fb.get('model'):
-            errs.append('writing には model（模範解答）が必要')
+            errs.append('writing / スピーキング（面接・スピーチ）には model（模範解答）が必要')
     else:
         if fb.get('grade') not in ('A', 'B', 'C'):
-            errs.append('explain / sentence には grade（A/B/C）が必要')
+            errs.append('explain / sentence / 瞬間英作文 / 英語日記 には grade（A/B/C）が必要')
     for i, e in enumerate(fb.get('errors', [])):
         for k in ('original', 'corrected', 'explanation'):
             if not e.get(k):

@@ -12,7 +12,7 @@ export const CAT = {
   'jiyu': '自由英作文',
 };
 const CAT_ORDER = ['eiken-opinion', 'wabun', 'jiyu', 'eiken-summary', 'wabun'];
-const TYPE = { writing: 'ライティング', explain: '生徒に説明', sentence: '単語の例文' };
+const TYPE = { writing: 'ライティング', explain: '生徒に説明', sentence: '単語の例文', speaking: 'スピーキング' };
 
 // ---------- 小さな道具 ----------
 export function scoreText(sub) {
@@ -204,6 +204,7 @@ export function subPage(id) {
   let again = '';
   if (s.type === 'writing' && C.promptById[s.ref]) again = `<a class="btn block" href="#/write/${s.ref}?parent=${s.id}">書き直す</a>`;
   if (s.type === 'explain') again = `<a class="btn block" href="#/explain/${s.ref}">説明を書き直す</a>`;
+  if (s.type === 'speaking') again = `<a class="btn block" href="#/speak/${encodeURIComponent(s.ref)}">同じお題でもう一度話す</a>`;
   if (s.type === 'sentence') again = `<a class="btn block" href="#/sentence/${encodeURIComponent(s.ref)}">別の例文を作る</a>`;
   render(TYPE[s.type] || '提出物', `
     <div class="card">
@@ -224,8 +225,8 @@ export function subPage(id) {
         </ol>
       </div>`}
     ${again}
-    <a class="btn ghost block" href="#/writing">ライティングへ</a>
-  `, 'writing');
+    <a class="btn ghost block" href="${s.type === 'speaking' ? '#/speaking' : '#/writing'}">${s.type === 'speaking' ? 'スピーキングへ' : 'ライティングへ'}</a>
+  `, s.type === 'speaking' ? 'speaking' : 'writing');
 }
 
 // =====================================================
@@ -270,6 +271,7 @@ export function sentencePage(wid) {
 export function writingStatsHtml() {
   const all = subs.all();
   const w = all.filter(s => s.type === 'writing');
+  const nonSpeak = all.filter(s => s.type !== 'speaking');
   if (!all.length) return `<div class="card"><h3 style="margin-top:0">ライティング</h3><p class="muted small">まだ提出がありません。</p></div>`;
   const reviewed = all.filter(s => s.status === 'reviewed');
   const byCat = Object.keys(CAT).map(cat => {
@@ -281,7 +283,7 @@ export function writingStatsHtml() {
   const topUnits = Object.entries(unitCount).sort((a, b) => b[1] - a[1]).slice(0, 6);
   return `<div class="card">
     <h3 style="margin-top:0">ライティング・添削</h3>
-    <div class="small">提出 ${all.length}件（ライティング ${w.length}・説明 ${all.filter(s => s.type === 'explain').length}・例文 ${all.filter(s => s.type === 'sentence').length}）／ 添削済み ${reviewed.length}件</div>
+    <div class="small">提出 ${nonSpeak.length}件（ライティング ${w.length}・説明 ${all.filter(s => s.type === 'explain').length}・例文 ${all.filter(s => s.type === 'sentence').length}）／ 添削済み ${reviewed.length}件</div>
     ${byCat.map(({ cat, xs }) => `<div class="small" style="margin-top:8px"><b>${CAT[cat]}</b>：${xs.slice(-6).map(s => `${Math.round(ratio(s) * 100)}%`).join(' → ')}</div>`).join('')}
     ${topUnits.length ? `<h3>添削で多かったミス（文法単元）</h3>
       ${topUnits.map(([u, n]) => `<div class="row between small" style="padding:4px 0"><span>${esc(C.unitById[u]?.title || u)}　${n}回</span>

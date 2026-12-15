@@ -1,0 +1,962 @@
+[
+  {
+    "id": "iv-01",
+    "cat": "interview",
+    "title": "地域の図書館",
+    "passageTitle": "Libraries as Community Centers",
+    "lv": 1,
+    "passage": "Public libraries are changing in many towns. In the past, they were mainly places for borrowing books. Now, some libraries offer free classes on using computers and smartphones. Older people who are not used to new technology can join these classes, and by doing so they can learn to contact their families online. Libraries are becoming important places for the whole community.",
+    "q1": "According to the passage, how can older people learn to contact their families online?",
+    "a1": "By joining free classes on using computers and smartphones at public libraries.",
+    "q2": "One day, Mr. and Mrs. Sato saw a poster about a smartphone class at the library. They joined the class the next week. A staff member taught them how to make video calls. That evening, they called their grandson. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Mr. and Mrs. Sato saw a poster about a smartphone class at the library. The next week, they went to the class together. A staff member showed them how to make video calls on their smartphones. That evening, they called their grandson and were very happy to see his face.",
+    "q3": "Some people say that libraries will not be necessary in the future because people can read everything online. What do you think about that?",
+    "a3": "I disagree. First, many people still enjoy reading paper books, and not everyone can buy them. Second, libraries are quiet places where students can study and people can meet.",
+    "q4": "Today, many cities hold events for people of different ages to meet each other. Do you think these events are a good idea?",
+    "a4": "Yes. Young people can learn from the experience of older people, and older people feel less lonely. This helps build a stronger community."
+  },
+  {
+    "id": "iv-02",
+    "cat": "interview",
+    "title": "食品ロス",
+    "passageTitle": "Reducing Food Waste",
+    "lv": 2,
+    "passage": "A large amount of food is thrown away every year. Some supermarkets have started selling food that is close to its best-before date at lower prices. Shoppers can buy food cheaply, and the supermarkets can reduce waste. In this way, both stores and customers can help the environment. Many people hope that more stores will try this idea.",
+    "q1": "According to the passage, how can both stores and customers help the environment?",
+    "a1": "By selling and buying food that is close to its best-before date at lower prices, they can reduce food waste.",
+    "q2": "One day, Yuki went shopping with her mother. They found cheap bread near its best-before date. They bought it and made sandwiches for a picnic the next day. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Yuki went shopping at a supermarket with her mother. They found some bread that was close to its best-before date, so it was sold at a low price. They decided to buy it. The next day, they made sandwiches with the bread and enjoyed a picnic in the park.",
+    "q3": "Some people say that restaurants should give smaller portions to reduce food waste. What do you think about that?",
+    "a3": "I agree. Many customers cannot finish large meals, so a lot of food is wasted. Also, smaller portions can be cheaper and healthier for customers.",
+    "q4": "Today, many families buy more food than they need. Do you think schools should teach children more about food waste?",
+    "a4": "Yes. If children learn about the problem early, they will be careful when they shop and cook. They can also tell their families what they learned."
+  },
+  {
+    "id": "iv-03",
+    "cat": "interview",
+    "title": "テレワーク",
+    "passageTitle": "Working from Home",
+    "lv": 2,
+    "passage": "More companies now allow their workers to work from home. Workers do not have to spend a long time commuting, so they have more time for their families and hobbies. Some companies also save money on office space by doing so. However, some workers say it is difficult to communicate with their co-workers. Companies are looking for a good balance.",
+    "q1": "According to the passage, how do some companies save money on office space?",
+    "a1": "By allowing their workers to work from home.",
+    "q2": "One day, Mr. Tanaka's company let him work from home. He finished his work early because he did not need to commute. In the afternoon, he picked up his daughter from school. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Mr. Tanaka's company allowed him to work from home. Because he did not have to commute, he was able to finish his work early. In the afternoon, he went to pick up his daughter from school. She was surprised and happy to see him.",
+    "q3": "Some people say that working from home makes people less productive. What do you think about that?",
+    "a3": "I disagree. People can concentrate better at home because there are fewer interruptions. Also, they are less tired because they do not have to take crowded trains.",
+    "q4": "Today, many people use online meetings instead of meeting face to face. Do you think this is a good change?",
+    "a4": "Yes. Online meetings save time and money because people do not need to travel. People can also join meetings from anywhere."
+  },
+  {
+    "id": "iv-04",
+    "cat": "interview",
+    "title": "部活動の地域移行",
+    "passageTitle": "School Club Activities",
+    "lv": 2,
+    "passage": "In Japan, teachers have usually coached school club activities after school and on weekends. Now, some areas are asking local sports coaches and volunteers to help. Teachers can spend more time preparing their lessons, and by doing so they can improve the quality of their classes. Students can also learn from experienced coaches. This change is spreading across the country.",
+    "q1": "According to the passage, how can teachers improve the quality of their classes?",
+    "a1": "By spending more time preparing their lessons because local coaches and volunteers help with club activities.",
+    "q2": "One day, a local coach came to Kenta's school to teach the soccer club. He showed the students a new training method. Kenta practised hard and scored a goal in the next match. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, a local coach came to Kenta's school to teach the soccer club. He showed the students a new way of training. Kenta practised hard every day using the method. In the next match, he scored a goal and his teammates cheered for him.",
+    "q3": "Some people say that club activities are too long for students in Japan. What do you think about that?",
+    "a3": "I agree. Students need time to study and rest. Also, practising too long can cause injuries.",
+    "q4": "Today, many adults join sports clubs in their local communities. Do you think more adults should do sports regularly?",
+    "a4": "Yes. Regular exercise keeps people healthy and reduces stress. They can also make new friends through sports."
+  },
+  {
+    "id": "iv-05",
+    "cat": "interview",
+    "title": "キャッシュレス決済",
+    "passageTitle": "Cashless Payments",
+    "lv": 2,
+    "passage": "Cashless payments are becoming common in Japan. Many people now pay with smartphones or cards instead of cash. Stores can serve customers more quickly, and in this way they can reduce waiting time at the register. However, some older people find these systems difficult to use. It is important to make sure that everyone can shop easily.",
+    "q1": "According to the passage, how can stores reduce waiting time at the register?",
+    "a1": "By accepting cashless payments, they can serve customers more quickly.",
+    "q2": "One day, Mrs. Kimura went to a convenience store but forgot her wallet. She remembered that she could pay with her smartphone. She paid for her lunch and went back to work. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Mrs. Kimura went to a convenience store to buy lunch. At the register, she noticed that she had forgotten her wallet. Then she remembered that she could pay with her smartphone. She paid for her lunch easily and went back to her office.",
+    "q3": "Some people say that cash will disappear in the future. What do you think about that?",
+    "a3": "I disagree. Some people do not trust cashless systems because of security problems. Also, cash is useful when there is a power cut or a disaster.",
+    "q4": "Today, many people shop online. Do you think online shopping is better than shopping at stores?",
+    "a4": "No. In stores, we can see and touch products before buying them. We can also ask staff for advice directly."
+  },
+  {
+    "id": "iv-06",
+    "cat": "interview",
+    "title": "防災教育",
+    "passageTitle": "Preparing for Disasters",
+    "lv": 2,
+    "passage": "Japan often experiences natural disasters such as earthquakes and heavy rain. Many local governments now hold disaster drills for residents. People practise going to evacuation centers and learn how to use emergency supplies. By doing so, they can act calmly when a real disaster happens. Experts say that preparing in advance can save many lives.",
+    "q1": "According to the passage, how can people act calmly when a real disaster happens?",
+    "a1": "By joining disaster drills and practising going to evacuation centers and using emergency supplies.",
+    "q2": "One day, Emi's town held a disaster drill. Emi and her father walked to the evacuation center. They learned how to set up an emergency tent. That night, they checked their emergency bag at home. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Emi's town held a disaster drill. Emi and her father walked together to the nearest evacuation center. There, a staff member taught them how to set up an emergency tent. That night, they checked the things in their emergency bag at home.",
+    "q3": "Some people say that every family should keep enough food and water for one week. What do you think about that?",
+    "a3": "I agree. After a big disaster, it may take several days for help to arrive. Having enough supplies makes people feel safer.",
+    "q4": "Today, many people get information about disasters through social media. Do you think social media is useful during disasters?",
+    "a4": "Yes. People can get information quickly and tell their families that they are safe. However, they should be careful about false information."
+  },
+  {
+    "id": "iv-07",
+    "cat": "interview",
+    "title": "プラスチックごみ",
+    "passageTitle": "Plastic in the Ocean",
+    "lv": 2,
+    "passage": "Plastic waste in the ocean is a serious problem. It harms fish, sea birds and other animals. Some companies have started making straws and bags from paper or plants. Customers who choose these products can reduce the amount of plastic they use, and in this way they can help protect sea life. Small actions can make a big difference.",
+    "q1": "According to the passage, how can customers help protect sea life?",
+    "a1": "By choosing products made from paper or plants, they can reduce the amount of plastic they use.",
+    "q2": "One day, Taro's class went to the beach to pick up trash. They found many plastic bottles and bags. After that, Taro decided to bring his own bottle to school. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Taro's class went to the beach to pick up trash. They were surprised to find so many plastic bottles and bags. They worked hard and filled many bags with trash. After that, Taro decided to bring his own water bottle to school every day.",
+    "q3": "Some people say that stores should stop giving plastic bags to customers completely. What do you think about that?",
+    "a3": "I agree. Most people can easily bring their own bags. Also, it would greatly reduce plastic waste.",
+    "q4": "Today, many people try to live in an environmentally friendly way. Do you think individuals can really help solve environmental problems?",
+    "a4": "Yes. If many people change their habits, the total effect is large. Also, companies will change their products if customers demand it."
+  },
+  {
+    "id": "iv-08",
+    "cat": "interview",
+    "title": "外国人観光客",
+    "passageTitle": "Tourists from Abroad",
+    "lv": 3,
+    "passage": "The number of foreign tourists visiting Japan has increased greatly. This brings money to local areas, but some popular places have become too crowded. Some cities have introduced reservation systems for famous sightseeing spots. They can control the number of visitors at one time, and by doing so they can protect the environment and the lives of local residents.",
+    "q1": "According to the passage, how can some cities protect the environment and the lives of local residents?",
+    "a1": "By introducing reservation systems and controlling the number of visitors at one time.",
+    "q2": "One day, a tourist from abroad asked Mika how to get to a temple. Mika could not explain well, so she walked there with him. He thanked her and gave her a postcard from his country. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, a tourist from abroad asked Mika the way to a famous temple. She tried to explain in English, but it was difficult. So she decided to walk there with him. When they arrived, he thanked her and gave her a postcard from his country.",
+    "q3": "Some people say that tourists should pay an extra fee to visit popular places. What do you think about that?",
+    "a3": "I agree. The money can be used to clean and repair those places. Also, a fee may reduce crowding.",
+    "q4": "Today, more and more foreign people live and work in Japan. Do you think Japanese people should learn more about other cultures?",
+    "a4": "Yes. Understanding other cultures helps us live together without misunderstandings. It also gives us new ideas and ways of thinking."
+  },
+  {
+    "id": "iv-09",
+    "cat": "interview",
+    "title": "AIと学習",
+    "passageTitle": "AI in Education",
+    "lv": 3,
+    "passage": "Artificial intelligence is being used more and more in schools. Some students use AI programs that check their answers and suggest exercises that match their level. Students can focus on their weak points, and in this way they can study more effectively. On the other hand, some teachers worry that students may rely too much on technology and stop thinking for themselves.",
+    "q1": "According to the passage, how can students study more effectively?",
+    "a1": "By using AI programs that suggest exercises matching their level, so they can focus on their weak points.",
+    "q2": "One day, Ryo was having trouble with his math homework. He used an AI program that explained the problem step by step. The next day, he got a good score on a math test. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Ryo was having trouble with his math homework. He decided to use an AI program on his tablet. It explained the problem to him step by step. The next day, he got a good score on his math test and his teacher praised him.",
+    "q3": "Some people say that students should not be allowed to use AI for homework. What do you think about that?",
+    "a3": "I disagree. AI can help students understand difficult points when no teacher is around. However, teachers should teach students how to use it properly.",
+    "q4": "Today, robots and AI are doing many jobs that people used to do. Do you think this is a good thing for society?",
+    "a4": "Yes. Robots can do dangerous or boring work, so people can do more creative jobs. It also helps solve the problem of labor shortages."
+  },
+  {
+    "id": "iv-10",
+    "cat": "interview",
+    "title": "地方の公共交通",
+    "passageTitle": "Transportation in Rural Areas",
+    "lv": 3,
+    "passage": "In many rural areas, the number of bus and train services is decreasing. This makes life difficult for people who cannot drive. Some towns have started on-demand bus services that people can book with a phone call or an app. Buses only run when they are needed, so the towns can save costs by doing so while still helping residents.",
+    "q1": "According to the passage, how can towns save costs while still helping residents?",
+    "a1": "By starting on-demand bus services that only run when people book them.",
+    "q2": "One day, Mr. Ito's grandmother needed to go to the hospital. Mr. Ito was busy, so he booked an on-demand bus for her by phone. The bus picked her up in front of her house. Describe what happened, starting with 'One day, ...'.",
+    "a2": "One day, Mr. Ito's grandmother needed to go to the hospital. Mr. Ito could not drive her because he was busy at work. So he booked an on-demand bus for her by phone. The bus picked her up in front of her house and took her to the hospital.",
+    "q3": "Some people say that older people should give up their driver's licenses at a certain age. What do you think about that?",
+    "a3": "I disagree. Many older people living in the countryside need cars for shopping and going to the hospital. Instead, they should take regular driving checks.",
+    "q4": "Today, many young people move from the countryside to big cities. Do you think the government should do more to keep young people in rural areas?",
+    "a4": "Yes. Without young people, rural towns cannot continue. The government should create more jobs and support families with children there."
+  },
+  {
+    "id": "sp-01",
+    "cat": "speech",
+    "title": "影響を受けた先生",
+    "lv": 1,
+    "topic": "Talk about a teacher who influenced you.",
+    "topicJa": "あなたに影響を与えた先生について話してください。",
+    "tips": "その先生が誰か→具体的なエピソード1つ→今の自分への影響、の3段構成で。"
+  },
+  {
+    "id": "sp-02",
+    "cat": "speech",
+    "title": "週末の過ごし方",
+    "lv": 1,
+    "topic": "Talk about your favorite way to spend a weekend.",
+    "topicJa": "週末の好きな過ごし方について話してください。",
+    "tips": "何をするか→なぜ好きか(理由2つ)→最近の具体例で締めくくる。"
+  },
+  {
+    "id": "sp-03",
+    "cat": "speech",
+    "title": "部活指導で学んだこと",
+    "lv": 2,
+    "topic": "Talk about something you learned from coaching a sports team.",
+    "topicJa": "部活動の指導を通して学んだことを話してください。",
+    "tips": "学んだことを最初に一文で言い、その後きっかけとなった出来事を過去形で語る。"
+  },
+  {
+    "id": "sp-04",
+    "cat": "speech",
+    "title": "地元のおすすめ",
+    "lv": 1,
+    "topic": "Talk about a good place to visit in your local area.",
+    "topicJa": "地元のおすすめの場所を紹介してください。",
+    "tips": "場所の紹介→魅力を2つ→おすすめの季節や楽しみ方、の順で。"
+  },
+  {
+    "id": "sp-05",
+    "cat": "speech",
+    "title": "始めたい趣味",
+    "lv": 1,
+    "topic": "Talk about a hobby you would like to start.",
+    "topicJa": "これから始めたい趣味について話してください。",
+    "tips": "何を→なぜ→どうやって始めるか、未来表現(I'd like to / I'm going to)を意識して。"
+  },
+  {
+    "id": "sp-06",
+    "cat": "speech",
+    "title": "思い出の旅行",
+    "lv": 1,
+    "topic": "Talk about the most memorable trip you have taken.",
+    "topicJa": "一番思い出に残っている旅行について話してください。",
+    "tips": "いつ・どこへ・誰と→印象的な出来事→学んだこと、過去形を崩さずに。"
+  },
+  {
+    "id": "sp-07",
+    "cat": "speech",
+    "title": "英語学習の大切さ",
+    "lv": 2,
+    "topic": "Talk about why studying English is important for students.",
+    "topicJa": "生徒にとって英語学習が大切な理由を話してください。",
+    "tips": "結論→理由2つ(First, / Second,)→結論の言い換えで締める。"
+  },
+  {
+    "id": "sp-08",
+    "cat": "speech",
+    "title": "ストレス対処法",
+    "lv": 2,
+    "topic": "Talk about how you deal with stress.",
+    "topicJa": "ストレスへの対処法を話してください。",
+    "tips": "対処法を2つ挙げ、それぞれに具体例を一つずつ添える。"
+  },
+  {
+    "id": "sp-09",
+    "cat": "speech",
+    "title": "おすすめの本・映画",
+    "lv": 1,
+    "topic": "Talk about a book or movie you recommend.",
+    "topicJa": "おすすめの本や映画について話してください。",
+    "tips": "簡単なあらすじ→好きな点→誰におすすめか、ネタバレせず30語程度ずつ。"
+  },
+  {
+    "id": "sp-10",
+    "cat": "speech",
+    "title": "街の歴史と平和",
+    "lv": 3,
+    "topic": "Talk about the history and peace culture of your city.",
+    "topicJa": "あなたの街の歴史や平和への取り組みについて話してください。",
+    "tips": "簡単な背景→今の取り組み→自分が伝えたいこと、の順に。難しい語は言い換えでOK。"
+  },
+  {
+    "id": "sp-11",
+    "cat": "speech",
+    "title": "学校でのスマホ",
+    "lv": 2,
+    "topic": "Do you think smartphones should be allowed in schools?",
+    "topicJa": "学校でスマートフォンの使用を認めるべきだと思いますか。",
+    "tips": "立場を明確に→理由2つ→反対意見に一言触れて自分の立場を再確認。"
+  },
+  {
+    "id": "sp-12",
+    "cat": "speech",
+    "title": "若者を呼ぶ町づくり",
+    "lv": 3,
+    "topic": "Talk about how your town could attract more young people.",
+    "topicJa": "あなたの町が若者を呼び込むにはどうすればよいか話してください。",
+    "tips": "現状の課題→提案2つ→期待される効果、の問題解決型で。"
+  },
+  {
+    "id": "sp-13",
+    "cat": "speech",
+    "title": "教員の働き方",
+    "lv": 3,
+    "topic": "Do you think teachers in Japan work too much?",
+    "topicJa": "日本の教員は働きすぎだと思いますか。",
+    "tips": "自分の経験を一つ入れると説得力が出る。結論→理由→改善案。"
+  },
+  {
+    "id": "sp-14",
+    "cat": "speech",
+    "title": "社会に望む変化",
+    "lv": 3,
+    "topic": "Talk about a change you would like to see in society.",
+    "topicJa": "社会で変わってほしいことについて話してください。",
+    "tips": "変えたいこと→理由→自分にできることを一つ、で前向きに締める。"
+  },
+  {
+    "id": "sp-15",
+    "cat": "speech",
+    "title": "好きな季節",
+    "lv": 1,
+    "topic": "Talk about your favorite season and why.",
+    "topicJa": "好きな季節とその理由を話してください。",
+    "tips": "季節を言う→理由を2つ(食べ物・行事など)→その季節の思い出を一つ。"
+  },
+  {
+    "id": "sp-16",
+    "cat": "speech",
+    "title": "都会か田舎か",
+    "lv": 2,
+    "topic": "Is it better to live in a big city or in the countryside?",
+    "topicJa": "都会と田舎、どちらに住むほうがよいと思いますか。",
+    "tips": "どちらか選ぶ→比較を使った理由2つ(more convenient than など)→結論。"
+  },
+  {
+    "id": "sk-basics",
+    "cat": "shunkan",
+    "unit": "basics",
+    "title": "瞬間英作文：基本文型",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "私は毎朝コーヒーを飲みます。",
+        "en": "I drink coffee every morning."
+      },
+      {
+        "ja": "この部屋はとても暖かいです。",
+        "en": "This room is very warm."
+      },
+      {
+        "ja": "彼女は私にすてきなプレゼントをくれました。",
+        "en": "She gave me a nice present."
+      },
+      {
+        "ja": "そのニュースは私たちを悲しくさせました。",
+        "en": "The news made us sad."
+      },
+      {
+        "ja": "父は私を健と名付けました。",
+        "en": "My father named me Ken."
+      },
+      {
+        "ja": "このスープはおいしそうなにおいがします。",
+        "en": "This soup smells delicious."
+      },
+      {
+        "ja": "生徒たちに宿題を見せてもらえますか。",
+        "en": "Can you show the students the homework?"
+      },
+      {
+        "ja": "ドアを開けたままにしておいてください。",
+        "en": "Please keep the door open."
+      }
+    ]
+  },
+  {
+    "id": "sk-tense",
+    "cat": "shunkan",
+    "unit": "tense",
+    "title": "瞬間英作文：時制",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "私はここで10年間教えています。",
+        "en": "I have taught here for ten years."
+      },
+      {
+        "ja": "昨日の夜8時に、私は夕食を作っていました。",
+        "en": "I was cooking dinner at eight last night."
+      },
+      {
+        "ja": "電車はもう出発してしまいました。",
+        "en": "The train has already left."
+      },
+      {
+        "ja": "私が駅に着いたとき、バスはもう出ていました。",
+        "en": "When I got to the station, the bus had already left."
+      },
+      {
+        "ja": "明日雨が降ったら、試合は中止になります。",
+        "en": "If it rains tomorrow, the game will be canceled."
+      },
+      {
+        "ja": "今朝からずっと雨が降っています。",
+        "en": "It has been raining since this morning."
+      },
+      {
+        "ja": "来月で私は教師になって15年になります。",
+        "en": "I will have been a teacher for fifteen years next month."
+      },
+      {
+        "ja": "広島に行ったことはありますか。",
+        "en": "Have you ever been to Hiroshima?"
+      }
+    ]
+  },
+  {
+    "id": "sk-modal",
+    "cat": "shunkan",
+    "unit": "modal",
+    "title": "瞬間英作文：助動詞",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "あなたはもっと休むべきです。",
+        "en": "You should get more rest."
+      },
+      {
+        "ja": "明日は早く起きなければなりません。",
+        "en": "I have to get up early tomorrow."
+      },
+      {
+        "ja": "彼は病気に違いありません。",
+        "en": "He must be sick."
+      },
+      {
+        "ja": "その話は本当のはずがない。",
+        "en": "That story can't be true."
+      },
+      {
+        "ja": "窓を開けてもいいですか。",
+        "en": "May I open the window?"
+      },
+      {
+        "ja": "もっと早く出発すべきだった。",
+        "en": "I should have left earlier."
+      },
+      {
+        "ja": "彼女は道に迷ったのかもしれない。",
+        "en": "She may have gotten lost."
+      },
+      {
+        "ja": "急がなくてもいいですよ。",
+        "en": "You don't have to hurry."
+      }
+    ]
+  },
+  {
+    "id": "sk-passive",
+    "cat": "shunkan",
+    "unit": "passive",
+    "title": "瞬間英作文：受動態",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "この寺は約400年前に建てられました。",
+        "en": "This temple was built about 400 years ago."
+      },
+      {
+        "ja": "英語は多くの国で話されています。",
+        "en": "English is spoken in many countries."
+      },
+      {
+        "ja": "その試合は雨で中止されました。",
+        "en": "The game was canceled because of the rain."
+      },
+      {
+        "ja": "私は知らない人に話しかけられました。",
+        "en": "I was spoken to by a stranger."
+      },
+      {
+        "ja": "新しい体育館が今建設中です。",
+        "en": "A new gym is being built now."
+      },
+      {
+        "ja": "宿題はもう提出されました。",
+        "en": "The homework has already been handed in."
+      },
+      {
+        "ja": "その山は雪でおおわれていました。",
+        "en": "The mountain was covered with snow."
+      },
+      {
+        "ja": "この部屋は毎日掃除されなければなりません。",
+        "en": "This room must be cleaned every day."
+      }
+    ]
+  },
+  {
+    "id": "sk-infinitive",
+    "cat": "shunkan",
+    "unit": "infinitive",
+    "title": "瞬間英作文：不定詞",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "私は将来カナダに住みたいです。",
+        "en": "I want to live in Canada in the future."
+      },
+      {
+        "ja": "英語を毎日話すことは大切です。",
+        "en": "It is important to speak English every day."
+      },
+      {
+        "ja": "私は本を買うために本屋へ行きました。",
+        "en": "I went to the bookstore to buy a book."
+      },
+      {
+        "ja": "何か飲むものはありますか。",
+        "en": "Do you have anything to drink?"
+      },
+      {
+        "ja": "その知らせを聞いて驚きました。",
+        "en": "I was surprised to hear the news."
+      },
+      {
+        "ja": "母は私に部屋を掃除するように言いました。",
+        "en": "My mother told me to clean my room."
+      },
+      {
+        "ja": "この問題は難しすぎて解けません。",
+        "en": "This problem is too difficult to solve."
+      },
+      {
+        "ja": "どこで降りればいいか教えてください。",
+        "en": "Please tell me where to get off."
+      }
+    ]
+  },
+  {
+    "id": "sk-gerund",
+    "cat": "shunkan",
+    "unit": "gerund",
+    "title": "瞬間英作文：動名詞",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "私は写真を撮るのが好きです。",
+        "en": "I like taking pictures."
+      },
+      {
+        "ja": "彼は昨年タバコをやめました。",
+        "en": "He stopped smoking last year."
+      },
+      {
+        "ja": "窓を開けてもかまいませんか。",
+        "en": "Do you mind opening the window?"
+      },
+      {
+        "ja": "お会いできるのを楽しみにしています。",
+        "en": "I'm looking forward to seeing you."
+      },
+      {
+        "ja": "彼女はさよならも言わずに出て行きました。",
+        "en": "She left without saying goodbye."
+      },
+      {
+        "ja": "朝早く起きることに慣れています。",
+        "en": "I'm used to getting up early."
+      },
+      {
+        "ja": "あの映画は見る価値があります。",
+        "en": "That movie is worth watching."
+      },
+      {
+        "ja": "鍵をかけたのを覚えていますか。",
+        "en": "Do you remember locking the door?"
+      }
+    ]
+  },
+  {
+    "id": "sk-participle",
+    "cat": "shunkan",
+    "unit": "participle",
+    "title": "瞬間英作文：分詞",
+    "lv": 2,
+    "items": [
+      {
+        "ja": "ベンチに座っている男性は私の父です。",
+        "en": "The man sitting on the bench is my father."
+      },
+      {
+        "ja": "これは日本で作られた車です。",
+        "en": "This is a car made in Japan."
+      },
+      {
+        "ja": "その試合はわくわくするものでした。",
+        "en": "The game was exciting."
+      },
+      {
+        "ja": "私は髪を切ってもらいました。",
+        "en": "I had my hair cut."
+      },
+      {
+        "ja": "彼女は目を閉じて音楽を聴いていました。",
+        "en": "She was listening to music with her eyes closed."
+      },
+      {
+        "ja": "駅へ歩いているときに、旧友に会いました。",
+        "en": "Walking to the station, I met an old friend."
+      },
+      {
+        "ja": "割れた窓を直さなければならない。",
+        "en": "We have to fix the broken window."
+      },
+      {
+        "ja": "何と言えばいいかわからず、黙っていました。",
+        "en": "Not knowing what to say, I kept quiet."
+      }
+    ]
+  },
+  {
+    "id": "sk-relative",
+    "cat": "shunkan",
+    "unit": "relative",
+    "title": "瞬間英作文：関係詞",
+    "lv": 2,
+    "items": [
+      {
+        "ja": "私には東京に住んでいる兄がいます。",
+        "en": "I have a brother who lives in Tokyo."
+      },
+      {
+        "ja": "これは私が昨日買った本です。",
+        "en": "This is the book I bought yesterday."
+      },
+      {
+        "ja": "ここは私が生まれた町です。",
+        "en": "This is the town where I was born."
+      },
+      {
+        "ja": "あなたが言ったことは本当です。",
+        "en": "What you said is true."
+      },
+      {
+        "ja": "彼が遅れた理由を知っていますか。",
+        "en": "Do you know the reason why he was late?"
+      },
+      {
+        "ja": "父が働いている会社は広島にあります。",
+        "en": "The company my father works for is in Hiroshima."
+      },
+      {
+        "ja": "彼女には英語の先生をしている姉がいて、その姉は京都に住んでいます。",
+        "en": "She has a sister, who teaches English in Kyoto."
+      },
+      {
+        "ja": "好きなものを何でも食べていいですよ。",
+        "en": "You can eat whatever you like."
+      }
+    ]
+  },
+  {
+    "id": "sk-comparison",
+    "cat": "shunkan",
+    "unit": "comparison",
+    "title": "瞬間英作文：比較",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "今日は昨日より寒いです。",
+        "en": "It is colder today than yesterday."
+      },
+      {
+        "ja": "これはクラスで一番人気のある歌です。",
+        "en": "This is the most popular song in the class."
+      },
+      {
+        "ja": "私の弟は私と同じくらいの背の高さです。",
+        "en": "My brother is as tall as I am."
+      },
+      {
+        "ja": "この本はあの本ほど面白くありません。",
+        "en": "This book is not as interesting as that one."
+      },
+      {
+        "ja": "できるだけ早く返事をください。",
+        "en": "Please reply as soon as possible."
+      },
+      {
+        "ja": "練習すればするほど上手になります。",
+        "en": "The more you practice, the better you get."
+      },
+      {
+        "ja": "彼女は私の3倍の本を持っています。",
+        "en": "She has three times as many books as I do."
+      },
+      {
+        "ja": "富士山は日本のどの山よりも高い。",
+        "en": "Mt. Fuji is higher than any other mountain in Japan."
+      }
+    ]
+  },
+  {
+    "id": "sk-subjunctive",
+    "cat": "shunkan",
+    "unit": "subjunctive",
+    "title": "瞬間英作文：仮定法",
+    "lv": 2,
+    "items": [
+      {
+        "ja": "もし私が鳥だったら、空を飛べるのに。",
+        "en": "If I were a bird, I could fly."
+      },
+      {
+        "ja": "もっとお金があればなあ。",
+        "en": "I wish I had more money."
+      },
+      {
+        "ja": "もし時間があったら、手伝ってあげるのに。",
+        "en": "If I had time, I would help you."
+      },
+      {
+        "ja": "もっと早く起きていたら、電車に間に合ったのに。",
+        "en": "If I had gotten up earlier, I would have caught the train."
+      },
+      {
+        "ja": "彼はまるで何でも知っているかのように話す。",
+        "en": "He talks as if he knew everything."
+      },
+      {
+        "ja": "あなたの助けがなかったら、成功しなかったでしょう。",
+        "en": "Without your help, I wouldn't have succeeded."
+      },
+      {
+        "ja": "もう寝る時間ですよ。",
+        "en": "It's time you went to bed."
+      },
+      {
+        "ja": "学生時代にもっと英語を勉強しておけばよかった。",
+        "en": "I wish I had studied English harder in school."
+      }
+    ]
+  },
+  {
+    "id": "sk-speech",
+    "cat": "shunkan",
+    "unit": "speech",
+    "title": "瞬間英作文：話法・時制の一致",
+    "lv": 3,
+    "items": [
+      {
+        "ja": "彼は疲れていると言いました。",
+        "en": "He said that he was tired."
+      },
+      {
+        "ja": "彼女は私に忙しいかどうか尋ねました。",
+        "en": "She asked me if I was busy."
+      },
+      {
+        "ja": "先生は私たちに静かにするように言いました。",
+        "en": "The teacher told us to be quiet."
+      },
+      {
+        "ja": "彼はその本を読んだことがあると言いました。",
+        "en": "He said he had read the book."
+      },
+      {
+        "ja": "母は私にどこへ行くのか尋ねました。",
+        "en": "My mother asked me where I was going."
+      },
+      {
+        "ja": "彼女は翌日来ると言いました。",
+        "en": "She said she would come the next day."
+      },
+      {
+        "ja": "医者は私に夜更かししないように言いました。",
+        "en": "The doctor told me not to stay up late."
+      },
+      {
+        "ja": "彼は私に一緒に昼食を食べようと提案しました。",
+        "en": "He suggested that we have lunch together."
+      }
+    ]
+  },
+  {
+    "id": "sk-article",
+    "cat": "shunkan",
+    "unit": "article",
+    "title": "瞬間英作文：冠詞・名詞",
+    "lv": 3,
+    "items": [
+      {
+        "ja": "私は週に一度ピアノを弾きます。",
+        "en": "I play the piano once a week."
+      },
+      {
+        "ja": "彼女はバスで学校に通っています。",
+        "en": "She goes to school by bus."
+      },
+      {
+        "ja": "太陽は東から昇ります。",
+        "en": "The sun rises in the east."
+      },
+      {
+        "ja": "家具をいくつか買いました。",
+        "en": "I bought some furniture."
+      },
+      {
+        "ja": "アドバイスを一つしてもいいですか。",
+        "en": "Can I give you a piece of advice?"
+      },
+      {
+        "ja": "私は時給1,000円で働いています。",
+        "en": "I work for 1,000 yen an hour."
+      },
+      {
+        "ja": "彼は昨日から入院しています。",
+        "en": "He has been in the hospital since yesterday."
+      },
+      {
+        "ja": "お金持ちが必ずしも幸せとは限りません。",
+        "en": "The rich are not always happy."
+      }
+    ]
+  },
+  {
+    "id": "sk-preposition",
+    "cat": "shunkan",
+    "unit": "preposition",
+    "title": "瞬間英作文：前置詞",
+    "lv": 2,
+    "items": [
+      {
+        "ja": "会議は月曜日の午前10時に始まります。",
+        "en": "The meeting starts at ten on Monday morning."
+      },
+      {
+        "ja": "金曜日までにレポートを提出してください。",
+        "en": "Please hand in your report by Friday."
+      },
+      {
+        "ja": "私は5時まで職員室にいます。",
+        "en": "I'll be in the staff room until five."
+      },
+      {
+        "ja": "彼は夏休みの間ずっとアルバイトをしていた。",
+        "en": "He worked part-time during the summer vacation."
+      },
+      {
+        "ja": "このかばんは革でできています。",
+        "en": "This bag is made of leather."
+      },
+      {
+        "ja": "駅の向かいにコンビニがあります。",
+        "en": "There is a convenience store across from the station."
+      },
+      {
+        "ja": "私はその計画に賛成です。",
+        "en": "I am in favor of the plan."
+      },
+      {
+        "ja": "彼女は友達の間でとても人気があります。",
+        "en": "She is very popular among her friends."
+      }
+    ]
+  },
+  {
+    "id": "sk-conjunction",
+    "cat": "shunkan",
+    "unit": "conjunction",
+    "title": "瞬間英作文：接続詞",
+    "lv": 1,
+    "items": [
+      {
+        "ja": "雨が降っていたので、家にいました。",
+        "en": "I stayed home because it was raining."
+      },
+      {
+        "ja": "疲れていたけれど、宿題を終わらせました。",
+        "en": "Although I was tired, I finished my homework."
+      },
+      {
+        "ja": "急ぎなさい、そうしないと遅れますよ。",
+        "en": "Hurry up, or you'll be late."
+      },
+      {
+        "ja": "彼が来るまでここで待ちます。",
+        "en": "I'll wait here until he comes."
+      },
+      {
+        "ja": "家に着いたらすぐに電話します。",
+        "en": "I'll call you as soon as I get home."
+      },
+      {
+        "ja": "彼はとても親切なので、みんなに好かれています。",
+        "en": "He is so kind that everyone likes him."
+      },
+      {
+        "ja": "暗くならないうちに帰りましょう。",
+        "en": "Let's go home before it gets dark."
+      },
+      {
+        "ja": "彼女は歌だけでなくダンスも上手です。",
+        "en": "She is good at not only singing but also dancing."
+      }
+    ]
+  },
+  {
+    "id": "sk-inversion",
+    "cat": "shunkan",
+    "unit": "inversion",
+    "title": "瞬間英作文：倒置・強調",
+    "lv": 3,
+    "items": [
+      {
+        "ja": "こんな美しい夕日は見たことがない。",
+        "en": "Never have I seen such a beautiful sunset."
+      },
+      {
+        "ja": "私が彼に会ったのは昨日でした。",
+        "en": "It was yesterday that I met him."
+      },
+      {
+        "ja": "家に着いてはじめて鍵をなくしたことに気づいた。",
+        "en": "Not until I got home did I notice I had lost my key."
+      },
+      {
+        "ja": "私はめったに外食しません。",
+        "en": "I seldom eat out."
+      },
+      {
+        "ja": "彼が来るとは夢にも思わなかった。",
+        "en": "Little did I dream that he would come."
+      },
+      {
+        "ja": "彼女は本当にそのテストに合格したんです。",
+        "en": "She did pass the test."
+      },
+      {
+        "ja": "私も行きたいです。―私もです。",
+        "en": "I want to go too. So do I."
+      },
+      {
+        "ja": "ここに君の探していた本があるよ。",
+        "en": "Here is the book you were looking for."
+      }
+    ]
+  },
+  {
+    "id": "sk-question",
+    "cat": "shunkan",
+    "unit": "question",
+    "title": "瞬間英作文：疑問文・間接疑問",
+    "lv": 2,
+    "items": [
+      {
+        "ja": "駅までどのくらいかかりますか。",
+        "en": "How long does it take to get to the station?"
+      },
+      {
+        "ja": "彼がどこに住んでいるか知っていますか。",
+        "en": "Do you know where he lives?"
+      },
+      {
+        "ja": "どのくらいの頻度で運動しますか。",
+        "en": "How often do you exercise?"
+      },
+      {
+        "ja": "あなたは疲れていますよね。",
+        "en": "You're tired, aren't you?"
+      },
+      {
+        "ja": "なぜ英語の先生になろうと思ったのですか。",
+        "en": "What made you decide to become an English teacher?"
+      },
+      {
+        "ja": "何時に始まるか教えていただけますか。",
+        "en": "Could you tell me what time it starts?"
+      },
+      {
+        "ja": "彼女は何をしていると思いますか。",
+        "en": "What do you think she is doing?"
+      },
+      {
+        "ja": "コーヒーと紅茶、どちらがいいですか。",
+        "en": "Which would you like, coffee or tea?"
+      }
+    ]
+  }
+]

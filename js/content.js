@@ -6,6 +6,8 @@ export const unitById = {};
 export const questionById = {};
 export const prompts = [];   // ライティングのお題
 export const promptById = {};
+export const topics = [];    // スピーキングのお題
+export const topicById = {};
 export const words = [];
 export const wordById = {};
 
@@ -21,6 +23,9 @@ export async function loadAll() {
   try {
     for (const p of await (await fetch('data/writing/prompts.json')).json()) { prompts.push(p); promptById[p.id] = p; }
   } catch (e) { console.warn('お題を読み込めませんでした', e); }
+  try {
+    for (const t of await (await fetch('data/speaking/topics.json')).json()) { topics.push(t); topicById[t.id] = t; }
+  } catch (e) { console.warn('スピーキングのお題を読み込めませんでした', e); }
   const vs = await Promise.all(idx.vocab.map(f => fetch(`data/vocab/${f}.json`).then(r => r.json())));
   for (const list of vs) for (const w of list) {
     if (wordById[w.id]) continue;

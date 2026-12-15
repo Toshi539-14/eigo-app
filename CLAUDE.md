@@ -17,6 +17,7 @@
 ├── data/grammar/*.json    … 文法16単元（解説・問題）。形式は docs/content-format.md
 ├── data/vocab/v1〜v4.json … 単語400語
 ├── data/writing/prompts.json … ライティングのお題44題
+├── data/speaking/topics.json … スピーキングのお題（面接形式・即興スピーチ・瞬間英作文）
 ├── tools/check.py / review.py … 教材の点検 / 添削の補助
 ├── data/index.json        … 読み込む単元・単語ファイルの一覧
 ├── sw.js / manifest       … オフライン対応・ホーム画面に追加
@@ -46,7 +47,7 @@
 2. `state.json` を読み、連続日数・学習時間・単元別の正答率・単語の定着・ミスの傾向（answers の q から data/grammar の point を引く）を日本語で短くまとめる。
 
 ### 「添削して」「説明をチェックして」（毎回この手順で）
-アプリで「提出」されたもの（ライティング・生徒に説明・単語の例文）を添削する。提出物は `eigo-data/submissions/<id>.json` に1件1ファイル。**アプリは新しいファイルを作るだけ**で、Claude Code は feedback を書き込んで status を reviewed にする。
+アプリで「提出」されたもの（ライティング・生徒に説明・単語の例文・スピーキングの書き起こし）を添削する。提出物は `eigo-data/submissions/<id>.json` に1件1ファイル。**アプリは新しいファイルを作るだけ**で、Claude Code は feedback を書き込んで status を reviewed にする。
 
 1. `python3 tools/review.py pull` → `python3 tools/review.py list` で添削待ちを確認（0件ならそう伝えて終わり）
 2. 1件ずつ `python3 tools/review.py show <id>` でお題・答案・前の版（書き直しの場合）を読む
@@ -68,11 +69,13 @@ basics=文型・品詞 / tense=時制 / modal=助動詞 / passive=受動態 / in
 | 英検2級 要約 `eiken-summary` | 内容 4 / 構成 4 / 語彙 4 / 文法 4 | 16 |
 | 和文英訳 `wabun` | 文構造・文法 5 / 語彙・語法 3 / 意味の正確さ 2 | 10 |
 | 自由英作文 `jiyu` | 内容 5 / 構成 5 / 語彙 5 / 文法 5 | 20 |
+| スピーキング 面接形式 `interview` | No.1 5 / No.2 5 / No.3 5 / No.4 5 / アティチュード 3 | 23 |
+| スピーキング 即興スピーチ `speech` | 内容 5 / 構成 5 / 語彙・文法 5 / 流暢さ・量 5 | 20 |
 
 - 英検の観点は英検の公表している観点に合わせる（内容＝課題に沿った意見と理由・要点を押さえているか、構成＝論理的な流れ・つなぎ言葉、語彙＝適切で多様な語、文法＝正確で多様な文）。語数の目安から大きく外れたら内容・構成で減点し、comment に理由を書く。要約は「本文の言い換え」ができているか（本文の丸写しは語彙で減点）。
 - 和文英訳は「受験の採点者がどこで何点引くか」を comment に具体的に書く。
 - comment には**減点理由**を必ず書く（満点なら「減点なし」と理由）。
-- 説明の練習（explain）と単語の例文（sentence）は点数でなく `grade`：A＝そのまま使える／B＝少し直せば使える／C＝考え方・使い方を直す必要あり。
+- 説明の練習（explain）、単語の例文（sentence）、スピーキングの瞬間英作文（`shunkan`）と英語日記（`diary`）は点数でなく `grade`：A＝そのまま使える／B＝少し直せば使える／C＝考え方・使い方を直す必要あり。
 
 #### feedback の形（JSON）
 ```json
@@ -94,7 +97,18 @@ basics=文型・品詞 / tense=時制 / modal=助動詞 / passive=受動態 / in
 - writing：score・summary・model は必須。grade は不要。
 - explain：grade・summary 必須。errors には説明の**内容の誤り**（英文法として間違った説明）を入れ、original に本人の説明の該当部分、corrected に正しい説明、unit にその単元。足りない観点（pitfalls）は summary に。model には「授業でそのまま話せる説明例」を入れる。
 - sentence：grade・summary 必須。英文の誤りは errors、より自然な言い方は better、model に例文1〜2つ。
+- speaking（type が speaking。meta.cat で種類が分かる）：
+  - 書き起こしは**音声認識**。句読点・大文字・明らかな聞き間違いでは減点しない（聞き間違いらしいものは summary で一言ふれる）。言いよどみ（uh など）は流暢さの参考にとどめる。
+  - interview：No.1〜4 の答えを、お題に入っている模範解答と比べて採点。英検の二次と同じく「質問に正面から答えているか」「理由があるか」「文法・語彙」を見る。アティチュードは応答の長さ・積極性から推測（音声のみなので 2〜3 を基本に）。model には No.1〜4 の模範応答を、本人の内容を生かして書く。
+  - speech：model に、本人の話の内容を生かした1分間スピーチ（120〜150語）を書く。
+  - shunkan：8文それぞれ正誤を見て、誤りは errors（unit はその単元）。grade と、言えなかった文の言い方を better に。
+  - diary：英語で言えなかった・不自然だった表現を better に多めに入れ、model に日記の内容を自然な英語にしたもの（5〜8文）を書く。
+  - 2回目以降（version 2 以上）は、前回の版と比べて**伸びた点**を summary の最初に書く。
+  - better は「話し言葉として自然な言い方」（書き言葉に寄せすぎない）。
 - 先生として生徒に説明できるようになることが目的なので、explanation は「なぜそうなるか」まで書く。
 
+### 「記録を見て」でスピーキングもまとめる
+state.json の days[日付].speak = { en: 'yes'|'ja'|'no', min } が「通勤で英語を話したか」の記録。直近30日の英語で話した日数・分数も報告する。
+
 ## 今後の予定
-- 段階3：スピーキング（Claude 音声モード用の指示文、書き起こしの貼り付け、前回との比較、音声日記との連携）
+- 段階1〜3は完成（2026-12）。使いながら教材の追加・修正をする

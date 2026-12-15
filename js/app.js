@@ -7,6 +7,7 @@ import * as sync from './sync.js';
 import { $main, $sync, esc, bold, md, toast, lvbar, markTag, render, go } from './ui.js';
 import * as subs from './subs.js';
 import * as W from './writing.js';
+import * as S from './speaking.js';
 
 // ---------- 学習時間の計測（操作が続いている間だけ数える） ----------
 let lastActivity = Date.now();
@@ -51,20 +52,23 @@ const routes = {
   'write': W.writePage,
   'sub': W.subPage,
   'sentence': W.sentencePage,
+  'speaking': S.speakingHome,
+  'speak': S.speakPage,
+  'speak-help': S.speakHelp,
 };
 
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
   const [name, arg] = path.split('/');
   const params = Object.fromEntries(new URLSearchParams(query || ''));
-  studying = ['diag', 'unit', 'explain', 'quiz', 'vocab-session', 'write', 'sentence'].includes(name);
+  studying = ['diag', 'unit', 'explain', 'quiz', 'vocab-session', 'write', 'sentence', 'speak'].includes(name);
   currentRoute = name;
   (routes[name] || home)(decodeURIComponent(arg || ''), params);
 }
 window.addEventListener('hashchange', route);
 let currentRoute = '';
 // 添削が届いたら、ホームとライティング画面を描き直す
-subs.onChange(() => { if (['', 'writing'].includes(currentRoute)) route(); });
+subs.onChange(() => { if (['', 'writing', 'speaking'].includes(currentRoute)) route(); });
 
 // =====================================================
 // ホーム（今日のメニュー）
@@ -94,6 +98,8 @@ function home() {
   const st = C.unitStats(uid);
   const vq = C.vocabQueue(mode);
   const sug = W.suggestPrompt();
+  const ssug = S.suggestTopic();
+  const slog = S.speakLog();
   const grammarHref = st.read ? `#/quiz?unit=${uid}&n=8&flow=1` : `#/unit/${uid}?flow=1`;
 
   let steps;
@@ -103,7 +109,7 @@ function home() {
       ${step(2, done.grammar, `文法（5〜10分）：${esc(u.title)}`, `${isNext ? '<span class="star">★授業の予習</span>　' : ''}${st.read ? '確認問題 8問' : '解説を読む → 確認問題 8問'}　${markTag(st.mark)} ${lvbar(st.level)}`, grammarHref, '始める')}
       ${sug ? step(3, done.writing, `ライティング（5分〜）：${W.CAT[sug.cat]}`, `${esc(sug.title)}　<span class="muted">書きかけは下書き保存できます</span>`, `#/write/${sug.id}`, '書く') : ''}
       <div class="card small row between"><span>時間があれば：<b>生徒に説明する練習</b>（${esc(u.title)}）${done.explain ? ' ✓' : ''}</span><a href="#/explain/${uid}">書く →</a></div>
-      <p class="muted small">※ スピーキングは段階3で追加されます。</p>`;
+      ${step('🚗', !!(done.speaking), `通勤スピーキング：${S.CAT[ssug.cat]}`, `${esc(ssug.title)}　<span class="muted">出発前に指示文をコピー → 車では話すだけ</span>${slog ? `<br>今日：${{ yes: '英語で話した', ja: '日本語だけ', no: '話さなかった' }[slog.en] || ''}${slog.min ? `（${slog.min}分）` : ''}` : ''}`, `#/speak/${ssug.id}`, '準備する')}`;
   } else {
     const wq = C.wrongQuestions(5);
     steps = `
@@ -722,6 +728,7 @@ function stats() {
         <div class="bar" style="margin-bottom:6px"><div style="width:${w / t * 100}%;background:var(--ng)"></div></div>`).join('')}` : ''}
     </div>
     ${W.writingStatsHtml()}
+    ${S.speakingStatsHtml()}
     ${s.diag.length ? `<div class="card"><h3 style="margin-top:0">診断テストの履歴</h3>
       ${s.diag.map(d => `<div class="small">${d.date}：${Object.values(d.sc).reduce((a, [c]) => a + c, 0)} / ${Object.values(d.sc).reduce((a, [, t]) => a + t, 0)}問</div>`).join('')}
       <a class="btn sub block" href="#/diag?restart=1">診断テストを受け直す</a></div>` : ''}
@@ -767,7 +774,7 @@ function settings() {
       <input type="file" id="import" accept="application/json">
     </div>
     <a class="btn ghost block" href="#/help">使い方</a>
-    <p class="muted small center" style="margin-top:16px">英語トレーニング 段階2</p>
+    <p class="muted small center" style="margin-top:16px">英語トレーニング 段階3</p>
   `, 'settings');
 
   $main.querySelectorAll('[data-next]').forEach(cb => cb.onchange = () => {
