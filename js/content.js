@@ -4,6 +4,8 @@ import * as store from './store.js';
 export const units = [];      // 文法単元（no 順）
 export const unitById = {};
 export const questionById = {};
+export const prompts = [];   // ライティングのお題
+export const promptById = {};
 export const words = [];
 export const wordById = {};
 
@@ -16,6 +18,9 @@ export async function loadAll() {
     unitById[u.id] = u;
     for (const q of u.questions) { q.unit = u.id; questionById[q.id] = q; }
   }
+  try {
+    for (const p of await (await fetch('data/writing/prompts.json')).json()) { prompts.push(p); promptById[p.id] = p; }
+  } catch (e) { console.warn('お題を読み込めませんでした', e); }
   const vs = await Promise.all(idx.vocab.map(f => fetch(`data/vocab/${f}.json`).then(r => r.json())));
   for (const list of vs) for (const w of list) {
     if (wordById[w.id]) continue;

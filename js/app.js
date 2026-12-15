@@ -4,55 +4,9 @@ import * as C from './content.js';
 import * as srs from './srs.js';
 import * as sync from './sync.js';
 
-const $main = document.getElementById('main');
-const $title = document.getElementById('title');
-const $sync = document.getElementById('sync');
-
-// ---------- 小さな道具 ----------
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const bold = s => s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-
-function md(text) {
-  return String(text || '').split(/\n\s*\n/).map(block => {
-    const lines = block.split('\n');
-    return lines.map(l => {
-      if (l.startsWith('> ')) return `<div class="ex">${bold(esc(l.slice(2)))}</div>`;
-      return l.trim() ? `<p>${bold(esc(l))}</p>` : '';
-    }).join('');
-  }).join('');
-}
-
-function toast(msg) {
-  const t = document.createElement('div');
-  t.className = 'toast';
-  t.textContent = msg;
-  document.body.appendChild(t);
-  setTimeout(() => t.remove(), 2200);
-}
-
-function speak(text) {
-  if (!('speechSynthesis' in window)) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'en-US';
-  u.rate = 0.9;
-  speechSynthesis.speak(u);
-}
-window.__speak = speak;
-
-function lvbar(n) {
-  return `<span class="lvbar">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
-}
-const markTag = m => `<span class="mark ${m || 'null'}">${C.MARK[m || null]}</span>`;
-
-function render(title, html, nav) {
-  $title.textContent = title;
-  $main.innerHTML = html;
-  window.scrollTo(0, 0);
-  document.querySelectorAll('nav.bottom a').forEach(a => a.classList.toggle('active', a.dataset.nav === nav));
-}
-
-function go(hash) { location.hash = hash; }
+import { $main, $sync, esc, bold, md, toast, lvbar, markTag, render, go } from './ui.js';
+import * as subs from './subs.js';
+import * as W from './writing.js';
 
 // ---------- 学習時間の計測（操作が続いている間だけ数える） ----------
 let lastActivity = Date.now();
@@ -93,16 +47,24 @@ const routes = {
   'stats': stats,
   'settings': settings,
   'help': help,
+  'writing': W.writingHome,
+  'write': W.writePage,
+  'sub': W.subPage,
+  'sentence': W.sentencePage,
 };
 
 function route() {
   const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
   const [name, arg] = path.split('/');
   const params = Object.fromEntries(new URLSearchParams(query || ''));
-  studying = ['diag', 'unit', 'explain', 'quiz', 'vocab-session'].includes(name);
+  studying = ['diag', 'unit', 'explain', 'quiz', 'vocab-session', 'write', 'sentence'].includes(name);
+  currentRoute = name;
   (routes[name] || home)(decodeURIComponent(arg || ''), params);
 }
 window.addEventListener('hashchange', route);
+let currentRoute = '';
+// 添削が届いたら、ホームとライティング画面を描き直す
+subs.onChange(() => { if (['', 'writing'].includes(currentRoute)) route(); });
 
 // =====================================================
 // ホーム（今日のメニュー）
@@ -122,6 +84,8 @@ function home() {
     const ago = store.daysBetween(lastDiag.date, store.today());
     if (ago >= 30) banner = `<div class="banner"><b>前回の診断から${ago}日たちました</b><br><span class="small">受け直して伸びを確認しましょう。</span><a class="btn block" href="#/diag">診断テストを受け直す</a></div>`;
   }
+  const unseen = subs.unseenReviewed();
+  if (unseen.length) banner += `<div class="banner info"><b>🆕 添削が届いています（${unseen.length}件）</b><a class="btn block" href="${unseen.length === 1 ? `#/sub/${unseen[0].id}` : '#/writing'}">見る</a></div>`;
   if (!sync.configured()) banner += `<div class="banner info small">記録はこのスマホの中だけに保存されています。<a href="#/settings">設定</a>で GitHub と同期すると、Mac の Claude Code からも見られるようになり、バックアップにもなります。</div>`;
 
   const uid = C.pickUnit();
@@ -129,6 +93,7 @@ function home() {
   const isNext = (s.settings.nextUnits || []).includes(uid);
   const st = C.unitStats(uid);
   const vq = C.vocabQueue(mode);
+  const sug = W.suggestPrompt();
   const grammarHref = st.read ? `#/quiz?unit=${uid}&n=8&flow=1` : `#/unit/${uid}?flow=1`;
 
   let steps;
@@ -136,8 +101,9 @@ function home() {
     steps = `
       ${step(1, done.vocab, '単語（約5分）', `復習 ${vq.reviews.length}語 ＋ 新しい語 ${vq.fresh.length}語`, '#/vocab-session?flow=1', vq.reviews.length + vq.fresh.length === 0 ? '今日の単語はありません' : '始める')}
       ${step(2, done.grammar, `文法（5〜10分）：${esc(u.title)}`, `${isNext ? '<span class="star">★授業の予習</span>　' : ''}${st.read ? '確認問題 8問' : '解説を読む → 確認問題 8問'}　${markTag(st.mark)} ${lvbar(st.level)}`, grammarHref, '始める')}
-      ${step(3, done.explain, '生徒に説明する練習（約5分）', `「${esc(u.title)}」を自分の言葉で説明して保存します`, `#/explain/${uid}`, '書く')}
-      <p class="muted small">※ ライティング・スピーキングは段階2・3で、この3番目に追加されます。</p>`;
+      ${sug ? step(3, done.writing, `ライティング（5分〜）：${W.CAT[sug.cat]}`, `${esc(sug.title)}　<span class="muted">書きかけは下書き保存できます</span>`, `#/write/${sug.id}`, '書く') : ''}
+      <div class="card small row between"><span>時間があれば：<b>生徒に説明する練習</b>（${esc(u.title)}）${done.explain ? ' ✓' : ''}</span><a href="#/explain/${uid}">書く →</a></div>
+      <p class="muted small">※ スピーキングは段階3で追加されます。</p>`;
   } else {
     const wq = C.wrongQuestions(5);
     steps = `
@@ -436,17 +402,33 @@ function explainPage(uid) {
   if (!u) return go('#/grammar');
   const s = store.get();
   const cur = s.explains[uid];
+  const explSubs = subs.byRef('explain', uid);
   render(u.title, `
     ${unitTabs(uid, 'explain')}
     <div class="card">
       <h3 style="margin-top:0">生徒に説明する練習</h3>
       <p>${esc(u.explainTask)}</p>
-      <p class="muted small">解説を見ずに、授業で話すつもりで書いてみましょう。例文も1つ入れると◎。<br>保存した説明は、段階2から Claude Code に「添削して」と頼むと正確さをチェックしてもらえます。</p>
+      <p class="muted small">解説を見ずに、授業で話すつもりで書いてみましょう。例文も1つ入れると◎。<br>「添削に出す」と、Claude Code に「添削して」と頼んだときに正確さをチェックしてもらえます。</p>
       <textarea id="tx" placeholder="例：現在完了は「過去のことが今とつながっている」ときに使います。たとえば…">${esc(cur?.text || '')}</textarea>
       ${cur ? `<div class="muted small">最終保存：${new Date(cur.t).toLocaleString('ja-JP')}</div>` : ''}
-      <button class="block" id="save">保存する</button>
+      <div class="row" style="margin-top:8px"><button class="sub grow" id="save">保存する</button><button class="grow" id="send">添削に出す</button></div>
     </div>
+    ${explSubs.length ? `<div class="card"><h3 style="margin-top:0">添削に出した説明</h3><div class="list">
+      ${explSubs.map(x => `<a class="item" href="#/sub/${x.id}"><span class="grow small">${x.createdDate}・${x.version > 1 ? `${x.version}回目` : '初回'}</span>${W.statusTag(x)}</a>`).join('')}</div></div>` : ''}
   `, 'grammar');
+  document.getElementById('send').onclick = () => {
+    const text = document.getElementById('tx').value.trim();
+    if (!text) return toast('説明を書いてから提出してください');
+    s.explains[uid] = { text, t: Date.now() };
+    store.countItem();
+    store.markDone('explain');
+    const sub = subs.submit({
+      type: 'explain', ref: uid, title: `生徒に説明：${u.title}`, answer: text,
+      prompt: u.explainTask, parent: explSubs[0]?.id || null,
+    });
+    toast('添削に出しました');
+    go(`#/sub/${sub.id}`);
+  };
   document.getElementById('save').onclick = () => {
     const text = document.getElementById('tx').value.trim();
     if (!text) return toast('説明を書いてから保存してください');
@@ -632,11 +614,15 @@ function vocabSession(_, params) {
     });
   };
   const finish = () => {
+    const studied = [...new Map(queue.map(x => [x.w.id, x.w])).values()].slice(0, 12);
     store.markDone('vocab');
     if (mode === 'short') store.markDone('short');
     sync.syncSoon();
     render('単語', `
       <div class="card center"><div class="big">${count}</div><div class="muted">語を学習しました</div></div>
+      <details class="card"><summary><b>今日の語で例文を作る（添削つき）</b></summary>
+        <div class="list">${studied.map(w => `<a class="item" href="#/sentence/${encodeURIComponent(w.id)}"><span class="grow">${esc(w.w)}</span><span class="muted small">${esc(w.ja)}</span></a>`).join('')}</div>
+      </details>
       ${params.flow ? '<a class="btn block" href="#/">次：文法へ（今日のメニュー）</a>' : '<a class="btn block" href="#/">今日のメニューへ</a>'}
     `, 'vocab');
   };
@@ -654,7 +640,7 @@ function wordList(_, params) {
     <div class="card list" style="margin-top:10px">
       ${list.map(w => `<details style="padding:8px 0;border-bottom:1px solid var(--line)">
         <summary><b>${esc(w.w)}</b> <span class="muted small">${esc(w.pos)} ${esc(w.ja)}</span> <span class="small" style="float:right">${label[srs.stage(s.srs[w.id])]}</span></summary>
-        <div class="small" style="margin-top:6px">${esc(w.ex)}<br><span class="muted">${esc(w.exJa)}</span><br>${(w.col || []).map(esc).join(' / ')}${w.note ? `<br>💡 ${esc(w.note)}` : ''}</div>
+        <div class="small" style="margin-top:6px">${esc(w.ex)}<br><span class="muted">${esc(w.exJa)}</span><br>${(w.col || []).map(esc).join(' / ')}${w.note ? `<br>💡 ${esc(w.note)}` : ''}<br><a href="#/sentence/${encodeURIComponent(w.id)}">✍️ この語で例文を作る</a></div>
       </details>`).join('')}
     </div>
   `, 'vocab');
@@ -735,6 +721,7 @@ function stats() {
         <div class="small">${esc(C.unitById[u]?.title || u)}　${w}/${t}問まちがい</div>
         <div class="bar" style="margin-bottom:6px"><div style="width:${w / t * 100}%;background:var(--ng)"></div></div>`).join('')}` : ''}
     </div>
+    ${W.writingStatsHtml()}
     ${s.diag.length ? `<div class="card"><h3 style="margin-top:0">診断テストの履歴</h3>
       ${s.diag.map(d => `<div class="small">${d.date}：${Object.values(d.sc).reduce((a, [c]) => a + c, 0)} / ${Object.values(d.sc).reduce((a, [, t]) => a + t, 0)}問</div>`).join('')}
       <a class="btn sub block" href="#/diag?restart=1">診断テストを受け直す</a></div>` : ''}
@@ -780,7 +767,7 @@ function settings() {
       <input type="file" id="import" accept="application/json">
     </div>
     <a class="btn ghost block" href="#/help">使い方</a>
-    <p class="muted small center" style="margin-top:16px">英語トレーニング 段階1</p>
+    <p class="muted small center" style="margin-top:16px">英語トレーニング 段階2</p>
   `, 'settings');
 
   $main.querySelectorAll('[data-next]').forEach(cb => cb.onchange = () => {

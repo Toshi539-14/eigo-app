@@ -1,0 +1,654 @@
+[
+  {
+    "id": "eo-01",
+    "cat": "eiken-opinion",
+    "title": "オンライン授業の拡大",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Some people say that high schools in Japan should offer more online classes. Do you agree with this opinion?",
+    "points": [
+      "Convenience",
+      "Communication",
+      "Technology"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 2,
+    "hint": "冒頭で I agree / I disagree with this opinion. と立場を明確にしましょう。First, ... Second, ... で理由を2つ述べ、それぞれに具体例（通学時間、友人との会話など）を1文加えると語数が安定します。最後は For these reasons, ... で意見を言い換えてまとめます。"
+  },
+  {
+    "id": "eo-02",
+    "cat": "eiken-opinion",
+    "title": "電気自動車の普及",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Do you think that more people will drive electric cars in the future?",
+    "points": [
+      "Cost",
+      "Environment",
+      "Technology"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 2,
+    "hint": "Yes/No型の質問なので I think that more people will ... / I do not think that ... で始めます。理由には電池技術の進歩や充電設備の整備など未来に向けた根拠を選ぶと説得力が増します。will を使った未来の表現と、because of ... / thanks to ... を活用しましょう。"
+  },
+  {
+    "id": "eo-03",
+    "cat": "eiken-opinion",
+    "title": "制服の廃止",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Some people say that high schools should stop requiring students to wear school uniforms. Do you agree with this opinion?",
+    "points": [
+      "Cost",
+      "Individuality",
+      "School rules"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 1,
+    "hint": "身近なテーマなので自分の経験を理由に使えます。ただし I like uniforms. のような感想ではなく、Uniforms can be expensive for families. のように一般論で書くのがコツです。結論では In conclusion, I (dis)agree that ... と冒頭の意見を繰り返します。"
+  },
+  {
+    "id": "eo-04",
+    "cat": "eiken-opinion",
+    "title": "キャッシュレス社会",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Do you think that cash will no longer be used in Japan in the future?",
+    "points": [
+      "Convenience",
+      "Safety",
+      "Elderly people"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 2,
+    "hint": "賛否どちらでも書けますが、反対側で書く場合は「高齢者」「災害時」など具体的な場面を挙げると理由が明確になります。Some people still ... / In case of ... などの表現が便利です。理由同士が重ならないよう観点を分けましょう。"
+  },
+  {
+    "id": "eo-05",
+    "cat": "eiken-opinion",
+    "title": "ボランティア活動の義務化",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Some people say that all high school students should do volunteer work. Do you agree with this opinion?",
+    "points": [
+      "Experience",
+      "Time",
+      "Community"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 1,
+    "hint": "意見→理由2つ→まとめの4段構成を守りましょう。賛成なら「社会経験」「地域とのつながり」、反対なら「勉強や部活の時間」「自発性が失われる」などが書きやすい観点です。It is important for students to ... の構文が使えます。"
+  },
+  {
+    "id": "eo-06",
+    "cat": "eiken-opinion",
+    "title": "在宅勤務の増加",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Do you think that the number of people who work from home will increase in the future?",
+    "points": [
+      "Technology",
+      "Communication",
+      "Work-life balance"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 2,
+    "hint": "the number of people ... increases（数が増える）と many people will ... を使い分けましょう。理由ではオンライン会議の普及や通勤時間の削減など具体的な利点・欠点を挙げます。Moreover, / In addition, で2つ目の理由をつなげると流れが自然です。"
+  },
+  {
+    "id": "eo-07",
+    "cat": "eiken-opinion",
+    "title": "ペットボトル飲料の販売禁止",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Some people say that the government should ban the sale of drinks in plastic bottles. Do you agree with this opinion?",
+    "points": [
+      "Environment",
+      "Convenience",
+      "Business"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 3,
+    "hint": "社会的なテーマでは「政府が禁止する」ことの影響を企業・消費者・環境の立場から考えます。反対の場合も環境問題を否定せず、Instead, recycling should be ... のように代案を示すと説得力が高まります。ban / reduce / plastic waste などの語を正確に使いましょう。"
+  },
+  {
+    "id": "eo-08",
+    "cat": "eiken-opinion",
+    "title": "外国人観光客の受け入れ",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Do you think that Japan should accept more foreign tourists?",
+    "points": [
+      "Economy",
+      "Culture",
+      "Overcrowding"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 2,
+    "hint": "賛成なら経済効果や文化交流、反対なら混雑やごみ問題などが理由になります。local businesses / cultural exchange / tourist spots などの語句を準備しておきましょう。最後に For these two reasons, ... で締めくくります。"
+  },
+  {
+    "id": "eo-09",
+    "cat": "eiken-opinion",
+    "title": "宿題へのAI利用",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Some people say that students should be allowed to use AI tools to help them with their homework. Do you agree with this opinion?",
+    "points": [
+      "Learning",
+      "Fairness",
+      "Future careers"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 3,
+    "hint": "新しいテーマですが構成は同じです。賛成なら「将来必要なスキル」、反対なら「自分で考える力が育たない」などが明確な理由になります。be allowed to ... / think for themselves などの表現を使い、理由ごとに具体例を1文添えましょう。"
+  },
+  {
+    "id": "eo-10",
+    "cat": "eiken-opinion",
+    "title": "子どものスマートフォン所持",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Some people say that children under the age of 12 should not have their own smartphones. Do you agree with this opinion?",
+    "points": [
+      "Safety",
+      "Health",
+      "Communication"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 1,
+    "hint": "「安全」は賛否どちらの理由にもなる観点です（緊急連絡ができる／危険なサイトに触れる）。自分の立場に合う使い方をしましょう。spend too much time on ... / contact their parents などの表現が役立ちます。"
+  },
+  {
+    "id": "eo-11",
+    "cat": "eiken-opinion",
+    "title": "週休3日制の導入",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Do you think that companies in Japan should introduce a four-day workweek?",
+    "points": [
+      "Productivity",
+      "Health",
+      "Cost"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 3,
+    "hint": "抽象度が高いテーマなので、まず理由を一般論で述べ、次の文で For example, ... と具体化する2文セットを意識しましょう。workers can rest more / companies may lose customers など、主語を明確にすると論理がはっきりします。"
+  },
+  {
+    "id": "eo-12",
+    "cat": "eiken-opinion",
+    "title": "地方移住の増加",
+    "instructions": "以下のTOPICについて、あなたの意見とその理由を2つ書きなさい。POINTSは理由を書く際の参考となる観点を示したものです。ただし、これら以外の観点から理由を書いてもかまいません。語数の目安は80語〜100語です。",
+    "question": "Do you think that more people will live in the countryside in the future?",
+    "points": [
+      "Cost of living",
+      "Jobs",
+      "Technology"
+    ],
+    "words": [
+      80,
+      100
+    ],
+    "lv": 3,
+    "hint": "「将来〜するか」型の質問です。賛成ならリモートワークや生活費の安さ、反対なら仕事の少なさや交通の不便さを理由にできます。It is cheaper to live in ... / There are fewer jobs in ... などの比較表現を活用しましょう。"
+  },
+  {
+    "id": "es-01",
+    "cat": "eiken-summary",
+    "title": "シェアサイクル",
+    "instructions": "以下の英文を読んで、その内容を英語で要約し、解答欄に記入しなさい。語数の目安は45語〜55語です。",
+    "passage": "In recent years, many cities around the world have introduced bike-sharing services. Users can rent a bicycle at one station by using a smartphone app and return it at another station. These services have become popular among both commuters and tourists.\n\nWhy do cities support such services? One reason is that bike sharing can reduce traffic jams and air pollution, because people use bicycles instead of cars for short trips. In addition, users do not have to worry about buying, storing, or repairing their own bicycles. Riding a bicycle is also a good form of exercise.\n\nHowever, bike-sharing services have some problems. Some users leave bicycles on sidewalks, which can be dangerous for people walking by. Also, the number of bicycle accidents may increase if riders do not follow traffic rules. To solve these problems, some cities have created more parking areas and started offering safety lessons for users.",
+    "words": [
+      45,
+      55
+    ],
+    "lv": 1,
+    "hint": "第1段落＝現状、第2段落＝利点、第3段落＝問題点と対策、という構成をそのまま3文程度にまとめます。具体例（修理や保管など）は convenient のような上位語にまとめましょう。本文の文をそのまま写さず、言い換え（reduce traffic → ease congestion など）を心がけます。"
+  },
+  {
+    "id": "es-02",
+    "cat": "eiken-summary",
+    "title": "食べ残しの持ち帰り",
+    "instructions": "以下の英文を読んで、その内容を英語で要約し、解答欄に記入しなさい。語数の目安は45語〜55語です。",
+    "passage": "In Japan, a large amount of food is thrown away every year even though it can still be eaten. Recently, some restaurants have started allowing customers to take home the food that they could not finish. The leftover food is put in special containers provided by the restaurant.\n\nThere are several benefits to this practice. Customers can enjoy the rest of their meal later at home, so they do not waste the money they have paid. Restaurants can also reduce the amount of garbage they produce, which lowers their costs. Moreover, it helps people become more aware of the problem of food waste.\n\nOn the other hand, some restaurant owners are worried about food safety. If customers keep the food for too long or leave it in a warm place, they might get sick, and the restaurant could be blamed. For this reason, some restaurants give customers advice on how to store the food and ask them to eat it on the same day.",
+    "words": [
+      45,
+      55
+    ],
+    "lv": 1,
+    "hint": "利点が3つ並んでいる段落は、customers と restaurants の両者にとって良い、のように抽象化して1文にまとめると語数を節約できます。逆接の段落は However, ... で始め、懸念と対策を because / so that でつなぎましょう。"
+  },
+  {
+    "id": "es-03",
+    "cat": "eiken-summary",
+    "title": "高齢者の雇用",
+    "instructions": "以下の英文を読んで、その内容を英語で要約し、解答欄に記入しなさい。語数の目安は45語〜55語です。",
+    "passage": "Today, more and more people in Japan continue working after the age of 65. Some companies have raised their retirement age, and others offer part-time jobs to older employees. This trend is expected to continue as society ages.\n\nHiring older workers has advantages for companies. Many older employees have knowledge and skills that they have gained over many years, and they can teach younger workers. In addition, since the number of young people is decreasing, companies can deal with the shortage of workers. For older people themselves, working can help them stay active and healthy.\n\nHowever, there are also some difficulties. Some jobs require a lot of physical strength, which can be hard for older people. Moreover, if older employees stay in high positions for a long time, young workers may have fewer chances to be promoted. Some companies are trying to solve these problems by creating flexible work schedules and new roles for older staff.",
+    "words": [
+      45,
+      55
+    ],
+    "lv": 2,
+    "hint": "企業側の利点と高齢者側の利点を区別して整理しましょう。問題点は「体力」と「若手の昇進」の2点、対策は「柔軟な勤務形態」です。While ..., ... や Although ... を使うと利点と欠点を1文で対比でき、語数を調整しやすくなります。"
+  },
+  {
+    "id": "es-04",
+    "cat": "eiken-summary",
+    "title": "セルフレジ",
+    "instructions": "以下の英文を読んで、その内容を英語で要約し、解答欄に記入しなさい。語数の目安は45語〜55語です。",
+    "passage": "In many supermarkets, self-checkout machines have become common. Customers scan the items they want to buy and pay by themselves without the help of a cashier. Some stores now have more self-checkout machines than regular checkout counters.\n\nThese machines have several merits. Stores can operate with fewer workers, which helps them save money at a time when it is difficult to find staff. Customers can also save time because lines at self-checkout machines often move faster. In addition, some people simply prefer not to talk with store staff.\n\nHowever, not everyone finds these machines easy to use. Some older customers feel confused by the screens and often need help. Stores have also reported that some customers forget to scan items or even steal them on purpose. To deal with these issues, many stores keep a few staff members near the machines to help customers and check their purchases.",
+    "words": [
+      45,
+      55
+    ],
+    "lv": 2,
+    "hint": "店側の利点（人件費・人手不足）と客側の利点（時間短縮）をそれぞれ短くまとめます。問題点は「使いにくさ」と「スキャン漏れ・盗難」、対策は「スタッフ配置」です。First / However / Therefore のようなつなぎ語で3段落の流れを明示しましょう。"
+  },
+  {
+    "id": "es-05",
+    "cat": "eiken-summary",
+    "title": "コミュニティ菜園",
+    "instructions": "以下の英文を読んで、その内容を英語で要約し、解答欄に記入しなさい。語数の目安は45語〜55語です。",
+    "passage": "In some cities, people who live in apartments have started growing vegetables in community gardens. These gardens are often built on empty land or on the roofs of buildings, and local residents share the space with one another.\n\nCommunity gardens offer several benefits. People can eat fresh vegetables that they have grown themselves, which is good for their health. Working in the garden also gives neighbors a chance to talk and get to know each other. Furthermore, children can learn where food comes from by helping to take care of the plants.\n\nHowever, running a community garden is not always easy. Someone has to water the plants and remove weeds regularly, and some members stop coming after a while. In addition, finding enough land in crowded cities can be difficult. To solve these problems, some groups make clear schedules for their members and work together with local schools and companies.",
+    "words": [
+      45,
+      55
+    ],
+    "lv": 2,
+    "hint": "利点は「健康」「近所づきあい」「子どもの学び」の3つです。語数が足りない場合以外は、health, community, education のように名詞で簡潔にまとめましょう。問題点と解決策は To solve these problems, ... の部分を必ず含めます。"
+  },
+  {
+    "id": "es-06",
+    "cat": "eiken-summary",
+    "title": "授業でのタブレット活用",
+    "instructions": "以下の英文を読んで、その内容を英語で要約し、解答欄に記入しなさい。語数の目安は45語〜55語です。",
+    "passage": "Many schools in Japan now give each student a tablet computer. Students use them to read digital textbooks, search for information, and submit their homework online. This has greatly changed the way that classes are taught.\n\nThere are good points to using tablets in class. Students no longer have to carry many heavy textbooks to school every day. Teachers can also easily share videos and pictures that help students understand difficult topics. Moreover, students can learn how to use technology, which will be important in their future jobs.\n\nOn the other hand, some people worry about the effects of tablets on students. Looking at screens for many hours may cause eye problems, and some students play games instead of studying. In order to prevent these problems, some schools set rules about screen time and use software that limits which websites students can visit.",
+    "words": [
+      45,
+      55
+    ],
+    "lv": 3,
+    "hint": "3つの利点のうち2つを選ぶのではなく、すべてを短く含めるのが理想です（lighter bags, clearer lessons, useful skills など）。懸念点は「目の健康」と「学習以外の利用」、対策は「ルールと制限ソフト」です。本文の具体語を一般的な語に置き換える練習に最適です。"
+  },
+  {
+    "id": "wb-01",
+    "cat": "wabun",
+    "title": "仮定法過去",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "もし十分な時間があれば、私はもっと多くの本を読むのだが。",
+    "units": [
+      "subjunctive",
+      "comparison"
+    ],
+    "words": null,
+    "lv": 1,
+    "hint": "現在の事実に反する仮定なので、if節と主節の時制に注意しましょう。「もっと多くの本」は比較級の語順に気をつけます。"
+  },
+  {
+    "id": "wb-02",
+    "cat": "wabun",
+    "title": "現在完了（期間）",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "私がこの町に引っ越してきてから、もう5年になる。",
+    "units": [
+      "tense",
+      "conjunction"
+    ],
+    "words": null,
+    "lv": 1,
+    "hint": "「〜してから…になる」は複数の言い方があります。It is ... since ... と現在完了を使う形のどちらでも書けますが、since節の中の時制に注意しましょう。"
+  },
+  {
+    "id": "wb-03",
+    "cat": "wabun",
+    "title": "関係代名詞",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "昨日駅で私に話しかけてきた男性は、私の父の古い友人だった。",
+    "units": [
+      "relative",
+      "basics"
+    ],
+    "words": null,
+    "lv": 1,
+    "hint": "主語が長くなる文です。「男性」を関係詞節で後ろから修飾し、主語と動詞の対応を見失わないようにしましょう。「話しかける」は前置詞が必要です。"
+  },
+  {
+    "id": "wb-04",
+    "cat": "wabun",
+    "title": "動名詞と最上級",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "外国語を学ぶことは、その国の文化を理解する最も良い方法の一つだ。",
+    "units": [
+      "gerund",
+      "comparison",
+      "infinitive"
+    ],
+    "words": null,
+    "lv": 1,
+    "hint": "「〜することは」を動名詞で主語にできます。「最も良い方法の一つ」は one of the + 最上級 + 名詞の複数形 です。「〜する方法」の後ろの形にも注意。"
+  },
+  {
+    "id": "wb-05",
+    "cat": "wabun",
+    "title": "受動態と時制",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "この橋は100年以上前に建てられたが、今でも多くの人に使われている。",
+    "units": [
+      "passive",
+      "tense"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "前半と後半で時制が異なります。「今でも」は still の位置に注意しましょう。「100年以上前」の語順も確認を。"
+  },
+  {
+    "id": "wb-06",
+    "cat": "wabun",
+    "title": "分詞構文",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "窓の外を見ると、雪が激しく降っていた。",
+    "units": [
+      "participle",
+      "tense"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "分詞構文を使う場合、主節の主語と分詞の意味上の主語が一致する必要があります。日本語の主語「雪」をそのまま主語にすると構文が崩れるので、主節の組み立て方を工夫しましょう。"
+  },
+  {
+    "id": "wb-07",
+    "cat": "wabun",
+    "title": "比較級の強調",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "彼女は私が思っていたよりずっと上手にピアノを弾いた。",
+    "units": [
+      "comparison",
+      "tense"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "比較級を強める語は very ではありません。「私が思っていたより」の部分の時制（過去完了も可）にも注意しましょう。"
+  },
+  {
+    "id": "wb-08",
+    "cat": "wabun",
+    "title": "否定の分詞構文",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "何をすべきかわからなかったので、私は先生に助言を求めた。",
+    "units": [
+      "participle",
+      "infinitive"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "「何をすべきか」は疑問詞＋to不定詞で表せます。理由を表す分詞構文にする場合、否定語の位置に注意しましょう。advice は数えられない名詞です。"
+  },
+  {
+    "id": "wb-09",
+    "cat": "wabun",
+    "title": "不定詞・動名詞",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "健康のためには、毎日少しでも運動する習慣を身につけることが大切だ。",
+    "units": [
+      "infinitive",
+      "gerund",
+      "preposition"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "形式主語 It is ... to ... の構文が使えます。「〜する習慣」は habit の後ろの形（of + 動名詞）に注意。「身につける」は get into / form などを検討しましょう。"
+  },
+  {
+    "id": "wb-10",
+    "cat": "wabun",
+    "title": "目的を表す表現",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "彼は会議に遅れないように、いつもより早く家を出た。",
+    "units": [
+      "infinitive",
+      "conjunction",
+      "comparison"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "「〜しないように」は so as not to / in order not to / so that ... の形で表せます。so that を使うなら節内の助動詞と時制の一致に注意。「いつもより早く」の表現も確認しましょう。"
+  },
+  {
+    "id": "wb-11",
+    "cat": "wabun",
+    "title": "無生物主語・助動詞",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "スマートフォンのおかげで、私たちはいつでもどこでも情報を手に入れることができるようになった。",
+    "units": [
+      "modal",
+      "preposition",
+      "tense"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "「〜のおかげで」を前置詞句で書くか、スマートフォンを主語にして enable/allow ... to ... の無生物主語構文で書くかを選びましょう。can の現在完了形は存在しないので「できるようになった」の表し方に注意。"
+  },
+  {
+    "id": "wb-12",
+    "cat": "wabun",
+    "title": "間接話法",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "先生は私たちに、明日の授業には辞書を持ってくるようにと言った。",
+    "units": [
+      "speech",
+      "infinitive"
+    ],
+    "words": null,
+    "lv": 2,
+    "hint": "命令文の間接話法は tell + 人 + to do の形にするのが自然です。直接話法で書く場合と比べて、「明日」の表し方が変わる点にも注意しましょう。"
+  },
+  {
+    "id": "wb-13",
+    "cat": "wabun",
+    "title": "強調構文",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "人は健康を失って初めて、そのありがたさに気づくものだ。",
+    "units": [
+      "inversion",
+      "conjunction"
+    ],
+    "words": null,
+    "lv": 3,
+    "hint": "「〜して初めて…する」は It is not until ... that ... の強調構文が定番です。「ありがたさ」は value / how important ... などで表しましょう。一般論なので主語の選び方にも注意。"
+  },
+  {
+    "id": "wb-14",
+    "cat": "wabun",
+    "title": "混合仮定法",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "あのとき君の助言に従っていたら、今こんなに困ってはいないだろう。",
+    "units": [
+      "subjunctive",
+      "tense"
+    ],
+    "words": null,
+    "lv": 3,
+    "hint": "if節は過去の事実の反対、主節は現在の事実の反対です。それぞれ異なる時制の仮定法を組み合わせます。「こんなに困って」の表現は be in such trouble などを検討しましょう。"
+  },
+  {
+    "id": "wb-15",
+    "cat": "wabun",
+    "title": "関係代名詞what・受動態",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "私たちが当たり前だと思っていることの多くは、実は多くの人々の努力によって支えられている。",
+    "units": [
+      "relative",
+      "passive"
+    ],
+    "words": null,
+    "lv": 3,
+    "hint": "「〜すること」は関係代名詞 what で表せます。「当たり前だと思う」は take ... for granted が使えますが、what と組み合わせたときの語順に注意しましょう。主語が長いので動詞の数（単数・複数）にも気をつけて。"
+  },
+  {
+    "id": "wb-16",
+    "cat": "wabun",
+    "title": "否定語による倒置",
+    "instructions": "次の日本語を英語に訳しなさい。",
+    "ja": "彼がその試合に勝つとは、誰も夢にも思わなかった。",
+    "units": [
+      "inversion",
+      "tense"
+    ],
+    "words": null,
+    "lv": 3,
+    "hint": "通常の否定文でも書けますが、否定の副詞（little など）を文頭に出すと倒置が起こります。倒置した場合の助動詞と動詞の形に注意しましょう。"
+  },
+  {
+    "id": "jy-01",
+    "cat": "jiyu",
+    "title": "一人で勉強か友人と勉強か",
+    "instructions": "次の質問に対するあなたの考えを、理由を2つ挙げて英語で書きなさい。語数は60語〜80語とする。",
+    "question": "Which do you think is better for high school students, studying alone or studying with friends? Give two reasons.",
+    "words": [
+      60,
+      80
+    ],
+    "lv": 1,
+    "hint": "最初の文で I think studying ... is better. と立場を示し、First / Second で理由を2つ述べます。選ばなかった方の欠点に触れると比較が明確になります。"
+  },
+  {
+    "id": "jy-02",
+    "cat": "jiyu",
+    "title": "高校生のアルバイト",
+    "instructions": "次の質問について、あなたの意見を理由とともに英語で書きなさい。語数は80語〜100語とする。",
+    "question": "Do you think high school students should have part-time jobs? Explain your opinion with reasons.",
+    "words": [
+      80,
+      100
+    ],
+    "lv": 2,
+    "hint": "賛否を明確にした上で、理由ごとに具体例を加えましょう。「社会経験」「お金の価値」「学業への影響」などが書きやすい観点です。最後に結論を言い換えて締めくくります。"
+  },
+  {
+    "id": "jy-03",
+    "cat": "jiyu",
+    "title": "印象に残った学校行事",
+    "instructions": "上の問いについて、英語で書きなさい。語数は60語〜80語とする。",
+    "question": "あなたがこれまでに経験した中で、最も印象に残っている学校行事について、その理由とともに英語で述べなさい。",
+    "words": [
+      60,
+      80
+    ],
+    "lv": 1,
+    "hint": "経験を述べる問題では過去形を正しく使うことが最重要です。The most memorable school event for me was ... で書き始め、何をしたか→何を感じ・学んだかの順で書きましょう。文化祭・体育祭などの行事名は英語で説明を補うと伝わりやすくなります。"
+  },
+  {
+    "id": "jy-04",
+    "cat": "jiyu",
+    "title": "1年間住みたい国",
+    "instructions": "次の質問に英語で答えなさい。語数は60語〜100語とする。",
+    "question": "If you could live in any country other than Japan for one year, which country would you choose and why?",
+    "words": [
+      60,
+      100
+    ],
+    "lv": 2,
+    "hint": "質問が仮定法なので、I would choose ... / I would like to ... と would を使って答えます。理由は「言語」「文化」「将来の目標」など具体的にしましょう。国名・都市名だけで終わらず、そこで何をしたいかを書きます。"
+  },
+  {
+    "id": "jy-05",
+    "cat": "jiyu",
+    "title": "都会と田舎",
+    "instructions": "次の問いに対するあなたの考えを、理由と具体例を挙げて英語で書きなさい。語数は80語〜120語とする。",
+    "question": "Some people think that it is better to live in a big city, while others prefer to live in the countryside. Which do you prefer? Give reasons and examples.",
+    "words": [
+      80,
+      120
+    ],
+    "lv": 2,
+    "hint": "比較級（more convenient, quieter など）を正確に使いましょう。理由→具体例のセットを2つ作ると語数を満たしやすくなります。While ..., I believe ... の形で反対側の利点を認めてから自分の立場を示すと文章に深みが出ます。"
+  },
+  {
+    "id": "jy-06",
+    "cat": "jiyu",
+    "title": "若者を呼び込む町づくり",
+    "instructions": "次の問いに対するあなたの考えを英語で書きなさい。具体的なアイデアを1つ挙げ、その効果を説明すること。語数は80語〜120語とする。",
+    "question": "What is one thing your town or city could do to attract more young people? Explain your idea.",
+    "words": [
+      80,
+      120
+    ],
+    "lv": 3,
+    "hint": "アイデアは1つに絞り、「何をするか→なぜ若者が集まるか→予想される効果」の順で展開しましょう。could / would / If ... , ... will ... などの表現で提案のトーンを出します。地元の具体的な事情に触れると説得力が増します。"
+  },
+  {
+    "id": "jy-07",
+    "cat": "jiyu",
+    "title": "第二外国語の必修化",
+    "instructions": "次の質問に対するあなたの意見を、理由を挙げて英語で書きなさい。語数は80語〜100語とする。",
+    "question": "Should high school students be required to study a second foreign language in addition to English? Explain your opinion.",
+    "words": [
+      80,
+      100
+    ],
+    "lv": 2,
+    "hint": "be required to ... / in addition to ... を正しく使いましょう。賛成なら「国際交流」「視野の広がり」、反対なら「英語の習得が先」「負担の増加」などが理由になります。理由が抽象的になりすぎないよう例を加えましょう。"
+  },
+  {
+    "id": "jy-08",
+    "cat": "jiyu",
+    "title": "地域のおすすめ紹介",
+    "instructions": "上の問いについて、英語で書きなさい。語数は50語〜70語とする。",
+    "question": "日本を訪れる外国人観光客に、あなたが住んでいる地域でおすすめしたい場所や体験を1つ挙げ、その魅力を英語で説明しなさい。",
+    "words": [
+      50,
+      70
+    ],
+    "lv": 1,
+    "hint": "I recommend ... / If you visit ..., you should ... などの表現で始めます。場所の説明（どこにあるか、何ができるか）と魅力（なぜおすすめか）を分けて書きましょう。日本特有の語は短い説明を添えます。"
+  },
+  {
+    "id": "jy-09",
+    "cat": "jiyu",
+    "title": "失敗と成功",
+    "instructions": "次の意見に賛成か反対かを明らかにし、具体的な理由と例を挙げて英語で書きなさい。語数は80語〜120語とする。",
+    "question": "Do you agree or disagree with the following statement? \"For young people, failure can be more valuable than success.\" Use specific reasons and examples to support your answer.",
+    "words": [
+      80,
+      120
+    ],
+    "lv": 3,
+    "hint": "抽象的なテーマなので、自分や身近な人の具体的な経験を例に使うと書きやすくなります。learn from mistakes / gain confidence などの表現が役立ちます。反対の立場でも「失敗に価値がない」とは書かず、成功の価値を中心に論じましょう。"
+  },
+  {
+    "id": "jy-10",
+    "cat": "jiyu",
+    "title": "SNSでのニュース",
+    "instructions": "次の問いに対するあなたの考えを、理由を挙げて英語で書きなさい。語数は80語〜120語とする。",
+    "question": "Many people now get news from social media rather than from newspapers or television. Do you think this is a good change? Explain your opinion.",
+    "words": [
+      80,
+      120
+    ],
+    "lv": 3,
+    "hint": "賛成なら「速さ」「手軽さ」、反対なら「誤情報」「情報の偏り」などが理由になります。false information / reliable sources などの語句を使い、理由ごとに具体的な場面を示しましょう。結論で自分の考えを簡潔に言い直します。"
+  }
+]

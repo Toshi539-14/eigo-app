@@ -46,6 +46,19 @@ export async function getFile(path) {
   return { sha: j.sha, text: b64decode(j.content) };
 }
 
+// フォルダの中身の一覧（フォルダがまだ無ければ空）
+export async function listDir(path) {
+  const res = await api(path);
+  if (res.status === 404) return [];
+  if (!res.ok) throw new Error(errorText(res.status));
+  const j = await res.json();
+  return Array.isArray(j) ? j.filter(x => x.type === 'file') : [];
+}
+
+// 同期のついでに実行する処理（提出物の送受信など）
+const extraTasks = [];
+export function addTask(fn) { extraTasks.push(fn); }
+
 export async function putFile(path, text, sha, message) {
   const res = await api(path, {
     method: 'PUT',
@@ -99,6 +112,7 @@ export function syncNow() {
           throw e;
         }
       }
+      for (const fn of extraTasks) await fn();
       localStorage.setItem('eigo.lastSync', String(Date.now()));
       setStatus('ok', '同期しました');
       return true;

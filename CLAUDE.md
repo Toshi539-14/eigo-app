@@ -16,10 +16,13 @@
 ├── index.html / css / js  … 画面とプログラム（ビルド不要の素の HTML/JS）
 ├── data/grammar/*.json    … 文法16単元（解説・問題）。形式は docs/content-format.md
 ├── data/vocab/v1〜v4.json … 単語400語
+├── data/writing/prompts.json … ライティングのお題44題
+├── tools/check.py / review.py … 教材の点検 / 添削の補助
 ├── data/index.json        … 読み込む単元・単語ファイルの一覧
 ├── sw.js / manifest       … オフライン対応・ホーム画面に追加
 └── eigo-data/             … 学習記録。**別の非公開リポジトリ**（.gitignore 済み。公開側に入れない）
-    └── state.json         … スマホのアプリが書く学習記録（連続日数・解答履歴・単語SRS・説明練習など）
+    ├── state.json         … スマホのアプリが書く学習記録（連続日数・解答履歴・単語SRS・説明練習など）
+    └── submissions/       … 添削に出した答案（1件1ファイル）。Claude Code が feedback を書き込む
 ```
 
 ## 守ること
@@ -42,20 +45,56 @@
 1. `cd eigo-data && git pull`
 2. `state.json` を読み、連続日数・学習時間・単元別の正答率・単語の定着・ミスの傾向（answers の q から data/grammar の point を引く）を日本語で短くまとめる。
 
-### 「説明をチェックして」（段階1：生徒に説明する練習）
-1. `cd eigo-data && git pull`
-2. `state.json` の `explains`（単元ID → { text, t }）を読む。前回チェック以降に更新されたものだけ対象（`eigo-data/reviews/explain-log.md` に記録した時刻と比べる。なければ全部）。
-3. 単元ごとに、data/grammar/<単元>.json の解説と照らして次を返す：
-   - **正確さ**：間違い・誤解を招く言い方（あれば正しい説明に直す）
-   - **足りない点**：生徒がつまずくポイント（pitfalls）に触れているか
-   - **より伝わる言い方**：短い言い換え例と、使える例文1つ
-   - **評価**：A（そのまま授業で使える）／B（少し直せば使える）／C（考え方を直す必要あり）
-4. 結果を `eigo-data/reviews/explain-YYYY-MM-DD.md` に保存し、`explain-log.md` にチェックした時刻を追記して、eigo-data を commit & push。チャットにも要点を書く。
+### 「添削して」「説明をチェックして」（毎回この手順で）
+アプリで「提出」されたもの（ライティング・生徒に説明・単語の例文）を添削する。提出物は `eigo-data/submissions/<id>.json` に1件1ファイル。**アプリは新しいファイルを作るだけ**で、Claude Code は feedback を書き込んで status を reviewed にする。
 
-### 「添削して」（段階2から本格対応）
-段階2でアプリに「提出」機能を付けたら、ここに手順を書き足す（`eigo-data/submissions/*.json` の status が submitted のものを添削し、feedback を書き込んで reviewed にする）。
-段階1の今は「説明をチェックして」と同じ手順で explains を添削する。
+1. `python3 tools/review.py pull` → `python3 tools/review.py list` で添削待ちを確認（0件ならそう伝えて終わり）
+2. 1件ずつ `python3 tools/review.py show <id>` でお題・答案・前の版（書き直しの場合）を読む
+3. 下の「採点基準」と「feedback の形」に沿って添削を作り、スクラッチパッド等に JSON で書く
+   - 書き直し（version 2 以上）は、前回の指摘が直ったかを summary の最初に書く
+   - errors の `unit` には、そのミスが属する文法単元のID（下の一覧）を必ず入れる。語彙・綴りなど単元がないものは空文字
+4. `python3 tools/review.py save <id> <JSONファイル>` で書き込む（形式の点検つき。エラーが出たら直して再実行）
+5. 全件終わったら `python3 tools/review.py push`
+6. チャットに、件数・各答案の点数・**共通して多かったミス**・次にやるとよい文法単元を短く報告する
+   （「アプリを開き直すと添削が見られます」と添える）
+
+#### 文法単元のID
+basics=文型・品詞 / tense=時制 / modal=助動詞 / passive=受動態 / infinitive=不定詞 / gerund=動名詞 / participle=分詞・分詞構文 / relative=関係詞 / comparison=比較 / subjunctive=仮定法 / speech=話法 / article=冠詞・名詞 / preposition=前置詞 / conjunction=接続詞 / inversion=倒置・強調・省略 / question=疑問文・否定
+
+#### 採点基準（score.items の観点と満点）
+| 種類（meta.cat） | 観点（各の満点） | 合計 |
+|---|---|---|
+| 英検2級 意見論述 `eiken-opinion` | 内容 4 / 構成 4 / 語彙 4 / 文法 4 | 16 |
+| 英検2級 要約 `eiken-summary` | 内容 4 / 構成 4 / 語彙 4 / 文法 4 | 16 |
+| 和文英訳 `wabun` | 文構造・文法 5 / 語彙・語法 3 / 意味の正確さ 2 | 10 |
+| 自由英作文 `jiyu` | 内容 5 / 構成 5 / 語彙 5 / 文法 5 | 20 |
+
+- 英検の観点は英検の公表している観点に合わせる（内容＝課題に沿った意見と理由・要点を押さえているか、構成＝論理的な流れ・つなぎ言葉、語彙＝適切で多様な語、文法＝正確で多様な文）。語数の目安から大きく外れたら内容・構成で減点し、comment に理由を書く。要約は「本文の言い換え」ができているか（本文の丸写しは語彙で減点）。
+- 和文英訳は「受験の採点者がどこで何点引くか」を comment に具体的に書く。
+- comment には**減点理由**を必ず書く（満点なら「減点なし」と理由）。
+- 説明の練習（explain）と単語の例文（sentence）は点数でなく `grade`：A＝そのまま使える／B＝少し直せば使える／C＝考え方・使い方を直す必要あり。
+
+#### feedback の形（JSON）
+```json
+{
+  "score": { "total": 11, "max": 16, "items": [
+    { "name": "内容", "score": 3, "max": 4, "comment": "理由2つは明確。2つ目の具体例が弱い" } ] },
+  "grade": "B",
+  "summary": "総評（日本語で3〜5文。良かった点→一番大事な改善点の順）",
+  "errors": [
+    { "original": "I have visited Kyoto last year.", "corrected": "I visited Kyoto last year.",
+      "unit": "tense", "explanation": "last year は今と切れた過去なので現在完了は使えない" } ],
+  "better": [
+    { "original": "It is good for us.", "natural": "It benefits students in many ways.", "note": "good の多用を避ける" } ],
+  "model": "模範解答（答案の内容・語数に合わせ、少し上のレベルで）",
+  "teaching": "（任意）この答案のミスを生徒に教えるときの説明のコツ",
+  "next": "次に書くとき意識すること（1〜2点）"
+}
+```
+- writing：score・summary・model は必須。grade は不要。
+- explain：grade・summary 必須。errors には説明の**内容の誤り**（英文法として間違った説明）を入れ、original に本人の説明の該当部分、corrected に正しい説明、unit にその単元。足りない観点（pitfalls）は summary に。model には「授業でそのまま話せる説明例」を入れる。
+- sentence：grade・summary 必須。英文の誤りは errors、より自然な言い方は better、model に例文1〜2つ。
+- 先生として生徒に説明できるようになることが目的なので、explanation は「なぜそうなるか」まで書く。
 
 ## 今後の予定
-- 段階2：ライティング（お題・提出・添削・書き直し・ミスと文法単元のひも付け）
 - 段階3：スピーキング（Claude 音声モード用の指示文、書き起こしの貼り付け、前回との比較、音声日記との連携）
