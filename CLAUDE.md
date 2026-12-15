@@ -5,6 +5,11 @@
 - 目標：英検2級合格、共通テスト・中堅私大の指導力、スピーキングとライティングの強化。
 - 操作を頼まれたら、こちらで実行する。コマンドを覚えさせない。
 
+## 公開先
+- アプリ：https://toshi539-14.github.io/eigo-app/ （リポジトリ Toshi539-14/eigo-app・公開）
+- 学習記録：Toshi539-14/eigo-data（**非公開**）。このフォルダの eigo-data/ に取ってきてある
+- GitHub CLI は `~/.local/bin/gh`（PATH に無いのでフルパスで呼ぶ）。ログイン済み
+
 ## 構成
 ```
 （このフォルダ）           … アプリ本体。GitHub の公開リポジトリ eigo-app → GitHub Pages で公開
