@@ -30,6 +30,7 @@ function empty() {
     updatedAt: 0,
     days: {},          // { "2026-12-15": { sec, n, done: { vocab, grammar } } }
     answers: [],       // 文法の解答履歴 [{ id, q, u, ok, t, src }]
+    voided: [],        // 「答え直す」「前の問題に戻る」で取り消した解答の id（同期で復活しないように残す）
     diag: [],          // 診断テスト結果 [{ id, date, t, res: { unit: ok|vague|ng }, sc: { unit: [正解, 問題数] }, rs: 根拠まで正解の数（根拠を聞いたときだけ）, qids: 出した問題, wrong: まちがえた問題 }]
     diagProgress: null,// 診断テストの途中経過 { t, qids, idx, ans: { qid: true/false }, rans: 根拠 { qid: true/false } }
     srs: {},           // 単語 { wordId: { due, iv, ef, reps, lapses, last, first } }
@@ -93,6 +94,20 @@ export function recordAnswer(q, unit, ok, src = 'practice', r = null) {
   if (state.answers.length > MAX_ANSWERS) state.answers = state.answers.slice(-MAX_ANSWERS);
   day().n += 1;
   save();
+  return a.id;
+}
+
+// 解答を取り消す（答え直す・前の問題に戻る）
+export function undoAnswer(id) {
+  if (!id) return;
+  state.answers = state.answers.filter(a => a.id !== id);
+  state.voided = [...(state.voided || []).filter(x => x !== id), id].slice(-1000);
+  uncountItem();
+  save();
+}
+
+export function uncountItem() {
+  day().n = Math.max(0, (day().n || 0) - 1);
 }
 
 export function countItem() {
@@ -155,7 +170,9 @@ export function merge(a, b) {
     }
     return [...m.values()].sort((p, q) => (p.t || 0) - (q.t || 0));
   };
-  out.answers = byId(a.answers, b.answers).slice(-MAX_ANSWERS);
+  out.voided = [...new Set([...(a.voided || []), ...(b.voided || [])])].slice(-1000);
+  const voided = new Set(out.voided);
+  out.answers = byId(a.answers, b.answers).filter(x => !voided.has(x.id)).slice(-MAX_ANSWERS);
   out.diag = byId(a.diag, b.diag);
   out.notes = byId(a.notes, b.notes);
 

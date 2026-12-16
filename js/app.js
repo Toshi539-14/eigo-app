@@ -191,18 +191,34 @@ function runDiagQuestion() {
     <div class="row between small muted"><span>${p.idx + 1} / ${p.qids.length}</span><span>${esc(u.title)}・${['', '基本', '標準', '発展'][q.lv]}</span></div>
     <div class="progress"><div style="width:${(p.idx / p.qids.length) * 100}%"></div></div>
     <div id="q"></div>
-    <a class="btn ghost block" href="#/" style="margin-top:20px">中断する（続きは後で）</a>
+    ${p.idx > 0 ? '<button class="ghost block" id="back" style="margin-top:16px">← 前の問題に戻る</button>' : ''}
+    <a class="btn ghost block" href="#/" style="margin-top:12px">中断する（続きは後で）</a>
   `, 'home');
+  // 答えを取り消す（記録・途中経過の両方から）
+  const undo = qid => {
+    p.aid = p.aid || {};
+    store.undoAnswer(p.aid[qid]);
+    delete p.aid[qid]; delete p.ans[qid]; if (p.rans) delete p.rans[qid];
+    p.t = Date.now();
+    store.save();
+  };
   renderQuestion(document.getElementById('q'), q, (ok, rok) => {
     p.ans[q.id] = ok;
     if (rok === true || rok === false) (p.rans = p.rans || {})[q.id] = rok;
     p.t = Date.now();
-    store.recordAnswer(q.id, q.unit, ok, 'diag', rok);
+    (p.aid = p.aid || {})[q.id] = store.recordAnswer(q.id, q.unit, ok, 'diag', rok);
   }, () => {
     p.idx++;
     store.save();
     runDiagQuestion();
-  }, { collapseWhy: true, reasons: s.settings.reasons !== false });
+  }, { collapseWhy: true, reasons: s.settings.reasons !== false, onRetry: () => undo(q.id) });
+  const $back = document.getElementById('back');
+  if ($back) $back.onclick = () => {
+    if (q.id in p.ans) undo(q.id);
+    p.idx--;
+    undo(p.qids[p.idx]);
+    runDiagQuestion();
+  };
 }
 
 function finishDiag() {
@@ -336,8 +352,9 @@ function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
         ${opts.collapseWhy ? `<details><summary>解説を見る</summary>${why}</details>` : why}
         <button class="sub block" id="more2" style="margin-top:8px">📖 詳しい解説・ほかの用法</button>
       </div>
-      <button class="block" id="next">次へ</button>`;
+      <div class="row" style="gap:8px"><button class="ghost" id="retry">↩ 答え直す</button><button class="grow" id="next">次へ</button></div>`;
     el.querySelector('#more2').onclick = () => showMore(q);
+    el.querySelector('#retry').onclick = () => { opts.onRetry?.(); renderQuestion(el, q, onAnswer, onNext, opts); };
     el.querySelector('#next').onclick = e => { e.target.disabled = true; onNext(); };
     el.querySelector('#next').scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
@@ -349,7 +366,9 @@ function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
     $r.innerHTML = `<div class="card" style="margin-top:12px;border-color:var(--primary)">
         <b>その答えを選んだ根拠は？</b>
         <div class="choices" style="margin-top:8px">${q.reasons.map((r, i) => `<button data-r="${i}" style="font-size:15px;line-height:1.5">${esc(r)}</button>`).join('')}</div>
+        <button class="ghost block" id="repick" style="margin-top:4px">↩ 答えを選び直す</button>
       </div>`;
+    $r.querySelector('#repick').onclick = () => renderQuestion(el, q, onAnswer, onNext, opts);
     $r.scrollIntoView({ behavior: 'smooth', block: 'center' });
     let done = false;
     $r.querySelectorAll('[data-r]').forEach(b => b.onclick = () => {
@@ -601,7 +620,7 @@ function quizPage(_, params) {
     qs = C.pickQuestions(uid, n);
     title = C.unitById[uid].title;
   }
-  const results = [];
+  const results = [], recs = [];
   let i = 0;
   const next = () => {
     if (i >= qs.length) return finish();
@@ -611,11 +630,20 @@ function quizPage(_, params) {
       <div class="row between small muted"><span>${i + 1} / ${qs.length}</span><span>${esc(C.unitById[q.unit].title)}・${['', '基本', '標準', '発展'][q.lv]}</span></div>
       <div class="progress"><div style="width:${(i / qs.length) * 100}%"></div></div>
       <div id="q"></div>
+      ${i > 0 ? '<button class="ghost block" id="back" style="margin-top:16px">← 前の問題に戻る</button>' : ''}
     `, 'grammar');
+    const undoLast = () => { results.pop(); store.undoAnswer(recs.pop()); };
     renderQuestion(document.getElementById('q'), q, (ok, rok) => {
       results.push({ q, ok, rok });
-      store.recordAnswer(q.id, q.unit, ok, 'practice', rok);
-    }, () => { i++; next(); }, { reasons: store.get().settings.reasons !== false });
+      recs.push(store.recordAnswer(q.id, q.unit, ok, 'practice', rok));
+    }, () => { i++; next(); }, { reasons: store.get().settings.reasons !== false, onRetry: undoLast });
+    const $back = document.getElementById('back');
+    if ($back) $back.onclick = () => {
+      if (results.length > i) undoLast();   // 今の問題に答えていたら、それも取り消す
+      undoLast();
+      i--;
+      next();
+    };
   };
   const finish = () => {
     const ok = results.filter(r => r.ok).length;
@@ -644,7 +672,9 @@ function quizPage(_, params) {
       ${params.flow ? `<a class="btn block" href="#/explain/${uid}">次：生徒に説明する練習へ</a>` : ''}
       ${uid && !params.flow ? `<a class="btn sub block" href="#/unit/${uid}">解説に戻る</a>` : ''}
       <a class="btn ${params.flow ? 'ghost' : ''} block" href="#/">今日のメニューへ</a>
+      <button class="ghost block" id="backLast">← 最後の問題に戻る</button>
     `, 'grammar');
+    document.getElementById('backLast').onclick = () => { results.pop(); store.undoAnswer(recs.pop()); i--; next(); };
     document.querySelectorAll('[data-more]').forEach(b => b.onclick = () => showMore(C.questionById[b.dataset.more]));
   };
   next();
@@ -679,52 +709,157 @@ function vocabHome() {
   `, 'vocab');
 }
 
+// 単語の練習：英→日は6択、日→英はスペルを打つ（文字数だけヒント）
+// 初めての語・まだ1回しか覚えていない語は英→日、2回以上覚えた語は日→英。
 function vocabSession(_, params) {
   const mode = params.mode === 'short' ? 'short' : 'normal';
   const { reviews, fresh } = C.vocabQueue(mode);
-  const queue = [...reviews.map(w => ({ w, isNew: false })), ...fresh.map(w => ({ w, isNew: true }))];
+  const s0 = store.get();
+  const kindOf = w => ((s0.srs[w.id]?.reps || 0) >= 2 ? 'spell' : 'choice');
+  const queue = [...reviews.map(w => ({ w, isNew: false, k: kindOf(w) })), ...fresh.map(w => ({ w, isNew: true, k: 'choice' }))];
   const again = new Set();
-  let i = 0, shown = false, count = 0;
+  const hist = [];   // 1つ戻るための記録 { id, prev, pushed }
+  let i = 0, count = 0;
+  let ans = null;    // 今の問題の答え { g, pick, typed }（「次へ」で記録する）
   if (!queue.length) {
     render('単語', `<div class="card">今日の単語はもうありません。🎉</div><a class="btn block" href="#/">今日のメニューへ</a>`, 'vocab');
     return;
   }
+  // 6択の選択肢：同じ品詞を優先して、意味の違う5語を混ぜる
+  const choicesFor = w => {
+    const others = C.shuffle(C.words.filter(x => x.id !== w.id && x.ja !== w.ja));
+    const same = others.filter(x => x.pos === w.pos), rest = others.filter(x => x.pos !== w.pos);
+    const picked = [];
+    for (const x of [...same, ...rest]) {
+      if (picked.length >= 5) break;
+      if (!picked.some(p => p.ja === x.ja)) picked.push(x);
+    }
+    return C.shuffle([w, ...picked]);
+  };
+  const spellHint = text => text.split(' ').map(word =>
+    `<span class="sword">${[...word].map(ch => /[a-z]/i.test(ch) ? '<i></i>' : `<b>${esc(ch)}</b>`).join('')}</span>`).join('');
+  const letterCount = text => {
+    const ws = text.split(' ').map(x => x.replace(/[^a-z]/gi, '').length);
+    return ws.length > 1 ? `${ws.join('・')}文字（${ws.length}語）` : `${ws[0]}文字`;
+  };
+  const normW = t => t.toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
+  const dist = (a, b) => {   // 1文字ちがいを見つけるための編集距離
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+    for (let j = 1; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    return d[a.length][b.length];
+  };
+  const backSide = w => {
+    const exHtml = esc(w.ex).replace(new RegExp(`\\b(${w.w.split(' ')[0].replace(/[^a-zA-Z]/g, '').slice(0, Math.max(3, w.w.split(' ')[0].length - 2))}\\w*)`, 'i'), '<b>$1</b>');
+    return `<div class="card wcard" style="text-align:left">
+      <div><b style="font-size:20px">${esc(w.w)}</b> <button class="speak" onclick="__speak(${esc(JSON.stringify(w.w))})">🔊</button> <span class="muted small">${esc(w.pos)}</span></div>
+      <div class="ja" style="margin-top:4px">${esc(w.ja)}</div>
+      <div class="ex">${exHtml} <button class="speak" onclick="__speak(${esc(JSON.stringify(w.ex))})">🔊</button></div>
+      <div class="muted small">${esc(w.exJa)}</div>
+      <ul class="col">${(w.col || []).map(c => `<li>${esc(c)}</li>`).join('')}</ul>
+      ${w.note ? `<div class="small" style="margin-top:6px">💡 ${esc(w.note)}</div>` : ''}
+    </div>`;
+  };
+
   const draw = () => {
     if (i >= queue.length) return finish();
-    const { w, isNew } = queue[i];
-    const exHtml = esc(w.ex).replace(new RegExp(`\\b(${w.w.split(' ')[0].replace(/[^a-zA-Z]/g, '').slice(0, Math.max(3, w.w.split(' ')[0].length - 2))}\\w*)`, 'i'), '<b>$1</b>');
-    render('単語', `
-      <div class="row between small muted"><span>${i + 1} / ${queue.length}</span><span>${isNew ? '🆕 新しい語' : '復習'}</span></div>
-      <div class="progress"><div style="width:${(i / queue.length) * 100}%"></div></div>
-      <div class="card wcard">
-        <div class="w">${esc(w.w)} <button class="speak" onclick="__speak(${esc(JSON.stringify(w.w))})">🔊</button></div>
-        <div class="pos">${esc(w.pos)}</div>
-        ${shown ? `<div class="wback">
-          <div class="ja">${esc(w.ja)}</div>
-          <div class="ex">${exHtml} <button class="speak" onclick="__speak(${esc(JSON.stringify(w.ex))})">🔊</button></div>
-          <div class="muted small">${esc(w.exJa)}</div>
-          <ul class="col">${(w.col || []).map(c => `<li>${esc(c)}</li>`).join('')}</ul>
-          ${w.note ? `<div class="small" style="margin-top:6px">💡 ${esc(w.note)}</div>` : ''}
-        </div>` : '<p class="muted small" style="margin-top:18px">意味を思い出してから「答えを見る」</p>'}
+    const it = queue[i], { w, isNew } = it;
+    if (it.k === 'choice' && !it.ch) it.ch = choicesFor(w);
+    let body;
+    if (it.k === 'choice') {
+      body = `<div class="card wcard">
+          <div class="w">${esc(w.w)} <button class="speak" onclick="__speak(${esc(JSON.stringify(w.w))})">🔊</button></div>
+          <div class="pos">${esc(w.pos)}</div>
+        </div>
+        <div class="muted small">日本語の意味を選んでください</div>
+        <div class="choices">${it.ch.map((c, k) => `<button data-c="${k}" class="${ans ? (c.id === w.id ? 'correct' : ans.pick === k ? 'wrong' : '') : ''}">${esc(c.ja)}</button>`).join('')}</div>`;
+    } else {
+      body = `<div class="card wcard">
+          <div class="ja" style="font-size:22px;font-weight:700">${esc(w.ja)}</div>
+          <div class="pos">${esc(w.pos)}</div>
+          <div class="spellhint">${spellHint(w.w)}</div>
+          <div class="muted small">${letterCount(w.w)}</div>
+        </div>
+        <input id="sp" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done"
+          placeholder="英語のスペルを入力" value="${ans ? esc(ans.typed) : ''}" ${ans ? 'disabled' : ''}>
+        ${ans ? '' : `<div class="row" style="gap:8px;margin-top:8px"><button class="ghost" id="giveup">わからない</button><button class="grow" id="check">答え合わせ</button></div>`}`;
+    }
+    const res = !ans ? '' : `
+      <div class="result ${ans.g === 2 ? 'ok' : ans.g === 1 ? 'vague' : 'ng'}" style="margin-top:12px">
+        <div class="head">${ans.g === 2 ? (ans.lucky ? '△ 正解（まぐれ）' : '○ 正解') : ans.g === 1 ? '△ おしい！（1文字ちがい）' : '× 不正解'}</div>
+        ${it.k === 'spell' && ans.g !== 2 ? `<div>正しいスペル：<b>${esc(w.w)}</b></div>` : ''}
       </div>
-      ${shown ? `<div class="grades">
-          <button class="g0" data-g="0">忘れた</button>
-          <button class="g1" data-g="1">あやしい</button>
-          <button class="g2" data-g="2">覚えた</button>
-        </div>` : '<button class="block" id="show">答えを見る</button>'}
-      <a class="btn ghost block" href="#/" style="margin-top:16px">中断する</a>
+      ${backSide(w)}
+      <div class="row" style="gap:8px">
+        <button class="ghost" id="retry">↩ 答え直す</button>
+        ${ans.g === 2 && !ans.lucky ? '<button class="sub" id="lucky">まぐれだった</button>' : ''}
+        <button class="grow" id="next">次へ</button>
+      </div>`;
+    render('単語', `
+      <div class="row between small muted"><span>${i + 1} / ${queue.length}</span><span>${isNew ? '🆕 新しい語' : '復習'}・${it.k === 'choice' ? '英→日' : '日→英（スペル）'}</span></div>
+      <div class="progress"><div style="width:${(i / queue.length) * 100}%"></div></div>
+      ${body}
+      ${res}
+      ${hist.length && !ans ? `<button class="ghost block" id="undoW" style="margin-top:16px">↩ 1つ戻る（${esc(queue[i - 1].w.w)} を解き直す）</button>` : ''}
+      <a class="btn ghost block" href="#/" style="margin-top:${hist.length && !ans ? 8 : 16}px">中断する</a>
     `, 'vocab');
-    if (!shown) document.getElementById('show').onclick = () => { shown = true; draw(); };
-    $main.querySelectorAll('[data-g]').forEach(b => b.onclick = () => {
-      const g = +b.dataset.g;
-      const s = store.get();
-      s.srs[w.id] = srs.review(s.srs[w.id], g);
-      store.countItem();
-      store.save();
-      count++;
-      if (g === 0 && !again.has(w.id)) { again.add(w.id); queue.push({ w, isNew: false }); }
-      i++; shown = false; draw();
-    });
+
+    const $u = document.getElementById('undoW');
+    if ($u) $u.onclick = undoWord;
+    if (ans) {
+      document.getElementById('retry').onclick = () => { ans = null; draw(); };
+      const $l = document.getElementById('lucky');
+      if ($l) $l.onclick = () => { ans.lucky = true; draw(); };
+      document.getElementById('next').onclick = () => grade(ans.lucky ? 1 : ans.g, it);
+      document.getElementById('next').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    if (it.k === 'choice') {
+      $main.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+        const k = +b.dataset.c;
+        ans = { pick: k, g: it.ch[k].id === w.id ? 2 : 0 };
+        draw();
+      });
+    } else {
+      const $sp = document.getElementById('sp');
+      const check = () => {
+        const typed = $sp.value;
+        if (!typed.trim()) return toast('スペルを入力してください');
+        const a = normW(typed), b = normW(w.w);
+        ans = { typed, g: a === b ? 2 : (b.length >= 4 && dist(a, b) === 1 ? 1 : 0) };
+        draw();
+      };
+      document.getElementById('check').onclick = check;
+      document.getElementById('giveup').onclick = () => { ans = { typed: $sp.value, g: 0 }; draw(); };
+      $sp.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+      $sp.focus();
+    }
+  };
+  // 「次へ」で記録する
+  const grade = (g, it) => {
+    const { w } = it;
+    const s = store.get();
+    const h = { id: w.id, prev: s.srs[w.id] ? { ...s.srs[w.id] } : null, pushed: false, ans };
+    s.srs[w.id] = srs.review(s.srs[w.id], g);
+    store.countItem();
+    store.save();
+    count++;
+    if (g === 0 && !again.has(w.id)) { again.add(w.id); queue.push({ w, isNew: false, k: it.k }); h.pushed = true; }
+    hist.push(h);
+    i++; ans = null; draw();
+  };
+  // 1つ戻る：前の語の記録を取り消して、もう一度解く
+  const undoWord = () => {
+    const h = hist.pop();
+    const s = store.get();
+    // 前の状態に戻す（同期で上書きされないよう、戻した時刻を新しくする）
+    if (h.prev) s.srs[h.id] = { ...h.prev, last: Date.now() };
+    else delete s.srs[h.id];
+    if (h.pushed) { queue.pop(); again.delete(h.id); }
+    store.uncountItem();
+    store.save();
+    count--; i--; ans = null; draw();
   };
   const finish = () => {
     const studied = [...new Map(queue.map(x => [x.w.id, x.w])).values()].slice(0, 12);
@@ -737,7 +872,10 @@ function vocabSession(_, params) {
         <div class="list">${studied.map(w => `<a class="item" href="#/sentence/${encodeURIComponent(w.id)}"><span class="grow">${esc(w.w)}</span><span class="muted small">${esc(w.ja)}</span></a>`).join('')}</div>
       </details>
       ${params.flow ? '<a class="btn block" href="#/">次：文法へ（今日のメニュー）</a>' : '<a class="btn block" href="#/">今日のメニューへ</a>'}
+      ${hist.length ? `<button class="ghost block" id="undoW">↩ 1つ戻る（${esc(queue[i - 1].w.w)} を解き直す）</button>` : ''}
     `, 'vocab');
+    const $u = document.getElementById('undoW');
+    if ($u) $u.onclick = undoWord;
   };
   draw();
 }

@@ -189,6 +189,13 @@ details summary { cursor: pointer; color: var(--primary); }
 .wback .ja { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
 .wback .ex { margin: 6px 0; }
 .wback .col { margin: 8px 0 0; padding-left: 1.2em; font-size: 15px; }
+.spellhint { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.spellhint .sword { display: inline-flex; gap: 3px; }
+.spellhint i { display: inline-block; width: 16px; height: 22px; border-bottom: 2px solid var(--muted); }
+.spellhint b { font-weight: 400; color: var(--muted); }
+.result.vague { background: var(--vague-soft); }
+.result.vague .head { color: var(--vague); }
+#sp { font-size: 20px; text-align: center; letter-spacing: .04em; }
 .grades { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
 .grades button { padding: 14px 4px; font-size: 15px; }
 .grades .g0 { background: var(--ng-soft); color: var(--ng); }
