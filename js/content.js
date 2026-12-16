@@ -35,6 +35,8 @@ export async function loadAll() {
 }
 
 // ---- 文法の成績 ----
+// 答えも根拠も正しければ「できた」（根拠を聞いていないときは答えだけで判断）
+export const good = a => !!a && a.ok && a.r !== false;
 function latestAnswers() {
   const latest = {};
   for (const a of store.get().answers) latest[a.q] = a;
@@ -48,7 +50,7 @@ export function unitStats(uid) {
   const recent = mine.slice(-10);
   const acc = recent.length ? recent.filter(a => a.ok).length / recent.length : null;
   const latest = latestAnswers();
-  const correctDistinct = u.questions.filter(q => latest[q.id]?.ok).length;
+  const correctDistinct = u.questions.filter(q => good(latest[q.id])).length;
   const level = Math.floor((correctDistinct / u.questions.length) * 5); // 0〜5
   const lastDiag = [...s.diag].reverse().find(d => d.res[uid]);
   const diagRes = lastDiag?.res[uid] || null;
@@ -59,7 +61,7 @@ export function unitStats(uid) {
     answered: mine.length, recent: recent.length, acc, level, correctDistinct,
     total: u.questions.length, diag: diagRes, mark,
     read: !!s.unitRead[uid],
-    wrongNow: u.questions.filter(q => latest[q.id] && !latest[q.id].ok).length,
+    wrongNow: u.questions.filter(q => latest[q.id] && !good(latest[q.id])).length,
   };
 }
 
@@ -85,16 +87,16 @@ export function pickUnit() {
 export function pickQuestions(uid, n = 8) {
   const u = unitById[uid];
   const latest = latestAnswers();
-  const wrong = u.questions.filter(q => latest[q.id] && !latest[q.id].ok);
+  const wrong = u.questions.filter(q => latest[q.id] && !good(latest[q.id]));
   const fresh = u.questions.filter(q => !latest[q.id]).sort((a, b) => a.lv - b.lv);
-  const old = u.questions.filter(q => latest[q.id]?.ok).sort((a, b) => latest[a.id].t - latest[b.id].t);
+  const old = u.questions.filter(q => good(latest[q.id])).sort((a, b) => latest[a.id].t - latest[b.id].t);
   return [...shuffle(wrong), ...fresh, ...old].slice(0, n);
 }
 
 // 全単元から「前回まちがえた問題」を集める
 export function wrongQuestions(n = 10) {
   const latest = latestAnswers();
-  return shuffle(Object.values(latest).filter(a => !a.ok).map(a => questionById[a.q]).filter(Boolean)).slice(0, n);
+  return shuffle(Object.values(latest).filter(a => !good(a)).map(a => questionById[a.q]).filter(Boolean)).slice(0, n);
 }
 
 export function diagQuestions() {

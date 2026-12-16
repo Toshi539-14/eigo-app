@@ -53,7 +53,14 @@
       ],
       "answer": 1,
       "point": "比較級 -er than",
-      "why": "than があるので2つを比べる比較級が必要。heavy は -y を i に変えて -er を付け heavier になる。heavy は原級、heaviest は最上級で than と合わない。more heavy は短い語に more を付けた誤った形。"
+      "why": "than があるので2つを比べる比較級が必要。heavy は -y を i に変えて -er を付け heavier になる。heavy は原級、heaviest は最上級で than と合わない。more heavy は短い語に more を付けた誤った形。",
+      "reasons": [
+        "「重い」という様子を表すだけなので、原級のままでよいから",
+        "2音節の形容詞は more を付けて比較級にするから",
+        "than があり2つを比べているので、比較級を使うから",
+        "一番重いことを言いたいので、最上級を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "comparison-02",
@@ -69,7 +76,14 @@
       ],
       "answer": 3,
       "point": "not as 原級 as",
-      "why": "as ～ as の間には原級が入る。「同じ目盛りに並ぶか」を言う表現なので形を変えない。taller・tallest は比較級・最上級で as ～ as の中には入らない。more tall はそもそも誤った形。"
+      "why": "as ～ as の間には原級が入る。「同じ目盛りに並ぶか」を言う表現なので形を変えない。taller・tallest は比較級・最上級で as ～ as の中には入らない。more tall はそもそも誤った形。",
+      "reasons": [
+        "as ～ as の間には形を変えない原級が入るから",
+        "父と兄の2人を比べているので、比較級を使うから",
+        "not が付くと比べる意味が消えるので、原級に戻すから",
+        "主語が単数なので、形容詞も単数の形 tall にするから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "comparison-03",
@@ -85,7 +99,14 @@
       ],
       "answer": 0,
       "point": "the 最上級 in 範囲",
-      "why": "the と in Japan（範囲）があるので「日本で一番」の最上級 largest。large は原級、larger は比較級で than がない。most large は短い語に most を付けた誤った形。"
+      "why": "the と in Japan（範囲）があるので「日本で一番」の最上級 largest。large は原級、larger は比較級で than がない。most large は短い語に most を付けた誤った形。",
+      "reasons": [
+        "琵琶湖をほかの湖と比べているので、比較級を使うから",
+        "large は長めの語なので、most を付けて最上級にするから",
+        "the の後には形容詞の原級を置くから",
+        "the と範囲を示す in Japan があるので、最上級を使うから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "comparison-04",
@@ -101,7 +122,14 @@
       ],
       "answer": 2,
       "point": "比較級の強調",
-      "why": "比較級を強めて「ずっと～」と言うのは much（far, even なども可）。very は程度の高さを表す語で比較級は修飾できない。more more は二重比較になり、so も比較級を修飾しない。"
+      "why": "比較級を強めて「ずっと～」と言うのは much（far, even なども可）。very は程度の高さを表す語で比較級は修飾できない。more more は二重比較になり、so も比較級を修飾しない。",
+      "reasons": [
+        "形容詞を強めて「とても」と言うときは very を使うから",
+        "比較級を強めて「ずっと」と言うときは much を使うから",
+        "「もっと」を重ねると意味が強まるので、more を使うから",
+        "much は量を表す語なので、difficult の程度に合うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "comparison-05",
@@ -117,7 +145,14 @@
       ],
       "answer": 2,
       "point": "one of the 最上級 複数名詞",
-      "why": "「最も人気のある店の1つ」は複数ある中の1つなので、one of the の後は複数名詞 restaurants。単数の restaurant では「1つの中の1つ」になり意味が成り立たない。a や the を付けた形も of の後に来る形として誤り。"
+      "why": "「最も人気のある店の1つ」は複数ある中の1つなので、one of the の後は複数名詞 restaurants。単数の restaurant では「1つの中の1つ」になり意味が成り立たない。a や the を付けた形も of の後に来る形として誤り。",
+      "reasons": [
+        "one（1つ）と言っているので、後ろの名詞も単数にするから",
+        "one of the 最上級の後は、複数ある中の1つなので複数名詞だから",
+        "最上級の後の名詞には the を付けて特定するから",
+        "町にある不特定の1軒なので、a を付けるから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "comparison-06",
@@ -133,7 +168,14 @@
       ],
       "answer": 0,
       "point": "2つの選択と比較級 better",
-      "why": "tea or coffee の2つから選ぶので比較級 better（well の比較級）。best は3つ以上から選ぶときの最上級。good・well は原級で比べる意味が出ない。"
+      "why": "tea or coffee の2つから選ぶので比較級 better（well の比較級）。best は3つ以上から選ぶときの最上級。good・well は原級で比べる意味が出ない。",
+      "reasons": [
+        "「一番好き」とたずねるので、最上級 best を使うから",
+        "飲み物の好みを言うので、形容詞 good の比較級を使うから",
+        "「よく」と程度を表すので、副詞 well をそのまま使うから",
+        "tea か coffee の2つから選ぶので、比較級 better を使うから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "comparison-07",
@@ -149,7 +191,14 @@
       ],
       "answer": 3,
       "point": "比較対象をそろえる that of",
-      "why": "比べているのは「東京の人口」と「大阪の人口」。不可算・単数の population の繰り返しを避けるのは that。those は複数名詞の代わり、one は数えられる名詞の代わりで population には使わない。it は特定の同じものを指すため「東京の人口」そのものになってしまう。"
+      "why": "比べているのは「東京の人口」と「大阪の人口」。不可算・単数の population の繰り返しを避けるのは that。those は複数名詞の代わり、one は数えられる名詞の代わりで population には使わない。it は特定の同じものを指すため「東京の人口」そのものになってしまう。",
+      "reasons": [
+        "不可算・単数の population の繰り返しを避けるのは that だから",
+        "前に出た名詞をそのまま指すときは it を使うから",
+        "数えられる名詞の繰り返しを避けるときは one を使うから",
+        "大阪には人が多いので、複数を受ける those を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "comparison-08",
@@ -165,7 +214,14 @@
       ],
       "answer": 1,
       "point": "the 比較級, the 比較級",
-      "why": "前半が The more ～ なので、後半も「the ＋ 比較級」で「その分だけ上手に」と連動させる。the best は最上級で連動の意味にならない。the のない better では構文が成立しない。more better は二重比較で誤り。"
+      "why": "前半が The more ～ なので、後半も「the ＋ 比較級」で「その分だけ上手に」と連動させる。the best は最上級で連動の意味にならない。the のない better では構文が成立しない。more better は二重比較で誤り。",
+      "reasons": [
+        "「一番上手になる」と言いたいので、the 最上級を使うから",
+        "前半に more があるので、比較級さえ合わせれば the は不要だから",
+        "The 比較級 ～, the 比較級 … で「～するほど…」と連動させるから",
+        "程度を強めるために、more を重ねて比較級にするから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "comparison-09",
@@ -181,7 +237,14 @@
       ],
       "answer": 0,
       "point": "倍数表現 X times as 原級 as",
-      "why": "倍数は「X times ＋ as 原級 as」。as ～ as の間なので原級 large。larger・largest は as の間に入らない。largely は「主に」という副詞で、部屋の大きさを表す補語にならない。"
+      "why": "倍数は「X times ＋ as 原級 as」。as ～ as の間なので原級 large。larger・largest は as の間に入らない。largely は「主に」という副詞で、部屋の大きさを表す補語にならない。",
+      "reasons": [
+        "3倍と大きさの差を比べているので、比較級を使うから",
+        "as の後には動詞 is を修飾する副詞が来るから",
+        "three と3つ以上の数が出てくるので、最上級を使うから",
+        "倍数は X times as 原級 as で、as の間は原級だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "comparison-10",
@@ -197,7 +260,14 @@
       ],
       "answer": 2,
       "point": "No other ～ 比較級 than（最上級の意味）",
-      "why": "than があるので比較級 harder。「ユイより熱心に勉強するほかの生徒はいない」＝ユイが一番熱心、という最上級の書き換え。hard は原級、hardest は than と合わない。hardly は「ほとんど～ない」で意味が違い、比較級でもない。"
+      "why": "than があるので比較級 harder。「ユイより熱心に勉強するほかの生徒はいない」＝ユイが一番熱心、という最上級の書き換え。hard は原級、hardest は than と合わない。hardly は「ほとんど～ない」で意味が違い、比較級でもない。",
+      "reasons": [
+        "ユイがクラスで一番なので、最上級を使うから",
+        "No があるので「ほとんど～ない」の hardly を使うから",
+        "than があるので比較級を使い、最上級の意味を表すから",
+        "studies を修飾するので、-ly の付いた副詞を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "comparison-11",
@@ -213,7 +283,14 @@
       ],
       "answer": 3,
       "point": "ラテン比較級 superior to",
-      "why": "superior はもともとラテン語の比較級なので、比べる相手は than ではなく to で示す。than は -er / more の比較級に使うもの。for や over は superior と組む比較の前置詞としては使わない。"
+      "why": "superior はもともとラテン語の比較級なので、比べる相手は than ではなく to で示す。than は -er / more の比較級に使うもの。for や over は superior と組む比較の前置詞としては使わない。",
+      "reasons": [
+        "superior はラテン語由来の比較級なので、相手を to で示すから",
+        "比較級の後では、比べる相手を than で示すから",
+        "「～より上」という位置関係なので、over を使うから",
+        "「～にとって」優れているので、for を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "comparison-12",
@@ -235,7 +312,14 @@
       ],
       "answer": "This lake is deeper than any other lake in Japan.",
       "point": "比較級 than any other 単数名詞",
-      "why": "最上級の意味を比較級で表す形。any other の後は「ほかのどの1つと比べても」という意味なので単数 lake になる。lakes と複数にするのはよくある誤り。"
+      "why": "最上級の意味を比較級で表す形。any other の後は「ほかのどの1つと比べても」という意味なので単数 lake になる。lakes と複数にするのはよくある誤り。",
+      "reasons": [
+        "ほかの湖はたくさんあるので、any other の後は複数名詞だから",
+        "比較級 than any other の後には、単数名詞が来るから",
+        "最上級の意味なので、比較級の前にも the を付けるから",
+        "any other は比べる相手を表すので、than の前に置くから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "comparison-13",
@@ -254,7 +338,14 @@
       ],
       "answer": "She replied as quickly as she could.",
       "point": "as ～ as S can（できるだけ）",
-      "why": "「できるだけ～」は as ～ as S can。過去の文なので can は could になる。as quickly as possible と言い換えることもできる。動詞 replied を修飾するので形容詞 quick ではなく副詞 quickly を使う。"
+      "why": "「できるだけ～」は as ～ as S can。過去の文なので can は could になる。as quickly as possible と言い換えることもできる。動詞 replied を修飾するので形容詞 quick ではなく副詞 quickly を使う。",
+      "reasons": [
+        "「できるだけ」は as ～ as S can で、過去なので could だから",
+        "主語が she なので、can に s を付けず could にするから",
+        "quickly は速さを比べる比較級の形だから",
+        "as ～ as は2人を比べるので、後ろに比べる相手 she を置くから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "comparison-14",
@@ -271,7 +362,14 @@
       "answer": 3,
       "fix": "that of Kagoshima",
       "point": "比較対象のずれ",
-      "why": "比べるべきは「仙台の気候」と「鹿児島の気候」。Kagoshima だけだと気候と町を比べることになる。climate の繰り返しを that で受けて that of Kagoshima とする。is cooler や than には誤りはない。"
+      "why": "比べるべきは「仙台の気候」と「鹿児島の気候」。Kagoshima だけだと気候と町を比べることになる。climate の繰り返しを that で受けて that of Kagoshima とする。is cooler や than には誤りはない。",
+      "reasons": [
+        "than の後は主格の代名詞にし、名詞は置かないから",
+        "cool の比較級は more cool なので、is cooler が誤りだから",
+        "比べる相手を示すには、than ではなく to を使うから",
+        "「仙台の気候」と比べるべきなのに、町の名前と比べているから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "comparison-15",
@@ -287,7 +385,14 @@
       ],
       "answer": 1,
       "point": "no more than ＝ only",
-      "why": "「本が買えない」につながるのは「たった1,000円しかない」という少なさを強調する no more than（＝only）。no less than と as much as は「1,000円も」と多さを強調するので後半と合わない。not less than は「少なくとも」で、買えない理由にならない。"
+      "why": "「本が買えない」につながるのは「たった1,000円しかない」という少なさを強調する no more than（＝only）。no less than と as much as は「1,000円も」と多さを強調するので後半と合わない。not less than は「少なくとも」で、買えない理由にならない。",
+      "reasons": [
+        "「1,000円も」と多さを強調すれば、買えない理由になるから",
+        "「少なくとも1,000円」と下限を言えば、足りない理由になるから",
+        "「たった1,000円しか」と少なさを強調する no more than が合うから",
+        "more があるので「1,000円より多く」持っている意味になるから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "comparison-16",
@@ -303,7 +408,14 @@
       ],
       "answer": 0,
       "point": "否定文 ＋ much less（まして～ない）",
-      "why": "前半が否定文なので「ましてロシア語は（話せない）」と否定を引き継ぐ much less（still less も可）。still more / much more は肯定文の後で「まして～だ」と言うときの古い表現で、否定文の後には合わない。no less は「～に劣らず」で意味が通らない。"
+      "why": "前半が否定文なので「ましてロシア語は（話せない）」と否定を引き継ぐ much less（still less も可）。still more / much more は肯定文の後で「まして～だ」と言うときの古い表現で、否定文の後には合わない。no less は「～に劣らず」で意味が通らない。",
+      "reasons": [
+        "「まして～だ」と付け加えるので、much more を使うから",
+        "前半が否定文なので、否定を引き継ぐ much less を使うから",
+        "フランス語に劣らずロシア語も、と並べるので no less だから",
+        "ロシア語の方が難しく話せる量が少ないので、less を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "comparison-17",
@@ -324,7 +436,14 @@
       ],
       "answer": "She is no more a child than you are.",
       "point": "A is no more B than C is D",
-      "why": "no more ～ than … は「…でないのと同様に～でない」。明らかに違うこと（you are a child）を引き合いに出して「彼女も子どもではない」を強く言う。than の後の you are は you are a child の省略で、否定語を入れないのがポイント。"
+      "why": "no more ～ than … は「…でないのと同様に～でない」。明らかに違うこと（you are a child）を引き合いに出して「彼女も子どもではない」を強く言う。than の後の you are は you are a child の省略で、否定語を入れないのがポイント。",
+      "reasons": [
+        "「子どもではない」と否定なので、than の後にも not を入れるから",
+        "no more は「もう～ない」で、もう子どもではないと言うから",
+        "no more A than B は「B でないのと同様に A でない」の意味だから",
+        "she と you を比べて、彼女の方が年上だと言っているから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "comparison-18",
@@ -341,7 +460,14 @@
       "answer": 1,
       "fix": "as many as",
       "point": "as many as と as much as",
-      "why": "数の多さを強調する「～も」は、数えられる名詞なら as many as、量・金額なら as much as。people は数えられるので as many as が正しい。There were は people が複数なので正しい。"
+      "why": "数の多さを強調する「～も」は、数えられる名詞なら as many as、量・金額なら as much as。people は数えられるので as many as が正しい。There were は people が複数なので正しい。",
+      "reasons": [
+        "people は数えられる名詞なので、as many as にすべきだから",
+        "people は集合名詞で単数扱いなので、There was にすべきだから",
+        "コンサート「で」は in で表すので、at the concert が誤りだから",
+        "300 の後に人を数えるときは persons を使うので、people が誤りだから"
+      ],
+      "reasonAnswer": 0
     }
   ]
 }

@@ -57,7 +57,14 @@
       ],
       "answer": 1,
       "point": "enjoy＋動名詞",
-      "why": "enjoy は目の前の行為を楽しむ動詞なので、目的語には動名詞をとる。to play は want や hope のような「これから」を表す動詞の後に使う形。play / played は enjoys の後にさらに動詞を並べることになり誤り。"
+      "why": "enjoy は目の前の行為を楽しむ動詞なので、目的語には動名詞をとる。to play は want や hope のような「これから」を表す動詞の後に使う形。play / played は enjoys の後にさらに動詞を並べることになり誤り。",
+      "reasons": [
+        "楽しみたいという希望を表すので、to不定詞を使うから",
+        "enjoys の後には、動詞の原形をそのまま置くから",
+        "毎週末していることなので、進行形の -ing を使うから",
+        "enjoy は動名詞を目的語にとる動詞だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "gerund-02",
@@ -73,7 +80,14 @@
       ],
       "answer": 3,
       "point": "前置詞の後の動名詞",
-      "why": "for は前置詞なので、後ろには名詞の働きをする動名詞 inviting を置く。前置詞の後に to不定詞や原形、過去形は置けない。"
+      "why": "for は前置詞なので、後ろには名詞の働きをする動名詞 inviting を置く。前置詞の後に to不定詞や原形、過去形は置けない。",
+      "reasons": [
+        "招待されたのは過去なので、過去形 invited にするから",
+        "for は前置詞なので、後ろは動名詞にするから",
+        "Thank you for の後は「〜するために」を表す to不定詞だから",
+        "招待してくれている最中なので、進行形の -ing を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "gerund-03",
@@ -89,7 +103,14 @@
       ],
       "answer": 0,
       "point": "hope＋to不定詞",
-      "why": "hope は「これから〜したい」という未来に向かう動詞なので to不定詞をとる。hope は動名詞を目的語にとらないので seeing は誤り。see / saw を hope の直後に置くこともできない。"
+      "why": "hope は「これから〜したい」という未来に向かう動詞なので to不定詞をとる。hope は動名詞を目的語にとらないので seeing は誤り。see / saw を hope の直後に置くこともできない。",
+      "reasons": [
+        "hope はこれからのことを望む動詞で、to不定詞をとるから",
+        "hope は enjoy と同じく動名詞を目的語にとるから",
+        "助動詞と同じく、hope の後には動詞の原形を置くから",
+        "「会うために望む」という目的を表す副詞的用法だから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "gerund-04",
@@ -105,7 +126,14 @@
       ],
       "answer": 2,
       "point": "finish＋動名詞",
-      "why": "finish（終える）は、すでに始まっている行為を終わらせる動詞なので動名詞をとる。finish は to不定詞をとらない。write / wrote は finished の後に直接置けない。"
+      "why": "finish（終える）は、すでに始まっている行為を終わらせる動詞なので動名詞をとる。finish は to不定詞をとらない。write / wrote は finished の後に直接置けない。",
+      "reasons": [
+        "完了形の文なので、後ろの動詞も過去形 wrote にするから",
+        "これから書き終えることなので、to不定詞を使うから",
+        "finish は動名詞を目的語にとる動詞だから",
+        "今まさに書いている最中なので、進行形の -ing を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "gerund-05",
@@ -121,7 +149,14 @@
       ],
       "answer": 2,
       "point": "主語になる動名詞",
-      "why": "「早起きすること」が文の主語なので、名詞の働きをする動名詞 Getting up を使う。Get up は命令文の形、Got up / Gets up は動詞なので、その後に is があると動詞が2つになって文が成り立たない。"
+      "why": "「早起きすること」が文の主語なので、名詞の働きをする動名詞 Getting up を使う。Get up は命令文の形、Got up / Gets up は動詞なので、その後に is があると動詞が2つになって文が成り立たない。",
+      "reasons": [
+        "文頭の動詞の原形で「早起きしなさい」という命令を表すから",
+        "主語が三人称単数なので、Gets up を使うから",
+        "「早起きすること」が主語なので、名詞の働きをする動名詞を使うから",
+        "分詞構文で「早起きして」と理由を表すから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "gerund-06",
@@ -140,7 +175,14 @@
       ],
       "answer": "He left the room without saying anything.",
       "point": "without＋動名詞",
-      "why": "without は前置詞なので、その後は動名詞 saying。「〜せずに」は without -ing で表す。否定の意味は without に含まれるので、anything を使う。"
+      "why": "without は前置詞なので、その後は動名詞 saying。「〜せずに」は without -ing で表す。否定の意味は without に含まれるので、anything を使う。",
+      "reasons": [
+        "前置詞 without の後は動名詞で「〜せずに」を表すから",
+        "saying は room を後ろから説明する現在分詞だから",
+        "without は接続詞なので、後ろに主語と動詞の文が続くから",
+        "without の後は to不定詞を置いて目的を表すから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "gerund-07",
@@ -156,7 +198,14 @@
       ],
       "answer": 0,
       "point": "look forward to -ing",
-      "why": "look forward to の to は前置詞（look forward to the party と言える）なので、後ろは動名詞 seeing。to の後だからと原形 see を選ぶのが典型的な誤り。be seen は受け身で意味が合わず、have seen も前置詞の後には置けない。"
+      "why": "look forward to の to は前置詞（look forward to the party と言える）なので、後ろは動名詞 seeing。to の後だからと原形 see を選ぶのが典型的な誤り。be seen は受け身で意味が合わず、have seen も前置詞の後には置けない。",
+      "reasons": [
+        "to の後には、必ず動詞の原形を置くから",
+        "look forward to の to は前置詞なので、後ろは動名詞だから",
+        "来週の予定は進行形で表すので、-ing 形を使うから",
+        "「あなたが見られる」という受け身なので be seen だから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "gerund-08",
@@ -172,7 +221,14 @@
       ],
       "answer": 3,
       "point": "remember to do と remember -ing",
-      "why": "「登校途中にこの手紙を出すのを忘れないで」と、これからすることなので remember to do。remember mailing だと「（すでに）出したことを覚えている」となり Please や on your way to school と合わない。mail は remember の直後に置けず、to mailing は to の後が原形でないので誤り。"
+      "why": "「登校途中にこの手紙を出すのを忘れないで」と、これからすることなので remember to do。remember mailing だと「（すでに）出したことを覚えている」となり Please や on your way to school と合わない。mail は remember の直後に置けず、to mailing は to の後が原形でないので誤り。",
+      "reasons": [
+        "remember は動名詞を目的語にとる動詞なので mailing だから",
+        "remember の後の to は前置詞なので、-ing 形を続けるから",
+        "Please の後は命令文なので、動詞は原形 mail にするから",
+        "これから手紙を出すのを忘れないでという意味なので to do だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "gerund-09",
@@ -188,7 +244,14 @@
       ],
       "answer": 1,
       "point": "forget -ing（したことを忘れる）",
-      "why": "「初めて飛行機から富士山を見たことを決して忘れない」という過去の経験なので forget -ing。forget to see は「見るのを忘れる」という意味になり、for the first time とも合わない。see / to seeing は形として誤り。"
+      "why": "「初めて飛行機から富士山を見たことを決して忘れない」という過去の経験なので forget -ing。forget to see は「見るのを忘れる」という意味になり、for the first time とも合わない。see / to seeing は形として誤り。",
+      "reasons": [
+        "過去に見た経験を忘れないという意味なので forget -ing だから",
+        "forget は「これから〜するのを忘れる」で to不定詞をとるから",
+        "forget は動名詞しか目的語にとらない動詞だから",
+        "will があるので、未来を表す to不定詞を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "gerund-10",
@@ -204,7 +267,14 @@
       ],
       "answer": 0,
       "point": "mind＋動名詞",
-      "why": "mind（気にする・嫌がる）は動名詞を目的語にとる。「窓を開けていただけませんか」という依頼の表現。mind は to不定詞をとらないので to open は誤り。open / to opening も形が合わない。"
+      "why": "mind（気にする・嫌がる）は動名詞を目的語にとる。「窓を開けていただけませんか」という依頼の表現。mind は to不定詞をとらないので to open は誤り。open / to opening も形が合わない。",
+      "reasons": [
+        "依頼の表現なので、これからのことを表す to不定詞を使うから",
+        "Would you の後なので、動詞の原形 open を置くから",
+        "mind は動名詞を目的語にとる動詞だから",
+        "「窓を開けている状態」を表す現在分詞だから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "gerund-11",
@@ -220,7 +290,14 @@
       ],
       "answer": 2,
       "point": "be worth -ing",
-      "why": "be worth の後は動名詞で「〜する価値がある」。主語 This book が reading の意味上の目的語になっている。worth は前置詞に近い働きなので、to read / to be read のような to不定詞は置けない。read を直接置くこともできない。"
+      "why": "be worth の後は動名詞で「〜する価値がある」。主語 This book が reading の意味上の目的語になっている。worth は前置詞に近い働きなので、to read / to be read のような to不定詞は置けない。read を直接置くこともできない。",
+      "reasons": [
+        "本は「読まれる」側なので、受け身の to be read を使うから",
+        "「読むための価値」なので形容詞的用法の to read を使うから",
+        "worth は他動詞で、後ろに動詞の原形を置くから",
+        "be worth の後は動名詞を置いて「〜する価値がある」を表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "gerund-12",
@@ -236,7 +313,14 @@
       ],
       "answer": 3,
       "point": "be used to -ing",
-      "why": "be used to の to は前置詞なので、後は動名詞 speaking で「〜するのに慣れている」。be動詞のない used to do（以前は〜した）と混同して speak を選ばないこと。spoken / have spoken は前置詞の後に置けない。"
+      "why": "be used to の to は前置詞なので、後は動名詞 speaking で「〜するのに慣れている」。be動詞のない used to do（以前は〜した）と混同して speak を選ばないこと。spoken / have spoken は前置詞の後に置けない。",
+      "reasons": [
+        "used to は「以前は〜した」なので、後ろは原形だから",
+        "be used to の to は前置詞なので、後ろは動名詞だから",
+        "人前で話された経験なので、過去分詞 spoken を使うから",
+        "今まさに話している最中なので、進行形の -ing を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "gerund-13",
@@ -253,7 +337,14 @@
       "answer": 1,
       "fix": "smoking",
       "point": "give up＋動名詞",
-      "why": "give up（やめる）は、すでにしている行為をやめるので動名詞をとる。to smoke は「これから吸う」という不定詞のイメージになり、give up とは合わない。"
+      "why": "give up（やめる）は、すでにしている行為をやめるので動名詞をとる。to smoke は「これから吸う」という不定詞のイメージになり、give up とは合わない。",
+      "reasons": [
+        "やめた時期を表すには last year ではなく ago を使うから",
+        "give up は動名詞をとるので、to smoke が誤りだから",
+        "理由を表すときは for ではなく because を使うから",
+        "「健康のために」は for ではなく to his health にするから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "gerund-14",
@@ -272,7 +363,14 @@
       ],
       "answer": "I couldn't help laughing at his joke.",
       "point": "cannot help -ing",
-      "why": "cannot help -ing は「〜せずにはいられない」。help はここでは「避ける」という意味で、その目的語として動名詞 laughing を置く。laugh at で「〜を笑う」。"
+      "why": "cannot help -ing は「〜せずにはいられない」。help はここでは「避ける」という意味で、その目的語として動名詞 laughing を置く。laugh at で「〜を笑う」。",
+      "reasons": [
+        "help＋原形で「〜するのを手伝う」の形になるから",
+        "laughing は「笑っている」という進行の意味の現在分詞だから",
+        "at his joke が先に来て、laughing は文末に置くから",
+        "cannot help -ing で「〜せずにはいられない」を表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "gerund-15",
@@ -288,7 +386,14 @@
       ],
       "answer": 1,
       "point": "deny＋完了動名詞",
-      "why": "deny（否定する）は動名詞をとる動詞。「テスト中に答えを写した」のは否定した時点より前なので、完了動名詞 having copied が適切。deny は to不定詞をとらないので to have copied / to copy は誤り。have copied は deny の後に直接置けない。"
+      "why": "deny（否定する）は動名詞をとる動詞。「テスト中に答えを写した」のは否定した時点より前なので、完了動名詞 having copied が適切。deny は to不定詞をとらないので to have copied / to copy は誤り。have copied は deny の後に直接置けない。",
+      "reasons": [
+        "deny は to不定詞をとり、過去のことは to have copied だから",
+        "過去の出来事なので、現在完了の have copied を使うから",
+        "写したのは否定した時より前なので、完了動名詞を使うから",
+        "これから写すことを否定するので、to copy を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "gerund-16",
@@ -304,7 +409,14 @@
       ],
       "answer": 1,
       "point": "need -ing（受け身の意味）",
-      "why": "車は自分で洗うのではなく「洗われる」側なので、受け身の意味が必要。need -ing は形は能動でも「〜される必要がある」という意味になる（＝ needs to be washed）。to wash は「車が何かを洗う必要がある」という意味になり誤り。being washed / washed は need の後の形として標準的でない。"
+      "why": "車は自分で洗うのではなく「洗われる」側なので、受け身の意味が必要。need -ing は形は能動でも「〜される必要がある」という意味になる（＝ needs to be washed）。to wash は「車が何かを洗う必要がある」という意味になり誤り。being washed / washed は need の後の形として標準的でない。",
+      "reasons": [
+        "need -ing は「〜される必要がある」という受け身の意味になるから",
+        "車は「洗われる」側なので、過去分詞 washed を使うから",
+        "need はいつも to不定詞を目的語にとる動詞だから",
+        "「洗っている最中」を表す進行形の意味だから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "gerund-17",
@@ -321,7 +433,14 @@
       "answer": 2,
       "fix": "being treated",
       "point": "object to -ing（前置詞の to）",
-      "why": "object to の to は前置詞（object to the plan と言える）なので、後ろは動名詞。受け身の意味なので being treated とする。to の後だからと原形 be を置くのは典型的な誤り。"
+      "why": "object to の to は前置詞（object to the plan と言える）なので、後ろは動名詞。受け身の意味なので being treated とする。to の後だからと原形 be を置くのは典型的な誤り。",
+      "reasons": [
+        "object は他動詞なので、後ろの to は不要だから",
+        "「子どものように」は like ではなく as を使うから",
+        "受け身ではなく能動態にして、be treated を treat にするから",
+        "object to の to は前置詞なので、後ろは動名詞にするから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "gerund-18",
@@ -342,7 +461,14 @@
       ],
       "answer": "She is proud of her son being a doctor.",
       "point": "動名詞の意味上の主語",
-      "why": "前置詞 of の後に動名詞 being を置き、医者であるのは彼女ではなく息子なので、意味上の主語 her son を being の前に置く。"
+      "why": "前置詞 of の後に動名詞 being を置き、医者であるのは彼女ではなく息子なので、意味上の主語 her son を being の前に置く。",
+      "reasons": [
+        "前置詞 of の後には to不定詞を置くから",
+        "being は「〜されている」という受け身を表すから",
+        "医者なのは息子なので、意味上の主語 her son を being の前に置くから",
+        "誇りに思っているのは息子なので、her son を文頭に置くから"
+      ],
+      "reasonAnswer": 2
     }
   ]
 }

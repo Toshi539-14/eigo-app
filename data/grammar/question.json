@@ -40,150 +40,427 @@
   "explainTask": "Don't you like coffee? と聞かれたときの答え方（Yes, I do. / No, I don't.）を、日本語の「はい／いいえ」との違いが分かるように、中学から上がったばかりの高校1年生に説明してください。",
   "questions": [
     {
-      "id": "question-01", "type": "mc", "lv": 1, "diag": true,
+      "id": "question-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
       "q": "Do you know where ( )?",
-      "choices": ["does he live", "did he live", "he lives", "lives he"],
+      "choices": [
+        "does he live",
+        "did he live",
+        "he lives",
+        "lives he"
+      ],
       "answer": 2,
       "point": "間接疑問の語順",
-      "why": "where 以下は know の目的語になる間接疑問なので、疑問詞＋S＋V の普通の語順 where he lives になる。does he live・did he live は疑問文の語順が残っていて不可。lives he は語順として成り立たない。"
+      "why": "where 以下は know の目的語になる間接疑問なので、疑問詞＋S＋V の普通の語順 where he lives になる。does he live・did he live は疑問文の語順が残っていて不可。lives he は語順として成り立たない。",
+      "reasons": [
+        "文全体が疑問文なので、where の後も疑問文の語順にするから",
+        "know の目的語の間接疑問なので、疑問詞＋S＋V の語順になるから",
+        "疑問詞の後ろでは動詞を主語の前に出すので、lives he にするから",
+        "主語が he なので、三単現の s が付く lives を選べばよいから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "question-02", "type": "mc", "lv": 1, "diag": false,
+      "id": "question-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "You are Ms. Kato's son, ( )?",
-      "choices": ["are you", "aren't you", "don't you", "isn't it"],
+      "choices": [
+        "are you",
+        "aren't you",
+        "don't you",
+        "isn't it"
+      ],
       "answer": 1,
       "point": "付加疑問（be動詞）",
-      "why": "前の文は be動詞 are を使った肯定文なので、付加疑問は否定の aren't you。are you は肯定のままで不可。don't you は一般動詞の文に使う形。isn't it は主語が you と合わない。"
+      "why": "前の文は be動詞 are を使った肯定文なので、付加疑問は否定の aren't you。are you は肯定のままで不可。don't you は一般動詞の文に使う形。isn't it は主語が you と合わない。",
+      "reasons": [
+        "前の文と同じ形をくり返して確認するので、are you にするから",
+        "付加疑問は don't you のように do を使う形が基本だから",
+        "付加疑問の主語は it を使うと決まっているので、isn't it だから",
+        "前の文が be動詞の肯定文なので、付加疑問は否定の aren't you だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "question-03", "type": "mc", "lv": 1, "diag": false,
+      "id": "question-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "She didn't go to the party last night, ( )?",
-      "choices": ["did she", "didn't she", "does she", "was she"],
+      "choices": [
+        "did she",
+        "didn't she",
+        "does she",
+        "was she"
+      ],
       "answer": 0,
       "point": "付加疑問（否定文）",
-      "why": "前の文は didn't を使った否定文なので、付加疑問は肯定の did she。didn't she は否定が重なり不可。does she は時制が合わず、was she は be動詞の文に使う形。"
+      "why": "前の文は didn't を使った否定文なので、付加疑問は肯定の did she。didn't she は否定が重なり不可。does she は時制が合わず、was she は be動詞の文に使う形。",
+      "reasons": [
+        "前の文の didn't をそのままくり返すので、didn't she にするから",
+        "付加疑問は今の相手に尋ねるので、現在形の does she にするから",
+        "前の文が didn't を使った否定文なので、付加疑問は肯定の did she だから",
+        "パーティーにいたかを尋ねるので、be動詞の was she にするから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "question-04", "type": "mc", "lv": 1, "diag": false,
+      "id": "question-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "A: Don't you like coffee?  B: ( ). I drink it every morning.",
-      "choices": ["No, I don't", "No, I do", "Yes, I don't", "Yes, I do"],
+      "choices": [
+        "No, I don't",
+        "No, I do",
+        "Yes, I don't",
+        "Yes, I do"
+      ],
       "answer": 3,
       "point": "否定疑問への答え方",
-      "why": "毎朝飲んでいるので答えの内容は「好き」という肯定。英語では内容が肯定なら Yes を使い Yes, I do となる。No, I don't は「好きではない」という意味。No, I do と Yes, I don't は Yes / No と後ろの文が食い違っていて、英語ではありえない組み合わせ。"
+      "why": "毎朝飲んでいるので答えの内容は「好き」という肯定。英語では内容が肯定なら Yes を使い Yes, I do となる。No, I don't は「好きではない」という意味。No, I do と Yes, I don't は Yes / No と後ろの文が食い違っていて、英語ではありえない組み合わせ。",
+      "reasons": [
+        "答えの内容が「好き」という肯定なので、Yes, I do にするから",
+        "日本語で「いいえ、好きです」なので、No, I do にするから",
+        "日本語の「はい」に合わせて Yes と言い、否定文を続けるから",
+        "否定で聞かれたら否定で答えるので、No, I don't にするから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "question-05", "type": "mc", "lv": 1, "diag": false,
+      "id": "question-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "Let's take a short break, ( )?",
-      "choices": ["shall we", "will you", "don't we", "won't you"],
+      "choices": [
+        "shall we",
+        "will you",
+        "don't we",
+        "won't you"
+      ],
       "answer": 0,
       "point": "Let's の付加疑問",
-      "why": "Let's 〜 の付加疑問は shall we? と決まっている。「〜しましょうね」と相手を誘う形。will you? は命令文の付加疑問。don't we・won't you は Let's の文には使わない。"
+      "why": "Let's 〜 の付加疑問は shall we? と決まっている。「〜しましょうね」と相手を誘う形。will you? は命令文の付加疑問。don't we・won't you は Let's の文には使わない。",
+      "reasons": [
+        "相手に頼む文なので、命令文と同じく will you? を使うから",
+        "Let's は一般動詞の文なので、don't we? を使うから",
+        "Let's 〜 の付加疑問は shall we? と決まっているから",
+        "Let's は未来のことなので、will の代わりに shall を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "question-06", "type": "mc", "lv": 1, "diag": false,
+      "id": "question-06",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "Not all the students passed the test. の意味として正しいものはどれか。",
-      "choices": ["生徒は全員合格しなかった", "合格した生徒は一人もいなかった", "すべての生徒が合格したわけではない", "生徒は全員合格した"],
+      "choices": [
+        "生徒は全員合格しなかった",
+        "合格した生徒は一人もいなかった",
+        "すべての生徒が合格したわけではない",
+        "生徒は全員合格した"
+      ],
       "answer": 2,
       "point": "部分否定 not all",
-      "why": "not all は「全員が〜というわけではない」という部分否定で、合格した生徒もしなかった生徒もいる。「誰も合格しなかった」（全体否定）は None of the students passed the test. で表す。"
+      "why": "not all は「全員が〜というわけではない」という部分否定で、合格した生徒もしなかった生徒もいる。「誰も合格しなかった」（全体否定）は None of the students passed the test. で表す。",
+      "reasons": [
+        "not all は「全員が〜というわけではない」という部分否定だから",
+        "not と all がそろうと「全員〜ない」という全体否定になるから",
+        "否定文の all は none と同じ意味になり、一人もいないとなるから",
+        "not は passed を否定するので、「全員合格しなかった」になるから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "question-07", "type": "mc", "lv": 2, "diag": true,
+      "id": "question-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
       "q": "Where do you ( ) he went after school?",
-      "choices": ["know", "wonder", "ask", "think"],
+      "choices": [
+        "know",
+        "wonder",
+        "ask",
+        "think"
+      ],
       "answer": 3,
       "point": "疑問詞＋do you think ...?",
-      "why": "「放課後に彼がどこに行ったと思う？」と場所を答えさせる質問なので、Where do you think ...? の形になる。know の場合は Yes / No で答える質問になるので Do you know where he went? の語順になり、where を文頭に出せない。wonder・ask もこの形はとらない。"
+      "why": "「放課後に彼がどこに行ったと思う？」と場所を答えさせる質問なので、Where do you think ...? の形になる。know の場合は Yes / No で答える質問になるので Do you know where he went? の語順になり、where を文頭に出せない。wonder・ask もこの形はとらない。",
+      "reasons": [
+        "「知っていますか」と尋ねるので、Where do you know の形にするから",
+        "「〜かしらと思う」の意味なので、wonder を使うから",
+        "ask は「尋ねる」で、人に場所を尋ねる質問だから",
+        "場所を答えさせる質問なので、疑問詞を前に出す do you think だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "question-08", "type": "mc", "lv": 2, "diag": false,
+      "id": "question-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "He can hardly swim, ( )?",
-      "choices": ["can't he", "can he", "does he", "doesn't he"],
+      "choices": [
+        "can't he",
+        "can he",
+        "does he",
+        "doesn't he"
+      ],
       "answer": 1,
       "point": "準否定語と付加疑問",
-      "why": "hardly は「ほとんど〜ない」という準否定語で、文は否定文あつかいになる。だから付加疑問は肯定の can he。can't he にすると否定が重なる。助動詞 can の文なので does / doesn't は使わない。"
+      "why": "hardly は「ほとんど〜ない」という準否定語で、文は否定文あつかいになる。だから付加疑問は肯定の can he。can't he にすると否定が重なる。助動詞 can の文なので does / doesn't は使わない。",
+      "reasons": [
+        "前の文に not がないので肯定文と考え、否定の can't he にするから",
+        "hardly は準否定語で文は否定文あつかいなので、肯定の can he だから",
+        "swim は一般動詞なので、付加疑問は does he を使うから",
+        "付加疑問はいつも肯定の形にするので、can he にするから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "question-09", "type": "mc", "lv": 2, "diag": false,
+      "id": "question-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "There is little milk left in the fridge, ( )?",
-      "choices": ["is it", "isn't there", "isn't it", "is there"],
+      "choices": [
+        "is it",
+        "isn't there",
+        "isn't it",
+        "is there"
+      ],
       "answer": 3,
       "point": "There is 構文＋準否定語の付加疑問",
-      "why": "There is 〜 の付加疑問は there を主語として使う。さらに little（ほとんどない）は準否定語で文は否定あつかいなので、肯定の is there になる。isn't there は否定が重なり、it を使う2つは There is 構文と合わない。"
+      "why": "There is 〜 の付加疑問は there を主語として使う。さらに little（ほとんどない）は準否定語で文は否定あつかいなので、肯定の is there になる。isn't there は否定が重なり、it を使う2つは There is 構文と合わない。",
+      "reasons": [
+        "There is 構文では there を使い、little で否定あつかいになるから",
+        "little milk は「少し」なので肯定文あつかいで、isn't there だから",
+        "主語は milk なので、milk を指す it を使って isn't it にするから",
+        "little で否定あつかいだが、主語の代名詞は it なので is it だから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "question-10", "type": "mc", "lv": 2, "diag": false,
+      "id": "question-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "A: Didn't you see my email?  B: ( ), I didn't. I was out all day.",
-      "choices": ["Yes", "No", "Not", "Never"],
+      "choices": [
+        "Yes",
+        "No",
+        "Not",
+        "Never"
+      ],
       "answer": 1,
       "point": "否定疑問への答え方",
-      "why": "後ろが I didn't という否定なので No を使う（日本語では「はい、見ていません」となる）。Yes の後に否定文は続けられない。Not・Never は Yes / No の答えの位置には使わない。"
+      "why": "後ろが I didn't という否定なので No を使う（日本語では「はい、見ていません」となる）。Yes の後に否定文は続けられない。Not・Never は Yes / No の答えの位置には使わない。",
+      "reasons": [
+        "日本語で「はい、見ていません」なので、Yes を使うから",
+        "否定で聞かれたので、強い否定の Never で答えるから",
+        "後ろが I didn't という否定なので、No を使うから",
+        "否定疑問に答えるときは、内容に関係なく No を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "question-11", "type": "mc", "lv": 2, "diag": false,
+      "id": "question-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "I have two cousins in Osaka, but I haven't met ( ) of them yet. I've never even talked to them.",
-      "choices": ["both", "neither", "either", "none"],
+      "choices": [
+        "both",
+        "neither",
+        "either",
+        "none"
+      ],
       "answer": 2,
       "point": "全体否定 not ... either",
-      "why": "「話したことさえない」ので、2人のどちらにも会っていない全体否定。not ... either で「どちらも〜ない」。not ... both は「両方に会ったわけではない」という部分否定で文脈と合わない。neither・none は not と一緒に使うと否定が重なる。"
+      "why": "「話したことさえない」ので、2人のどちらにも会っていない全体否定。not ... either で「どちらも〜ない」。not ... both は「両方に会ったわけではない」という部分否定で文脈と合わない。neither・none は not と一緒に使うと否定が重なる。",
+      "reasons": [
+        "二人とも会っていないので、「両方」の both を使うから",
+        "二人のどちらにも会っていないので、not ... either の全体否定だから",
+        "「どちらも〜ない」の意味なので、neither を使うから",
+        "「誰にも会っていない」ので、none を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "question-12", "type": "mc", "lv": 2, "diag": false,
+      "id": "question-12",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "He ( ) comes to school late; he is almost always on time.",
-      "choices": ["seldom", "often", "usually", "always"],
+      "choices": [
+        "seldom",
+        "often",
+        "usually",
+        "always"
+      ],
       "answer": 0,
       "point": "準否定語 seldom",
-      "why": "後半に「ほとんどいつも時間どおり」とあるので、「めったに遅刻しない」の seldom が入る。often・usually・always では「よく遅刻する」となり後半と矛盾する。"
+      "why": "後半に「ほとんどいつも時間どおり」とあるので、「めったに遅刻しない」の seldom が入る。often・usually・always では「よく遅刻する」となり後半と矛盾する。",
+      "reasons": [
+        "「ほとんどいつも」と合わせて、頻度が高い usually を使うから",
+        "遅刻はよくあることなので、頻度を表す often を使うから",
+        "セミコロンの前後は同じ内容になるので、always を使うから",
+        "後半が「ほとんどいつも時間どおり」なので「めったに〜ない」の seldom だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "question-13", "type": "order", "lv": 2, "diag": false,
+      "id": "question-13",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
       "q": "彼が何時に来るか知っていますか。",
-      "words": ["do", "you", "know", "what", "time", "he", "will", "come"],
+      "words": [
+        "do",
+        "you",
+        "know",
+        "what",
+        "time",
+        "he",
+        "will",
+        "come"
+      ],
       "answer": "Do you know what time he will come?",
       "point": "間接疑問の語順",
-      "why": "「知っていますか」と Yes / No で答える質問なので Do you know で始め、what time 以下は間接疑問で疑問詞＋S＋V（he will come）の普通の語順にする。間接疑問は名詞節なので未来の will を使える。"
+      "why": "「知っていますか」と Yes / No で答える質問なので Do you know で始め、what time 以下は間接疑問で疑問詞＋S＋V（he will come）の普通の語順にする。間接疑問は名詞節なので未来の will を使える。",
+      "reasons": [
+        "疑問詞を文の最初に出すので、What time do you know で始めるから",
+        "間接疑問でも疑問文なので、what time will he come の語順だから",
+        "間接疑問は副詞節なので、will は使わず文の最初の do に回すから",
+        "Do you know で尋ね、間接疑問の中は疑問詞＋S＋V の語順にするから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "question-14", "type": "error", "lv": 2, "diag": false,
+      "id": "question-14",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
       "q": "I wonder what is he doing now.",
-      "parts": ["I wonder", "what is he", "doing", "now"],
+      "parts": [
+        "I wonder",
+        "what is he",
+        "doing",
+        "now"
+      ],
       "answer": 1,
       "fix": "what he is",
       "point": "間接疑問の語順",
-      "why": "what 以下は wonder の目的語になる間接疑問なので、疑問詞＋S＋V の普通の語順 what he is doing にする。文全体は疑問文ではないので、中を疑問文の語順にする理由はない。"
+      "why": "what 以下は wonder の目的語になる間接疑問なので、疑問詞＋S＋V の普通の語順 what he is doing にする。文全体は疑問文ではないので、中を疑問文の語順にする理由はない。",
+      "reasons": [
+        "I wonder は疑問の意味なので、Do I wonder の形にするから",
+        "wonder の目的語の間接疑問なので、疑問詞＋S＋V の語順にするから",
+        "now があるので、doing ではなく現在形の does にするから",
+        "now は文頭に置く副詞なので、文の最後には置けないから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "question-15", "type": "mc", "lv": 3, "diag": true,
+      "id": "question-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
       "q": "Mr. Ito is the last person ( ) a lie to his students.",
-      "choices": ["tell", "to tell", "for telling", "tells"],
+      "choices": [
+        "tell",
+        "to tell",
+        "for telling",
+        "tells"
+      ],
       "answer": 1,
       "point": "the last＋名詞＋to do",
-      "why": "the last person to do は「〜する最後の人」から「最も〜しそうにない人、決して〜しない人」という意味になる。person を後ろから修飾するのは to不定詞。tell・tells は動詞の形のまま名詞を修飾できず、for telling ではこの意味にならない。"
+      "why": "the last person to do は「〜する最後の人」から「最も〜しそうにない人、決して〜しない人」という意味になる。person を後ろから修飾するのは to不定詞。tell・tells は動詞の形のまま名詞を修飾できず、for telling ではこの意味にならない。",
+      "reasons": [
+        "person を後ろから修飾し「最も〜しそうにない人」を表す to不定詞だから",
+        "person の後の関係代名詞 who が省略されているので、tells だから",
+        "the last の後ろは目的を表すので、for＋動名詞の for telling だから",
+        "「最後に〜した人」という意味なので、to不定詞を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "question-16", "type": "mc", "lv": 3, "diag": false,
+      "id": "question-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
       "q": "Her explanation was ( ) clear; nobody in the class understood it.",
-      "choices": ["nothing but", "all but", "anything but", "none but"],
+      "choices": [
+        "nothing but",
+        "all but",
+        "anything but",
+        "none but"
+      ],
       "answer": 2,
       "point": "anything but（決して〜ではない）",
-      "why": "後半に「誰も理解できなかった」とあるので、「決して分かりやすくなかった」の anything but。nothing but は「〜にすぎない、まったく〜だ」、all but は「ほとんど〜」で、どちらも「分かりやすい」寄りの意味になり後半と矛盾する。none but は「〜以外誰も…ない」で形容詞の前には使わない。"
+      "why": "後半に「誰も理解できなかった」とあるので、「決して分かりやすくなかった」の anything but。nothing but は「〜にすぎない、まったく〜だ」、all but は「ほとんど〜」で、どちらも「分かりやすい」寄りの意味になり後半と矛盾する。none but は「〜以外誰も…ない」で形容詞の前には使わない。",
+      "reasons": [
+        "「〜にすぎない」と程度が低いことを表すので、nothing but を使うから",
+        "「ほとんど〜」と言うので、all but を使うから",
+        "後半と合うのは「決して〜でない」の意味の anything but だから",
+        "「〜以外誰も…ない」の意味なので、none but を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "question-17", "type": "order", "lv": 3, "diag": false,
+      "id": "question-17",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
       "q": "あなたは誰がこの絵を描いたと思いますか。",
-      "words": ["who", "do", "you", "think", "painted", "this", "picture"],
+      "words": [
+        "who",
+        "do",
+        "you",
+        "think",
+        "painted",
+        "this",
+        "picture"
+      ],
       "answer": "Who do you think painted this picture?",
       "point": "疑問詞が主語のときの do you think",
-      "why": "「誰だと思う？」と Yes / No ではなく人を答えさせるので、疑問詞 who を文頭に出す。who はもともと painted の主語なので、do you think の直後に painted が続く（he や she を入れない）。"
+      "why": "「誰だと思う？」と Yes / No ではなく人を答えさせるので、疑問詞 who を文頭に出す。who はもともと painted の主語なので、do you think の直後に painted が続く（he や she を入れない）。",
+      "reasons": [
+        "Do you think で始め、間接疑問の who painted を続けるから",
+        "think の後ろは S＋V なので、this picture を主語として前に出すから",
+        "who は painted の主語なので、think の直後に painted が来るから",
+        "who は painted の目的語なので、who の後ろに do you think を置くから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "question-18", "type": "error", "lv": 3, "diag": false,
+      "id": "question-18",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
       "q": "Hardly nobody came to the meeting because of the heavy snow.",
-      "parts": ["Hardly nobody", "came to the meeting", "because of", "the heavy snow"],
+      "parts": [
+        "Hardly nobody",
+        "came to the meeting",
+        "because of",
+        "the heavy snow"
+      ],
       "answer": 0,
       "fix": "Hardly anybody",
       "point": "準否定語と否定語の重複",
-      "why": "hardly はすでに「ほとんど〜ない」という否定の意味を含むので、nobody と一緒に使うと否定が重なる。hardly anybody で「ほとんど誰も〜ない」になる。Almost nobody と言いかえることもできる。"
+      "why": "hardly はすでに「ほとんど〜ない」という否定の意味を含むので、nobody と一緒に使うと否定が重なる。hardly anybody で「ほとんど誰も〜ない」になる。Almost nobody と言いかえることもできる。",
+      "reasons": [
+        "hardly は否定の意味を含むので、nobody と使うと否定が重なるから",
+        "雪が原因なので、because of ではなく because にするから",
+        "過去の出来事なので、came ではなく had come にするから",
+        "hardly は「一生懸命に」の意味で、動詞の前に置くから"
+      ],
+      "reasonAnswer": 0
     }
   ]
 }

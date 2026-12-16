@@ -53,7 +53,14 @@
       ],
       "answer": 1,
       "point": "不可算名詞 advice",
-      "why": "advice は「助言という中身」を表す不可算名詞なので、a も -s も付けず some advice とする。advices・the advices は不可算名詞を複数形にしていて誤り。an advice は不可算名詞に an を付けていて誤り。"
+      "why": "advice は「助言という中身」を表す不可算名詞なので、a も -s も付けず some advice とする。advices・the advices は不可算名詞を複数形にしていて誤り。an advice は不可算名詞に an を付けていて誤り。",
+      "reasons": [
+        "some の後は、数えられる名詞の複数形にするから",
+        "advice は不可算名詞なので、a も複数の -s も付けないから",
+        "助言1つを表すので、母音の前の an を付けるから",
+        "some があるので、後ろの名詞は単数形にするから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "article-02",
@@ -69,7 +76,14 @@
       ],
       "answer": 3,
       "point": "by ＋ 無冠詞の交通手段",
-      "why": "交通手段は by ＋ 無冠詞の名詞。bus は「1台のバス」ではなく「バスという手段」を表すので冠詞は付けない。by a / by the は冠詞が不要。on を使うなら on the bus のように冠詞が必要。"
+      "why": "交通手段は by ＋ 無冠詞の名詞。bus は「1台のバス」ではなく「バスという手段」を表すので冠詞は付けない。by a / by the は冠詞が不要。on を使うなら on the bus のように冠詞が必要。",
+      "reasons": [
+        "バスに乗っているので、乗り物の on を使うから",
+        "bus は可算名詞の単数形なので、a を付けるから",
+        "毎日乗る決まったバスなので、the を付けるから",
+        "交通手段は by ＋ 無冠詞の名詞で表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "article-03",
@@ -85,7 +99,14 @@
       ],
       "answer": 0,
       "point": "唯一のものに付く the",
-      "why": "太陽は1つしかなく、誰でもどれのことか分かるので the を付ける。A・An は「たくさんある中の1つ」を表すので合わない。sun は普通名詞なので冠詞なしでは使わない。"
+      "why": "太陽は1つしかなく、誰でもどれのことか分かるので the を付ける。A・An は「たくさんある中の1つ」を表すので合わない。sun は普通名詞なので冠詞なしでは使わない。",
+      "reasons": [
+        "空にたくさんある天体の1つなので、a を付けるから",
+        "sun は固有名詞なので、冠詞を付けないから",
+        "太陽は1つしかなく、どれか誰でも分かるので the を付けるから",
+        "文の最初の名詞には、必ず the を付けるから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "article-04",
@@ -101,7 +122,14 @@
       ],
       "answer": 2,
       "point": "a と an は発音で決まる",
-      "why": "hour は h を発音せず母音で始まるので an hour。つづりが子音字 h でも、a / an は最初の音で決まる。the hour では「特定の1時間」になり不自然。可算名詞の単数形なので冠詞なしにはできない。"
+      "why": "hour は h を発音せず母音で始まるので an hour。つづりが子音字 h でも、a / an は最初の音で決まる。the hour では「特定の1時間」になり不自然。可算名詞の単数形なので冠詞なしにはできない。",
+      "reasons": [
+        "hour は h を発音せず母音の音で始まるので、an を使うから",
+        "hour は子音字の h で始まるので、a を使うから",
+        "駅で待った特定の時間なので、the を付けるから",
+        "時間の単位を表す名詞には、必ず an を付けるから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "article-05",
@@ -117,7 +145,14 @@
       ],
       "answer": 2,
       "point": "不可算名詞 furniture と much",
-      "why": "furniture は家具類をまとめて表す不可算名詞なので、量をたずねるのは How much。many・few は可算名詞の複数形に使う。How a lot という形はない。"
+      "why": "furniture は家具類をまとめて表す不可算名詞なので、量をたずねるのは How much。many・few は可算名詞の複数形に使う。How a lot という形はない。",
+      "reasons": [
+        "furniture は不可算名詞なので、量をたずねる How much だから",
+        "家具はいくつもあるので、数をたずねる How many だから",
+        "「たくさん」は a lot で表すから",
+        "家具の値段をたずねているので、How much を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "article-06",
@@ -133,7 +168,14 @@
       ],
       "answer": 0,
       "point": "不可算名詞は単数扱い",
-      "why": "information は不可算名詞なので、a lot of が付いても単数扱いで is。are・were は複数扱いの形。There have という形は「～がある」の意味では使わない。"
+      "why": "information は不可算名詞なので、a lot of が付いても単数扱いで is。are・were は複数扱いの形。There have という形は「～がある」の意味では使わない。",
+      "reasons": [
+        "a lot of があるので、複数扱いの are にするから",
+        "「～がある」は have で表すから",
+        "information は不可算名詞で、a lot of が付いても単数扱いだから",
+        "There の後の be 動詞は、いつも is にするから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "article-07",
@@ -149,7 +191,14 @@
       ],
       "answer": 3,
       "point": "police は常に複数扱い",
-      "why": "police は「警察官たちの集まり」を表し、常に複数扱いなので are。見た目が単数形でも is・was は使わない。has は後ろの looking と組み合わせられない。"
+      "why": "police は「警察官たちの集まり」を表し、常に複数扱いなので are。見た目が単数形でも is・was は使わない。has は後ろの looking と組み合わせられない。",
+      "reasons": [
+        "police は形が単数なので、is を使うから",
+        "集団を1つのまとまりと見るときは、単数扱いにするから",
+        "「探している」は現在完了進行形なので、has を使うから",
+        "police は警察官の集まりを表し、常に複数扱いだから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "article-08",
@@ -165,7 +214,14 @@
       ],
       "answer": 1,
       "point": "動詞 ＋ 人 ＋ by the 体の部分",
-      "why": "「人の腕をつかむ」は catch ＋ 人 ＋ by the arm。まず「人を」つかんだと言い、その部分を by the で示す。体の部分は文脈でどれか決まるので the を使う。on・in・with ではつかんだ部分を表せない。"
+      "why": "「人の腕をつかむ」は catch ＋ 人 ＋ by the arm。まず「人を」つかんだと言い、その部分を by the で示す。体の部分は文脈でどれか決まるので the を使う。on・in・with ではつかんだ部分を表せない。",
+      "reasons": [
+        "腕の表面に触れているので、on the を使うから",
+        "まず人をつかんだと言い、部分を by the ＋ 体の部分で示すから",
+        "自分の腕でつかんだので、with my を使うから",
+        "腕は2本あるうちの1本なので、an を付けるから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "article-09",
@@ -181,7 +237,14 @@
       ],
       "answer": 0,
       "point": "不可算名詞の数え方 a piece of",
-      "why": "不可算名詞 advice を「1つ」と数えるには a piece of を付ける。a は不可算名詞に付けられない。many・several は可算名詞の複数形に使うので advice には使えない。"
+      "why": "不可算名詞 advice を「1つ」と数えるには a piece of を付ける。a は不可算名詞に付けられない。many・several は可算名詞の複数形に使うので advice には使えない。",
+      "reasons": [
+        "助言1つなので、名詞の前に a を付けるから",
+        "いくつか助言したいので、several を使うから",
+        "不可算名詞 advice を1つと数えるには、a piece of を使うから",
+        "たくさん助言したいので、many を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "article-10",
@@ -197,7 +260,14 @@
       ],
       "answer": 2,
       "point": "単位を表す by the",
-      "why": "「～単位で」は by the ＋ 単位（by the hour, by the kilogram）。「時間という決まった単位」を1つに特定しているので the を使う。a / an では単位の意味にならず、hour は可算名詞なので冠詞なしにもできない。"
+      "why": "「～単位で」は by the ＋ 単位（by the hour, by the kilogram）。「時間という決まった単位」を1つに特定しているので the を使う。a / an では単位の意味にならず、hour は可算名詞なので冠詞なしにもできない。",
+      "reasons": [
+        "1時間ごとの料金なので、hour の前に an を付けるから",
+        "「～単位で」は by the ＋ 単位で表すから",
+        "交通手段と同じく、by の後は無冠詞にするから",
+        "前に出た hour を指しているので、the を付けるから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "article-11",
@@ -213,7 +283,14 @@
       ],
       "answer": 3,
       "point": "集合名詞 family の複数扱い",
-      "why": "all（みんな）と early risers（複数）があるので、家族の一人ひとりに注目した複数扱いで are。is・was は家族を1つの集団として見るときの形で、複数の補語 risers と合わない。be は原形で、主語の後に単独で置けない。"
+      "why": "all（みんな）と early risers（複数）があるので、家族の一人ひとりに注目した複数扱いで are。is・was は家族を1つの集団として見るときの形で、複数の補語 risers と合わない。be は原形で、主語の後に単独で置けない。",
+      "reasons": [
+        "family は1つの集団なので、単数扱いの is を使うから",
+        "主語の後でも、be 動詞は原形の be のままでよいから",
+        "family は police と同じく、常に複数扱いだから",
+        "all と複数の risers があり、一人ひとりに注目した複数扱いだから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "article-12",
@@ -234,7 +311,14 @@
       ],
       "answer": "I bought two pieces of furniture at the store.",
       "point": "不可算名詞の数え方",
-      "why": "furniture は不可算名詞なので two furnitures とは言えない。pieces of で区切って two pieces of furniture とする。複数になるのは単位の piece の方で、furniture は形を変えない。"
+      "why": "furniture は不可算名詞なので two furnitures とは言えない。pieces of で区切って two pieces of furniture とする。複数になるのは単位の piece の方で、furniture は形を変えない。",
+      "reasons": [
+        "furniture は不可算なので、単位 piece を複数にして数えるから",
+        "two があるので、furniture を複数形にするから",
+        "不可算名詞は数えられないので、two を付けずに使うから",
+        "piece は不可算名詞なので、-s を付けずに使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "article-13",
@@ -251,7 +335,14 @@
       "answer": 2,
       "fix": "homework",
       "point": "不可算名詞 homework",
-      "why": "homework は「宿題という中身」を表す不可算名詞なので複数形にしない。a lot of は可算・不可算のどちらにも使えるので正しい。数を言いたいときは two assignments などと別の語を使う。"
+      "why": "homework は「宿題という中身」を表す不可算名詞なので複数形にしない。a lot of は可算・不可算のどちらにも使えるので正しい。数を言いたいときは two assignments などと別の語を使う。",
+      "reasons": [
+        "a lot of は可算名詞にしか使えないので、誤りだから",
+        "「～するための」は to do ではなく for doing にするから",
+        "homework は可算名詞だが、a lot of の後は単数にするから",
+        "homework は不可算名詞なので、複数形の -s を付けないから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "article-14",
@@ -270,7 +361,14 @@
       ],
       "answer": "He went to school without eating breakfast.",
       "point": "無冠詞の school と食事",
-      "why": "go to school は「勉強しに行く」という目的を表すので無冠詞。breakfast などの食事名も、普通は冠詞を付けない。前置詞 without の後は動名詞 eating になる。"
+      "why": "go to school は「勉強しに行く」という目的を表すので無冠詞。breakfast などの食事名も、普通は冠詞を付けない。前置詞 without の後は動名詞 eating になる。",
+      "reasons": [
+        "school は可算名詞なので、the を付けて to the school にするから",
+        "without の後には、動詞の原形を置くから",
+        "go to school は目的を表すので無冠詞で、食事名も普通無冠詞だから",
+        "朝食は毎日食べる決まった食事なので、the を付けるから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "article-15",
@@ -286,7 +384,14 @@
       ],
       "answer": 1,
       "point": "of ＋ 抽象名詞 ＝ 形容詞",
-      "why": "of ＋ 抽象名詞で形容詞の意味になり、of great use ＝ very useful（とても役に立つ）。前置詞 of の後には名詞が必要なので、形容詞 useful は入らない。using では意味が通らず、a use は抽象名詞としての使い方にならない。"
+      "why": "of ＋ 抽象名詞で形容詞の意味になり、of great use ＝ very useful（とても役に立つ）。前置詞 of の後には名詞が必要なので、形容詞 useful は入らない。using では意味が通らず、a use は抽象名詞としての使い方にならない。",
+      "reasons": [
+        "「役に立つ」は形容詞なので、useful を使うから",
+        "of ＋ 抽象名詞で形容詞の意味になり、of の後は名詞だから",
+        "「使うこと」と動作を表すので、動名詞 using を使うから",
+        "great は形容詞なので、後ろに a ＋ 名詞を置くから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "article-16",
@@ -302,7 +407,14 @@
       ],
       "answer": 0,
       "point": "a ＋ 固有名詞（～という人）",
-      "why": "留守中に来た、話し手もよく知らない人なので「佐藤さんという方」を表す a ＋ 固有名詞。The Mr. Sato は「（あの）佐藤さん」と特定される説明が必要で、この文では不自然。Some of は後ろに複数の名詞が必要。An は Mr. が子音で始まるので使えない。"
+      "why": "留守中に来た、話し手もよく知らない人なので「佐藤さんという方」を表す a ＋ 固有名詞。The Mr. Sato は「（あの）佐藤さん」と特定される説明が必要で、この文では不自然。Some of は後ろに複数の名詞が必要。An は Mr. が子音で始まるので使えない。",
+      "reasons": [
+        "話し手がよく知らない「佐藤さんという人」は a ＋ 固有名詞だから",
+        "来たのは特定の佐藤さんなので、the を付けるから",
+        "Mr. は母音の音で始まるので、an を使うから",
+        "何人もいる佐藤さんの一部なので、Some of を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "article-17",
@@ -319,7 +431,14 @@
       "answer": 1,
       "fix": "are grazing",
       "point": "cattle は常に複数扱い",
-      "why": "cattle は「牛の群れ」を表し、police と同じく常に複数扱いなので are grazing にする。cattle は形を変えず、cattles とはしない。The cattle や in the field には誤りはない。"
+      "why": "cattle は「牛の群れ」を表し、police と同じく常に複数扱いなので are grazing にする。cattle は形を変えず、cattles とはしない。The cattle や in the field には誤りはない。",
+      "reasons": [
+        "cattle は複数の牛なので、cattles にすべきだから",
+        "cattle は常に複数扱いなので、is ではなく are を使うから",
+        "牧草地は特定されていないので、a field にすべきだから",
+        "graze は自動詞なので、in は不要だから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "article-18",
@@ -339,7 +458,14 @@
       ],
       "answer": "The Japanese are often said to be hardworking.",
       "point": "the ＋ 国民を表す形容詞",
-      "why": "the Japanese は「日本人全体」を表し、複数扱いなので are。be said to be ～ は「～だと言われている」。often は be 動詞の後、過去分詞の前に置く。"
+      "why": "the Japanese は「日本人全体」を表し、複数扱いなので are。be said to be ～ は「～だと言われている」。often は be 動詞の後、過去分詞の前に置く。",
+      "reasons": [
+        "Japanese は単数形なので、be 動詞は is を使うから",
+        "国民全体を言うときは、無冠詞で Japanese とするから",
+        "often は be 動詞の前に置くので、often are の順にするから",
+        "the ＋ 国民を表す形容詞は国民全体を表し、複数扱いだから"
+      ],
+      "reasonAnswer": 3
     }
   ]
 }

@@ -44,150 +44,434 @@
   "explainTask": "「You must not come.」と「You don't have to come.」の意味の違いを、なぜそうなるのか（not がどこにかかるか）も含めて、高校1年生に例文つきで説明してください。",
   "questions": [
     {
-      "id": "modal-01", "type": "mc", "lv": 1, "diag": true,
+      "id": "modal-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
       "q": "You ( ) hurry. We still have plenty of time.",
-      "choices": ["must", "don't have to", "must not", "have to"],
+      "choices": [
+        "must",
+        "don't have to",
+        "must not",
+        "have to"
+      ],
       "answer": 1,
       "point": "don't have to（不要）",
-      "why": "「まだ時間はたっぷりある」ので「急ぐ必要はない」となる don't have to。must と have to は「急がなければならない」で後半と矛盾する。must not は「急いではいけない」という禁止で、時間に余裕があることは禁止の理由にならない。"
+      "why": "「まだ時間はたっぷりある」ので「急ぐ必要はない」となる don't have to。must と have to は「急がなければならない」で後半と矛盾する。must not は「急いではいけない」という禁止で、時間に余裕があることは禁止の理由にならない。",
+      "reasons": [
+        "must not も「～しなくてよい」という意味を表すから",
+        "急ぐべきなので、義務を表す must を使うから",
+        "時間に余裕があるので「～する必要はない」の don't have to だから",
+        "don't have to は「～してはいけない」という禁止を表すから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "modal-02", "type": "mc", "lv": 1, "diag": false,
+      "id": "modal-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "She will ( ) swim 500 meters by the end of summer.",
-      "choices": ["can", "able to", "be able to", "could"],
+      "choices": [
+        "can",
+        "able to",
+        "be able to",
+        "could"
+      ],
       "answer": 2,
       "point": "助動詞は重ねられない（will be able to）",
-      "why": "will の後ろにもう1つ助動詞 can・could を置くことはできないので、be able to で「できる」を表す。助動詞の後ろは原形なので、be を抜いた able to は不可。"
+      "why": "will の後ろにもう1つ助動詞 can・could を置くことはできないので、be able to で「できる」を表す。助動詞の後ろは原形なので、be を抜いた able to は不可。",
+      "reasons": [
+        "will の後に助動詞は置けないので、be able to で表すから",
+        "「できる」は can なので、will の後に can を置けばよいから",
+        "will の後ろは to 不定詞なので、able to を置くから",
+        "be able to は can より丁寧な言い方なので、ここで使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "modal-03", "type": "mc", "lv": 1, "diag": false,
+      "id": "modal-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "He ( ) be at home. I can see the lights on in his room.",
-      "choices": ["can't", "must", "should not", "need"],
+      "choices": [
+        "can't",
+        "must",
+        "should not",
+        "need"
+      ],
       "answer": 1,
       "point": "推量の must（～にちがいない）",
-      "why": "部屋の明かりがついているという根拠から「家にいるにちがいない」と判断しているので must。can't は「いるはずがない」、should not は「いるべきではない」で根拠と合わない。need は肯定文で助動詞としてふつう使わない。"
+      "why": "部屋の明かりがついているという根拠から「家にいるにちがいない」と判断しているので must。can't は「いるはずがない」、should not は「いるべきではない」で根拠と合わない。need は肯定文で助動詞としてふつう使わない。",
+      "reasons": [
+        "明かりがついていても留守のことがあるので、can't を使うから",
+        "must は「～しなければならない」という義務を表すから",
+        "need は「～する必要がある」で、家にいる必要があるから",
+        "明かりという根拠から「～にちがいない」と推量するので must だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "modal-04", "type": "mc", "lv": 1, "diag": false,
+      "id": "modal-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "You ( ) better take an umbrella. It looks like rain.",
-      "choices": ["had", "have", "would", "should"],
+      "choices": [
+        "had",
+        "have",
+        "would",
+        "should"
+      ],
       "answer": 0,
       "point": "had better",
-      "why": "had better ＋原形で「～したほうがいい（しないとまずい）」。形は過去形 had だが意味は今・これから。have better・would better・should better という形はない。"
+      "why": "had better ＋原形で「～したほうがいい（しないとまずい）」。形は過去形 had だが意味は今・これから。have better・would better・should better という形はない。",
+      "reasons": [
+        "今のことなので、had ではなく have better を使うから",
+        "had better ＋原形で「～したほうがいい」という決まった形だから",
+        "should と同じ意味なので、should better の形になるから",
+        "傘を持っていくのは過去のことなので、過去形 had を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "modal-05", "type": "mc", "lv": 1, "diag": false,
+      "id": "modal-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "We ( ) play in this park when we were children. Now there's a shopping mall here.",
-      "choices": ["used to", "use to", "are used to", "would be"],
+      "choices": [
+        "used to",
+        "use to",
+        "are used to",
+        "would be"
+      ],
       "answer": 0,
       "point": "used to（以前は～した）",
-      "why": "「子どものころはこの公園で遊んだものだ（今はショッピングモール）」なので used to ＋原形。use to は肯定文では使わない形。are used to は「～に慣れている」で後ろは名詞・動名詞。would be play は形が成り立たない。"
+      "why": "「子どものころはこの公園で遊んだものだ（今はショッピングモール）」なので used to ＋原形。use to は肯定文では使わない形。are used to は「～に慣れている」で後ろは名詞・動名詞。would be play は形が成り立たない。",
+      "reasons": [
+        "否定文や疑問文と同じく、肯定文でも use to と書くから",
+        "今はない過去の習慣を表すので、used to ＋原形を使うから",
+        "公園で遊ぶことに慣れていたので、be used to を使うから",
+        "used to は「～に慣れている」という意味だから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "modal-06", "type": "order", "lv": 1, "diag": false,
+      "id": "modal-06",
+      "type": "order",
+      "lv": 1,
+      "diag": false,
       "q": "この部屋では写真を撮ってはいけない。",
-      "words": ["you", "must", "not", "take", "pictures", "in", "this", "room"],
+      "words": [
+        "you",
+        "must",
+        "not",
+        "take",
+        "pictures",
+        "in",
+        "this",
+        "room"
+      ],
       "answer": "You must not take pictures in this room.",
       "point": "must not（禁止）",
-      "why": "「～してはいけない」という禁止は must not ＋原形。don't have to にすると「撮らなくてもよい」という意味になってしまう。"
+      "why": "「～してはいけない」という禁止は must not ＋原形。don't have to にすると「撮らなくてもよい」という意味になってしまう。",
+      "reasons": [
+        "must not は「～しなくてもよい」という不必要を表すから",
+        "否定の not は must の前に置いて禁止を表すから",
+        "must は一般動詞なので、not を付けて否定文を作るから",
+        "「～してはいけない」という禁止は must not ＋原形で表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "modal-07", "type": "mc", "lv": 2, "diag": true,
+      "id": "modal-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
       "q": "I can't find my key. I ( ) it on the train.",
-      "choices": ["must leave", "should have left", "must have left", "need have left"],
+      "choices": [
+        "must leave",
+        "should have left",
+        "must have left",
+        "need have left"
+      ],
       "answer": 2,
       "point": "must have p.p.（～したにちがいない）",
-      "why": "鍵が見つからないという今の状況から「電車に置き忘れたにちがいない」と過去のことを推量するので must have left。must leave は「置いていかなければならない」で意味が合わない。should have left は「置いてくるべきだったのに」で電車に置くことを勧めることになり不自然。need have left という肯定の形は使わない。"
+      "why": "鍵が見つからないという今の状況から「電車に置き忘れたにちがいない」と過去のことを推量するので must have left。must leave は「置いていかなければならない」で意味が合わない。should have left は「置いてくるべきだったのに」で電車に置くことを勧めることになり不自然。need have left という肯定の形は使わない。",
+      "reasons": [
+        "今の状況から過去のことを推量するので must have ＋過去分詞だから",
+        "鍵を置き忘れたのは今なので、must leave を使うから",
+        "置き忘れたことを後悔しているので、should have left だから",
+        "must have left は「置いていかなければならなかった」の意味だから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "modal-08", "type": "mc", "lv": 2, "diag": false,
+      "id": "modal-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "There ( ) be a big tree here, but it was cut down last year.",
-      "choices": ["would", "should", "used to", "might"],
+      "choices": [
+        "would",
+        "should",
+        "used to",
+        "might"
+      ],
       "answer": 2,
       "point": "状態の used to",
-      "why": "「以前はここに大きな木があった（今はない）」という過去の状態なので used to。would は過去の動作の繰り返しにしか使えず、be のような状態には使えない。should や might では「去年切られた」という事実と合わない。"
+      "why": "「以前はここに大きな木があった（今はない）」という過去の状態なので used to。would は過去の動作の繰り返しにしか使えず、be のような状態には使えない。should や might では「去年切られた」という事実と合わない。",
+      "reasons": [
+        "過去の習慣の would は、状態にも動作にも使えるから",
+        "木が切られる可能性があったので、might を使うから",
+        "今はない過去の状態を表すので、状態にも使える used to だから",
+        "used to は過去の動作の繰り返しだけを表すから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "modal-09", "type": "mc", "lv": 2, "diag": false,
+      "id": "modal-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "You had better ( ) eat too much before swimming.",
-      "choices": ["not to", "don't", "not", "no"],
+      "choices": [
+        "not to",
+        "don't",
+        "not",
+        "no"
+      ],
       "answer": 2,
       "point": "had better not ＋原形",
-      "why": "had better の否定は had better not ＋原形。had better は助動詞の働きをするので、後ろに to や don't は置かない。no は動詞を否定できない。"
+      "why": "had better の否定は had better not ＋原形。had better は助動詞の働きをするので、後ろに to や don't は置かない。no は動詞を否定できない。",
+      "reasons": [
+        "had better は to 不定詞をとるので、not to にするから",
+        "一般動詞 eat の否定なので、don't を使うから",
+        "no は動詞の前に置いて「～しない」を表せるから",
+        "had better の否定は、better の後に not を置き原形を続けるから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "modal-10", "type": "mc", "lv": 2, "diag": false,
+      "id": "modal-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "You ( ) have told me about the change earlier. I didn't know anything about it.",
-      "choices": ["will", "must", "should", "need"],
+      "choices": [
+        "will",
+        "must",
+        "should",
+        "need"
+      ],
       "answer": 2,
       "point": "should have p.p.（～すべきだったのに）",
-      "why": "「何も知らなかった」と不満を言っているので、「もっと早く教えてくれるべきだったのに」の should have told。must have told は「教えたにちがいない」で、知らなかったことと矛盾する。will have told は未来完了、need have told は肯定文では使わない。"
+      "why": "「何も知らなかった」と不満を言っているので、「もっと早く教えてくれるべきだったのに」の should have told。must have told は「教えたにちがいない」で、知らなかったことと矛盾する。will have told は未来完了、need have told は肯定文では使わない。",
+      "reasons": [
+        "教えたにちがいないので、must have told を使うから",
+        "知らなかった不満から「～すべきだったのに」の should have だから",
+        "need have p.p. で「～する必要があった」を表すから",
+        "should have p.p. は「～したにちがいない」という推量だから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "modal-11", "type": "mc", "lv": 2, "diag": false,
+      "id": "modal-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "He ( ) have seen me at the station. I was at home all day.",
-      "choices": ["must", "can't", "should", "may"],
+      "choices": [
+        "must",
+        "can't",
+        "should",
+        "may"
+      ],
       "answer": 1,
       "point": "can't have p.p.（～したはずがない）",
-      "why": "自分は一日中家にいたので「駅で私を見たはずがない」という can't have seen。must have seen（見たにちがいない）や may have seen（見たかもしれない）は根拠と矛盾する。should have seen は「見るべきだった」で意味が通らない。"
+      "why": "自分は一日中家にいたので「駅で私を見たはずがない」という can't have seen。must have seen（見たにちがいない）や may have seen（見たかもしれない）は根拠と矛盾する。should have seen は「見るべきだった」で意味が通らない。",
+      "reasons": [
+        "私を見たと確信しているので、must have seen を使うから",
+        "見た可能性もあるので、may have seen を使うから",
+        "一日中家にいたので「～したはずがない」の can't have だから",
+        "can't have p.p. は「～できなかった」という能力の否定だから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "modal-12", "type": "mc", "lv": 2, "diag": false,
+      "id": "modal-12",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "When I was in junior high school, I ( ) often go fishing with my grandfather.",
-      "choices": ["would", "used", "should", "must"],
+      "choices": [
+        "would",
+        "used",
+        "should",
+        "must"
+      ],
       "answer": 0,
       "point": "過去の習慣の would",
-      "why": "would often ＋原形で「（昔は）よく～したものだ」という過去の動作の習慣。used は used to の形でなければ使えない。should・must は義務や推量で、過去の思い出を表さない。"
+      "why": "would often ＋原形で「（昔は）よく～したものだ」という過去の動作の習慣。used は used to の形でなければ使えない。should・must は義務や推量で、過去の思い出を表さない。",
+      "reasons": [
+        "過去の動作の習慣を「よく～したものだ」と表すのは would だから",
+        "過去の習慣は used で表し、to は省略できるから",
+        "祖父と行く義務があったので、must を使うから",
+        "would は過去の状態を表すので、go と合うから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "modal-13", "type": "error", "lv": 2, "diag": false,
+      "id": "modal-13",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
       "q": "You will can use the new computer room from next month.",
-      "parts": ["You", "will can use", "the new computer room", "from next month"],
+      "parts": [
+        "You",
+        "will can use",
+        "the new computer room",
+        "from next month"
+      ],
       "answer": 1,
       "fix": "will be able to use",
       "point": "助動詞は2つ続けられない",
-      "why": "will と can はどちらも助動詞で、2つ続けて使うことはできない。未来の「できる」は will be able to で表す。from next month は「来月から」で正しい。"
+      "why": "will と can はどちらも助動詞で、2つ続けて使うことはできない。未来の「できる」は will be able to で表す。from next month は「来月から」で正しい。",
+      "reasons": [
+        "助動詞 will と can は2つ続けられないので、be able to にするから",
+        "「来月から」は since next month で表すべきだから",
+        "new の前は a にすべきで、the は誤りだから",
+        "will と can は意味が重なるので、can だけにすべきだから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "modal-14", "type": "order", "lv": 2, "diag": false,
+      "id": "modal-14",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
       "q": "彼女がそんなことを言ったはずがない。",
-      "words": ["she", "cannot", "have", "said", "such", "a", "thing"],
+      "words": [
+        "she",
+        "cannot",
+        "have",
+        "said",
+        "such",
+        "a",
+        "thing"
+      ],
       "answer": "She cannot have said such a thing.",
       "point": "cannot have p.p.",
-      "why": "「（過去に）～したはずがない」は cannot have ＋過去分詞。判断しているのは今で、言ったかどうかは過去のこと。such a thing は such ＋ a ＋名詞の語順。"
+      "why": "「（過去に）～したはずがない」は cannot have ＋過去分詞。判断しているのは今で、言ったかどうかは過去のこと。such a thing は such ＋ a ＋名詞の語順。",
+      "reasons": [
+        "過去のことなので、cannot の後に過去形 said を直接置くから",
+        "such a thing は a を such の前に置く語順だから",
+        "今「過去に～したはずがない」と判断するので cannot have p.p. だから",
+        "have said は現在完了で、今まで言ったことがないことを表すから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "modal-15", "type": "mc", "lv": 3, "diag": true,
+      "id": "modal-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
       "q": "You ( ) have bought the tickets in advance. The concert hall had plenty of empty seats.",
-      "choices": ["must", "should", "needn't", "can't"],
+      "choices": [
+        "must",
+        "should",
+        "needn't",
+        "can't"
+      ],
       "answer": 2,
       "point": "needn't have p.p.（～する必要はなかったのに）",
-      "why": "空席がたくさんあったので「前もって買う必要はなかったのに（実際は買った）」の needn't have bought。should have bought は「買うべきだったのに」で空席が多いことと逆。must have bought（買ったにちがいない）・can't have bought（買ったはずがない）は、空席の多さが根拠にならない。"
+      "why": "空席がたくさんあったので「前もって買う必要はなかったのに（実際は買った）」の needn't have bought。should have bought は「買うべきだったのに」で空席が多いことと逆。must have bought（買ったにちがいない）・can't have bought（買ったはずがない）は、空席の多さが根拠にならない。",
+      "reasons": [
+        "前もって買うのはよいことなので、should have bought だから",
+        "空席が多く買う必要がなかったので、needn't have ＋過去分詞だから",
+        "空席が多いので、チケットを買ったはずがないと考えるから",
+        "needn't have p.p. は「買わなかったが必要もなかった」意味だから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "modal-16", "type": "mc", "lv": 3, "diag": false,
+      "id": "modal-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
       "q": "She ( ) be tired. She has worked for twelve hours without a break.",
-      "choices": ["may well", "may as well", "might as", "would rather"],
+      "choices": [
+        "may well",
+        "may as well",
+        "might as",
+        "would rather"
+      ],
       "answer": 0,
       "point": "may well（～するのももっともだ）",
-      "why": "12時間休みなしで働いたので「疲れているのももっともだ」の may well。may as well は「～したほうがましだ」で、自分の行動について言う表現。might as は不完全な形、would rather は「むしろ～したい」で意味が合わない。"
+      "why": "12時間休みなしで働いたので「疲れているのももっともだ」の may well。may as well は「～したほうがましだ」で、自分の行動について言う表現。might as は不完全な形、would rather は「むしろ～したい」で意味が合わない。",
+      "reasons": [
+        "疲れているほうがましなので、may as well を使うから",
+        "may as well が「～するのももっともだ」という意味だから",
+        "might as で「～と同じくらい～だ」という意味になるから",
+        "長時間働いた根拠から「～するのももっともだ」の may well だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "modal-17", "type": "error", "lv": 3, "diag": false,
+      "id": "modal-17",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
       "q": "My grandfather would live in this house before he moved to Tokyo.",
-      "parts": ["My grandfather", "would live", "in this house", "before he moved to Tokyo"],
+      "parts": [
+        "My grandfather",
+        "would live",
+        "in this house",
+        "before he moved to Tokyo"
+      ],
       "answer": 1,
       "fix": "used to live",
       "point": "would は状態動詞に使えない",
-      "why": "live in this house は「住んでいた」という続いている状態。過去の習慣の would は動作の繰り返しにしか使えないので、状態にも使える used to live にする（または過去形 lived）。before he moved は正しい過去形。"
+      "why": "live in this house は「住んでいた」という続いている状態。過去の習慣の would は動作の繰り返しにしか使えないので、状態にも使える used to live にする（または過去形 lived）。before he moved は正しい過去形。",
+      "reasons": [
+        "引っ越す前のことなので、had moved に直す必要があるから",
+        "live は他動詞なので、in this house の in は不要だから",
+        "would は未来を表すので、過去の文では使えないから",
+        "would は状態に使えないので、状態の live は used to にするから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "modal-18", "type": "order", "lv": 3, "diag": false,
+      "id": "modal-18",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
       "q": "こんな雨の中を出かけるくらいなら、家にいたほうがましだ。",
-      "words": ["I", "would", "rather", "stay", "home", "than", "go", "out", "in", "this", "rain"],
+      "words": [
+        "I",
+        "would",
+        "rather",
+        "stay",
+        "home",
+        "than",
+        "go",
+        "out",
+        "in",
+        "this",
+        "rain"
+      ],
       "answer": "I would rather stay home than go out in this rain.",
       "point": "would rather A than B",
-      "why": "would rather A than B で「B するよりむしろ A したい」。A・B はどちらも動詞の原形で、stay home と go out をそろえる。than の後ろを going にしないよう注意。"
+      "why": "would rather A than B で「B するよりむしろ A したい」。A・B はどちらも動詞の原形で、stay home と go out をそろえる。than の後ろを going にしないよう注意。",
+      "reasons": [
+        "would rather A than B で、A と B に動詞の原形をそろえるから",
+        "than の後ろは動名詞なので、go を going にするのが本来だから",
+        "rather は「むしろ」なので、would の前に置くから",
+        "would は過去形なので、stay と go も過去の意味になるから"
+      ],
+      "reasonAnswer": 0
     }
   ]
 }

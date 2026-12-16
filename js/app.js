@@ -277,33 +277,65 @@ function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
   } else if (q.type === 'error') {
     body = `<div class="parts">${q.parts.map((p, i) => `<button data-i="${i}"><span class="n">${'①②③④⑤'[i]}</span>${esc(p)}</button>`).join(' ')}</div>`;
   }
-  el.innerHTML = `<div class="muted small">${typeLabel}</div>${body}<div id="res"></div>`;
+  el.innerHTML = `<div class="muted small">${typeLabel}</div>${body}<div id="reason"></div><div id="res"></div>`;
 
   let answered = false;
-  const showResult = (ok, correctText) => {
-    answered = true;
-    onAnswer(ok);
+  const askReason = opts.reasons && Array.isArray(q.reasons) && q.reasons.length > 1;
+  const showResult = (ok, correctText, rok) => {
+    onAnswer(ok, rok);
+    const both = ok && rok !== false;
     const why = `<div class="small" style="margin-top:6px"><b>ポイント：</b>${esc(q.point)}</div><div style="margin-top:4px">${esc(q.why)}</div>`;
+    const head = rok === null || rok === undefined
+      ? (ok ? '○ 正解' : '× 不正解')
+      : `答え ${ok ? '○' : '×'}　根拠 ${rok ? '○' : '×'}`;
     el.querySelector('#res').innerHTML = `
-      <div class="result ${ok ? 'ok' : 'ng'}">
-        <div class="head">${ok ? '○ 正解' : '× 不正解'}</div>
+      <div class="result ${both ? 'ok' : 'ng'}">
+        <div class="head">${head}</div>
+        ${ok && rok === false ? '<div class="small">答えは合っていますが、根拠がずれています。正しい根拠を確認しましょう。</div>' : ''}
         ${ok && opts.collapseWhy ? '' : `<div>正解：<b>${esc(correctText)}</b></div>`}
+        ${rok === false ? `<div class="small" style="margin-top:4px">正しい根拠：<b>${esc(q.reasons[q.reasonAnswer])}</b></div>` : ''}
         ${opts.collapseWhy ? `<details><summary>解説を見る</summary>${why}</details>` : why}
       </div>
       <button class="block" id="next">次へ</button>`;
     el.querySelector('#next').onclick = e => { e.target.disabled = true; onNext(); };
     el.querySelector('#next').scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
+  // 答えを選んだあと：根拠も選ぶなら根拠の選択肢を出し、選んでから正解を見せる
+  const finish = (ok, correctText, mark) => {
+    answered = true;
+    if (!askReason) { mark(); return showResult(ok, correctText, null); }
+    const $r = el.querySelector('#reason');
+    $r.innerHTML = `<div class="card" style="margin-top:12px;border-color:var(--primary)">
+        <b>その答えを選んだ根拠は？</b>
+        <div class="choices" style="margin-top:8px">${q.reasons.map((r, i) => `<button data-r="${i}" style="font-size:15px;line-height:1.5">${esc(r)}</button>`).join('')}</div>
+      </div>`;
+    $r.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    let done = false;
+    $r.querySelectorAll('[data-r]').forEach(b => b.onclick = () => {
+      if (done) return;
+      done = true;
+      const ri = +b.dataset.r;
+      $r.querySelectorAll('[data-r]').forEach(x => {
+        if (+x.dataset.r === q.reasonAnswer) x.classList.add('correct');
+        else if (x === b) x.classList.add('wrong');
+      });
+      mark();
+      showResult(ok, correctText, ri === q.reasonAnswer);
+    });
+  };
 
   if (q.type === 'mc') {
     el.querySelectorAll('.choices button').forEach(b => b.onclick = () => {
       if (answered) return;
       const i = +b.dataset.i;
-      el.querySelectorAll('.choices button').forEach(x => {
-        if (+x.dataset.i === q.answer) x.classList.add('correct');
-        else if (x === b) x.classList.add('wrong');
+      b.classList.add('picked');
+      finish(i === q.answer, q.choices[q.answer], () => {
+        el.querySelectorAll('.choices button[data-i]').forEach(x => {
+          x.classList.remove('picked');
+          if (+x.dataset.i === q.answer) x.classList.add('correct');
+          else if (x === b) x.classList.add('wrong');
+        });
       });
-      showResult(i === q.answer, q.choices[q.answer]);
     });
   } else if (q.type === 'order') {
     const picked = [];
@@ -321,17 +353,20 @@ function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
       const mine = picked.map(i => q.words[i]).join(' ');
       $check.disabled = true;
       el.querySelector('#clear').disabled = true;
-      showResult(norm(mine) === norm(q.answer), q.answer);
+      finish(norm(mine) === norm(q.answer), q.answer, () => {});
     };
   } else if (q.type === 'error') {
     el.querySelectorAll('.parts button').forEach(b => b.onclick = () => {
       if (answered) return;
       const i = +b.dataset.i;
-      el.querySelectorAll('.parts button').forEach(x => {
-        if (+x.dataset.i === q.answer) x.classList.add('correct');
-        else if (x === b) x.classList.add('wrong');
+      b.classList.add('sel');
+      finish(i === q.answer, `${'①②③④⑤'[q.answer]} ${q.parts[q.answer]} → ${q.fix}`, () => {
+        el.querySelectorAll('.parts button').forEach(x => {
+          x.classList.remove('sel');
+          if (+x.dataset.i === q.answer) x.classList.add('correct');
+          else if (x === b) x.classList.add('wrong');
+        });
       });
-      showResult(i === q.answer, `${'①②③④⑤'[q.answer]} ${q.parts[q.answer]} → ${q.fix}`);
     });
   }
 }
@@ -341,6 +376,17 @@ function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
 // =====================================================
 function grammarList() {
   const s = store.get();
+  // 今日より前で、最後に問題を解いた日
+  const lastDay = (() => {
+    const t0 = new Date(store.today() + 'T00:00:00').getTime();
+    const prev = s.answers.filter(a => a.t < t0);
+    if (!prev.length) return null;
+    const date = store.today(new Date(prev[prev.length - 1].t));
+    const d0 = new Date(date + 'T00:00:00').getTime();
+    const n = new Set(prev.filter(a => a.t >= d0).map(a => a.q)).size;
+    const label = date === store.addDays(store.today(), -1) ? '昨日' : `${Number(date.slice(5, 7))}/${Number(date.slice(8))}`;
+    return { date, n, label };
+  })();
   const next = s.settings.nextUnits || [];
   render('文法', `
     <div class="card list">
@@ -354,6 +400,11 @@ function grammarList() {
         </a>`;
       }).join('')}
     </div>
+    ${lastDay ? `<div class="card">
+      <div class="title"><b>${lastDay.label}${lastDay.label === "昨日" ? "" : "に"}解いた問題をもう一度</b>（${lastDay.n}問）</div>
+      <div class="muted small">${s.settings.reasons !== false ? '答えに加えて「根拠」も選びます。' : '設定で「根拠も選ぶ」をオンにすると、根拠も答えられます。'}</div>
+      <a class="btn block" href="#/quiz?day=${lastDay.date}&n=99">解き直す</a>
+    </div>` : ''}
     <div class="card">
       <div class="title"><b>前にまちがえた問題をまとめて復習</b></div>
       <div class="muted small">全単元から、最後に間違えたままの問題を出します。</div>
@@ -492,6 +543,15 @@ function quizPage(_, params) {
       render(title, `<div class="card">今は復習する問題がありません。🎉</div><a class="btn block" href="#/">戻る</a>`, 'grammar');
       return;
     }
+  } else if (params.day) {
+    const t0 = new Date(params.day + 'T00:00:00').getTime(), t1 = t0 + 86400000;
+    const ids = [...new Set(store.get().answers.filter(a => a.t >= t0 && a.t < t1).map(a => a.q))];
+    qs = ids.map(id => C.questionById[id]).filter(Boolean).slice(0, n);
+    title = `${Number(params.day.slice(5, 7))}/${Number(params.day.slice(8))}に解いた問題`;
+    if (!qs.length) {
+      render(title, `<div class="card">この日に解いた問題はありません。</div><a class="btn block" href="#/grammar">戻る</a>`, 'grammar');
+      return;
+    }
   } else if (params.ids) {
     qs = params.ids.split(',').map(id => C.questionById[id]).filter(Boolean);
     title = '間違えた問題をもう一度';
@@ -511,14 +571,16 @@ function quizPage(_, params) {
       <div class="progress"><div style="width:${(i / qs.length) * 100}%"></div></div>
       <div id="q"></div>
     `, 'grammar');
-    renderQuestion(document.getElementById('q'), q, ok => {
-      results.push({ q, ok });
-      store.recordAnswer(q.id, q.unit, ok);
-    }, () => { i++; next(); });
+    renderQuestion(document.getElementById('q'), q, (ok, rok) => {
+      results.push({ q, ok, rok });
+      store.recordAnswer(q.id, q.unit, ok, 'practice', rok);
+    }, () => { i++; next(); }, { reasons: store.get().settings.reasons !== false });
   };
   const finish = () => {
     const ok = results.filter(r => r.ok).length;
-    const wrong = results.filter(r => !r.ok);
+    const withReason = results.filter(r => r.rok !== null && r.rok !== undefined);
+    const rOk = withReason.filter(r => r.rok).length;
+    const wrong = results.filter(r => !r.ok || r.rok === false);
     if (results.length >= 5) {
       store.markDone('grammar');
       if (localStorage.getItem('eigo.mode') === 'short') store.markDone('short');
@@ -527,12 +589,14 @@ function quizPage(_, params) {
     render(title, `
       <div class="card center">
         <div class="big">${ok} / ${results.length}</div>
-        <div class="muted">${ok === results.length ? '全問正解！' : ok / results.length >= 0.7 ? 'よくできました' : '間違えた問題の解説を読み直しましょう'}</div>
+        ${withReason.length ? `<div>根拠まで正解：<b>${results.filter(r => r.ok && r.rok).length} / ${results.length}</b>（根拠 ${rOk}/${withReason.length}）</div>` : ''}
+        <div class="muted">${wrong.length === 0 ? (withReason.length ? '根拠まで全問正解！' : '全問正解！') : (results.length - wrong.length) / results.length >= 0.7 ? 'よくできました' : '間違えた問題の解説を読み直しましょう'}</div>
       </div>
       ${wrong.length ? `<div class="card"><h3 style="margin-top:0">間違えた問題</h3>
-        ${wrong.map(r => `<details style="margin-bottom:8px"><summary>${esc(r.q.point)}（${esc(C.unitById[r.q.unit].title)}）</summary>
+        ${wrong.map(r => `<details style="margin-bottom:8px"><summary>${r.ok ? '<span class="mark vague">根拠</span> ' : ''}${esc(r.q.point)}（${esc(C.unitById[r.q.unit].title)}）</summary>
           <div class="small" style="margin:6px 0">${esc(r.q.q)}</div>
           <div class="small"><b>正解：</b>${esc(r.q.type === 'mc' ? r.q.choices[r.q.answer] : r.q.type === 'order' ? r.q.answer : r.q.fix)}</div>
+          ${r.q.reasons ? `<div class="small"><b>根拠：</b>${esc(r.q.reasons[r.q.reasonAnswer])}</div>` : ''}
           <div class="small">${esc(r.q.why)}</div></details>`).join('')}
         <a class="btn sub block" href="#/quiz?ids=${wrong.map(r => r.q.id).join(',')}">間違えた問題をもう一度</a></div>` : ''}
       ${params.flow ? `<a class="btn block" href="#/explain/${uid}">次：生徒に説明する練習へ</a>` : ''}
@@ -688,6 +752,8 @@ function stats() {
   }
   const topPoints = Object.entries(byPoint).sort((a, b) => b[1] - a[1]).slice(0, 6);
   const correctRate = recent.length ? Math.round(recent.filter(a => a.ok).length / recent.length * 100) : null;
+  const rAsked = recent.filter(a => a.r === true || a.r === false);
+  const reasonRate = rAsked.length ? Math.round(rAsked.filter(a => a.ok && a.r).length / rAsked.length * 100) : null;
   const first = s.diag[0], last = s.diag[s.diag.length - 1];
 
   render('記録', `
@@ -709,7 +775,7 @@ function stats() {
     </div>
     <div class="card">
       <h3 style="margin-top:0">文法の単元別</h3>
-      <div class="muted small">直近30日の正答率：${correctRate === null ? '－' : correctRate + '%'}</div>
+      <div class="muted small">直近30日の正答率：${correctRate === null ? '－' : correctRate + '%'}${reasonRate === null ? '' : `　／　根拠まで正解：${reasonRate}%`}</div>
       <table>
         <tr><th>単元</th><th class="c">レベル</th><th class="c">今</th>${first ? '<th class="c">初回診断</th>' : ''}${first && last !== first ? '<th class="c">最新診断</th>' : ''}</tr>
         ${C.units.map(u => {
@@ -750,6 +816,11 @@ function settings() {
       ${C.units.map(u => `<label class="check"><input type="checkbox" data-next="${u.id}" ${next.includes(u.id) ? 'checked' : ''}> ${u.no}. ${esc(u.title)}</label>`).join('')}
     </div>
     <div class="card">
+      <h3 style="margin-top:0">文法の問題</h3>
+      <label class="check"><input type="checkbox" id="reasons" ${s.settings.reasons !== false ? 'checked' : ''}> 答えのあとに「根拠」も選ぶ</label>
+      <p class="muted small">診断テストでは根拠は出ません。</p>
+    </div>
+    <div class="card">
       <h3 style="margin-top:0">単語</h3>
       <label>1日に覚える新しい語の数</label>
       <select id="newPerDay">${[0, 5, 8, 10, 12, 15, 20].map(n => `<option ${n === (s.settings.newPerDay ?? 10) ? 'selected' : ''}>${n}</option>`).join('')}</select>
@@ -785,6 +856,12 @@ function settings() {
     store.save();
     sync.syncSoon();
   });
+  document.getElementById('reasons').onchange = e => {
+    s.settings.reasons = e.target.checked;
+    s.settings.t = Date.now();
+    store.save();
+    sync.syncSoon();
+  };
   document.getElementById('newPerDay').onchange = e => {
     s.settings.newPerDay = Number(e.target.value);
     s.settings.t = Date.now();

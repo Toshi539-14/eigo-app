@@ -39,150 +39,434 @@
   "explainTask": "I'll call you when I get home. と I don't know when he will come. の when 節の違い（副詞節と名詞節）を、なぜ片方は現在形で片方は will なのかが分かるように、高校2年生に説明してください。",
   "questions": [
     {
-      "id": "conjunction-01", "type": "mc", "lv": 1, "diag": true,
+      "id": "conjunction-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
       "q": "I stayed home all day ( ) it was raining.",
-      "choices": ["because", "because of", "but", "so"],
+      "choices": [
+        "because",
+        "because of",
+        "but",
+        "so"
+      ],
       "answer": 0,
       "point": "because と because of",
-      "why": "後ろに it was raining という S＋V があるので接続詞 because を使う。because of は前置詞なので後ろは名詞。but・so は意味が合わない（「雨が降っていたので家にいた」という理由の関係）。"
+      "why": "後ろに it was raining という S＋V があるので接続詞 because を使う。because of は前置詞なので後ろは名詞。but・so は意味が合わない（「雨が降っていたので家にいた」という理由の関係）。",
+      "reasons": [
+        "雨という原因を表すので、because of を使うから",
+        "家にいたことの結果が雨なので、so を使うから",
+        "「〜だけど」と逆の内容が続くので、but を使うから",
+        "後ろが it was raining という S＋V なので、接続詞 because を使うから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "conjunction-02", "type": "mc", "lv": 1, "diag": false,
+      "id": "conjunction-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "Hurry up, ( ) you'll miss the bus.",
-      "choices": ["and", "or", "but", "so"],
+      "choices": [
+        "and",
+        "or",
+        "but",
+        "so"
+      ],
       "answer": 1,
       "point": "命令文＋or",
-      "why": "命令文＋or は「〜しなさい、さもないと…」。「急がないとバスに乗り遅れる」の意味になる。and だと「急げばバスに乗り遅れる」と意味が逆になる。but・so も命令文とこの形では使わない。"
+      "why": "命令文＋or は「〜しなさい、さもないと…」。「急がないとバスに乗り遅れる」の意味になる。and だと「急げばバスに乗り遅れる」と意味が逆になる。but・so も命令文とこの形では使わない。",
+      "reasons": [
+        "命令文＋and で「〜しなさい、そうすれば…」になるから",
+        "命令文＋or で「〜しなさい、さもないと…」を表すから",
+        "急ぐ結果バスに乗り遅れるので、結果を表す so を使うから",
+        "or は「または」の意味で、急ぐか乗り遅れるかを選ぶ文だから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "conjunction-03", "type": "mc", "lv": 1, "diag": false,
+      "id": "conjunction-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "( ) I was walking home, I met an old friend from junior high school.",
-      "choices": ["During", "Because of", "While", "Until"],
+      "choices": [
+        "During",
+        "Because of",
+        "While",
+        "Until"
+      ],
       "answer": 2,
       "point": "while と during",
-      "why": "後ろが I was walking home という S＋V なので接続詞 while を使う。during と because of は前置詞なので後ろに名詞が必要。until は「〜までずっと」で意味が合わない。"
+      "why": "後ろが I was walking home という S＋V なので接続詞 while を使う。during と because of は前置詞なので後ろに名詞が必要。until は「〜までずっと」で意味が合わない。",
+      "reasons": [
+        "後ろが S＋V なので、「〜している間」の接続詞 while を使うから",
+        "「歩いて帰る間」という期間なので、前置詞 during を使うから",
+        "家に着くまでずっと歩いていたので、until を使うから",
+        "while は名詞の前にも S＋V の前にも置けるから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "conjunction-04", "type": "mc", "lv": 1, "diag": false,
+      "id": "conjunction-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "I'll call you when I ( ) home tonight.",
-      "choices": ["will get", "get", "got", "getting"],
+      "choices": [
+        "will get",
+        "get",
+        "got",
+        "getting"
+      ],
       "answer": 1,
       "point": "時の副詞節は現在形",
-      "why": "when I ... home は「帰宅したら」という時の副詞節で、未来のことでも現在形を使う。will get は副詞節の中では使わない。got は過去なので tonight と合わず、getting は動詞の形として不完全。"
+      "why": "when I ... home は「帰宅したら」という時の副詞節で、未来のことでも現在形を使う。will get は副詞節の中では使わない。got は過去なので tonight と合わず、getting は動詞の形として不完全。",
+      "reasons": [
+        "tonight という未来のことなので、will get を使うから",
+        "帰宅するのは電話より前なので、過去形 got を使うから",
+        "時の副詞節の中では、未来のことでも現在形を使うから",
+        "主語が I なので、動詞に s を付けない get にするから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "conjunction-05", "type": "mc", "lv": 1, "diag": false,
+      "id": "conjunction-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "I think ( ) our coach is right about the new training plan.",
-      "choices": ["what", "which", "whether", "that"],
+      "choices": [
+        "what",
+        "which",
+        "whether",
+        "that"
+      ],
       "answer": 3,
       "point": "名詞節の that",
-      "why": "think の目的語として「〜ということ」を表すのは that。後ろが完全な文なので what や which は使えない。whether は「〜かどうか」で、think の目的語としては使わない。"
+      "why": "think の目的語として「〜ということ」を表すのは that。後ろが完全な文なので what や which は使えない。whether は「〜かどうか」で、think の目的語としては使わない。",
+      "reasons": [
+        "後ろが完全な文なので、「〜ということ」の that でまとめるから",
+        "「何を思うか」なので、名詞節を作る what を使うから",
+        "「〜かどうか」を考えるので、whether を使うから",
+        "that は関係代名詞で、前の I think を説明するから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "conjunction-06", "type": "mc", "lv": 1, "diag": false,
+      "id": "conjunction-06",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "Let's wait here ( ) the rain stops.",
-      "choices": ["by", "during", "until", "unless"],
+      "choices": [
+        "by",
+        "during",
+        "until",
+        "unless"
+      ],
       "answer": 2,
       "point": "接続詞 until",
-      "why": "「雨がやむまでずっと待とう」なので、継続を表す until を使う。by と during は前置詞なので後ろに S＋V を置けない。unless は「〜しない限り」で意味が通らない。"
+      "why": "「雨がやむまでずっと待とう」なので、継続を表す until を使う。by と during は前置詞なので後ろに S＋V を置けない。unless は「〜しない限り」で意味が通らない。",
+      "reasons": [
+        "「雨がやむまでに」という期限なので、by を使うから",
+        "雨が降っている間待つので、during を使うから",
+        "「雨がやむまでずっと」待つ継続なので、接続詞 until を使うから",
+        "雨がやまない限り待つので、unless を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "conjunction-07", "type": "mc", "lv": 2, "diag": true,
+      "id": "conjunction-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
       "q": "I don't know whether she ( ) the exam next month.",
-      "choices": ["take", "will take", "has taken", "taking"],
+      "choices": [
+        "take",
+        "will take",
+        "has taken",
+        "taking"
+      ],
       "answer": 1,
       "point": "名詞節の中の未来",
-      "why": "whether 節は know の目的語（名詞節）なので、未来のことは will を使って表す。「時・条件の副詞節は現在形」のルールは副詞節だけの話。take は主語 she と形が合わず、has taken は next month と合わない。"
+      "why": "whether 節は know の目的語（名詞節）なので、未来のことは will を使って表す。「時・条件の副詞節は現在形」のルールは副詞節だけの話。take は主語 she と形が合わず、has taken は next month と合わない。",
+      "reasons": [
+        "名詞節でも副詞節でも、未来のことは必ず will を使うから",
+        "whether 節は know の目的語の名詞節なので、未来は will で表すから",
+        "「〜かどうか」は条件の副詞節なので、現在形で未来を表すから",
+        "来月の予定はもう決まっているので、現在完了 has taken を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "conjunction-08", "type": "mc", "lv": 2, "diag": false,
+      "id": "conjunction-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "( ) you have a passport, you can't travel abroad.",
-      "choices": ["If", "As long as", "Since", "Unless"],
+      "choices": [
+        "If",
+        "As long as",
+        "Since",
+        "Unless"
+      ],
       "answer": 3,
       "point": "unless（〜しない限り）",
-      "why": "「パスポートを持っていない限り、海外旅行はできない」なので unless。If・As long as だと「持っていれば行けない」という逆の意味になり、Since（〜なので）も意味が通らない。"
+      "why": "「パスポートを持っていない限り、海外旅行はできない」なので unless。If・As long as だと「持っていれば行けない」という逆の意味になり、Since（〜なので）も意味が通らない。",
+      "reasons": [
+        "「パスポートを持っていれば」という条件なので、If を使うから",
+        "「〜しさえすれば」という条件なので、as long as を使うから",
+        "「〜なので」と理由を表す必要があるので、Since を使うから",
+        "「〜しない限り」という否定の条件を表すので unless を使うから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "conjunction-09", "type": "mc", "lv": 2, "diag": false,
+      "id": "conjunction-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "You can borrow my bike ( ) you bring it back by six.",
-      "choices": ["as long as", "unless", "even if", "as far as"],
+      "choices": [
+        "as long as",
+        "unless",
+        "even if",
+        "as far as"
+      ],
       "answer": 0,
       "point": "as long as（条件）",
-      "why": "「6時までに返してくれさえすれば貸す」という条件なので as long as。unless だと「返さない限り貸す」と逆になる。even if は「たとえ返しても」で意味が通らず、as far as は知識や範囲を表す。"
+      "why": "「6時までに返してくれさえすれば貸す」という条件なので as long as。unless だと「返さない限り貸す」と逆になる。even if は「たとえ返しても」で意味が通らず、as far as は知識や範囲を表す。",
+      "reasons": [
+        "「返さない限り」という条件なので unless を使うから",
+        "「たとえ返しても」という譲歩なので even if を使うから",
+        "「〜しさえすれば」という条件を表すのは as long as だから",
+        "「〜する範囲で」という範囲を表すので as far as を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "conjunction-10", "type": "mc", "lv": 2, "diag": false,
+      "id": "conjunction-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "( ) I know, Mr. Tanaka has never been late for a meeting.",
-      "choices": ["As long as", "In case", "Even if", "As far as"],
+      "choices": [
+        "As long as",
+        "In case",
+        "Even if",
+        "As far as"
+      ],
       "answer": 3,
       "point": "as far as（範囲）",
-      "why": "「私の知る範囲では」と知識の範囲を表すのは as far as。as far as I know はかたまりで覚える。as long as は「〜さえすれば」という条件、in case は「〜に備えて」、even if は「たとえ〜でも」。"
+      "why": "「私の知る範囲では」と知識の範囲を表すのは as far as。as far as I know はかたまりで覚える。as long as は「〜さえすれば」という条件、in case は「〜に備えて」、even if は「たとえ〜でも」。",
+      "reasons": [
+        "「私の知る限り」と知識の範囲を表すのは as far as だから",
+        "日本語の「〜する限り」は条件なので、as long as を使うから",
+        "「私が知っている場合に備えて」なので in case を使うから",
+        "「たとえ私が知っていても」と譲歩を表すので even if を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "conjunction-11", "type": "mc", "lv": 2, "diag": false,
+      "id": "conjunction-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "Take an umbrella with you ( ) it rains this afternoon.",
-      "choices": ["in case", "unless", "until", "so that"],
+      "choices": [
+        "in case",
+        "unless",
+        "until",
+        "so that"
+      ],
       "answer": 0,
       "point": "in case（〜に備えて）",
-      "why": "「午後に雨が降る場合に備えて傘を持っていきなさい」なので in case。unless だと「雨が降らない限り持っていけ」と不自然になる。until・so that（〜するように）も意味が通らない。"
+      "why": "「午後に雨が降る場合に備えて傘を持っていきなさい」なので in case。unless だと「雨が降らない限り持っていけ」と不自然になる。until・so that（〜するように）も意味が通らない。",
+      "reasons": [
+        "「雨が降らない限り」という条件なので unless を使うから",
+        "「雨が降るように」と目的を表すので so that を使うから",
+        "in case は「もし〜なら」と同じで、if の代わりに使えるから",
+        "「雨が降る場合に備えて」と用心を表すのは in case だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "conjunction-12", "type": "mc", "lv": 2, "diag": false,
+      "id": "conjunction-12",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "The problem is ( ) we don't have enough time to practice.",
-      "choices": ["what", "which", "that", "because of"],
+      "choices": [
+        "what",
+        "which",
+        "that",
+        "because of"
+      ],
       "answer": 2,
       "point": "補語になる that 節",
-      "why": "be 動詞の後ろで「問題は〜ということだ」と補語になる名詞節は that。後ろが完全な文なので what・which は使えない。because of は前置詞なので S＋V を続けられない。"
+      "why": "be 動詞の後ろで「問題は〜ということだ」と補語になる名詞節は that。後ろが完全な文なので what・which は使えない。because of は前置詞なので S＋V を続けられない。",
+      "reasons": [
+        "「問題は〜なもの」と言うので、名詞節の what を使うから",
+        "be動詞の後ろで補語になる「〜ということ」の名詞節は that だから",
+        "時間がないことが原因なので、because of を使うから",
+        "that は関係代名詞で、前の the problem を説明するから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "conjunction-13", "type": "order", "lv": 2, "diag": false,
+      "id": "conjunction-13",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
       "q": "彼が正直かどうかは重要ではない。",
-      "words": ["whether", "he", "is", "honest", "or", "not", "is", "not", "important"],
+      "words": [
+        "whether",
+        "he",
+        "is",
+        "honest",
+        "or",
+        "not",
+        "is",
+        "not",
+        "important"
+      ],
       "answer": "Whether he is honest or not is not important.",
       "point": "主語になる whether 節",
-      "why": "「〜かどうか」が文の主語になるときは whether を使い、if は使えない。Whether he is honest or not 全体が主語で、その後に is not important が続く。"
+      "why": "「〜かどうか」が文の主語になるときは whether を使い、if は使えない。Whether he is honest or not 全体が主語で、その後に is not important が続く。",
+      "reasons": [
+        "whether 節は主語になれないので、文の後半に回す形にするから",
+        "whether 節全体が主語なので、その後に is not important を続けるから",
+        "or not は必ず文の最後に置くので、important の後ろに回すから",
+        "主語の「〜かどうか」は if でも表せるので、whether は省けるから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "conjunction-14", "type": "error", "lv": 2, "diag": false,
+      "id": "conjunction-14",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
       "q": "If it will rain tomorrow, the game will be canceled.",
-      "parts": ["If it will rain", "tomorrow", "the game", "will be canceled"],
+      "parts": [
+        "If it will rain",
+        "tomorrow",
+        "the game",
+        "will be canceled"
+      ],
       "answer": 0,
       "fix": "If it rains",
       "point": "条件の副詞節は現在形",
-      "why": "If ... tomorrow は「明日雨が降ったら」という条件の副詞節なので、未来でも現在形 rains を使う。未来であることは主節の will be canceled が示している。"
+      "why": "If ... tomorrow は「明日雨が降ったら」という条件の副詞節なので、未来でも現在形 rains を使う。未来であることは主節の will be canceled が示している。",
+      "reasons": [
+        "if 節は名詞節なので未来の will を使えるが、主節は現在形にするから",
+        "明日の話なので、tomorrow の前に前置詞 on が必要だから",
+        "試合は中止されるので受け身だが、will の後に be は要らないから",
+        "条件の副詞節の中では、未来のことでも現在形を使うから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "conjunction-15", "type": "mc", "lv": 3, "diag": true,
+      "id": "conjunction-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
       "q": "Now ( ) you are a high school student, you should manage your own schedule.",
-      "choices": ["that", "when", "as", "if"],
+      "choices": [
+        "that",
+        "when",
+        "as",
+        "if"
+      ],
       "answer": 0,
       "point": "now that（今や〜なので）",
-      "why": "now that は「今や〜なので」という接続詞のかたまりで、状況の変化による理由を表す。now when / now as / now if という接続詞の形はない。"
+      "why": "now that は「今や〜なので」という接続詞のかたまりで、状況の変化による理由を表す。now when / now as / now if という接続詞の形はない。",
+      "reasons": [
+        "「高校生になった今」という時を表すので、when を使うから",
+        "「〜なので」という理由を表す接続詞として as を使うから",
+        "now that は「今や〜なので」という1つの接続詞のかたまりだから",
+        "that は関係代名詞で、now を後ろから説明しているから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "conjunction-16", "type": "mc", "lv": 3, "diag": false,
+      "id": "conjunction-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
       "q": "There is little hope ( ) the injured player will be ready for the final.",
-      "choices": ["which", "that", "what", "whether"],
+      "choices": [
+        "which",
+        "that",
+        "what",
+        "whether"
+      ],
       "answer": 1,
       "point": "同格の that",
-      "why": "hope の中身（その選手が決勝に間に合うという望み）を説明する同格の that。後ろが完全な文なので関係代名詞の which は使えず、what は先行詞をとらない。hope の後に whether は続かない。"
+      "why": "hope の中身（その選手が決勝に間に合うという望み）を説明する同格の that。後ろが完全な文なので関係代名詞の which は使えず、what は先行詞をとらない。hope の後に whether は続かない。",
+      "reasons": [
+        "hope の中身を説明する同格の that で、後ろが完全な文だから",
+        "hope を先行詞とする関係代名詞なので、which を使うから",
+        "「〜かどうかという望み」なので、whether を使うから",
+        "「望みが持てること」を表すので、名詞節の what を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "conjunction-17", "type": "order", "lv": 3, "diag": false,
+      "id": "conjunction-17",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
       "q": "それはとても面白い本だったので、私は一晩で読み終えた。",
-      "words": ["it", "was", "such", "an", "interesting", "book", "that", "I", "finished", "it", "in", "one", "night"],
+      "words": [
+        "it",
+        "was",
+        "such",
+        "an",
+        "interesting",
+        "book",
+        "that",
+        "I",
+        "finished",
+        "it",
+        "in",
+        "one",
+        "night"
+      ],
       "answer": "It was such an interesting book that I finished it in one night.",
       "point": "such ... that",
-      "why": "後ろに名詞（book）があるので so ではなく such を使い、such＋a(n)＋形容詞＋名詞＋that の語順になる。so を使うなら The book was so interesting that ... の形になる。"
+      "why": "後ろに名詞（book）があるので so ではなく such を使い、such＋a(n)＋形容詞＋名詞＋that の語順になる。so を使うなら The book was so interesting that ... の形になる。",
+      "reasons": [
+        "後ろに名詞 book があるので such＋a(n)＋形容詞＋名詞＋that にするから",
+        "冠詞は必ず such の前に置くので、an such interesting book にするから",
+        "that は関係代名詞で book を説明するので、後ろに it は要らないから",
+        "such は形容詞だけを強めるので、名詞 book の前の an は省くから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "conjunction-18", "type": "error", "lv": 3, "diag": false,
+      "id": "conjunction-18",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
       "q": "Despite he was tired, he kept studying until midnight.",
-      "parts": ["Despite he was tired", "he kept", "studying", "until midnight"],
+      "parts": [
+        "Despite he was tired",
+        "he kept",
+        "studying",
+        "until midnight"
+      ],
       "answer": 0,
       "fix": "Although he was tired",
       "point": "前置詞 despite と接続詞 although",
-      "why": "despite は前置詞なので後ろに S＋V（he was tired）を置けない。接続詞 although を使うか、despite being tired のように名詞（動名詞）の形にする。"
+      "why": "despite は前置詞なので後ろに S＋V（he was tired）を置けない。接続詞 although を使うか、despite being tired のように名詞（動名詞）の形にする。",
+      "reasons": [
+        "despite は正しく、kept の後ろは to study にするから",
+        "until は接続詞なので、後ろに名詞 midnight を置けないから",
+        "despite は前置詞なので、後ろに S＋V を置けないから",
+        "despite の後には of が必要で、despite of にするから"
+      ],
+      "reasonAnswer": 2
     }
   ]
 }

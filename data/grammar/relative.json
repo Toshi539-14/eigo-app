@@ -57,7 +57,14 @@
       ],
       "answer": 1,
       "point": "主格の関係代名詞 who",
-      "why": "先行詞 a friend は人で、後ろの lives の主語が欠けているので主格の who。which は物や動物に使う。whose は後ろに名詞が必要。what は先行詞を含むので、前に a friend があると使えない。"
+      "why": "先行詞 a friend は人で、後ろの lives の主語が欠けているので主格の who。which は物や動物に使う。whose は後ろに名詞が必要。what は先行詞を含むので、前に a friend があると使えない。",
+      "reasons": [
+        "先行詞が人でも、主格の関係代名詞はいつも which だから",
+        "先行詞が人で、lives の主語が欠けているので主格の who だから",
+        "「カナダに住む友達の」と所有を表すので whose だから",
+        "「〜すること」を表す what で後ろをまとめるから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "relative-02",
@@ -73,7 +80,14 @@
       ],
       "answer": 3,
       "point": "目的格の関係代名詞 which",
-      "why": "先行詞 the book は物で、bought の目的語が欠けている（不完全な文）ので目的格の which。who は人に使う。whose は後ろに名詞が必要。where は後ろが完全な文のときに使う関係副詞。"
+      "why": "先行詞 the book は物で、bought の目的語が欠けている（不完全な文）ので目的格の which。who は人に使う。whose は後ろに名詞が必要。where は後ろが完全な文のときに使う関係副詞。",
+      "reasons": [
+        "駅という場所の話なので、関係副詞 where を使うから",
+        "先行詞の後に I が来るので、人を表す who を使うから",
+        "先行詞が物なので、主格の関係代名詞 which を使うから",
+        "先行詞が物で、bought の目的語が欠けているので which だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "relative-03",
@@ -89,7 +103,14 @@
       ],
       "answer": 0,
       "point": "所有格の関係代名詞 whose",
-      "why": "「その女の子の父親」という所有の関係なので whose。元の文は Her father is a famous singer.。who / which / that を置くと、father の前に何もなく、文として成り立たない。"
+      "why": "「その女の子の父親」という所有の関係なので whose。元の文は Her father is a famous singer.。who / which / that を置くと、father の前に何もなく、文として成り立たない。",
+      "reasons": [
+        "先行詞が人なので、主格の who を使うから",
+        "先行詞の後は、人でも物でも that でつなげるから",
+        "「女の子の父親」という所有の関係なので whose だから",
+        "先行詞が人なので、人だけに使う whose を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "relative-04",
@@ -105,7 +126,14 @@
       ],
       "answer": 2,
       "point": "関係代名詞 what",
-      "why": "「彼が昨日私たちに言ったこと」は先行詞を含む what で表す（＝ The thing which he told us）。told us の後に目的語が欠けているので、完全な文を導く接続詞 That は使えない。Which / Who は先行詞がないとこの形では使えない。"
+      "why": "「彼が昨日私たちに言ったこと」は先行詞を含む what で表す（＝ The thing which he told us）。told us の後に目的語が欠けているので、完全な文を導く接続詞 That は使えない。Which / Who は先行詞がないとこの形では使えない。",
+      "reasons": [
+        "先行詞がなく、told us の目的語が欠けているので what だから",
+        "「〜ということ」という名詞節を作る接続詞 That だから",
+        "先行詞がなくても、物を表すなら Which でよいから",
+        "he が人なので、人を表す Who を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "relative-05",
@@ -121,7 +149,14 @@
       ],
       "answer": 2,
       "point": "関係副詞 where",
-      "why": "my father was born は目的語の欠けていない完全な文。場所を表す先行詞 town につなぐので関係副詞 where（＝ in which）。which は後ろが不完全な文のときに使う。what は先行詞を含むので使えず、who は人を表す先行詞に使う。"
+      "why": "my father was born は目的語の欠けていない完全な文。場所を表す先行詞 town につなぐので関係副詞 where（＝ in which）。which は後ろが不完全な文のときに使う。what は先行詞を含むので使えず、who は人を表す先行詞に使う。",
+      "reasons": [
+        "後ろが完全な文で、先行詞が場所なので関係副詞 where だから",
+        "先行詞 town は物なので、関係代名詞 which を使うから",
+        "先行詞が場所を表すときは、必ず where を使うから",
+        "父が生まれた話なので、人を表す who を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "relative-06",
@@ -144,7 +179,14 @@
       ],
       "answer": "This is the bag I have wanted for a long time.",
       "point": "目的格の関係代名詞の省略",
-      "why": "the bag の後に目的格の関係代名詞（which / that）が省略されている形。名詞の直後に「主語＋動詞（I have wanted）」が続き、wanted の目的語が欠けていることがポイント。"
+      "why": "the bag の後に目的格の関係代名詞（which / that）が省略されている形。名詞の直後に「主語＋動詞（I have wanted）」が続き、wanted の目的語が欠けていることがポイント。",
+      "reasons": [
+        "主格の関係代名詞が省略されているから",
+        "the bag の後に関係副詞 where が省略されているから",
+        "目的格の関係代名詞が省略され、名詞の後に S＋V が続くから",
+        "関係代名詞は省略できないので、I は文頭に置くから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "relative-07",
@@ -160,7 +202,14 @@
       ],
       "answer": 0,
       "point": "関係代名詞と関係副詞の区別",
-      "why": "built は他動詞で、その目的語が欠けている（不完全な文）ので関係代名詞 which。先行詞が場所でも、後ろが不完全なら where / in which は使えない（where を使うと「家の中で何を建てたのか」が欠ける）。when は時を表す先行詞に使う。"
+      "why": "built は他動詞で、その目的語が欠けている（不完全な文）ので関係代名詞 which。先行詞が場所でも、後ろが不完全なら where / in which は使えない（where を使うと「家の中で何を建てたのか」が欠ける）。when は時を表す先行詞に使う。",
+      "reasons": [
+        "先行詞 the house は場所なので、関係副詞 where を使うから",
+        "「その家の中で」という意味なので in which を使うから",
+        "forty years ago という時の表現があるので when を使うから",
+        "built の目的語が欠けた不完全な文なので、関係代名詞 which だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "relative-08",
@@ -176,7 +225,14 @@
       ],
       "answer": 3,
       "point": "関係副詞 why",
-      "why": "先行詞が the reason で、後ろの you were absent from school は完全な文なので関係副詞 why。which は後ろが不完全な文のときに使う。what は先行詞を含むので the reason の後には置けない。how は方法を表し、理由には使わない。"
+      "why": "先行詞が the reason で、後ろの you were absent from school は完全な文なので関係副詞 why。which は後ろが不完全な文のときに使う。what は先行詞を含むので the reason の後には置けない。how は方法を表し、理由には使わない。",
+      "reasons": [
+        "先行詞 the reason は物事なので、which を使うから",
+        "先行詞が the reason で、後ろが完全な文なので why だから",
+        "「理由」を表す名詞節を作るには what を使うから",
+        "「どのように休んだか」を尋ねるので how を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "relative-09",
@@ -192,7 +248,14 @@
       ],
       "answer": 1,
       "point": "前の文の内容を受ける非制限用法 which",
-      "why": "コンマの後で「彼が幽霊を見たと言ったこと」という前の内容全体を受けるので which。非制限用法では that は使えない。what は先行詞を含むので前に文があると使えない。who は人を受けるので、話の内容は受けられない。"
+      "why": "コンマの後で「彼が幽霊を見たと言ったこと」という前の内容全体を受けるので which。非制限用法では that は使えない。what は先行詞を含むので前に文があると使えない。who は人を受けるので、話の内容は受けられない。",
+      "reasons": [
+        "先行詞の後は、人でも物でも that でつなげるから",
+        "幽霊は物ではないので、人と同じく who を使うから",
+        "非制限用法で、前の文の内容全体を受けるので which だから",
+        "先行詞 a ghost は物なので、which を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "relative-10",
@@ -208,7 +271,14 @@
       ],
       "answer": 0,
       "point": "数量表現＋of whom",
-      "why": "コンマの後で2つの節をつなぐには関係代名詞が必要。先行詞 two sons は人で、前置詞 of の後なので whom を使い both of whom。both of them は代名詞なので、接続詞なしで2つの文をつなぐことになり誤り。which は人には使わず、前置詞の後に who は置けない。"
+      "why": "コンマの後で2つの節をつなぐには関係代名詞が必要。先行詞 two sons は人で、前置詞 of の後なので whom を使い both of whom。both of them は代名詞なので、接続詞なしで2つの文をつなぐことになり誤り。which は人には使わず、前置詞の後に who は置けない。",
+      "reasons": [
+        "文をつなぐ関係代名詞が必要で、人を受ける前置詞の後は whom だから",
+        "「二人とも」と言うときは both of them を使うから",
+        "前置詞の後の関係代名詞は、人でも物でも which だから",
+        "are の主語の位置なので、主格の who を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "relative-11",
@@ -224,7 +294,14 @@
       ],
       "answer": 2,
       "point": "the way と関係詞",
-      "why": "the way の後は in which（または that）を使うか、the way を省いて how だけにする。the way how とは言わないので how は誤り。solved the problem は完全な文なので which 単独は使えない。what は先行詞を含むので the way の後には置けない。"
+      "why": "the way の後は in which（または that）を使うか、the way を省いて how だけにする。the way how とは言わないので how は誤り。solved the problem は完全な文なので which 単独は使えない。what は先行詞を含むので the way の後には置けない。",
+      "reasons": [
+        "方法を表す先行詞の後は、関係副詞 how を使うから",
+        "the way の後に関係詞を置くなら in which（または that）だから",
+        "先行詞 the way は物なので、which を使うから",
+        "「彼が解いたこと」をまとめるので what を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "relative-12",
@@ -240,7 +317,14 @@
       ],
       "answer": 3,
       "point": "複合関係代名詞 whoever",
-      "why": "「パーティーに最初に来た人は誰でも」で、comes の主語になるので主格の Whoever（＝ Anyone who）。Whomever は目的格なので主語にはなれない。Whatever は物事に使い、人には使わない。However は後ろに形容詞・副詞が来る。"
+      "why": "「パーティーに最初に来た人は誰でも」で、comes の主語になるので主格の Whoever（＝ Anyone who）。Whomever は目的格なので主語にはなれない。Whatever は物事に使い、人には使わない。However は後ろに形容詞・副詞が来る。",
+      "reasons": [
+        "「誰に対しても」なので、目的格の Whomever を使うから",
+        "「何であれ」という意味なので Whatever を使うから",
+        "「どんなに〜しても」という譲歩なので However を使うから",
+        "人を表し comes の主語になるので、主格の Whoever だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "relative-13",
@@ -257,7 +341,14 @@
       "answer": 1,
       "fix": "where we stayed",
       "point": "関係代名詞と関係副詞の区別",
-      "why": "stay は自動詞で we stayed で文が完成している（完全な文）ので、関係代名詞 which ではなく関係副詞 where（または at which）を使う。which を使うなら which we stayed at と前置詞が必要。"
+      "why": "stay は自動詞で we stayed で文が完成している（完全な文）ので、関係代名詞 which ではなく関係副詞 where（または at which）を使う。which を使うなら which we stayed at と前置詞が必要。",
+      "reasons": [
+        "過去の時を表すので、last summer の前に in が必要だから",
+        "hotel は人が泊まる場所なので、which ではなく who にするから",
+        "comfortable は人の気持ちなので、ホテルには使えないから",
+        "stay は自動詞で後ろが完全な文なので、which ではなく where だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "relative-14",
@@ -280,7 +371,14 @@
       ],
       "answer": "What I want to say is that you need more practice.",
       "point": "what の節が主語になる文",
-      "why": "「私が言いたいこと」を What I want to say という名詞のカタマリにして主語にし、is の補語に「〜ということ」を表す接続詞 that の節を置く。what の後は say の目的語が欠けた不完全な文、that の後は完全な文になっている。"
+      "why": "「私が言いたいこと」を What I want to say という名詞のカタマリにして主語にし、is の補語に「〜ということ」を表す接続詞 that の節を置く。what の後は say の目的語が欠けた不完全な文、that の後は完全な文になっている。",
+      "reasons": [
+        "what は疑問詞なので、「何を言いたいか」と疑問文にするから",
+        "What の後は目的語の欠けた文、that の後は完全な文だから",
+        "that は関係代名詞で、more practice を説明するから",
+        "what と that はどちらも「〜ということ」で入れ替えられるから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "relative-15",
@@ -296,7 +394,14 @@
       ],
       "answer": 1,
       "point": "what＋S＋was（昔の〜）",
-      "why": "what he was で「昔の彼（の姿・人柄）」。先行詞がないので what を使う。which / whom は前に先行詞が必要。that を使うと he was の後の補語が欠けたままで、完全な文を導く接続詞としても成り立たない。"
+      "why": "what he was で「昔の彼（の姿・人柄）」。先行詞がないので what を使う。which / whom は前に先行詞が必要。that を使うと he was の後の補語が欠けたままで、完全な文を導く接続詞としても成り立たない。",
+      "reasons": [
+        "先行詞がなく「昔の彼」を表すので、what＋S＋was を使うから",
+        "he を先行詞として、人を表す whom を使うから",
+        "no longer の後は「〜ということ」を表す接続詞 that だから",
+        "先行詞がないので、物を表す which を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "relative-16",
@@ -312,7 +417,14 @@
       ],
       "answer": 1,
       "point": "however＋形容詞・副詞（譲歩）",
-      "why": "「どんなに一生懸命やっても」は however＋副詞＋S＋V（＝ No matter how hard）。後ろに副詞 hard が続くのは however だけ。Whatever / Whenever の直後に hard は置けない。Although なら Although you may try hard の語順になる。"
+      "why": "「どんなに一生懸命やっても」は however＋副詞＋S＋V（＝ No matter how hard）。後ろに副詞 hard が続くのは however だけ。Whatever / Whenever の直後に hard は置けない。Although なら Although you may try hard の語順になる。",
+      "reasons": [
+        "「〜だけれども」という譲歩は Although で表すから",
+        "「何をやっても」という意味なので Whatever を使うから",
+        "後ろに副詞 hard が続く譲歩は However で表すから",
+        "「いつ挑戦しても」という意味なので Whenever を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "relative-17",
@@ -329,7 +441,14 @@
       "answer": 1,
       "fix": "who I thought",
       "point": "連鎖関係詞節の格",
-      "why": "I thought を外すと The man ( ) was honest となり、関係代名詞は was の主語の働きをしている。したがって主格の who が正しい。I thought の目的語だと考えて whom を選ぶのが典型的な誤り。"
+      "why": "I thought を外すと The man ( ) was honest となり、関係代名詞は was の主語の働きをしている。したがって主格の who が正しい。I thought の目的語だと考えて whom を選ぶのが典型的な誤り。",
+      "reasons": [
+        "thought の後には接続詞 that が必要なので、whom が誤りだから",
+        "I thought を外すと関係詞が was の主語になるので who だから",
+        "I thought の後は過去完了にするので、was が誤りだから",
+        "「私たち全員」は all us で表すので、all of us が誤りだから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "relative-18",
@@ -352,7 +471,14 @@
       ],
       "answer": "Practice is to a musician what training is to an athlete.",
       "point": "A is to B what C is to D",
-      "why": "A is to B what C is to D は「A と B の関係は、C と D の関係と同じ」という what の慣用表現。what training is to an athlete が is の補語になっている。"
+      "why": "A is to B what C is to D は「A と B の関係は、C と D の関係と同じ」という what の慣用表現。what training is to an athlete が is の補語になっている。",
+      "reasons": [
+        "what C is to D が補語で「A と B の関係は C と D の関係と同じ」だから",
+        "what は疑問詞なので、文頭に置いて疑問文を作るから",
+        "to a musician は「音楽家になるために」という目的の不定詞だから",
+        "what の前には先行詞が必要なので、musician を先行詞にするから"
+      ],
+      "reasonAnswer": 0
     }
   ]
 }

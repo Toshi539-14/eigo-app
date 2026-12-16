@@ -40,150 +40,435 @@
   "explainTask": "by と until の違いを、高校1年生に「動詞の性質」に注目させながら、例文つきで説明してください。",
   "questions": [
     {
-      "id": "preposition-01", "type": "mc", "lv": 1, "diag": true,
+      "id": "preposition-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
       "q": "The online lesson starts ( ) 7:30 tonight.",
-      "choices": ["on", "in", "at", "for"],
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
       "answer": 2,
       "point": "時刻の at",
-      "why": "時刻は時計の上の「一点」なので at を使う。on は日付・曜日、in は月・年など幅のある期間に使う。for は「〜の間」という長さを表すので開始時刻には合わない。"
+      "why": "時刻は時計の上の「一点」なので at を使う。on は日付・曜日、in は月・年など幅のある期間に使う。for は「〜の間」という長さを表すので開始時刻には合わない。",
+      "reasons": [
+        "夜の時間帯の話なので、in the evening と同じ in を使うから",
+        "今夜という決まった日のことなので、日付と同じ on を使うから",
+        "7:30 は時刻という一点なので、点を表す at を使うから",
+        "7時半から授業が続くので、期間を表す for を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "preposition-02", "type": "mc", "lv": 1, "diag": false,
+      "id": "preposition-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "We have a math test ( ) Friday morning.",
-      "choices": ["on", "in", "at", "since"],
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "since"
+      ],
       "answer": 0,
       "point": "曜日＋朝の on",
-      "why": "Friday morning は特定の日の朝なので、曜日と同じく on を使う。in は in the morning のように特定しない朝に使う。at は時刻、since は「〜以来」で完了形と使うので不適切。"
+      "why": "Friday morning は特定の日の朝なので、曜日と同じく on を使う。in は in the morning のように特定しない朝に使う。at は時刻、since は「〜以来」で完了形と使うので不適切。",
+      "reasons": [
+        "Friday morning は特定の曜日の朝なので、曜日と同じ on を使うから",
+        "朝という幅のある時間帯なので、in the morning と同じ in を使うから",
+        "テストの時刻が決まっているので、時の一点を表す at を使うから",
+        "morning の前には必ず on を置くと決まっているから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "preposition-03", "type": "mc", "lv": 1, "diag": false,
+      "id": "preposition-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "Please finish this report ( ) Friday.",
-      "choices": ["until", "by", "for", "since"],
+      "choices": [
+        "until",
+        "by",
+        "for",
+        "since"
+      ],
       "answer": 1,
       "point": "by（期限）と until（継続）",
-      "why": "finish は1回で終わる動作なので、「金曜までに」という期限を表す by を使う。until は「金曜までずっと」という継続なので finish とは合わない。for は期間の長さ、since は「〜以来」。"
+      "why": "finish は1回で終わる動作なので、「金曜までに」という期限を表す by を使う。until は「金曜までずっと」という継続なので finish とは合わない。for は期間の長さ、since は「〜以来」。",
+      "reasons": [
+        "金曜日までずっと作業が続くので、継続の until を使うから",
+        "by は「〜のそばに」の意味で、金曜日に近い時点を表すから",
+        "レポートを書く期間の長さを表すので、for を使うから",
+        "finish は1回で終わる動作なので、期限「〜までに」の by を使うから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "preposition-04", "type": "mc", "lv": 1, "diag": false,
+      "id": "preposition-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "I waited for her ( ) six o'clock, but she didn't come.",
-      "choices": ["by", "within", "in", "until"],
+      "choices": [
+        "by",
+        "within",
+        "in",
+        "until"
+      ],
       "answer": 3,
       "point": "until（継続）",
-      "why": "wait は続く動作なので、「6時までずっと」を表す until を使う。by は期限なので「6時までに待つ」という不自然な意味になる。within と in は時刻ではなく時間の長さと使う。"
+      "why": "wait は続く動作なので、「6時までずっと」を表す until を使う。by は期限なので「6時までに待つ」という不自然な意味になる。within と in は時刻ではなく時間の長さと使う。",
+      "reasons": [
+        "6時という期限までに待つ動作を終えるので、期限の by を使うから",
+        "wait は続く動作なので、「6時までずっと」の継続の until を使うから",
+        "時刻を表す語の前には until を置くと決まっているから",
+        "6時という時間の範囲内のことなので、within を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "preposition-05", "type": "mc", "lv": 1, "diag": false,
+      "id": "preposition-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "My little brother fell asleep ( ) the movie.",
-      "choices": ["for", "while", "during", "since"],
+      "choices": [
+        "for",
+        "while",
+        "during",
+        "since"
+      ],
       "answer": 2,
       "point": "during＋出来事",
-      "why": "the movie は「映画の上映中」という出来事なので during を使う。while は接続詞なので後ろに S＋V が必要。for は数字のついた期間の長さ、since は「〜以来」。"
+      "why": "the movie は「映画の上映中」という出来事なので during を使う。while は接続詞なので後ろに S＋V が必要。for は数字のついた期間の長さ、since は「〜以来」。",
+      "reasons": [
+        "「映画を見ている間」という意味なので、接続詞 while を使うから",
+        "映画の上映時間という期間の長さを表すので、for を使うから",
+        "映画が始まって以来ずっと眠っていたので、since を使うから",
+        "the movie は出来事を表す名詞なので、「〜の間」は during を使うから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "preposition-06", "type": "mc", "lv": 1, "diag": false,
+      "id": "preposition-06",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "My sister is good ( ) explaining difficult ideas in simple words.",
-      "choices": ["in", "at", "on", "for"],
+      "choices": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
       "answer": 1,
       "point": "be good at＋動名詞",
-      "why": "「〜が得意だ」は be good at。前置詞の後ろなので動詞は -ing（動名詞）になっている。in・on・for は good と組み合わせて「得意だ」の意味にならない。"
+      "why": "「〜が得意だ」は be good at。前置詞の後ろなので動詞は -ing（動名詞）になっている。in・on・for は good と組み合わせて「得意だ」の意味にならない。",
+      "reasons": [
+        "説明するという活動の分野の中のことなので、in を使うから",
+        "「〜が得意だ」は be good at という決まった組み合わせだから",
+        "「〜にとって良い」という意味なので、対象を表す for を使うから",
+        "後ろが動名詞なので、-ing の前には必ず at を置くから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "preposition-07", "type": "mc", "lv": 2, "diag": true,
+      "id": "preposition-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
       "q": "It was raining hard, so today I went to school ( ) my father's car.",
-      "choices": ["by", "on", "in", "with"],
+      "choices": [
+        "by",
+        "on",
+        "in",
+        "with"
+      ],
       "answer": 2,
       "point": "by＋無冠詞 と 特定の乗り物",
-      "why": "my father's car という特定の車には by は使えず、車の空間の中に乗るので in を使う。by は by car のように冠詞も所有格もつかない形でだけ使う。on は車の屋根の上の意味になり、with は道具を表すので不適切。"
+      "why": "my father's car という特定の車には by は使えず、車の空間の中に乗るので in を使う。by は by car のように冠詞も所有格もつかない形でだけ使う。on は車の屋根の上の意味になり、with は道具を表すので不適切。",
+      "reasons": [
+        "特定の車には by が使えず、車の中に乗るので in を使うから",
+        "交通手段を表すときは by car と同じく by を使うから",
+        "バスや電車と同じく乗り物に乗るので、on を使うから",
+        "父の車という道具を使って行くので、with を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "preposition-08", "type": "mc", "lv": 2, "diag": false,
+      "id": "preposition-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "The train will leave ( ) ten minutes.（今から10分後に出発する）",
-      "choices": ["after", "in", "since", "during"],
+      "choices": [
+        "after",
+        "in",
+        "since",
+        "during"
+      ],
       "answer": 1,
       "point": "in＋時間（〜後に）",
-      "why": "今を基準に「〜後に」と言うときは in を使う。after ten minutes は主に過去の話で「その10分後」と言うときに使い、今からの未来には使わない。since は「〜以来」、during は出来事の名前と使う。"
+      "why": "今を基準に「〜後に」と言うときは in を使う。after ten minutes は主に過去の話で「その10分後」と言うときに使い、今からの未来には使わない。since は「〜以来」、during は出来事の名前と使う。",
+      "reasons": [
+        "「10分たった後で」という意味なので、after を使うから",
+        "10分という時間の中で起こるので、「〜以内に」の in を使うから",
+        "今を基準に「今から〜後に」と言うときは in を使うから",
+        "10分間という期間の間に出発するので、during を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "preposition-09", "type": "mc", "lv": 2, "diag": false,
+      "id": "preposition-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "We arrived in Kyoto ( ) the morning of May 3.",
-      "choices": ["in", "at", "for", "on"],
+      "choices": [
+        "in",
+        "at",
+        "for",
+        "on"
+      ],
       "answer": 3,
       "point": "特定の日の朝の on",
-      "why": "the morning of May 3 のように日付がついた朝は、日付と同じく on を使う。in the morning は特定の日を言わないときの形。at は時刻、for は期間の長さなので合わない。"
+      "why": "the morning of May 3 のように日付がついた朝は、日付と同じく on を使う。in the morning は特定の日を言わないときの形。at は時刻、for は期間の長さなので合わない。",
+      "reasons": [
+        "morning は時間帯なので、in the morning と同じ in を使うから",
+        "日付のついた特定の日の朝なので、日付と同じ on を使うから",
+        "到着という一点の時なので、時刻と同じ at を使うから",
+        "朝の間ずっと移動していたので、期間の for を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "preposition-10", "type": "mc", "lv": 2, "diag": false,
+      "id": "preposition-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "This bag is cheaper than that one ( ) 500 yen.",
-      "choices": ["for", "in", "with", "by"],
+      "choices": [
+        "for",
+        "in",
+        "with",
+        "by"
+      ],
       "answer": 3,
       "point": "差を表す by",
-      "why": "比較で「〜の差で」を表すのは by。for 500 yen は「500円で（買う）」という値段の意味になり、比較の差にはならない。in・with も差を表さない。"
+      "why": "比較で「〜の差で」を表すのは by。for 500 yen は「500円で（買う）」という値段の意味になり、比較の差にはならない。in・with も差を表さない。",
+      "reasons": [
+        "500円という値段を表すので、for を使うから",
+        "500円という金額をともなう比較なので、with を使うから",
+        "by は「〜によって」と原因を表し、500円のせいで安いから",
+        "比較で「〜の差で」と差を表すのは by だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "preposition-11", "type": "mc", "lv": 2, "diag": false,
+      "id": "preposition-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "The plan was accepted ( ) the objections of a few teachers.",
-      "choices": ["although", "despite", "because", "even"],
+      "choices": [
+        "although",
+        "despite",
+        "because",
+        "even"
+      ],
       "answer": 1,
       "point": "前置詞 despite と接続詞 although",
-      "why": "空所の後ろは the objections という名詞のかたまりなので、前置詞 despite（〜にもかかわらず）を使う。although と because は接続詞なので後ろに S＋V が必要。even は副詞で名詞をつなげない。"
+      "why": "空所の後ろは the objections という名詞のかたまりなので、前置詞 despite（〜にもかかわらず）を使う。although と because は接続詞なので後ろに S＋V が必要。even は副詞で名詞をつなげない。",
+      "reasons": [
+        "「〜にもかかわらず」という意味なので、接続詞 although を使うから",
+        "反対があったために受け入れられたので、because を使うから",
+        "後ろが名詞のかたまりなので、前置詞 despite を使うから",
+        "「反対さえも」と強調するので、副詞 even を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "preposition-12", "type": "order", "lv": 2, "diag": false,
+      "id": "preposition-12",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
       "q": "私は駅の前で友だちを待っていた。",
-      "words": ["I", "was", "waiting", "for", "my", "friend", "in", "front", "of", "the", "station"],
+      "words": [
+        "I",
+        "was",
+        "waiting",
+        "for",
+        "my",
+        "friend",
+        "in",
+        "front",
+        "of",
+        "the",
+        "station"
+      ],
       "answer": "I was waiting for my friend in front of the station.",
       "point": "wait for／in front of",
-      "why": "「〜を待つ」は wait for 〜、「〜の前で」は in front of 〜 という決まったかたまり。前置詞句は「何を」→「どこで」の順に後ろへ並べる。"
+      "why": "「〜を待つ」は wait for 〜、「〜の前で」は in front of 〜 という決まったかたまり。前置詞句は「何を」→「どこで」の順に後ろへ並べる。",
+      "reasons": [
+        "wait for 〜（〜を待つ）と in front of 〜（〜の前で）がかたまりだから",
+        "場所を表す語句は、動詞のすぐ後ろに置くと決まっているから",
+        "日本語と同じく「駅の前で」を先に、「友だちを」を後に置くから",
+        "「〜を待つ」は他動詞 wait なので、for は不要になるから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "preposition-13", "type": "order", "lv": 2, "diag": false,
+      "id": "preposition-13",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
       "q": "私たちは来週の月曜日までにこの仕事を終えなければならない。",
-      "words": ["we", "have", "to", "finish", "this", "work", "by", "next", "Monday"],
+      "words": [
+        "we",
+        "have",
+        "to",
+        "finish",
+        "this",
+        "work",
+        "by",
+        "next",
+        "Monday"
+      ],
       "answer": "We have to finish this work by next Monday.",
       "point": "期限の by",
-      "why": "finish は1回で完了する動作なので「〜までに」は by。until を使うと「月曜までずっと終え続ける」という不自然な意味になる。next Monday には on をつけない（next / last がつくと前置詞は不要）。"
+      "why": "finish は1回で完了する動作なので「〜までに」は by。until を使うと「月曜までずっと終え続ける」という不自然な意味になる。next Monday には on をつけない（next / last がつくと前置詞は不要）。",
+      "reasons": [
+        "finish は1回で終わる動作なので、期限「〜までに」の by を使うから",
+        "next Monday も曜日なので、on next Monday のように on を付けるから",
+        "月曜までずっと続ける作業なので、継続の until を使うから",
+        "next が付くと前置詞は要らないので、by も置かないから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "preposition-14", "type": "error", "lv": 2, "diag": false,
+      "id": "preposition-14",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
       "q": "I have been studying English during three years.",
-      "parts": ["I have been", "studying English", "during", "three years"],
+      "parts": [
+        "I have been",
+        "studying English",
+        "during",
+        "three years"
+      ],
       "answer": 2,
       "fix": "for",
       "point": "for と during",
-      "why": "three years のように数字のついた期間の長さには for を使う。during は during the summer のように「出来事・期間の名前」と使い、「どれだけ続いたか」を表すのには向かない。"
+      "why": "three years のように数字のついた期間の長さには for を使う。during は during the summer のように「出来事・期間の名前」と使い、「どれだけ続いたか」を表すのには向かない。",
+      "reasons": [
+        "現在完了進行形には since を使うので、during を since にするから",
+        "過去から続く話なので、I have been を I was にするから",
+        "数字のついた期間の長さには during ではなく for を使うから",
+        "during は「〜の間」なので正しく、three years に the が必要だから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "preposition-15", "type": "mc", "lv": 3, "diag": true,
+      "id": "preposition-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
       "q": "This information will be ( ) great use to students preparing for the exam.",
-      "choices": ["in", "for", "of", "with"],
+      "choices": [
+        "in",
+        "for",
+        "of",
+        "with"
+      ],
       "answer": 2,
       "point": "of＋抽象名詞＝形容詞",
-      "why": "of great use は very useful と同じ意味で、of＋抽象名詞が形容詞の働きをする。of には「〜という性質を持つ」というイメージがある。in・for・with を use と組み合わせても「役に立つ」という意味にはならない。"
+      "why": "of great use は very useful と同じ意味で、of＋抽象名詞が形容詞の働きをする。of には「〜という性質を持つ」というイメージがある。in・for・with を use と組み合わせても「役に立つ」という意味にはならない。",
+      "reasons": [
+        "「生徒にとって役に立つ」という意味なので、対象の for を使うから",
+        "of＋抽象名詞は形容詞の働きをし、of great use で very useful だから",
+        "use は「使用中」の状態を表すので、in use と同じ in を使うから",
+        "「大いに役立つものを持っている」ので、所有の with を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "preposition-16", "type": "mc", "lv": 3, "diag": false,
+      "id": "preposition-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
       "q": "He was robbed ( ) his wallet on a crowded train.",
-      "choices": ["from", "of", "off", "for"],
+      "choices": [
+        "from",
+        "of",
+        "off",
+        "for"
+      ],
       "answer": 1,
       "point": "rob A of B",
-      "why": "rob A of B（AからBを奪う）の受け身で、be robbed of B になる。of には「分離」のイメージがある。日本語の「〜から」につられて from を選びがちだが、rob は人を目的語にとり、奪われる物の前は of。"
+      "why": "rob A of B（AからBを奪う）の受け身で、be robbed of B になる。of には「分離」のイメージがある。日本語の「〜から」につられて from を選びがちだが、rob は人を目的語にとり、奪われる物の前は of。",
+      "reasons": [
+        "日本語で「財布から奪う」なので、起点を表す from を使うから",
+        "財布が手から離れたので、分離を表す off を使うから",
+        "財布のために襲われたので、目的を表す for を使うから",
+        "rob A of B の受け身で、奪われる物の前には分離の of を置くから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "preposition-17", "type": "order", "lv": 3, "diag": false,
+      "id": "preposition-17",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
       "q": "その結果は私たちの予想をはるかに超えていた。",
-      "words": ["the", "result", "was", "far", "beyond", "our", "expectations"],
+      "words": [
+        "the",
+        "result",
+        "was",
+        "far",
+        "beyond",
+        "our",
+        "expectations"
+      ],
       "answer": "The result was far beyond our expectations.",
       "point": "beyond（〜を超えて）",
-      "why": "beyond は「〜の範囲を越えて」というイメージの前置詞で、beyond our expectations で「予想を超えて」。far は「はるかに」と前置詞句を強める副詞で、beyond の前に置く。"
+      "why": "beyond は「〜の範囲を越えて」というイメージの前置詞で、beyond our expectations で「予想を超えて」。far は「はるかに」と前置詞句を強める副詞で、beyond の前に置く。",
+      "reasons": [
+        "far は形容詞なので、名詞 expectations の直前に置くから",
+        "beyond は副詞なので、文の最後に置くのが自然だから",
+        "far は「遠くに」の意味で、場所の前置詞 beyond と組み合わせるから",
+        "beyond は「〜を超えて」の前置詞で、強める far はその前に置くから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "preposition-18", "type": "error", "lv": 3, "diag": false,
+      "id": "preposition-18",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
       "q": "We discussed about the problem for an hour after class.",
-      "parts": ["We discussed", "about the problem", "for an hour", "after class"],
+      "parts": [
+        "We discussed",
+        "about the problem",
+        "for an hour",
+        "after class"
+      ],
       "answer": 1,
       "fix": "the problem",
       "point": "他動詞 discuss",
-      "why": "discuss は「〜について話し合う」という意味の他動詞なので、直接目的語をとり about は不要。日本語の「〜について」につられて前置詞を入れてしまう典型的な誤り。talk about と混同しないこと。"
+      "why": "discuss は「〜について話し合う」という意味の他動詞なので、直接目的語をとり about は不要。日本語の「〜について」につられて前置詞を入れてしまう典型的な誤り。talk about と混同しないこと。",
+      "reasons": [
+        "「1時間」という期間は during で表すので、for an hour が誤りだから",
+        "discuss は他動詞で、直接目的語をとるので about は不要だから",
+        "過去の話なので、discussed ではなく had discussed にするから",
+        "discuss は自動詞なので about は必要で、誤りは for an hour だから"
+      ],
+      "reasonAnswer": 1
     }
   ]
 }

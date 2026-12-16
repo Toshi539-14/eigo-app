@@ -53,7 +53,14 @@
       ],
       "answer": 1,
       "point": "仮定法過去の if 節",
-      "why": "主節が would learn なので、今の事実と反対の想像を言う仮定法過去。if 節は過去形 had。have は直説法で主節の would と合わない。if 節に will have や would have は使わない。"
+      "why": "主節が would learn なので、今の事実と反対の想像を言う仮定法過去。if 節は過去形 had。have は直説法で主節の would と合わない。if 節に will have や would have は使わない。",
+      "reasons": [
+        "「時間があれば」は未来の条件なので、if 節も未来形にするから",
+        "条件を表す if 節では、未来のことも現在形で表すから",
+        "主節の would に合わせて、if 節にも would を使うから",
+        "主節が would なので、今の事実と反対を表す仮定法過去の had だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "subjunctive-02",
@@ -69,7 +76,14 @@
       ],
       "answer": 3,
       "point": "直説法の条件（時・条件の副詞節）",
-      "why": "主節が will cancel なので、雨は十分ありうると考える直説法の条件文。条件を表す if 節では未来のことも現在形で表すので rains。rained・had rained は仮定法の形で主節の will と合わない。would rain は if 節に使わない。"
+      "why": "主節が will cancel なので、雨は十分ありうると考える直説法の条件文。条件を表す if 節では未来のことも現在形で表すので rains。rained・had rained は仮定法の形で主節の will と合わない。would rain は if 節に使わない。",
+      "reasons": [
+        "明日のことなので、if 節も未来を表す will を使うから",
+        "主節が will で十分ありうる条件なので、if 節は現在形だから",
+        "天気は自分で決められない想像なので、仮定法過去にするから",
+        "主語が it なので、動詞に三単現の s を付けるから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "subjunctive-03",
@@ -85,7 +99,14 @@
       ],
       "answer": 0,
       "point": "I wish ＋ 仮定法過去",
-      "why": "I wish は「実際はそうでないが～ならいいのに」なので、今の事実と反対を表す過去形 could を使う。can・will は現実の話の形で I wish の後には合わない。am able は to がなく、形の上でも誤り。"
+      "why": "I wish は「実際はそうでないが～ならいいのに」なので、今の事実と反対を表す過去形 could を使う。can・will は現実の話の形で I wish の後には合わない。am able は to がなく、形の上でも誤り。",
+      "reasons": [
+        "I wish の後は今の事実と反対なので、過去形 could を使うから",
+        "今中国語を話したいので、現在形の can を使うから",
+        "「話せるようになりたい」未来の願いなので will を使うから",
+        "昔は話せたという過去の能力を表すので、can の過去形だから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "subjunctive-04",
@@ -101,7 +122,14 @@
       ],
       "answer": 2,
       "point": "仮定法過去の were",
-      "why": "「私があなたなら」は現実にはありえない想像なので仮定法過去。be 動詞は主語が I でも were が基本。am・will be は直説法、be は原形で if 節の動詞として使えない。"
+      "why": "「私があなたなら」は現実にはありえない想像なので仮定法過去。be 動詞は主語が I でも were が基本。am・will be は直説法、be は原形で if 節の動詞として使えない。",
+      "reasons": [
+        "主語が I なので、be 動詞は am を使うから",
+        "if 節の中では、動詞は原形を使うから",
+        "現実にありえない仮定法過去では、be 動詞は I でも were だから",
+        "後ろの you に合わせて、be 動詞は were を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "subjunctive-05",
@@ -117,7 +145,14 @@
       ],
       "answer": 2,
       "point": "仮定法過去完了の主節",
-      "why": "if 節が had left なので、過去の事実と反対の想像（仮定法過去完了）。主節は would have ＋ 過去分詞。caught は事実を述べる過去形、would catch は今の話になる、will catch は直説法で合わない。"
+      "why": "if 節が had left なので、過去の事実と反対の想像（仮定法過去完了）。主節は would have ＋ 過去分詞。caught は事実を述べる過去形、would catch は今の話になる、will catch は直説法で合わない。",
+      "reasons": [
+        "電車に乗れたのは過去のことなので、主節は過去形にするから",
+        "仮定法の主節は would ＋ 原形の形にするから",
+        "if 節が had left なので、主節は would have ＋ 過去分詞だから",
+        "早く出れば実際に乗れるので、直説法の will を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "subjunctive-06",
@@ -133,7 +168,14 @@
       ],
       "answer": 0,
       "point": "as if ＋ 仮定法過去",
-      "why": "「（実際は知らないのに）まるで何でも知っているかのように」と、主節と同じ時のことを想像しているので過去形 knew。know は主語 he に対して -s がなく誤り。known・knowing は単独では動詞として使えない。"
+      "why": "「（実際は知らないのに）まるで何でも知っているかのように」と、主節と同じ時のことを想像しているので過去形 knew。know は主語 he に対して -s がなく誤り。known・knowing は単独では動詞として使えない。",
+      "reasons": [
+        "主節と同じ時の事実と反対の想像なので、as if の後は過去形だから",
+        "今のことを話しているので、現在形の know を使うから",
+        "実際に知っていたのは過去のことなので、過去形にするから",
+        "「知られている」という受け身なので、過去分詞を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "subjunctive-07",
@@ -149,7 +191,14 @@
       ],
       "answer": 3,
       "point": "without ～（～がなければ）",
-      "why": "後ろが名詞 your help だけなので、前置詞 without で「あなたの助けがなかったら」。主節が could not have finished なので過去の話。Unless と If は接続詞で後ろに S＋V が必要。Except は「～を除いて」で仮定の意味にならない。"
+      "why": "後ろが名詞 your help だけなので、前置詞 without で「あなたの助けがなかったら」。主節が could not have finished なので過去の話。Unless と If は接続詞で後ろに S＋V が必要。Except は「～を除いて」で仮定の意味にならない。",
+      "reasons": [
+        "「～しない限り」という条件なので、unless を使うから",
+        "後ろが名詞 your help だけなので、前置詞 without を使うから",
+        "仮定法の文なので、条件を表す if で始めるから",
+        "「～以外は」と例外を示す前置詞 except を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "subjunctive-08",
@@ -165,7 +214,14 @@
       ],
       "answer": 1,
       "point": "but for ～（～がなければ）",
-      "why": "空所の後に for が続くので、but for ～ で「雨がなければ」。without は直後に名詞が来るので without for とは言わない。If・Unless は接続詞で、for the rain のような前置詞句を続けられない。"
+      "why": "空所の後に for が続くので、but for ～ で「雨がなければ」。without は直後に名詞が来るので without for とは言わない。If・Unless は接続詞で、for the rain のような前置詞句を続けられない。",
+      "reasons": [
+        "「～がなければ」は前置詞 without で表すから",
+        "仮定法の文なので、条件を表す if で始めるから",
+        "雨が「降らない限り」という条件なので、unless を使うから",
+        "空所の後に for があり、but for ～ で「～がなければ」だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "subjunctive-09",
@@ -181,7 +237,14 @@
       ],
       "answer": 0,
       "point": "要求の動詞 ＋ that S（should）原形",
-      "why": "demand（要求する）の後の that 節は「まだ実現していない、こうあるべき内容」なので原形 be（should be も可）。主節が過去でも原形のまま。is・was は現実の時制を付けた形、being は動詞として単独で使えない。"
+      "why": "demand（要求する）の後の that 節は「まだ実現していない、こうあるべき内容」なので原形 be（should be も可）。主節が過去でも原形のまま。is・was は現実の時制を付けた形、being は動詞として単独で使えない。",
+      "reasons": [
+        "demand の後の that 節は、（should）＋ 原形になるから",
+        "主節が demanded と過去なので、時制の一致で was にするから",
+        "主語の every player は単数なので、is を使うから",
+        "「時間通りに来ている」状態なので、進行形の being を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "subjunctive-10",
@@ -197,7 +260,14 @@
       ],
       "answer": 2,
       "point": "I wish ＋ 仮定法過去完了",
-      "why": "when I was in high school は過去の話なので、過去の事実と反対を表す過去完了 had studied。studied は今の事実と反対（仮定法過去）の形でずらしが足りない。have studied は現在完了で when 節と合わず、would study は未来への願いを表し過去の後悔にならない。"
+      "why": "when I was in high school は過去の話なので、過去の事実と反対を表す過去完了 had studied。studied は今の事実と反対（仮定法過去）の形でずらしが足りない。have studied は現在完了で when 節と合わず、would study は未来への願いを表し過去の後悔にならない。",
+      "reasons": [
+        "高校時代は過去なので、I wish の後は過去形 studied にするから",
+        "今までの勉強の経験を言うので、現在完了を使うから",
+        "これから勉強したいという願いなので、would を使うから",
+        "過去の事実と反対の願いなので、I wish の後は過去完了だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "subjunctive-11",
@@ -213,7 +283,14 @@
       ],
       "answer": 3,
       "point": "If it had not been for ～",
-      "why": "主節が would have gotten lost なので過去の話。過去について「～がなかったら」は If it had not been for。were not は今の話（仮定法過去）で主節と時がずれる。is not・has not been は直説法で仮定の意味にならない。"
+      "why": "主節が would have gotten lost なので過去の話。過去について「～がなかったら」は If it had not been for。were not は今の話（仮定法過去）で主節と時がずれる。is not・has not been は直説法で仮定の意味にならない。",
+      "reasons": [
+        "「～がなかったら」は If it were not for で表すから",
+        "主節が would have で過去の話なので、If it had not been for だから",
+        "地図がないという事実を述べるので、直説法の is not を使うから",
+        "迷ったのは過去のことなので、現在完了 has not been を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "subjunctive-12",
@@ -236,7 +313,14 @@
       ],
       "answer": "If I knew his phone number, I would call him now.",
       "point": "仮定法過去の基本形",
-      "why": "実際には電話番号を知らないので、今の事実と反対の仮定法過去。if 節は過去形 knew、主節は would ＋ 原形 call。「今」の話でも if 節は過去形にする点がポイント。"
+      "why": "実際には電話番号を知らないので、今の事実と反対の仮定法過去。if 節は過去形 knew、主節は would ＋ 原形 call。「今」の話でも if 節は過去形にする点がポイント。",
+      "reasons": [
+        "「今すぐ」の話なので、if 節は現在形の know にするから",
+        "knew は過去の話なので、主節も would have にするから",
+        "今の事実と反対なので、if 節は過去形、主節は would ＋ 原形だから",
+        "以前は番号を知っていたという過去の事実なので knew だから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "subjunctive-13",
@@ -257,7 +341,14 @@
       ],
       "answer": "She looked as if she had seen a ghost.",
       "point": "as if ＋ 仮定法過去完了",
-      "why": "「見た」のは顔をしていた時（looked）より前のことなので、as if の後は過去完了 had seen。主節と同じ時なら過去形、それより前なら過去完了、と主節を基準に考える。"
+      "why": "「見た」のは顔をしていた時（looked）より前のことなので、as if の後は過去完了 had seen。主節と同じ時なら過去形、それより前なら過去完了、と主節を基準に考える。",
+      "reasons": [
+        "as if の後は、主節と同じ時を表す過去形にするから",
+        "見たのは顔をしていた時より前なので、as if の後は過去完了だから",
+        "as if の後は、いつのことでも必ず過去完了にするから",
+        "幽霊を見た経験を表すので、完了形の have seen を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "subjunctive-14",
@@ -274,7 +365,14 @@
       "answer": 2,
       "fix": "I would have bought",
       "point": "仮定法過去完了の主節",
-      "why": "last year があり、if 節も had had なので過去の事実と反対の話。主節は would have ＋ 過去分詞にする。If I had had は「had（持っていた）の過去完了」で正しい形。"
+      "why": "last year があり、if 節も had had なので過去の事実と反対の話。主節は would have ＋ 過去分詞にする。If I had had は「had（持っていた）の過去完了」で正しい形。",
+      "reasons": [
+        "last year の過去の仮定なので、主節は would have ＋ 過去分詞だから",
+        "had が重なっているのは誤りで、If I had が正しいから",
+        "仮定法の主節は would ＋ 原形なので、would buy は正しいから",
+        "money は不可算名詞なので、enough を付けられないから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "subjunctive-15",
@@ -290,7 +388,14 @@
       ],
       "answer": 1,
       "point": "if の省略と倒置",
-      "why": "主節が would have attended なので仮定法過去完了。If I had known の if を省くと had が前に出て Had I known になる。If I known は had がなく形が成り立たない。Should・Were は known（過去分詞）と組み合わせられない。"
+      "why": "主節が would have attended なので仮定法過去完了。If I had known の if を省くと had が前に出て Had I known になる。If I known は had がなく形が成り立たない。Should・Were は known（過去分詞）と組み合わせられない。",
+      "reasons": [
+        "「もし～なら」は if で始めるので、そのまま If を使うから",
+        "「万一～なら」の倒置では、should を前に出すから",
+        "仮定法では be 動詞を were にして前に出すから",
+        "If I had known の if を省くと、had が主語の前に出るから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "subjunctive-16",
@@ -306,7 +411,14 @@
       ],
       "answer": 0,
       "point": "混合仮定法",
-      "why": "if 節は last night の話（過去完了）だが、主節は now の話。今の事実と反対なので主節は would ＋ 原形の would feel。would have felt は過去の話になり now と合わない。felt・had felt は主節に助動詞がなく仮定の帰結にならない。"
+      "why": "if 節は last night の話（過去完了）だが、主節は now の話。今の事実と反対なので主節は would ＋ 原形の would feel。would have felt は過去の話になり now と合わない。felt・had felt は主節に助動詞がなく仮定の帰結にならない。",
+      "reasons": [
+        "if 節が過去完了なので、主節も would have ＋ 過去分詞だから",
+        "昨夜の話なので、主節も過去完了の had felt にするから",
+        "主節は now の話で今の事実と反対なので、would ＋ 原形だから",
+        "仮定法の主節はいつでも would ＋ 原形にするから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "subjunctive-17",
@@ -326,7 +438,14 @@
       ],
       "answer": "Should it rain, the game will be postponed.",
       "point": "If S should の倒置",
-      "why": "「万一～なら」は If it should rain。if を省くと should が主語の前に出て Should it rain となる。If S should の文は主節に will や命令文を使ってもよい。"
+      "why": "「万一～なら」は If it should rain。if を省くと should が主語の前に出て Should it rain となる。If S should の文は主節に will や命令文を使ってもよい。",
+      "reasons": [
+        "疑問文と同じように、助動詞を文頭に出すから",
+        "「～すべき」という義務を表すので、should を使うから",
+        "仮定法なので、主節は will ではなく would にするから",
+        "If it should rain の if を省くと、should が主語の前に出るから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "subjunctive-18",
@@ -343,7 +462,14 @@
       "answer": 2,
       "fix": "took action",
       "point": "It's (high) time ＋ 仮定法過去",
-      "why": "It's high time ～ は「とっくに～すべき時なのに、まだしていない」という意味で、現実と違うことを言うので後ろは過去形 took にする。high は「とっくに」と気持ちを強める語で正しい。"
+      "why": "It's high time ～ は「とっくに～すべき時なのに、まだしていない」という意味で、現実と違うことを言うので後ろは過去形 took にする。high は「とっくに」と気持ちを強める語で正しい。",
+      "reasons": [
+        "high は time を強められないので、It's time にすべきだから",
+        "It's high time の後は、現実と違うことを表す過去形にするから",
+        "government は複数扱いなので、take にすべきだから",
+        "これからのことなので、未来形の will take にすべきだから"
+      ],
+      "reasonAnswer": 1
     }
   ]
 }

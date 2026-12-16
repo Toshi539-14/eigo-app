@@ -52,7 +52,14 @@
       ],
       "answer": 1,
       "point": "時制の一致（現在 → 過去）",
-      "why": "主節が said（過去）なので、従属節の am も1つ過去にずらし、主語 he に合わせて was にする。am は主語 he と合わない。were は複数や you の主語に使う形。be は原形で、ここでは使えない。"
+      "why": "主節が said（過去）なので、従属節の am も1つ過去にずらし、主語 he に合わせて was にする。am は主語 he と合わない。were は複数や you の主語に使う形。be は原形で、ここでは使えない。",
+      "reasons": [
+        "主節が said なので am を過去にし、主語 he に合わせて was だから",
+        "直接話法の I am の動詞は、そのまま残すから",
+        "過去にずらすときは、仮定法と同じく were を使うから",
+        "that 節の中の動詞は、原形にするから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "speech-02",
@@ -68,7 +75,14 @@
       ],
       "answer": 3,
       "point": "時制の一致（will → would）",
-      "why": "主節が過去の told なので、will は過去形の would にずらす。shall は「～しましょうか」などの意味で will の代わりにならない。must は「～しなければならない」で意味が変わる。is は後ろに help（原形）を続けられない。"
+      "why": "主節が過去の told なので、will は過去形の would にずらす。shall は「～しましょうか」などの意味で will の代わりにならない。must は「～しなければならない」で意味が変わる。is は後ろに help（原形）を続けられない。",
+      "reasons": [
+        "「～しましょう」と申し出ているので、shall を使うから",
+        "「手伝わなければ」という義務の意味なので、must を使うから",
+        "主節が過去の told なので、will を過去形 would にするから",
+        "仮定法の「～だろうに」を表すので、would を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "speech-03",
@@ -84,7 +98,14 @@
       ],
       "answer": 0,
       "point": "tell ＋ 人 ＋ to do",
-      "why": "「人に～するように言う」は tell ＋ 人 ＋ to do。say は人を直接目的語に取れないので said me とは言えない。speak・talk も人を目的語にして to do を続ける形はない。"
+      "why": "「人に～するように言う」は tell ＋ 人 ＋ to do。say は人を直接目的語に取れないので said me とは言えない。speak・talk も人を目的語にして to do を続ける形はない。",
+      "reasons": [
+        "「言った」は say の過去形 said で表すから",
+        "人に～するよう言うのは、tell ＋ 人 ＋ to do だから",
+        "「話す」は speak で、人を目的語に取れるから",
+        "母が会話の中で言ったので、talk を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "speech-04",
@@ -100,7 +121,14 @@
       ],
       "answer": 2,
       "point": "Yes/No 疑問文の間接話法 ask if",
-      "why": "「すしが好きかどうか」とたずねる Yes/No 疑問文なので、ask ＋ 人 ＋ if（whether）＋ S＋V。ask の後に that 節は続けない。what・which は後ろに名詞が欠けた文が必要だが、I liked sushi は完全な文なので入らない。"
+      "why": "「すしが好きかどうか」とたずねる Yes/No 疑問文なので、ask ＋ 人 ＋ if（whether）＋ S＋V。ask の後に that 節は続けない。what・which は後ろに名詞が欠けた文が必要だが、I liked sushi は完全な文なので入らない。",
+      "reasons": [
+        "伝える内容を続けるので、接続詞 that を使うから",
+        "「何が好きか」とたずねているので、what を使うから",
+        "「どの料理が好きか」と選ばせるので、which を使うから",
+        "Yes/No でたずねる内容なので、if（whether）＋ S＋V だから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "speech-05",
@@ -116,7 +144,14 @@
       ],
       "answer": 2,
       "point": "間接疑問の語順",
-      "why": "疑問文が文の一部（know の目的語）になると、疑問詞の後は普通の S＋V の語順に戻るので where he lives。does he live・did he live は疑問文の語順のまま。lives he は英語にない語順。"
+      "why": "疑問文が文の一部（know の目的語）になると、疑問詞の後は普通の S＋V の語順に戻るので where he lives。does he live・did he live は疑問文の語順のまま。lives he は英語にない語順。",
+      "reasons": [
+        "疑問文なので、疑問詞の後に does を使うから",
+        "疑問文では、主語と動詞の順番を入れ替えるから",
+        "主語が he なので、動詞に三単現の s を付けるから",
+        "文の一部になった疑問は、疑問詞の後を S＋V の順にするから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "speech-06",
@@ -132,7 +167,14 @@
       ],
       "answer": 0,
       "point": "否定の命令文 → tell 人 not to do",
-      "why": "否定の命令文は tell ＋ 人 ＋ not to do。not は to の直前に置く。not stay は to がない。to not staying は to の後が -ing で誤り。don't stay は命令文の形のままで、told me の後に続けられない。"
+      "why": "否定の命令文は tell ＋ 人 ＋ not to do。not は to の直前に置く。not stay は to がない。to not staying は to の後が -ing で誤り。don't stay は命令文の形のままで、told me の後に続けられない。",
+      "reasons": [
+        "命令文は Don't で始まるので、そのまま続けるから",
+        "否定の命令は tell 人 not to do で、not は to の前だから",
+        "told me の後は原形不定詞なので、to を付けないから",
+        "to は前置詞なので、後ろの動詞を -ing 形にするから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "speech-07",
@@ -148,7 +190,14 @@
       ],
       "answer": 3,
       "point": "時を表す語の変化 yesterday → the day before",
-      "why": "1週間後に伝えるので、yesterday のままだと伝えている日の前日を指してしまう。発言した日の前日は the day before（the previous day）。the next day・tomorrow は「後」の日で意味が逆になる。"
+      "why": "1週間後に伝えるので、yesterday のままだと伝えている日の前日を指してしまう。発言した日の前日は the day before（the previous day）。the next day・tomorrow は「後」の日で意味が逆になる。",
+      "reasons": [
+        "直接話法の yesterday は、そのまま残してよいから",
+        "1週間後に伝えるので、時を未来の方へずらすから",
+        "伝える日から見て、発言した日の前日は the day before だから",
+        "時制が過去にずれるので、yesterday は tomorrow に反転するから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "speech-08",
@@ -164,7 +213,14 @@
       ],
       "answer": 1,
       "point": "疑問詞疑問文の間接話法（語順と時制）",
-      "why": "間接疑問は疑問詞＋S＋V の語順。さらに主節が過去なので、過去形 put は1つ前の過去完了 had put にする。did I put・had I put は疑問文の語順のまま。I have put は現在完了で時制の一致に合わない。"
+      "why": "間接疑問は疑問詞＋S＋V の語順。さらに主節が過去なので、過去形 put は1つ前の過去完了 had put にする。did I put・had I put は疑問文の語順のまま。I have put は現在完了で時制の一致に合わない。",
+      "reasons": [
+        "間接疑問は S＋V の語順で、さらに過去形を過去完了にずらすから",
+        "疑問詞の後は、疑問文の語順をそのまま残すから",
+        "疑問文の語順のまま、時制だけ過去完了にずらすから",
+        "鍵を置いた結果が今も続くので、現在完了にするから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "speech-09",
@@ -180,7 +236,14 @@
       ],
       "answer": 0,
       "point": "Let's ～ → suggest that we (should) ～",
-      "why": "Let's ～ は提案なので suggest that we (should) ～。that 節の動詞が原形 go になっているのも提案を表す仮定法現在の形。told は人の目的語がなく、that 節だけを続けられない。spoke・talked は that 節を目的語に取らない。"
+      "why": "Let's ～ は提案なので suggest that we (should) ～。that 節の動詞が原形 go になっているのも提案を表す仮定法現在の形。told は人の目的語がなく、that 節だけを続けられない。spoke・talked は that 節を目的語に取らない。",
+      "reasons": [
+        "「言った」は tell で表し、すぐ後に that 節を続けられるから",
+        "Let's ～ は提案なので、suggest that we (should) ～ にするから",
+        "彼女が話した内容なので、talk の後に that 節を続けるから",
+        "suggest の後の that 節は、時制の一致で原形になるから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "speech-10",
@@ -196,7 +259,14 @@
       ],
       "answer": 2,
       "point": "時制の一致の例外（不変の真理）",
-      "why": "光が音より速いのは今も変わらない事実なので、主節が過去でも現在形 travels でよい。had traveled は「その時より前に進んだ」という意味になり事実の説明にならない。has traveled は完了の意味になり、would travel は推量・仮定の意味になって不適切。"
+      "why": "光が音より速いのは今も変わらない事実なので、主節が過去でも現在形 travels でよい。had traveled は「その時より前に進んだ」という意味になり事実の説明にならない。has traveled は完了の意味になり、would travel は推量・仮定の意味になって不適切。",
+      "reasons": [
+        "今も変わらない事実なので、主節が過去でも現在形でよいから",
+        "主節が過去なので、時制の一致で過去完了にするから",
+        "光は昔から今までずっと速いので、現在完了にするから",
+        "先生の話は推量なので、would を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "speech-11",
@@ -217,7 +287,14 @@
       ],
       "answer": "He asked me where I had bought the book.",
       "point": "疑問詞疑問文の間接話法",
-      "why": "ask ＋ 人 ＋ 疑問詞 ＋ S＋V の語順。「買った」のは尋ねた時より前なので過去完了 had bought になる。where did I buy のような疑問文の語順にしないことがポイント。"
+      "why": "ask ＋ 人 ＋ 疑問詞 ＋ S＋V の語順。「買った」のは尋ねた時より前なので過去完了 had bought になる。where did I buy のような疑問文の語順にしないことがポイント。",
+      "reasons": [
+        "疑問詞の後は、疑問文の語順の had I bought にするから",
+        "本を買ったのは過去なので、過去形の bought で十分だから",
+        "ask＋人＋疑問詞＋S＋V の順で、尋ねた時より前なので過去完了だから",
+        "本を買った経験を表すので、完了形の had bought を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "speech-12",
@@ -239,7 +316,14 @@
       ],
       "answer": "The teacher told us not to run in the classroom.",
       "point": "tell 人 not to do",
-      "why": "否定の命令文を伝えるときは tell ＋ 人 ＋ not to do。not は to の前に置く。直接話法なら The teacher said to us, \"Don't run in the classroom.\" となる。"
+      "why": "否定の命令文を伝えるときは tell ＋ 人 ＋ not to do。not は to の前に置く。直接話法なら The teacher said to us, \"Don't run in the classroom.\" となる。",
+      "reasons": [
+        "否定語は動詞の直前に置くので、to not run にするから",
+        "命令文を伝えるので、told us の後に that 節を続けるから",
+        "tell の後は人を置かず、すぐ not to do を続けるから",
+        "否定の命令は tell 人 not to do で、not は to の前に置くから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "speech-13",
@@ -256,7 +340,14 @@
       "answer": 2,
       "fix": "I had parked",
       "point": "間接疑問の語順",
-      "why": "間接話法では疑問詞の後を普通の S＋V の語順にするので did I park は誤り。主節が過去なので、尋ねた時より前に止めたことを表す過去完了 I had parked にする。He asked me と where は正しい。"
+      "why": "間接話法では疑問詞の後を普通の S＋V の語順にするので did I park は誤り。主節が過去なので、尋ねた時より前に止めたことを表す過去完了 I had parked にする。He asked me と where は正しい。",
+      "reasons": [
+        "尋ねる文では ask の後に人を置かないので、He asked me が誤りだから",
+        "場所を尋ねる内容は、where ではなく that 節で表すから",
+        "間接疑問では、疑問詞の後を S＋V の語順にするから",
+        "車は特定の1台なので、my car を the car にすべきだから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "speech-14",
@@ -272,7 +363,14 @@
       ],
       "answer": 3,
       "point": "時制の一致（現在完了 → 過去完了）",
-      "why": "主節が過去の said なので、現在完了 have been は過去完了 had been にずらす。has been は時制がずれていない。was では「2回行ったことがある」という経験の意味が出ない。have been は主語 he と合わず時制もずれていない。"
+      "why": "主節が過去の said なので、現在完了 have been は過去完了 had been にずらす。has been は時制がずれていない。was では「2回行ったことがある」という経験の意味が出ない。have been は主語 he と合わず時制もずれていない。",
+      "reasons": [
+        "主語が he なので、have を has にすれば十分だから",
+        "主節が過去の said なので、現在完了を過去完了にずらすから",
+        "主節が過去なので、have been は過去形 was にするから",
+        "「2回」と回数を言うときは、必ず過去完了を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "speech-15",
@@ -288,7 +386,14 @@
       ],
       "answer": 1,
       "point": "仮定法は時制の一致を受けない",
-      "why": "仮定法過去の were はもともと「現実との距離」を表すための過去形なので、間接話法にしてもずらさず were のまま。had been にすると「過去の事実と反対」という別の意味になる。is・has been は直説法で、主節の would buy と合わない。"
+      "why": "仮定法過去の were はもともと「現実との距離」を表すための過去形なので、間接話法にしてもずらさず were のまま。had been にすると「過去の事実と反対」という別の意味になる。is・has been は直説法で、主節の would buy と合わない。",
+      "reasons": [
+        "仮定法過去の were は時制の一致を受けず、そのまま残るから",
+        "主節が過去なので、were を過去完了の had been にずらすから",
+        "主語が she なので、be 動詞は is にするから",
+        "主語が she で主節が過去なので、時制の一致で were になるから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "speech-16",
@@ -304,7 +409,14 @@
       ],
       "answer": 0,
       "point": "Shall I ～? の間接話法",
-      "why": "Shall I ～? は「（私が）～しましょうか」と相手の意向をたずねる表現。窓を開けるのは彼なので主語は he、shall は should にして if he should とする。ask の後に that 節は続けない。if I should・whether I shall は主語が「私」になり意味が変わってしまう。"
+      "why": "Shall I ～? は「（私が）～しましょうか」と相手の意向をたずねる表現。窓を開けるのは彼なので主語は he、shall は should にして if he should とする。ask の後に that 節は続けない。if I should・whether I shall は主語が「私」になり意味が変わってしまう。",
+      "reasons": [
+        "ask の後は、伝える内容を that 節で続けるから",
+        "直接話法の Shall I をそのまま残し、主語は I のままだから",
+        "助動詞は時制の一致を受けないので、shall のままだから",
+        "窓を開けるのは彼なので主語は he、shall は should にするから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "speech-17",
@@ -327,7 +439,14 @@
       ],
       "answer": "He said that he had not slept well the night before.",
       "point": "時制の一致と last night → the night before",
-      "why": "直接話法なら He said, \"I did not sleep well last night.\"。間接話法では、言った時より前のことなので過去完了 had not slept、last night は「言った日の前の晩」を表す the night before に変える。"
+      "why": "直接話法なら He said, \"I did not sleep well last night.\"。間接話法では、言った時より前のことなので過去完了 had not slept、last night は「言った日の前の晩」を表す the night before に変える。",
+      "reasons": [
+        "言った時より前なので過去完了、last night は the night before だから",
+        "眠れなかったのは過去なので、過去形の did not sleep でよいから",
+        "過去完了の否定では、not を had の前に置くから",
+        "last night は時制の一致を受けないので、そのまま残すから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "speech-18",
@@ -344,7 +463,14 @@
       "answer": 0,
       "fix": "He told me",
       "point": "say と tell の語法",
-      "why": "say は人を直接目的語に取れないので said me は誤り。「人に～と言う」は tell ＋ 人 ＋ that 節（または said to me）。wanted は時制の一致で過去形になっていて正しい。"
+      "why": "say は人を直接目的語に取れないので said me は誤り。「人に～と言う」は tell ＋ 人 ＋ that 節（または said to me）。wanted は時制の一致で過去形になっていて正しい。",
+      "reasons": [
+        "気持ちは今も同じなので、wanted は want にすべきだから",
+        "なるのは未来のことなので、will become にすべきだから",
+        "say は人を直接目的語に取れないので、tell me にするから",
+        "say の後は that を省略するので、that he が誤りだから"
+      ],
+      "reasonAnswer": 2
     }
   ]
 }

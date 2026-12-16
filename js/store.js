@@ -86,8 +86,10 @@ export function markDone(key) {
   save();
 }
 
-export function recordAnswer(q, unit, ok, src = 'practice') {
-  state.answers.push({ id: uid(), q, u: unit, ok, t: Date.now(), src });
+export function recordAnswer(q, unit, ok, src = 'practice', r = null) {
+  const a = { id: uid(), q, u: unit, ok, t: Date.now(), src };
+  if (r === true || r === false) a.r = r;   // 根拠も正しく選べたか
+  state.answers.push(a);
   if (state.answers.length > MAX_ANSWERS) state.answers = state.answers.slice(-MAX_ANSWERS);
   day().n += 1;
   save();

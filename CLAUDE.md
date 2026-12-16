@@ -35,7 +35,7 @@
 ## よく頼まれること
 
 ### 「アプリを起動して」（Mac で試す）
-`python3 -m http.server 8765` をこのフォルダで動かし、http://localhost:8765 を開く。
+`python3 tools/serve.py` をこのフォルダで動かし、http://localhost:8765 を開く。
 
 ### 「公開して」「スマホに反映して」
 1. `python3 tools/check.py` で点検
@@ -44,7 +44,7 @@
 
 ### 「記録を見て」「最近の様子を教えて」
 1. `cd eigo-data && git pull`
-2. `state.json` を読み、連続日数・学習時間・単元別の正答率・単語の定着・ミスの傾向（answers の q から data/grammar の point を引く）を日本語で短くまとめる。
+2. `state.json` を読み、連続日数・学習時間・単元別の正答率・単語の定着・ミスの傾向（answers の q から data/grammar の point を引く）を日本語で短くまとめる。answers の r は「根拠も正しく選べたか」（true/false。根拠を聞いていないときは無し）なので、「答えは合っているが根拠がずれている」単元も報告する。
 
 ### 「添削して」「説明をチェックして」（毎回この手順で）
 アプリで「提出」されたもの（ライティング・生徒に説明・単語の例文・スピーキングの書き起こし）を添削する。提出物は `eigo-data/submissions/<id>.json` に1件1ファイル。**アプリは新しいファイルを作るだけ**で、Claude Code は feedback を書き込んで status を reviewed にする。

@@ -149,6 +149,7 @@ button:disabled { opacity: .45; }
   display: block; width: 100%; text-align: left; margin-bottom: 8px; background: var(--card);
   color: var(--text); border: 1.5px solid var(--line); font-size: 17px;
 }
+.choices button.picked { border-color: var(--primary); background: var(--primary-soft); }
 .choices button.correct { border-color: var(--ok); background: var(--ok-soft); }
 .choices button.wrong { border-color: var(--ng); background: var(--ng-soft); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; }

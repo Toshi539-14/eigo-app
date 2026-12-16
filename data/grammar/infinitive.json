@@ -57,7 +57,14 @@
       ],
       "answer": 1,
       "point": "副詞的用法（目的）",
-      "why": "「本を借りるために図書館に行った」という目的を表すので to borrow。went の後に原形 borrow や過去形 borrowed、三単現の borrows をそのまま続けると、動詞が2つ並んでしまい文にならない。"
+      "why": "「本を借りるために図書館に行った」という目的を表すので to borrow。went の後に原形 borrow や過去形 borrowed、三単現の borrows をそのまま続けると、動詞が2つ並んでしまい文にならない。",
+      "reasons": [
+        "過去の文なので、後ろの動詞も過去形 borrowed にそろえるから",
+        "主語が I なので、動詞は原形 borrow のまま続けるから",
+        "「本を借りるために」と目的を表す副詞的用法なので to borrow だから",
+        "books を後ろから説明する形容詞的用法の不定詞が必要だから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "infinitive-02",
@@ -73,7 +80,14 @@
       ],
       "answer": 3,
       "point": "形容詞的用法",
-      "why": "something cold を後ろから説明する形容詞的用法で、「何か冷たい飲み物」。drink は原形のままでは名詞を修飾できず、drunk は「飲まれた」という過去分詞で意味が合わない。to の後は動詞の原形なので to drinking も誤り。"
+      "why": "something cold を後ろから説明する形容詞的用法で、「何か冷たい飲み物」。drink は原形のままでは名詞を修飾できず、drunk は「飲まれた」という過去分詞で意味が合わない。to の後は動詞の原形なので to drinking も誤り。",
+      "reasons": [
+        "something cold を後ろから説明する形容詞的用法の不定詞が必要だから",
+        "飲み物は「飲まれる」ものなので、過去分詞 drunk で修飾するから",
+        "「飲むために」という目的を表す副詞的用法の不定詞だから",
+        "can の後は動詞の原形を置くので drink を使うから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "infinitive-03",
@@ -89,7 +103,14 @@
       ],
       "answer": 0,
       "point": "形式主語 it と to不定詞",
-      "why": "It は形式主語で、本当の主語は「十分な睡眠をとること」。これを to get で表す。get / gets / got は動詞の形なので、is の後にさらに動詞を置くことになり文が成り立たない。"
+      "why": "It は形式主語で、本当の主語は「十分な睡眠をとること」。これを to get で表す。get / gets / got は動詞の形なので、is の後にさらに動詞を置くことになり文が成り立たない。",
+      "reasons": [
+        "It は天候を表す it で、to get は「とるために」と目的を表すから",
+        "important の後には動詞の原形 get をそのまま続けるから",
+        "主語が It なので、三単現の gets を使うから",
+        "It は形式主語で、真の主語「睡眠をとること」を to不定詞で表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "infinitive-04",
@@ -105,7 +126,14 @@
       ],
       "answer": 2,
       "point": "使役動詞 make＋O＋原形",
-      "why": "使役動詞 make は「make＋O＋動詞の原形」で「O に〜させる」。能動態では to を付けないので to clean は誤り。cleaning は進行中の動作、cleaned は「掃除された」という受け身の意味になり、ここでは使えない。"
+      "why": "使役動詞 make は「make＋O＋動詞の原形」で「O に〜させる」。能動態では to を付けないので to clean は誤り。cleaning は進行中の動作、cleaned は「掃除された」という受け身の意味になり、ここでは使えない。",
+      "reasons": [
+        "「O に〜するように」言うときは動詞＋O＋to不定詞を使うから",
+        "使役動詞 make は「make＋O＋動詞の原形」の形をとるから",
+        "夕食前に済ませた過去のことなので、過去形 cleaned を使うから",
+        "部屋を掃除している最中を表すので、現在分詞 cleaning を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "infinitive-05",
@@ -121,7 +149,14 @@
       ],
       "answer": 2,
       "point": "副詞的用法（感情の原因）",
-      "why": "surprised という感情の原因を「〜を聞いて」と説明する副詞的用法なので to hear。hear / heard は be surprised の後に直接続けられない。to の後は原形なので to hearing も誤り。"
+      "why": "surprised という感情の原因を「〜を聞いて」と説明する副詞的用法なので to hear。hear / heard は be surprised の後に直接続けられない。to の後は原形なので to hearing も誤り。",
+      "reasons": [
+        "surprised の後の to は前置詞なので、動名詞 hearing を続けるから",
+        "驚いた感情の原因「〜を聞いて」を表す副詞的用法だから",
+        "「聞くために驚いた」という目的を表す副詞的用法だから",
+        "was に時制をそろえて、過去形 heard を使うから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "infinitive-06",
@@ -139,7 +174,14 @@
       ],
       "answer": "I didn't know what to say.",
       "point": "疑問詞＋to不定詞",
-      "why": "「what＋to不定詞」で「何を〜すべきか」という名詞のカタマリを作り、know の目的語にする。what to say の語順を崩さないことがポイント。"
+      "why": "「what＋to不定詞」で「何を〜すべきか」という名詞のカタマリを作り、know の目的語にする。what to say の語順を崩さないことがポイント。",
+      "reasons": [
+        "what を使う文は疑問文なので、what を文頭に置くから",
+        "to say は「言うために」という目的を表す副詞的用法だから",
+        "know は to不定詞を目的語にとるので know to say what の語順だから",
+        "「what＋to不定詞」で「何を言うべきか」という名詞のカタマリになるから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "infinitive-07",
@@ -155,7 +197,14 @@
       ],
       "answer": 0,
       "point": "意味上の主語 of と for",
-      "why": "kind は人の性質をほめる形容詞なので、意味上の主語は of＋人で表す（You were kind. と言えるので of）。for は difficult や important のように「行為」について評価する形容詞のときに使う。to や with は意味上の主語を表せない。"
+      "why": "kind は人の性質をほめる形容詞なので、意味上の主語は of＋人で表す（You were kind. と言えるので of）。for は difficult や important のように「行為」について評価する形容詞のときに使う。to や with は意味上の主語を表せない。",
+      "reasons": [
+        "kind は人の性質を表す形容詞なので、意味上の主語は of＋人で表すから",
+        "不定詞の意味上の主語は、いつも for＋人で表すから",
+        "「あなたにとって親切だ」という意味なので to を使うから",
+        "kind of で「ちょっと」という意味のまとまった表現だから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "infinitive-08",
@@ -171,7 +220,14 @@
       ],
       "answer": 3,
       "point": "不定詞の否定",
-      "why": "tell＋O＋to do「O に〜するように言う」の否定は、not を to の直前に置いて tell＋O＋not to do。to の後に being は来ないので to not being は誤り。be not to や not be は tell の形に合わない。"
+      "why": "tell＋O＋to do「O に〜するように言う」の否定は、not を to の直前に置いて tell＋O＋not to do。to の後に being は来ないので to not being は誤り。be not to や not be は tell の形に合わない。",
+      "reasons": [
+        "be動詞の否定は be の後に not を置くので be not to になるから",
+        "命令の内容を伝えるので、tell の後は to を付けず not be にするから",
+        "不定詞の否定は、not を to の直前に置くから",
+        "to は前置詞なので、後ろは -ing 形の being にするから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "infinitive-09",
@@ -187,7 +243,14 @@
       ],
       "answer": 1,
       "point": "使役動詞の受動態",
-      "why": "能動態 They made him wait. では原形だが、受動態 be made にすると to が復活して be made to do になる。原形 wait は受動態では使えない。waiting / waited は make の受動態の形として誤り。"
+      "why": "能動態 They made him wait. では原形だが、受動態 be made にすると to が復活して be made to do になる。原形 wait は受動態では使えない。waiting / waited は make の受動態の形として誤り。",
+      "reasons": [
+        "使役動詞 make の後には、いつも原形の wait を置くから",
+        "「待たされた」という受け身なので、過去分詞 waited を使うから",
+        "2時間ずっと待っていたので、進行の意味の waiting を使うから",
+        "使役動詞 make を受動態にすると、原形の前に to が必要になるから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "infinitive-10",
@@ -203,7 +266,14 @@
       ],
       "answer": 0,
       "point": "不定詞と前置詞の関係",
-      "why": "元の関係は swim in the river なので、in が必要で to swim in が正解。swim in は to がないので too … to の形にならない。主語 This river が不定詞の目的語の役割をしているので、to swim in it と it を重ねるのは誤り。swimming は too … to の形に合わない。"
+      "why": "元の関係は swim in the river なので、in が必要で to swim in が正解。swim in は to がないので too … to の形にならない。主語 This river が不定詞の目的語の役割をしているので、to swim in it と it を重ねるのは誤り。swimming は too … to の形に合わない。",
+      "reasons": [
+        "swim in の目的語として、it で川を表す必要があるから",
+        "swim in the river の関係なので、不定詞の後に in が必要だから",
+        "too … to の後には動名詞 swimming を置くから",
+        "too の後の形容詞は、原形不定詞 swim in で説明するから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "infinitive-11",
@@ -219,7 +289,14 @@
       ],
       "answer": 2,
       "point": "the first＋名詞＋to不定詞",
-      "why": "the first / the last / the only などが付いた名詞は、to不定詞で後ろから説明するのが基本で「〜した最初の女性」は the first woman to win。won / has won / win は動詞の形なので、名詞 woman の後に直接置くと文に動詞が2つになり成り立たない（関係代名詞 who があれば別）。"
+      "why": "the first / the last / the only などが付いた名詞は、to不定詞で後ろから説明するのが基本で「〜した最初の女性」は the first woman to win。won / has won / win は動詞の形なので、名詞 woman の後に直接置くと文に動詞が2つになり成り立たない（関係代名詞 who があれば別）。",
+      "reasons": [
+        "過去の出来事なので、過去形 won で woman を説明するから",
+        "「町で初めて」という経験なので、現在完了 has won を使うから",
+        "the first などが付いた名詞は、to不定詞で後ろから説明するから",
+        "「メダルを取るために」という目的を表す副詞的用法だから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "infinitive-12",
@@ -240,7 +317,14 @@
       ],
       "answer": "He studied hard so as to pass the exam.",
       "point": "so as to（目的）",
-      "why": "so as to do は in order to do と同じく「〜するために」という目的をはっきり示す形。so as to をひとまとまりで覚え、その後に原形 pass を置く。"
+      "why": "so as to do は in order to do と同じく「〜するために」という目的をはっきり示す形。so as to をひとまとまりで覚え、その後に原形 pass を置く。",
+      "reasons": [
+        "so as to＋原形で「〜するために」という目的を表すから",
+        "so は「だから」という接続詞なので、文と文の間に置くから",
+        "as to で「〜について」という意味の前置詞句を作るから",
+        "so は結果を表し「勉強したので合格した」となるから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "infinitive-13",
@@ -257,7 +341,14 @@
       "answer": 2,
       "fix": "to play with",
       "point": "形容詞的用法と前置詞",
-      "why": "元の関係は play with friends（友達と遊ぶ）なので、friends を説明する不定詞にも with が必要。to play だけだと「友達を遊ぶ」という関係になってしまう。"
+      "why": "元の関係は play with friends（友達と遊ぶ）なので、friends を説明する不定詞にも with が必要。to play だけだと「友達を遊ぶ」という関係になってしまう。",
+      "reasons": [
+        "play with friends の関係なので、不定詞の後に with が必要だから",
+        "no と to不定詞は一緒に使えないので、to play が誤りだから",
+        "過去の話なので、to play ではなく played にするから",
+        "when の後は現在形にするので、moved が誤りだから"
+      ],
+      "reasonAnswer": 0
     },
     {
       "id": "infinitive-14",
@@ -273,7 +364,14 @@
       ],
       "answer": 3,
       "point": "how＋to不定詞",
-      "why": "「how＋to不定詞」で「どのように〜すればよいか」＝「行き方」。how の後に原形 get や -ing 形、過去形 got を直接置くと、主語がないので文法的に成り立たない。"
+      "why": "「how＋to不定詞」で「どのように〜すればよいか」＝「行き方」。how の後に原形 get や -ing 形、過去形 got を直接置くと、主語がないので文法的に成り立たない。",
+      "reasons": [
+        "how の後は動名詞を置いて「行くこと」を表すから",
+        "tell me の後は原形が来るので、get を使うから",
+        "「how＋to不定詞」で「どのように〜すればよいか」を表すから",
+        "「市役所に行くために」という目的の副詞的用法だから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "infinitive-15",
@@ -289,7 +387,14 @@
       ],
       "answer": 1,
       "point": "完了不定詞（時のずれ）",
-      "why": "seems は現在、病気だったのは last week で過去。述語動詞より前の時を表すので完了不定詞 to have been を使う（＝ It seems that he was ill last week.）。to be だと「今病気のようだ」となり last week と合わない。being / having been は seem の後に続けられない。"
+      "why": "seems は現在、病気だったのは last week で過去。述語動詞より前の時を表すので完了不定詞 to have been を使う（＝ It seems that he was ill last week.）。to be だと「今病気のようだ」となり last week と合わない。being / having been は seem の後に続けられない。",
+      "reasons": [
+        "seem の後は to be を続けて「〜のようだ」を表すから",
+        "病気だったのは seems より前なので、完了不定詞を使うから",
+        "last week は過去なので、現在完了の形を使うから",
+        "seem の後は動名詞が来て、過去のことなら having been だから"
+      ],
+      "reasonAnswer": 1
     },
     {
       "id": "infinitive-16",
@@ -306,7 +411,14 @@
       "answer": 1,
       "fix": "for you",
       "point": "意味上の主語 of と for",
-      "why": "necessary は人の性質ではなく「その行為が必要だ」という評価なので、意味上の主語は for you。*You are necessary to submit … とは言えないことから、of は使えないと判断できる。"
+      "why": "necessary は人の性質ではなく「その行為が必要だ」という評価なので、意味上の主語は for you。*You are necessary to submit … とは言えないことから、of は使えないと判断できる。",
+      "reasons": [
+        "necessary は人の性質を表すので、of you は正しいから",
+        "of の後には所有格を置くので、of your にするから",
+        "期限を表すときは by ではなく until を使うから",
+        "necessary は行為への評価なので、意味上の主語は for で表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
       "id": "infinitive-17",
@@ -326,7 +438,14 @@
       ],
       "answer": "To tell the truth, the movie was boring.",
       "point": "独立不定詞",
-      "why": "to tell the truth は文全体にかかる独立不定詞で「実を言うと」。文頭に置き、コンマの後に主節 the movie was boring を続ける。"
+      "why": "to tell the truth は文全体にかかる独立不定詞で「実を言うと」。文頭に置き、コンマの後に主節 the movie was boring を続ける。",
+      "reasons": [
+        "「真実を言うために」という目的を表す副詞的用法だから",
+        "不定詞は主語になれないので、the movie を文頭に置くから",
+        "to tell the truth は文全体にかかる独立不定詞で、文頭に置くから",
+        "to tell the truth は the movie を説明する形容詞的用法だから"
+      ],
+      "reasonAnswer": 2
     },
     {
       "id": "infinitive-18",
@@ -342,7 +461,14 @@
       ],
       "answer": 1,
       "point": "結果の不定詞 only to",
-      "why": "「駅まで走ったが、結局最終電車はもう出てしまっていた」という残念な結果を表すので only to。so as to / in order to は「〜するために」という目的なので、「出発したと知るために走った」という不自然な意味になる。enough to は直前に形容詞・副詞が必要。"
+      "why": "「駅まで走ったが、結局最終電車はもう出てしまっていた」という残念な結果を表すので only to。so as to / in order to は「〜するために」という目的なので、「出発したと知るために走った」という不自然な意味になる。enough to は直前に形容詞・副詞が必要。",
+      "reasons": [
+        "「〜するために」という目的を表すので in order to を使うから",
+        "「〜したが結局…」という残念な結果を表すのが only to だから",
+        "走った結果を表すので、程度を表す enough to を使うから",
+        "only to は「〜するためだけに」と目的を強めた形だから"
+      ],
+      "reasonAnswer": 1
     }
   ]
 }

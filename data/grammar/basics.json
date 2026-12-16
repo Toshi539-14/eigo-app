@@ -44,150 +44,435 @@
   "explainTask": "「The news made her happy.」がなぜ SVOC で、「She made him a cake.」がなぜ SVOO なのかを、高校1年生に判定の方法と例文つきで説明してください。",
   "questions": [
     {
-      "id": "basics-01", "type": "mc", "lv": 1, "diag": true,
+      "id": "basics-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
       "q": "We ( ) the problem for an hour after class.",
-      "choices": ["discussed about", "talked", "discussed", "spoke"],
+      "choices": [
+        "discussed about",
+        "talked",
+        "discussed",
+        "spoke"
+      ],
       "answer": 2,
       "point": "他動詞 discuss",
-      "why": "discuss は「～について話し合う」という意味の他動詞で、直後に目的語をとる。discussed about は about が余分。talk と speak は自動詞なので、the problem を目的語にするには about が必要。"
+      "why": "discuss は「～について話し合う」という意味の他動詞で、直後に目的語をとる。discussed about は about が余分。talk と speak は自動詞なので、the problem を目的語にするには about が必要。",
+      "reasons": [
+        "「～について話す」なので、discuss の後に about が必要だから",
+        "talk は他動詞なので、そのまま the problem を目的語にできるから",
+        "discuss は他動詞なので、直後に目的語 the problem を置けるから",
+        "discuss は自動詞なので、about なしでも後ろに名詞を置けるから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "basics-02", "type": "mc", "lv": 1, "diag": false,
+      "id": "basics-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "The baby is ( ) on the bed.",
-      "choices": ["laying", "lying", "laid", "lain"],
+      "choices": [
+        "laying",
+        "lying",
+        "laid",
+        "lain"
+      ],
       "answer": 1,
       "point": "自動詞 lie と他動詞 lay",
-      "why": "「赤ちゃんがベッドに横になっている」なので、自動詞 lie の ing 形 lying。laying は他動詞 lay（～を置く）で、後ろに目的語が必要。is laid は「置かれている」、is lain は文法的に成り立たない。"
+      "why": "「赤ちゃんがベッドに横になっている」なので、自動詞 lie の ing 形 lying。laying は他動詞 lay（～を置く）で、後ろに目的語が必要。is laid は「置かれている」、is lain は文法的に成り立たない。",
+      "reasons": [
+        "「横になっている」は自動詞 lie なので、ing 形の lying を使うから",
+        "「横たわる」は lay なので、進行形にすると laying になるから",
+        "赤ちゃんは寝かされているので、過去分詞 laid で受け身にするから",
+        "lie は「～を横たえる」という他動詞で、ing 形が lying だから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "basics-03", "type": "mc", "lv": 1, "diag": false,
+      "id": "basics-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "This soup tastes ( ).",
-      "choices": ["nicely", "well", "deliciously", "good"],
+      "choices": [
+        "nicely",
+        "well",
+        "deliciously",
+        "good"
+      ],
       "answer": 3,
       "point": "SVC の C には形容詞",
-      "why": "taste は「～な味がする」という第2文型の動詞で、後ろの C は主語 soup の状態を表すので形容詞 good。nicely・deliciously・well は副詞なので C の席に入れない。"
+      "why": "taste は「～な味がする」という第2文型の動詞で、後ろの C は主語 soup の状態を表すので形容詞 good。nicely・deliciously・well は副詞なので C の席に入れない。",
+      "reasons": [
+        "動詞 tastes を説明するので、副詞の deliciously を使うから",
+        "「おいしく」と日本語で言えるので、副詞の nicely を使うから",
+        "good は副詞としても使えるので、動詞 tastes を修飾できるから",
+        "taste は SVC をとり、C には主語の状態を表す形容詞が入るから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "basics-04", "type": "mc", "lv": 1, "diag": false,
+      "id": "basics-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "My father ( ) me a new bike for my birthday.",
-      "choices": ["bought", "bought to", "bought for", "gave to"],
+      "choices": [
+        "bought",
+        "bought to",
+        "bought for",
+        "gave to"
+      ],
       "answer": 0,
       "point": "SVOO の語順",
-      "why": "buy は「人に物を」の SVOO がとれるので bought me a new bike。to や for は「物＋to／for＋人」の語順のときに使うもので、me の前には置かない。"
+      "why": "buy は「人に物を」の SVOO がとれるので bought me a new bike。to や for は「物＋to／for＋人」の語順のときに使うもので、me の前には置かない。",
+      "reasons": [
+        "buy は「人のために」買うので、人の前に for が必要だから",
+        "buy は SVOO がとれるので、人 me の後に物を直接置けるから",
+        "物を相手に渡す動詞なので、人の前に to を置くから",
+        "give to は「～に与える」なので、人に物をあげる意味になるから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "basics-05", "type": "mc", "lv": 1, "diag": false,
+      "id": "basics-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "She solved the problem ( ).",
-      "choices": ["easy", "ease", "easiness", "easily"],
+      "choices": [
+        "easy",
+        "ease",
+        "easiness",
+        "easily"
+      ],
       "answer": 3,
       "point": "動詞を説明するのは副詞",
-      "why": "SVO の文はすでに完成しており、空所は「どのように解いたか」を動詞 solved に説明する飾り（M）の席なので副詞 easily。easy は形容詞、ease と easiness は名詞で、この位置には入らない。"
+      "why": "SVO の文はすでに完成しており、空所は「どのように解いたか」を動詞 solved に説明する飾り（M）の席なので副詞 easily。easy は形容詞、ease と easiness は名詞で、この位置には入らない。",
+      "reasons": [
+        "「簡単に」は形容詞 easy で表し、問題の様子を説明するから",
+        "動詞 solved を「どのように」と説明する M なので副詞を使うから",
+        "solved の目的語が必要なので、名詞の ease を置くから",
+        "SVC の C の位置なので、ly の付いた語を入れるから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "basics-06", "type": "order", "lv": 1, "diag": false,
+      "id": "basics-06",
+      "type": "order",
+      "lv": 1,
+      "diag": false,
       "q": "その知らせは彼女をとても幸せにした。",
-      "words": ["the", "news", "made", "her", "very", "happy"],
+      "words": [
+        "the",
+        "news",
+        "made",
+        "her",
+        "very",
+        "happy"
+      ],
       "answer": "The news made her very happy.",
       "point": "SVOC（make O C）",
-      "why": "make O C で「O を C にする」。her と happy の間に「彼女は幸せだ」という関係があるので SVOC。C の席なので副詞 happily ではなく形容詞 happy を置く。"
+      "why": "make O C で「O を C にする」。her と happy の間に「彼女は幸せだ」という関係があるので SVOC。C の席なので副詞 happily ではなく形容詞 happy を置く。",
+      "reasons": [
+        "make は SVOO をとるので、her と happy を目的語に2つ並べるから",
+        "「幸せに」は動詞を説明するので、本来は副詞 happily が正しいから",
+        "news は複数形なので、動詞は made で s を付けないから",
+        "make O C で、C には her の状態を表す形容詞 happy を置くから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "basics-07", "type": "mc", "lv": 2, "diag": true,
+      "id": "basics-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
       "q": "We found the new teacher ( ).",
-      "choices": ["kindly", "kind", "kindness", "to kind"],
+      "choices": [
+        "kindly",
+        "kind",
+        "kindness",
+        "to kind"
+      ],
       "answer": 1,
       "point": "SVOC の C には形容詞",
-      "why": "find O C で「O が C だと分かる」。the new teacher is kind の関係が成り立つので形容詞 kind。kindly は副詞で C になれず、kindness は「先生＝親切さ」となり意味が合わない。to kind は kind が動詞ではないので成り立たない。"
+      "why": "find O C で「O が C だと分かる」。the new teacher is kind の関係が成り立つので形容詞 kind。kindly は副詞で C になれず、kindness は「先生＝親切さ」となり意味が合わない。to kind は kind が動詞ではないので成り立たない。",
+      "reasons": [
+        "the new teacher is kind の関係なので、C に形容詞を置くから",
+        "found を説明する語なので、副詞の kindly を使うから",
+        "find O to do の形なので、to の後に kind を置くから",
+        "find は SVOO をとるので、2つ目の目的語に名詞を置くから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "basics-08", "type": "mc", "lv": 2, "diag": false,
+      "id": "basics-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "The train will ( ) Osaka at three.",
-      "choices": ["arrive", "get", "reach", "arrive to"],
+      "choices": [
+        "arrive",
+        "get",
+        "reach",
+        "arrive to"
+      ],
       "answer": 2,
       "point": "他動詞 reach",
-      "why": "reach は「～に着く」という他動詞なので、直後に Osaka を置ける。arrive と get は自動詞なので arrive in Osaka, get to Osaka のように前置詞が必要。arrive to は前置詞の選び方が誤り。"
+      "why": "reach は「～に着く」という他動詞なので、直後に Osaka を置ける。arrive と get は自動詞なので arrive in Osaka, get to Osaka のように前置詞が必要。arrive to は前置詞の選び方が誤り。",
+      "reasons": [
+        "arrive は「～に着く」という他動詞なので、Osaka を直接置けるから",
+        "「大阪に」の「に」にあたる to を arrive の後に置くから",
+        "reach は他動詞なので、前置詞なしで直後に Osaka を置けるから",
+        "get は SVO の動詞で、後ろに地名を直接置けるから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "basics-09", "type": "mc", "lv": 2, "diag": false,
+      "id": "basics-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "Could you explain ( ) how this machine works?",
-      "choices": ["me", "to me", "for me", "with me"],
+      "choices": [
+        "me",
+        "to me",
+        "for me",
+        "with me"
+      ],
       "answer": 1,
       "point": "SVOO をとらない explain",
-      "why": "explain は「人に物を」の SVOO がとれない動詞で、相手は to me で表す。explain me ～ は日本人に多い誤り。for me は「私の代わりに」の意味になり不自然、with me も意味が通らない。"
+      "why": "explain は「人に物を」の SVOO がとれない動詞で、相手は to me で表す。explain me ～ は日本人に多い誤り。for me は「私の代わりに」の意味になり不自然、with me も意味が通らない。",
+      "reasons": [
+        "explain は tell と同じく SVOO をとり、人を直後に置けるから",
+        "「私のために」説明してほしいので、for me を使うから",
+        "explain は自動詞なので、後ろに前置詞が必要だから",
+        "explain は SVOO をとれないので、相手は to me で表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "basics-10", "type": "mc", "lv": 2, "diag": false,
+      "id": "basics-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "Leave the door ( ), please. It's hot in here.",
-      "choices": ["open", "opening", "openly", "to open"],
+      "choices": [
+        "open",
+        "opening",
+        "openly",
+        "to open"
+      ],
       "answer": 0,
       "point": "leave O C（形容詞）",
-      "why": "leave O C で「O を C のままにしておく」。the door is open の関係なので形容詞 open。opening だと「ドアが自分で開きつつある」になり不自然。openly は副詞で C になれず、to open は leave O C の形に合わない。"
+      "why": "leave O C で「O を C のままにしておく」。the door is open の関係なので形容詞 open。opening だと「ドアが自分で開きつつある」になり不自然。openly は副詞で C になれず、to open は leave O C の形に合わない。",
+      "reasons": [
+        "ドアが開いている最中なので、進行形の opening にするから",
+        "the door is open の関係なので、C に形容詞 open を置くから",
+        "leave O to do で「O に～させておく」形になるから",
+        "open は動詞の原形なので、leave O の後に原形を置くから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "basics-11", "type": "mc", "lv": 2, "diag": false,
+      "id": "basics-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "The leaves ( ) red in autumn.",
-      "choices": ["become to", "get to", "make", "turn"],
+      "choices": [
+        "become to",
+        "get to",
+        "make",
+        "turn"
+      ],
       "answer": 3,
       "point": "SVC をとる turn",
-      "why": "turn ＋形容詞で「～（の色・状態）になる」という第2文型。leaves ＝ red の関係。become と get は後ろに直接形容詞を置くので to は不要。make は「～を作る」で、主語が葉では意味が成り立たない。"
+      "why": "turn ＋形容詞で「～（の色・状態）になる」という第2文型。leaves ＝ red の関係。become と get は後ろに直接形容詞を置くので to は不要。make は「～を作る」で、主語が葉では意味が成り立たない。",
+      "reasons": [
+        "become は後ろに to を付けて「～になる」を表すから",
+        "make は「～にする」なので、葉が赤くする意味になるから",
+        "turn ＋形容詞で「～になる」の SVC になり、leaves ＝ red だから",
+        "turn は SVO の動詞で、red を目的語にとるから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "basics-12", "type": "mc", "lv": 2, "diag": false,
+      "id": "basics-12",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "I will cook a special dinner ( ) you tonight.",
-      "choices": ["to", "of", "for", "by"],
+      "choices": [
+        "to",
+        "of",
+        "for",
+        "by"
+      ],
       "answer": 2,
       "point": "SVO ＋ for ＋人",
-      "why": "cook は相手がいなくても行為ができる動詞なので、「～のために」の for を使う。to は give や send のように相手に届くことが必要な動詞で使う。of や by ではここの意味にならない。"
+      "why": "cook は相手がいなくても行為ができる動詞なので、「～のために」の for を使う。to は give や send のように相手に届くことが必要な動詞で使う。of や by ではここの意味にならない。",
+      "reasons": [
+        "cook は相手がいなくてもできる行為なので、「～のために」の for だから",
+        "相手に料理を届けるので、give と同じく to を使うから",
+        "料理を作る人を表すので、行為者の by を使うから",
+        "SVOO を SVO にすると、人の前には必ず for が付くから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "basics-13", "type": "error", "lv": 2, "diag": false,
+      "id": "basics-13",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
       "q": "As we approached to the station, it began to rain heavily.",
-      "parts": ["As we", "approached to", "the station, it began", "to rain heavily"],
+      "parts": [
+        "As we",
+        "approached to",
+        "the station, it began",
+        "to rain heavily"
+      ],
       "answer": 1,
       "fix": "approached",
       "point": "他動詞 approach",
-      "why": "approach は「～に近づく」という他動詞なので、to は不要。「駅に」の「に」につられて前置詞を入れてしまう典型的な誤り。began to rain は正しい形。"
+      "why": "approach は「～に近づく」という他動詞なので、to は不要。「駅に」の「に」につられて前置詞を入れてしまう典型的な誤り。began to rain は正しい形。",
+      "reasons": [
+        "approach は他動詞なので、to を付けずに目的語を置くから",
+        "began の後に to rain は置けず、raining にすべきだから",
+        "As は「～なので」の意味しかなく、時を表せないから",
+        "approach は自動詞で、前置詞は to ではなく at だから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "basics-14", "type": "order", "lv": 2, "diag": false,
+      "id": "basics-14",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
       "q": "駅へ行く道を教えていただけますか。",
-      "words": ["could", "you", "tell", "me", "the", "way", "to", "the", "station"],
+      "words": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "the",
+        "way",
+        "to",
+        "the",
+        "station"
+      ],
       "answer": "Could you tell me the way to the station?",
       "point": "SVOO（tell 人 物）",
-      "why": "tell は SVOO がとれる動詞で、tell me（人に）the way to the station（物を）の語順。to the station は the way を説明する M。道を口で伝えるので teach ではなく tell を使う。"
+      "why": "tell は SVOO がとれる動詞で、tell me（人に）the way to the station（物を）の語順。to the station は the way を説明する M。道を口で伝えるので teach ではなく tell を使う。",
+      "reasons": [
+        "物を先に言い、人は後ろに回すのが英語の語順だから",
+        "the way to the station は tell を説明する副詞のカタマリだから",
+        "tell は SVOO をとるので、tell の後に人 me、物 the way の順だから",
+        "tell は SVOC をとり、me ＝ the way の関係になるから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "basics-15", "type": "mc", "lv": 3, "diag": true,
+      "id": "basics-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
       "q": "He ( ) on the sofa and fell asleep.",
-      "choices": ["laid", "lay", "lain", "lied"],
+      "choices": [
+        "laid",
+        "lay",
+        "lain",
+        "lied"
+      ],
       "answer": 1,
       "point": "lie の過去形 lay",
-      "why": "「ソファに横になって眠った」は自動詞 lie（横になる）の過去形 lay。laid は他動詞 lay（～を置く）の過去形で、目的語が必要。lain は過去分詞なので単独では使えず、lied は「うそをついた」になる。"
+      "why": "「ソファに横になって眠った」は自動詞 lie（横になる）の過去形 lay。laid は他動詞 lay（～を置く）の過去形で、目的語が必要。lain は過去分詞なので単独では使えず、lied は「うそをついた」になる。",
+      "reasons": [
+        "「横になった」は lay の過去形 laid で表すから",
+        "自動詞 lie「横になる」の過去形は lay だから",
+        "lie の過去形は規則変化で lied になるから",
+        "lay は「～を置く」という他動詞で、目的語がなくても使えるから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "basics-16", "type": "mc", "lv": 3, "diag": false,
+      "id": "basics-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
       "q": "Don't leave the water ( ) while you brush your teeth.",
-      "choices": ["running", "run", "to run", "ran"],
+      "choices": [
+        "running",
+        "run",
+        "to run",
+        "ran"
+      ],
       "answer": 0,
       "point": "leave O ～ing",
-      "why": "leave O ～ing で「O を～している状態のままにする」。the water is running（水が流れている）の関係なので running。原形 run や to run は leave O の後ろに置けず、ran は過去形で C になれない。"
+      "why": "leave O ～ing で「O を～している状態のままにする」。the water is running（水が流れている）の関係なので running。原形 run や to run は leave O の後ろに置けず、ran は過去形で C になれない。",
+      "reasons": [
+        "leave O の後には動詞の原形を置いて「～させておく」だから",
+        "leave O to do で「O に～させたままにする」形になるから",
+        "running は動名詞で、leave の目的語になるから",
+        "water is running の関係なので、leave O ～ing で流れたままだから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "basics-17", "type": "error", "lv": 3, "diag": false,
+      "id": "basics-17",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
       "q": "Please keep the windows closing while the air conditioner is on.",
-      "parts": ["Please keep", "the windows closing", "while the air conditioner", "is on"],
+      "parts": [
+        "Please keep",
+        "the windows closing",
+        "while the air conditioner",
+        "is on"
+      ],
       "answer": 1,
       "fix": "the windows closed",
       "point": "keep O ＋過去分詞",
-      "why": "窓は自分で閉まるのではなく「閉められた」状態にあるので、keep O C の C は過去分詞 closed。closing だと「窓が閉まりつつある」という動きになってしまう。is on は「（エアコンが）ついている」で正しい。"
+      "why": "窓は自分で閉まるのではなく「閉められた」状態にあるので、keep O C の C は過去分詞 closed。closing だと「窓が閉まりつつある」という動きになってしまう。is on は「（エアコンが）ついている」で正しい。",
+      "reasons": [
+        "keep の後は ～ing なので、closing は正しく is on が誤りだから",
+        "エアコンは物なので、is on ではなく is turned on にするから",
+        "keep O C の C には形容詞が来るので、close にするから",
+        "窓は閉められた状態なので、C は過去分詞 closed にするから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "basics-18", "type": "order", "lv": 3, "diag": false,
+      "id": "basics-18",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
       "q": "この辞書があれば、あなたはその記事をもっと楽に読めるだろう。",
-      "words": ["this", "dictionary", "will", "make", "it", "easier", "for", "you", "to", "read", "the", "article"],
+      "words": [
+        "this",
+        "dictionary",
+        "will",
+        "make",
+        "it",
+        "easier",
+        "for",
+        "you",
+        "to",
+        "read",
+        "the",
+        "article"
+      ],
       "answer": "This dictionary will make it easier for you to read the article.",
       "point": "形式目的語 it（make it C to do）",
-      "why": "make O C の O に長い to不定詞を置くと文が重くなるので、仮の目的語 it を置き、本当の目的語 to read the article を後ろに回す。for you は to read の意味上の主語。無生物主語で「この辞書が～を楽にする」と表している。"
+      "why": "make O C の O に長い to不定詞を置くと文が重くなるので、仮の目的語 it を置き、本当の目的語 to read the article を後ろに回す。for you は to read の意味上の主語。無生物主語で「この辞書が～を楽にする」と表している。",
+      "reasons": [
+        "長い to 不定詞の代わりに仮の目的語 it を置き、後ろに回すから",
+        "it は this dictionary を指す代名詞で、辞書を楽にするから",
+        "make it easier は「うまくいく」という熟語の形だから",
+        "for you は「あなたのために」で、make の目的語を説明するから"
+      ],
+      "reasonAnswer": 0
     }
   ]
 }

@@ -44,150 +44,435 @@
   "explainTask": "「The accident was happened last night.」がなぜ誤りなのかを、受動態の作り方（能動態の目的語を主語にする）と自動詞・他動詞の区別を使って、高校1年生に例文つきで説明してください。",
   "questions": [
     {
-      "id": "passive-01", "type": "mc", "lv": 1, "diag": true,
+      "id": "passive-01",
+      "type": "mc",
+      "lv": 1,
+      "diag": true,
       "q": "This temple ( ) about 400 years ago.",
-      "choices": ["built", "was built", "has built", "is built"],
+      "choices": [
+        "built",
+        "was built",
+        "has built",
+        "is built"
+      ],
       "answer": 1,
       "point": "過去の受動態",
-      "why": "寺は「建てられた」側で、about 400 years ago は過去なので was built。built だと寺が何かを建てたことになる。has built は能動の現在完了、is built は現在で ago と合わない。"
+      "why": "寺は「建てられた」側で、about 400 years ago は過去なので was built。built だと寺が何かを建てたことになる。has built は能動の現在完了、is built は現在で ago と合わない。",
+      "reasons": [
+        "寺は「建てられた」側で、400年前は過去なので was built だから",
+        "寺が建てたのは過去なので、過去形 built で表すから",
+        "今も寺があるので、現在の受動態 is built を使うから",
+        "ago は現在完了と一緒に使うので、has built にするから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "passive-02", "type": "mc", "lv": 1, "diag": false,
+      "id": "passive-02",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "English is ( ) in many countries.",
-      "choices": ["speak", "spoke", "speaking", "spoken"],
+      "choices": [
+        "speak",
+        "spoke",
+        "speaking",
+        "spoken"
+      ],
       "answer": 3,
       "point": "be ＋過去分詞",
-      "why": "英語は「話される」側なので be ＋過去分詞 spoken。spoke は過去形で be の後ろに置けない。is speaking だと英語が話していることになり意味が通らない。"
+      "why": "英語は「話される」側なので be ＋過去分詞 spoken。spoke は過去形で be の後ろに置けない。is speaking だと英語が話していることになり意味が通らない。",
+      "reasons": [
+        "be の後ろに動詞の過去形を置いて受動態を作るから",
+        "多くの国で今話されているので、進行形 speaking にするから",
+        "spoken は speak の過去形で、過去の事実を表すから",
+        "英語は「話される」側なので、be ＋過去分詞の spoken だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "passive-03", "type": "mc", "lv": 1, "diag": false,
+      "id": "passive-03",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "My sister is interested ( ) Japanese history.",
-      "choices": ["at", "in", "with", "by"],
+      "choices": [
+        "at",
+        "in",
+        "with",
+        "by"
+      ],
       "answer": 1,
       "point": "be interested in",
-      "why": "「～に興味がある」は be interested in。興味の対象は「行為者」ではなく、関心が向かう中身なので in を使う。at・with・by はこの意味では使わない。"
+      "why": "「～に興味がある」は be interested in。興味の対象は「行為者」ではなく、関心が向かう中身なので in を使う。at・with・by はこの意味では使わない。",
+      "reasons": [
+        "受動態の後ろは、行為者を表す by を置くから",
+        "「～に」は一点を表す at で示すから",
+        "in は「～の中に」で、歴史の中に入りこむ意味だから",
+        "be interested in で、in は関心が向かう中身を表すから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "passive-04", "type": "mc", "lv": 1, "diag": false,
+      "id": "passive-04",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "I was ( ) at the news.",
-      "choices": ["surprising", "surprise", "surprised", "to surprise"],
+      "choices": [
+        "surprising",
+        "surprise",
+        "surprised",
+        "to surprise"
+      ],
       "answer": 2,
       "point": "感情を表す過去分詞",
-      "why": "surprise は「驚かせる」という意味。私は知らせに「驚かされた」側なので過去分詞 surprised。surprising だと「私が人を驚かせる存在だった」となる。surprise・to surprise は was の後ろで意味をなさない。"
+      "why": "surprise は「驚かせる」という意味。私は知らせに「驚かされた」側なので過去分詞 surprised。surprising だと「私が人を驚かせる存在だった」となる。surprise・to surprise は was の後ろで意味をなさない。",
+      "reasons": [
+        "知らせが驚くべきものだったので、surprising を使うから",
+        "私は知らせに「驚かされた」側なので、過去分詞 surprised だから",
+        "was の後ろには動詞の原形を置くことができるから",
+        "surprised は「驚いた」という過去形なので、過去の文に合うから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "passive-05", "type": "mc", "lv": 1, "diag": false,
+      "id": "passive-05",
+      "type": "mc",
+      "lv": 1,
+      "diag": false,
       "q": "Was this letter ( ) by your grandmother?",
-      "choices": ["write", "wrote", "written", "writing"],
+      "choices": [
+        "write",
+        "wrote",
+        "written",
+        "writing"
+      ],
       "answer": 2,
       "point": "受動態の疑問文",
-      "why": "受動態の疑問文は be動詞を文頭に出し、後ろは過去分詞のまま。手紙は「書かれた」側なので written。wrote は過去形、writing だと手紙が書いていることになる。"
+      "why": "受動態の疑問文は be動詞を文頭に出し、後ろは過去分詞のまま。手紙は「書かれた」側なので written。wrote は過去形、writing だと手紙が書いていることになる。",
+      "reasons": [
+        "過去の疑問文なので、過去形 wrote を使うから",
+        "be動詞が文頭に出ると、後ろは原形になるから",
+        "受動態の疑問文でも、be動詞の後ろは過去分詞のままだから",
+        "Was が過去なので、write の過去形の written にするから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "passive-06", "type": "order", "lv": 1, "diag": false,
+      "id": "passive-06",
+      "type": "order",
+      "lv": 1,
+      "diag": false,
       "q": "このケーキは母によって作られた。",
-      "words": ["this", "cake", "was", "made", "by", "my", "mother"],
+      "words": [
+        "this",
+        "cake",
+        "was",
+        "made",
+        "by",
+        "my",
+        "mother"
+      ],
       "answer": "This cake was made by my mother.",
       "point": "受動態の基本語順",
-      "why": "ケーキが主語で「作られた」ので was made、行為者は by my mother で文末に置く。受動態では行為者を最後に置くことで「誰が作ったか」が目立つ。"
+      "why": "ケーキが主語で「作られた」ので was made、行為者は by my mother で文末に置く。受動態では行為者を最後に置くことで「誰が作ったか」が目立つ。",
+      "reasons": [
+        "ケーキが主語で「作られた」ので was made、行為者は by で示すから",
+        "母が作ったので、my mother を主語にして能動態にするから",
+        "by my mother は made の前に置いて、行為者を強調するから",
+        "made は make の過去形なので、was と合わせて過去を表すから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "passive-07", "type": "mc", "lv": 2, "diag": true,
+      "id": "passive-07",
+      "type": "mc",
+      "lv": 2,
+      "diag": true,
       "q": "A new library ( ) near the station now. It will open next spring.",
-      "choices": ["is building", "is being built", "has built", "was built"],
+      "choices": [
+        "is building",
+        "is being built",
+        "has built",
+        "was built"
+      ],
       "answer": 1,
       "point": "進行形の受動態",
-      "why": "図書館は「建てられている」最中（now、来春開館）なので進行形の受動態 is being built。is building・has built は図書館が何かを建てていることになる。was built は過去で、now や will open と合わない。"
+      "why": "図書館は「建てられている」最中（now、来春開館）なので進行形の受動態 is being built。is building・has built は図書館が何かを建てていることになる。was built は過去で、now や will open と合わない。",
+      "reasons": [
+        "図書館は今建てられている最中なので、進行形の受動態だから",
+        "今建設中なので、現在進行形 is building を使うから",
+        "来春開館するので、すでに完成した was built だから",
+        "being は動名詞で、「建てること」を表すから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "passive-08", "type": "mc", "lv": 2, "diag": false,
+      "id": "passive-08",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "I didn't want to be laughed ( ), so I practiced my speech many times.",
-      "choices": ["at", "by", "to", "on"],
+      "choices": [
+        "at",
+        "by",
+        "to",
+        "on"
+      ],
       "answer": 0,
       "point": "群動詞の受動態（be laughed at）",
-      "why": "laugh at（～を笑う）は2語で1つの他動詞なので、受動態でも at を残して be laughed at にする。by を入れると at が消えて「笑う」の対象が表せない。to・on は laugh と組み合わない。"
+      "why": "laugh at（～を笑う）は2語で1つの他動詞なので、受動態でも at を残して be laughed at にする。by を入れると at が消えて「笑う」の対象が表せない。to・on は laugh と組み合わない。",
+      "reasons": [
+        "受動態の後ろは、行為者を示す by を置くから",
+        "笑いが自分に向かうので、方向を表す to を使うから",
+        "laugh at は2語で1つの他動詞なので、受動態でも at を残すから",
+        "at は「人前で」という場所を表す前置詞だから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "passive-09", "type": "mc", "lv": 2, "diag": false,
+      "id": "passive-09",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "I was spoken ( ) by a stranger on the bus.",
-      "choices": ["by", "with", "to", "at"],
+      "choices": [
+        "by",
+        "with",
+        "to",
+        "at"
+      ],
       "answer": 2,
       "point": "群動詞の受動態（be spoken to）",
-      "why": "speak to（～に話しかける）を受動態にすると be spoken to。to を残したまま、その後ろに by ～ を続けるので to by と前置詞が並ぶ。with・at は speak to の to の代わりにならない。"
+      "why": "speak to（～に話しかける）を受動態にすると be spoken to。to を残したまま、その後ろに by ～ を続けるので to by と前置詞が並ぶ。with・at は speak to の to の代わりにならない。",
+      "reasons": [
+        "受動態なので、行為者を示す by をここに置くから",
+        "speak to を受動態にしても、to を残して be spoken to にするから",
+        "見知らぬ人と会話したので、「～と」の with を使うから",
+        "to は by a stranger の前に付く方向の前置詞だから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "passive-10", "type": "mc", "lv": 2, "diag": false,
+      "id": "passive-10",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "He was made ( ) the classroom after school.",
-      "choices": ["clean", "cleaning", "to clean", "cleaned"],
+      "choices": [
+        "clean",
+        "cleaning",
+        "to clean",
+        "cleaned"
+      ],
       "answer": 2,
       "point": "使役 make の受動態で to が復活",
-      "why": "能動態 make him clean（原形）を受動態にすると、was made to clean と to が必要になる。原形 clean は受動態では使えない。cleaning・cleaned もこの形には入らない。"
+      "why": "能動態 make him clean（原形）を受動態にすると、was made to clean と to が必要になる。原形 clean は受動態では使えない。cleaning・cleaned もこの形には入らない。",
+      "reasons": [
+        "make O 原形の形なので、受動態でも原形 clean を使うから",
+        "掃除は「された」ことなので、過去分詞 cleaned にするから",
+        "made は過去形なので、未来を表す to 不定詞を続けるから",
+        "使役 make の受動態では、原形の前に to が必要になるから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "passive-11", "type": "mc", "lv": 2, "diag": false,
+      "id": "passive-11",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "Kyoto is known ( ) its old temples.",
-      "choices": ["to", "as", "for", "by"],
+      "choices": [
+        "to",
+        "as",
+        "for",
+        "by"
+      ],
       "answer": 2,
       "point": "be known for（～で有名だ）",
-      "why": "「古い寺で有名だ」と有名である理由を表すので for。to は「誰に知られているか」、as は「何として知られているか（京都＝古い寺ではない）」。by は行為者で、寺が京都を知っていることになる。"
+      "why": "「古い寺で有名だ」と有名である理由を表すので for。to は「誰に知られているか」、as は「何として知られているか（京都＝古い寺ではない）」。by は行為者で、寺が京都を知っていることになる。",
+      "reasons": [
+        "「京都＝古い寺」として知られているので、as を使うから",
+        "受動態なので、後ろには行為者の by を置くから",
+        "古い寺は有名である理由なので、理由を表す for を使うから",
+        "「～に知られている」という相手を表すので、to を使うから"
+      ],
+      "reasonAnswer": 2
     },
     {
-      "id": "passive-12", "type": "mc", "lv": 2, "diag": false,
+      "id": "passive-12",
+      "type": "mc",
+      "lv": 2,
+      "diag": false,
       "q": "The movie was so ( ) that I watched it three times.",
-      "choices": ["exciting", "excited", "excite", "to excite"],
+      "choices": [
+        "exciting",
+        "excited",
+        "excite",
+        "to excite"
+      ],
       "answer": 0,
       "point": "exciting と excited",
-      "why": "excite は「わくわくさせる」。映画は人をわくわくさせる側なので現在分詞 exciting。excited は「わくわくさせられた」で人の気持ちを表す。excite・to excite は so の後ろに置けない。"
+      "why": "excite は「わくわくさせる」。映画は人をわくわくさせる側なので現在分詞 exciting。excited は「わくわくさせられた」で人の気持ちを表す。excite・to excite は so の後ろに置けない。",
+      "reasons": [
+        "映画は人をわくわくさせる側なので、現在分詞 exciting だから",
+        "見た人がわくわくしたので、過去分詞 excited を使うから",
+        "so の後ろは動詞の原形を置いて強調するから",
+        "exciting は進行形で、映画が今上映中だから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "passive-13", "type": "error", "lv": 2, "diag": false,
+      "id": "passive-13",
+      "type": "error",
+      "lv": 2,
+      "diag": false,
       "q": "The accident was happened on the highway late last night.",
-      "parts": ["The accident", "was happened", "on the highway", "late last night"],
+      "parts": [
+        "The accident",
+        "was happened",
+        "on the highway",
+        "late last night"
+      ],
       "answer": 1,
       "fix": "happened",
       "point": "自動詞は受動態にできない",
-      "why": "happen は目的語をとらない自動詞なので、受動態にはできない。「事故が起こった」は The accident happened。on the highway と late last night は修飾語で正しい。"
+      "why": "happen は目的語をとらない自動詞なので、受動態にはできない。「事故が起こった」は The accident happened。on the highway と late last night は修飾語で正しい。",
+      "reasons": [
+        "last night の前に late は置けないので誤りだから",
+        "道路の上なので、on ではなく at を使うべきだから",
+        "happen は他動詞で、受動態は is happened が正しいから",
+        "happen は自動詞で目的語をとらず、受動態にできないから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "passive-14", "type": "order", "lv": 2, "diag": false,
+      "id": "passive-14",
+      "type": "order",
+      "lv": 2,
+      "diag": false,
       "q": "その歌手は世界中の人々に知られている。",
-      "words": ["the", "singer", "is", "known", "to", "people", "all", "over", "the", "world"],
+      "words": [
+        "the",
+        "singer",
+        "is",
+        "known",
+        "to",
+        "people",
+        "all",
+        "over",
+        "the",
+        "world"
+      ],
       "answer": "The singer is known to people all over the world.",
       "point": "be known to（～に知られている）",
-      "why": "「誰に知られているか」という範囲は be known to で表す。by ではなく to を使うのは、行為者ではなく「知られている範囲・相手」を示しているから。all over the world は people を後ろから説明する。"
+      "why": "「誰に知られているか」という範囲は be known to で表す。by ではなく to を使うのは、行為者ではなく「知られている範囲・相手」を示しているから。all over the world は people を後ろから説明する。",
+      "reasons": [
+        "to は「～へ向かって」なので、世界へ広がる意味だから",
+        "知られている範囲・相手は、行為者の by ではなく to で表すから",
+        "all over the world は known を説明するので is の前に置くから",
+        "is known は「知っている」という能動の意味だから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "passive-15", "type": "mc", "lv": 3, "diag": true,
+      "id": "passive-15",
+      "type": "mc",
+      "lv": 3,
+      "diag": true,
       "q": "The old castle is said ( ) about 500 years ago.",
-      "choices": ["to build", "to be built", "to have been built", "having built"],
+      "choices": [
+        "to build",
+        "to be built",
+        "to have been built",
+        "having built"
+      ],
       "answer": 2,
       "point": "be said to have been p.p.",
-      "why": "「言われている」のは今、「建てられた」のは500年前で時がずれているので、完了形の受動不定詞 to have been built。to be built では言われている今と建てられた時が同じになり ago と合わない。to build・having built は城が建てる側になってしまう。"
+      "why": "「言われている」のは今、「建てられた」のは500年前で時がずれているので、完了形の受動不定詞 to have been built。to be built では言われている今と建てられた時が同じになり ago と合わない。to build・having built は城が建てる側になってしまう。",
+      "reasons": [
+        "to be built で、500年前に建てられたことを表せるから",
+        "言われているのは今、建てられたのは過去なので完了不定詞だから",
+        "城が建てたのは過去なので、having built で表すから",
+        "have been は現在完了なので、城が今も残っていると示すから"
+      ],
+      "reasonAnswer": 1
     },
     {
-      "id": "passive-16", "type": "mc", "lv": 3, "diag": false,
+      "id": "passive-16",
+      "type": "mc",
+      "lv": 3,
+      "diag": false,
       "q": "She had her bag ( ) on the crowded train.",
-      "choices": ["steal", "stolen", "stealing", "to steal"],
+      "choices": [
+        "steal",
+        "stolen",
+        "stealing",
+        "to steal"
+      ],
       "answer": 1,
       "point": "have O ＋過去分詞（被害）",
-      "why": "have O p.p. で「O を～される」という被害を表す。かばんは「盗まれる」側なので過去分詞 stolen。原形 steal だと「かばんが盗む」ことになり、stealing・to steal も同じく意味が通らない。"
+      "why": "have O p.p. で「O を～される」という被害を表す。かばんは「盗まれる」側なので過去分詞 stolen。原形 steal だと「かばんが盗む」ことになり、stealing・to steal も同じく意味が通らない。",
+      "reasons": [
+        "have O 原形で「O に～させる」使役の形になるから",
+        "電車の中で盗んでいる最中なので、stealing を使うから",
+        "had が過去形なので、後ろも過去形の stolen にそろえるから",
+        "かばんは「盗まれる」側なので、have O の後は過去分詞だから"
+      ],
+      "reasonAnswer": 3
     },
     {
-      "id": "passive-17", "type": "error", "lv": 3, "diag": false,
+      "id": "passive-17",
+      "type": "error",
+      "lv": 3,
+      "diag": false,
       "q": "The rumor is said that the shop will close next month.",
-      "parts": ["The rumor", "is said", "that the shop", "will close next month"],
+      "parts": [
+        "The rumor",
+        "is said",
+        "that the shop",
+        "will close next month"
+      ],
       "answer": 0,
       "fix": "It",
       "point": "It is said that ～",
-      "why": "「～と言われている」は形式主語を使った It is said that ～ の形。The rumor を主語にすると「うわさが言われている」となり、that 節の働きが宙に浮く。The shop is said to close next month. と書きかえることもできる。"
+      "why": "「～と言われている」は形式主語を使った It is said that ～ の形。The rumor を主語にすると「うわさが言われている」となり、that 節の働きが宙に浮く。The shop is said to close next month. と書きかえることもできる。",
+      "reasons": [
+        "「～と言われている」は形式主語 it を使った It is said that だから",
+        "is said は受動態なので、is saying にすべきだから",
+        "will close は時制の一致で would close にするから",
+        "that は関係代名詞で、the shop を先行詞にしているから"
+      ],
+      "reasonAnswer": 0
     },
     {
-      "id": "passive-18", "type": "order", "lv": 3, "diag": false,
+      "id": "passive-18",
+      "type": "order",
+      "lv": 3,
+      "diag": false,
       "q": "その赤ちゃんは祖母に面倒を見てもらっている。",
-      "words": ["the", "baby", "is", "being", "taken", "care", "of", "by", "her", "grandmother"],
+      "words": [
+        "the",
+        "baby",
+        "is",
+        "being",
+        "taken",
+        "care",
+        "of",
+        "by",
+        "her",
+        "grandmother"
+      ],
       "answer": "The baby is being taken care of by her grandmother.",
       "point": "進行形＋群動詞の受動態",
-      "why": "take care of（～の世話をする）はカタマリで1つの他動詞なので、受動態でも of を残す。今まさに世話をされている途中なので進行形の受動態 is being taken care of。of by と前置詞が並ぶが誤りではない。"
+      "why": "take care of（～の世話をする）はカタマリで1つの他動詞なので、受動態でも of を残す。今まさに世話をされている途中なので進行形の受動態 is being taken care of。of by と前置詞が並ぶが誤りではない。",
+      "reasons": [
+        "of と by の前置詞が2つ並ぶので、of を省くのが正しいから",
+        "is being は「～である」という状態を強める形だから",
+        "take care of をカタマリとし、of を残して進行形の受動態にするから",
+        "受動態では行為者の by の後に of を置くから"
+      ],
+      "reasonAnswer": 2
     }
   ]
 }

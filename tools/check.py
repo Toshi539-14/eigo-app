@@ -38,6 +38,10 @@ for uid in idx['grammar']:
         for k in ['type', 'lv', 'q', 'answer', 'why', 'point']:
             if k not in q:
                 errors.append(f'{qid}: {k} がない')
+        if 'reasons' in q or 'reasonAnswer' in q:
+            rs = q.get('reasons', [])
+            if len(rs) != 4 or len(set(rs)) != 4 or not (0 <= q.get('reasonAnswer', -1) < 4):
+                errors.append(f'{qid}: 根拠の選択肢（4つ）か reasonAnswer がおかしい')
         t = q.get('type')
         if t == 'mc':
             if len(q.get('choices', [])) != 4 or not (0 <= q['answer'] < 4):
