@@ -99,8 +99,39 @@ export function wrongQuestions(n = 10) {
   return shuffle(Object.values(latest).filter(a => !good(a)).map(a => questionById[a.q]).filter(Boolean)).slice(0, n);
 }
 
+// 前回の診断で出した問題と、まちがえた問題（答えか根拠）
+export function diagHistory(rec) {
+  if (!rec) return null;
+  if (rec.qids) return { qids: rec.qids, wrong: new Set(rec.wrong || []) };
+  // 古い記録（出題の一覧を残していなかったころ）：最初の固定の問題と、その時点の診断での答えから復元
+  const s = store.get();
+  const qids = units.flatMap(u => u.questions.filter(q => q.diag).map(q => q.id));
+  const last = {};
+  for (const a of s.answers) if (a.src === 'diag' && a.t <= rec.t + 1000) last[a.q] = a;
+  return { qids, wrong: new Set(qids.filter(id => !good(last[id]))) };
+}
+
+// 診断テストの出題：各単元の「基本・標準・発展」1問ずつ。
+// 前回まちがえた問題はそのまま残し、合っていた問題は同じ単元・同じレベルの別の問題に入れ替える
 export function diagQuestions() {
-  return units.flatMap(u => u.questions.filter(q => q.diag).sort((a, b) => a.lv - b.lv));
+  const s = store.get();
+  const recs = s.diag || [];
+  const h1 = diagHistory(recs[recs.length - 1]);
+  if (!h1) return units.flatMap(u => u.questions.filter(q => q.diag).sort((a, b) => a.lv - b.lv));
+  const h2 = diagHistory(recs[recs.length - 2]);
+  const recent = new Set([...h1.qids, ...(h2 ? h2.qids : [])]);
+  const latest = {};
+  for (const a of s.answers) latest[a.q] = a;
+  const rank = q => !latest[q.id] ? 0 : !good(latest[q.id]) ? 1 : 2; // 未解答 → まちがえた → できた
+  const prev = new Set(h1.qids);
+  return units.flatMap(u => [1, 2, 3].map(lv => {
+    const old = u.questions.find(q => prev.has(q.id) && q.lv === lv);
+    if (old && h1.wrong.has(old.id)) return old;
+    const pool = u.questions.filter(q => q.lv === lv && q.id !== old?.id);
+    const fresh = pool.filter(q => !recent.has(q.id));
+    const cand = shuffle(fresh.length ? fresh : pool).sort((a, b) => rank(a) - rank(b));
+    return cand[0] || old;
+  }).filter(Boolean));
 }
 
 export function judgeDiag(sc) {

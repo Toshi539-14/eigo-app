@@ -30,8 +30,8 @@ function empty() {
     updatedAt: 0,
     days: {},          // { "2026-12-15": { sec, n, done: { vocab, grammar } } }
     answers: [],       // 文法の解答履歴 [{ id, q, u, ok, t, src }]
-    diag: [],          // 診断テスト結果 [{ id, date, t, res: { unit: ok|vague|ng }, sc: { unit: [正解, 問題数] } }]
-    diagProgress: null,// 診断テストの途中経過 { t, qids, idx, ans: { qid: true/false } }
+    diag: [],          // 診断テスト結果 [{ id, date, t, res: { unit: ok|vague|ng }, sc: { unit: [正解, 問題数] }, rs: 根拠まで正解の数（根拠を聞いたときだけ）, qids: 出した問題, wrong: まちがえた問題 }]
+    diagProgress: null,// 診断テストの途中経過 { t, qids, idx, ans: { qid: true/false }, rans: 根拠 { qid: true/false } }
     srs: {},           // 単語 { wordId: { due, iv, ef, reps, lapses, last, first } }
     notes: [],         // つまずきメモ [{ id, u, text, t, del }]
     explains: {},      // 生徒に説明する練習 { unit: { text, t } }

@@ -161,17 +161,18 @@ function diag(_, params) {
           <h2>高校文法 診断テスト</h2>
           <p>16単元から3問ずつ、全${all.length}問です（約15分）。各単元の「基本・標準・発展」を1問ずつ出します。</p>
           <ul class="small">
-            <li>答えるとすぐに正解が出ます。解説は「解説を見る」で開けます</li>
+            <li>${s.settings.reasons !== false ? '答えを選んだら、その「根拠」も選びます。答えと根拠が両方合って正解です' : '答えるとすぐに正解が出ます'}。解説は「解説を見る」で開けます</li>
             <li>途中でやめても、次に開いたとき続きから再開できます</li>
             <li>単元ごとに ○できている／△あいまい／×分かっていない を判定します</li>
             <li>1か月ごとに受け直すと、伸びを比べられます</li>
+            ${prev ? '<li>前回まちがえた問題はもう一度出ます。合っていた問題は、同じ単元・同じレベルの別の問題に入れ替わります</li>' : ''}
           </ul>
           ${prev ? `<p class="muted small">前回：${prev.date}</p>` : ''}
           <a class="btn block" href="#/diag?start=1">始める</a>
         </div>`, 'home');
       return;
     }
-    s.diagProgress = { t: Date.now(), qids: all.map(q => q.id), idx: 0, ans: {} };
+    s.diagProgress = { t: Date.now(), qids: all.map(q => q.id), idx: 0, ans: {}, rans: {} };
     store.save();
     history.replaceState(null, '', '#/diag');
   }
@@ -192,32 +193,42 @@ function runDiagQuestion() {
     <div id="q"></div>
     <a class="btn ghost block" href="#/" style="margin-top:20px">中断する（続きは後で）</a>
   `, 'home');
-  renderQuestion(document.getElementById('q'), q, ok => {
+  renderQuestion(document.getElementById('q'), q, (ok, rok) => {
     p.ans[q.id] = ok;
+    if (rok === true || rok === false) (p.rans = p.rans || {})[q.id] = rok;
     p.t = Date.now();
-    store.recordAnswer(q.id, q.unit, ok, 'diag');
+    store.recordAnswer(q.id, q.unit, ok, 'diag', rok);
   }, () => {
     p.idx++;
     store.save();
     runDiagQuestion();
-  }, { collapseWhy: true });
+  }, { collapseWhy: true, reasons: s.settings.reasons !== false });
 }
 
 function finishDiag() {
   const s = store.get();
   const p = s.diagProgress;
   if (!p) return;
-  const sc = {};
+  const sc = {}, rs = {};
+  const rans = p.rans || {};
+  const withReason = Object.keys(rans).length > 0;
   for (const qid of p.qids) {
     const q = C.questionById[qid];
     if (!q) continue;
     sc[q.unit] = sc[q.unit] || [0, 0];
+    rs[q.unit] = rs[q.unit] || [0, 0];
     sc[q.unit][1]++;
+    rs[q.unit][1]++;
     if (p.ans[qid]) sc[q.unit][0]++;
+    if (p.ans[qid] && rans[qid] !== false) rs[q.unit][0]++;
   }
-  const res = C.judgeDiag(sc);
+  // 根拠も聞いたときは「答えも根拠も正しい」問題の数で判定する
+  const res = C.judgeDiag(withReason ? rs : sc);
   const prev = s.diag[s.diag.length - 1];
-  s.diag.push({ id: store.uid(), date: store.today(), t: Date.now(), res, sc });
+  const rec = { id: store.uid(), date: store.today(), t: Date.now(), res, sc,
+    qids: p.qids, wrong: p.qids.filter(id => !p.ans[id] || rans[id] === false) };
+  if (withReason) rec.rs = rs;
+  s.diag.push(rec);
   s.diagProgress = null;
   store.save();
   sync.syncSoon();
@@ -230,18 +241,20 @@ function showDiagResult(prev) {
   const last = s.diag[s.diag.length - 1];
   const total = Object.values(last.sc).reduce((a, [c]) => a + c, 0);
   const n = Object.values(last.sc).reduce((a, [, t]) => a + t, 0);
+  const both = last.rs ? Object.values(last.rs).reduce((a, [c]) => a + c, 0) : null;
   const order = C.units.filter(u => last.res[u.id] !== 'ok')
     .sort((a, b) => ({ ng: 0, vague: 1 }[last.res[a.id]] - { ng: 0, vague: 1 }[last.res[b.id]]) || a.no - b.no);
   render('診断結果', `
     <div class="card center">
       <div class="muted">${last.date} の結果</div>
       <div class="big">${total} / ${n}</div>
+      ${both !== null ? `<div>根拠まで正解：<b>${both} / ${n}</b></div><div class="muted small">判定は「答えも根拠も正しい」問題の数で出しています</div>` : ''}
       ${prev ? `<div class="muted small">前回（${prev.date}）：${Object.values(prev.sc).reduce((a, [c]) => a + c, 0)}問正解</div>` : ''}
     </div>
     <div class="card">
       <table>
-        <tr><th>単元</th><th class="c">正解</th><th class="c">判定</th>${prev ? '<th class="c">前回</th>' : ''}</tr>
-        ${C.units.map(u => `<tr><td>${esc(u.title)}</td><td class="c">${last.sc[u.id]?.[0] ?? '-'}/${last.sc[u.id]?.[1] ?? '-'}</td><td class="c">${markTag(last.res[u.id])}</td>${prev ? `<td class="c">${markTag(prev.res[u.id])}</td>` : ''}</tr>`).join('')}
+        <tr><th>単元</th><th class="c">正解</th>${last.rs ? '<th class="c">根拠まで</th>' : ''}<th class="c">判定</th>${prev ? '<th class="c">前回</th>' : ''}</tr>
+        ${C.units.map(u => `<tr><td>${esc(u.title)}</td><td class="c">${last.sc[u.id]?.[0] ?? '-'}/${last.sc[u.id]?.[1] ?? '-'}</td>${last.rs ? `<td class="c">${last.rs[u.id]?.[0] ?? '-'}/${last.rs[u.id]?.[1] ?? '-'}</td>` : ''}<td class="c">${markTag(last.res[u.id])}</td>${prev ? `<td class="c">${markTag(prev.res[u.id])}</td>` : ''}</tr>`).join('')}
       </table>
     </div>
     <div class="card">
@@ -818,7 +831,7 @@ function settings() {
     <div class="card">
       <h3 style="margin-top:0">文法の問題</h3>
       <label class="check"><input type="checkbox" id="reasons" ${s.settings.reasons !== false ? 'checked' : ''}> 答えのあとに「根拠」も選ぶ</label>
-      <p class="muted small">診断テストでは根拠は出ません。</p>
+      <p class="muted small">ふだんの問題と診断テストの両方に効きます。</p>
     </div>
     <div class="card">
       <h3 style="margin-top:0">単語</h3>
