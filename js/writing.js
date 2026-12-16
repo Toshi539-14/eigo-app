@@ -251,15 +251,21 @@ export function subPage(id) {
       ${s.meta?.words ? `<div class="muted small" style="margin-top:6px">${s.meta.words}語${s.meta.minutes ? `・約${s.meta.minutes}分` : ''}</div>` : ''}</div>
     ${s.status === 'reviewed' ? `${s.feedback?.source === 'claude-app' ? '<p class="muted small">📱 Claudeアプリで添削</p>' : ''}${renderFeedback(s.feedback)}` : `
       <div class="card">
-        <h3 style="margin-top:0">📱 Claudeアプリで今すぐ添削</h3>
+        <h3 style="margin-top:0">📱 Claudeで今すぐ添削</h3>
         <ol class="small">
-          <li>下のボタンで添削の依頼文をコピー</li>
-          <li>Claude アプリの<b>新しいチャット</b>に貼り付けて送信 → その場で添削が読めます</li>
-          <li>（取り込むと記録に残ります）Claude の返事の<b>最後にある JSON の部分</b>（または返事全体）をコピーして、下に貼り付け →「添削結果を保存」</li>
+          <li>「Claudeで添削」を押す → 依頼文が入った状態で Claude が開くので、<b>送信</b>を押す</li>
+          <li>添削を読んだら、返事の下の<b>コピー</b>ボタンで返事をまるごとコピー</li>
+          <li>このアプリに戻って「<b>返事を取り込む</b>」→ 記録に残ります</li>
         </ol>
-        <button class="block" id="copyReview">📋 添削の依頼文をコピー</button>
-        <textarea id="fbText" style="min-height:110px;margin-top:10px" placeholder="Claude の返事を貼り付け"></textarea>
-        <button class="sub block" id="saveFb">添削結果を保存</button>
+        <a class="btn block" id="openClaude" href="https://claude.ai/new" target="_blank" rel="noopener">✨ Claudeで添削</a>
+        <button class="sub block" id="pasteFb">📥 Claude の返事を取り込む</button>
+        <details class="small" style="margin-top:8px"><summary>うまくいかないとき</summary>
+          <p>依頼文が入っていなかったら、Claude の入力欄に<b>貼り付け</b>てください（ボタンを押したときにコピーもしています）。</p>
+          <button class="ghost block" id="copyReview">📋 依頼文をもう一度コピー</button>
+          <p>「取り込む」が使えないときは、返事を下に貼り付けて保存します。</p>
+          <textarea id="fbText" style="min-height:110px" placeholder="Claude の返事を貼り付け"></textarea>
+          <button class="sub block" id="saveFb">添削結果を保存</button>
+        </details>
       </div>
       <details class="card small"><summary><b>Mac の Claude Code で添削する場合</b></summary>
         <ol>
@@ -272,12 +278,20 @@ export function subPage(id) {
     <a class="btn ghost block" href="${s.type === 'speaking' ? '#/speaking' : '#/writing'}">${s.type === 'speaking' ? 'スピーキングへ' : 'ライティングへ'}</a>
   `, s.type === 'speaking' ? 'speaking' : 'writing');
   if (s.status !== 'reviewed') {
+    const prompt = R.buildPrompt(s);
+    // 依頼文入りで Claude を開く（長すぎるときは空のチャットを開き、コピーした依頼文を貼ってもらう）
+    const q = encodeURIComponent(prompt);
+    const $open = document.getElementById('openClaude');
+    $open.href = q.length <= 14000 ? `https://claude.ai/new?q=${q}` : 'https://claude.ai/new';
+    $open.addEventListener('click', () => {
+      copyText(prompt);
+      if (q.length > 14000) toast('依頼文が長いのでコピーしました。Claude に貼り付けて送信してください');
+    });
     document.getElementById('copyReview').onclick = async () => {
-      toast(await copyText(R.buildPrompt(s)) ? 'コピーしました。Claude アプリに貼り付けてください' : 'コピーできませんでした');
+      toast(await copyText(prompt) ? 'コピーしました。Claude アプリに貼り付けてください' : 'コピーできませんでした');
     };
-    document.getElementById('saveFb').onclick = () => {
-      const text = document.getElementById('fbText').value;
-      if (!text.trim()) return toast('Claude の返事を貼り付けてください');
+    const save = text => {
+      if (!text.trim()) return toast('Claude の返事が空です');
       try {
         subs.saveFeedback(s.id, R.parseFeedback(text, s));
       } catch (e) {
@@ -286,6 +300,18 @@ export function subPage(id) {
       toast('添削を保存しました');
       subPage(id);
     };
+    document.getElementById('pasteFb').onclick = async () => {
+      let text = '';
+      try { text = await navigator.clipboard.readText(); } catch { /* 読めない端末・許可されなかった */ }
+      if (!text.trim()) {
+        const d = document.querySelector('#fbText').closest('details');
+        d.open = true;
+        document.getElementById('fbText').focus();
+        return toast('自動で読み取れませんでした。下の欄に貼り付けてください');
+      }
+      save(text);
+    };
+    document.getElementById('saveFb').onclick = () => save(document.getElementById('fbText').value);
   }
 }
 
