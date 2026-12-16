@@ -64,8 +64,40 @@ export function submit({ type, ref, title, prompt, answer, parent = null, meta =
   return sub;
 }
 
+// Claudeアプリで添削した結果を保存する（次の同期で GitHub のファイルも更新）
+export function saveFeedback(id, fb) {
+  const sub = db.items[id];
+  if (!sub) return;
+  sub.feedback = fb;
+  sub.status = 'reviewed';
+  db.seen[id] = Date.now();
+  if (!db.outbox.includes(id)) {           // まだ送っていなければ、送るときに添削ごと送られる
+    db.updates = [...new Set([...(db.updates || []), id])];
+  }
+  save();
+  sync.syncSoon(500);
+}
+
 // 同期：未送信を送る → 一覧を見て、変わったファイルだけ取ってくる
 async function syncSubs() {
+  // アプリで添削した結果を GitHub のファイルに書き込む
+  for (const id of [...(db.updates || [])]) {
+    const sub = db.items[id];
+    const path = `${DIR}/${id}.json`;
+    const remote = await sync.getFile(path);
+    let ok = true;
+    if (remote) {
+      const r = JSON.parse(remote.text);
+      // Mac の Claude Code がすでに添削していたら、そちらを残す
+      if (r.status === 'reviewed') { db.items[id] = r; db.shas[path] = remote.sha; ok = false; }
+    }
+    if (ok && sub) {
+      const res = await sync.putFile(path, JSON.stringify(sub, null, 2), remote?.sha, `Claudeアプリで添削：${sub.title}`);
+      db.shas[path] = res.content?.sha;
+    }
+    db.updates = db.updates.filter(x => x !== id);
+    save();
+  }
   for (const id of [...db.outbox]) {
     const sub = db.items[id];
     if (!sub) { db.outbox = db.outbox.filter(x => x !== id); continue; }

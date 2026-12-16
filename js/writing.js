@@ -3,7 +3,8 @@ import * as store from './store.js';
 import * as C from './content.js';
 import * as sync from './sync.js';
 import * as subs from './subs.js';
-import { $main, esc, toast, render, go } from './ui.js';
+import { $main, esc, toast, render, go, copyText } from './ui.js';
+import * as R from './review.js';
 
 export const CAT = {
   'eiken-opinion': '英検2級 意見論述',
@@ -29,8 +30,7 @@ function ratio(sub) {
 
 export function statusTag(sub) {
   if (!sub) return '<span class="mark null">未</span>';
-  if (subs.isPending(sub.id)) return '<span class="mark vague">未送信</span>';
-  if (sub.status === 'submitted') return '<span class="mark vague">添削待ち</span>';
+  if (sub.status === 'submitted') return `<span class="mark vague">${subs.isPending(sub.id) ? '未送信' : '添削待ち'}</span>`;
   const isNew = !subs.isSeen(sub.id);
   return `<span class="mark ok">${esc(scoreText(sub))}${isNew ? ' 🆕' : ''}</span>`;
 }
@@ -215,18 +215,44 @@ export function subPage(id) {
     </div>
     <div class="card"><h3 style="margin-top:0">自分の答案</h3><div style="white-space:pre-wrap">${esc(s.answer)}</div>
       ${s.meta?.words ? `<div class="muted small" style="margin-top:6px">${s.meta.words}語${s.meta.minutes ? `・約${s.meta.minutes}分` : ''}</div>` : ''}</div>
-    ${s.status === 'reviewed' ? renderFeedback(s.feedback) : `
+    ${s.status === 'reviewed' ? `${s.feedback?.source === 'claude-app' ? '<p class="muted small">📱 Claudeアプリで添削</p>' : ''}${renderFeedback(s.feedback)}` : `
       <div class="card">
-        <b>添削待ちです</b>
+        <h3 style="margin-top:0">📱 Claudeアプリで今すぐ添削</h3>
         <ol class="small">
+          <li>下のボタンで添削の依頼文をコピー</li>
+          <li>Claude アプリの<b>新しいチャット</b>に貼り付けて送信 → その場で添削が読めます</li>
+          <li>（取り込むと記録に残ります）Claude の返事の<b>最後にある JSON の部分</b>（または返事全体）をコピーして、下に貼り付け →「添削結果を保存」</li>
+        </ol>
+        <button class="block" id="copyReview">📋 添削の依頼文をコピー</button>
+        <textarea id="fbText" style="min-height:110px;margin-top:10px" placeholder="Claude の返事を貼り付け"></textarea>
+        <button class="sub block" id="saveFb">添削結果を保存</button>
+      </div>
+      <details class="card small"><summary><b>Mac の Claude Code で添削する場合</b></summary>
+        <ol>
           <li>${subs.isPending(s.id) ? '<span style="color:var(--ng)">まだ GitHub に送れていません。電波のある所でアプリを開くと送られます。</span>' : 'GitHub に送信済みです。'}</li>
           <li>自宅の Mac で Claude Code に「<b>添削して</b>」と頼む</li>
           <li>このアプリを開き直す（または右上の同期を押す）と、ここに添削が出ます</li>
         </ol>
-      </div>`}
+      </details>`}
     ${again}
     <a class="btn ghost block" href="${s.type === 'speaking' ? '#/speaking' : '#/writing'}">${s.type === 'speaking' ? 'スピーキングへ' : 'ライティングへ'}</a>
   `, s.type === 'speaking' ? 'speaking' : 'writing');
+  if (s.status !== 'reviewed') {
+    document.getElementById('copyReview').onclick = async () => {
+      toast(await copyText(R.buildPrompt(s)) ? 'コピーしました。Claude アプリに貼り付けてください' : 'コピーできませんでした');
+    };
+    document.getElementById('saveFb').onclick = () => {
+      const text = document.getElementById('fbText').value;
+      if (!text.trim()) return toast('Claude の返事を貼り付けてください');
+      try {
+        subs.saveFeedback(s.id, R.parseFeedback(text, s));
+      } catch (e) {
+        return alert(e.message);
+      }
+      toast('添削を保存しました');
+      subPage(id);
+    };
+  }
 }
 
 // =====================================================

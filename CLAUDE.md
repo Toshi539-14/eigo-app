@@ -56,6 +56,7 @@
    - errors の `unit` には、そのミスが属する文法単元のID（下の一覧）を必ず入れる。語彙・綴りなど単元がないものは空文字
 4. `python3 tools/review.py save <id> <JSONファイル>` で書き込む（形式の点検つき。エラーが出たら直して再実行）
 5. 全件終わったら `python3 tools/review.py push`
+   - スマホの「Claudeアプリで今すぐ添削」で添削済みのものは status が reviewed（feedback.source が claude-app）なので list に出ない。採点基準は js/review.js にも同じものがあるので、基準を変えたら両方直す
 6. チャットに、件数・各答案の点数・**共通して多かったミス**・次にやるとよい文法単元を短く報告する
    （「アプリを開き直すと添削が見られます」と添える）
 
