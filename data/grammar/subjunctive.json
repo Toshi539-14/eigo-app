@@ -60,7 +60,33 @@
         "主節の would に合わせて、if 節にも would を使うから",
         "主節が would なので、今の事実と反対を表す仮定法過去の had だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "仮定法は「時制を1つ過去にずらす」ことで「現実から距離がある＝実際は違う」と伝える仕組み。形が過去形でも意味は今のこと。見抜き方は主節の would / could / might ＋ 原形で、if 節には will や would を入れない。",
+        "uses": [
+          {
+            "label": "could で可能性",
+            "en": "If I had a car, I could drive you home.",
+            "ja": "車があれば家まで送ってあげられるのに。"
+          },
+          {
+            "label": "might で推量",
+            "en": "If you asked her, she might help you.",
+            "ja": "彼女に頼めば、手伝ってくれるかもしれないのに。"
+          },
+          {
+            "label": "疑問文",
+            "en": "What would you do if you won the lottery?",
+            "ja": "宝くじに当たったらどうする？"
+          }
+        ],
+        "summary": [
+          "If S 過去形, S would ＋ 原形",
+          "＝ 今の事実と反対の想像",
+          "形は過去でも意味は「今」"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "subjunctive-02",
@@ -83,7 +109,33 @@
         "天気は自分で決められない想像なので、仮定法過去にするから",
         "主語が it なので、動詞に三単現の s を付けるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "同じ if でも「本当に起こりうる」と思えば直説法、「まずありえない」と思えば仮定法、と話し手の気持ちで形が決まる。条件の if 節では未来のことも現在形で表すのが英語のルール。主節が will なら直説法、would なら仮定法と見分ける。",
+        "uses": [
+          {
+            "label": "仮定法（ありえない）",
+            "en": "If it rained candy, children would be happy.",
+            "ja": "もしお菓子の雨が降ったら、子どもは喜ぶだろう。"
+          },
+          {
+            "label": "時の副詞節も現在形",
+            "en": "I'll call you when I arrive at the station.",
+            "ja": "駅に着いたら電話するね。"
+          },
+          {
+            "label": "unless（～しない限り）",
+            "en": "We will play outside unless it rains.",
+            "ja": "雨が降らない限り外で遊ぶ。"
+          }
+        ],
+        "summary": [
+          "ありうる条件 → 直説法（if 節は現在形）",
+          "ありえない想像 → 仮定法（過去形）",
+          "主節の will / would で見分ける"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "subjunctive-03",
@@ -106,7 +158,38 @@
         "「話せるようになりたい」未来の願いなので will を使うから",
         "昔は話せたという過去の能力を表すので、can の過去形だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "I wish の後は「現実ではない願い」なので、必ず時制を1つずらす。今の願い → 過去形、過去への後悔 → 過去完了。実現できそうな願いには I hope ＋ 直説法を使うので、wish と hope の違いもよく問われる。",
+        "uses": [
+          {
+            "label": "be 動詞は were",
+            "en": "I wish I were taller.",
+            "ja": "もっと背が高ければいいのに。"
+          },
+          {
+            "label": "過去への後悔",
+            "en": "I wish I had brought an umbrella.",
+            "ja": "傘を持ってくればよかった。"
+          },
+          {
+            "label": "I hope（実現しうる）",
+            "en": "I hope you can come to the party.",
+            "ja": "あなたがパーティーに来られるといいな。"
+          },
+          {
+            "label": "If only（強い願望）",
+            "en": "If only I could see her again!",
+            "ja": "彼女にもう一度会えさえすればなあ。"
+          }
+        ],
+        "summary": [
+          "I wish ＋ 過去形 ＝ 今～ならいいのに",
+          "I wish ＋ had 過去分詞 ＝ あの時～だったら",
+          "実現しそうなら I hope"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "subjunctive-04",
@@ -129,7 +212,33 @@
         "現実にありえない仮定法過去では、be 動詞は I でも were だから",
         "後ろの you に合わせて、be 動詞は were を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "仮定法の be 動詞は主語に関係なく were が基本。これは「人称で形を変えない古い仮定法の名残」で、普通の過去形 was と区別して「仮の話」の印になっている。口語では I was も使われるが、試験や If I were you の決まり文句では were を選ぶ。",
+        "uses": [
+          {
+            "label": "助言の決まり文句",
+            "en": "If I were you, I wouldn't buy it.",
+            "ja": "私なら、それは買わないね。"
+          },
+          {
+            "label": "三人称でも were",
+            "en": "If she were here, she would know the answer.",
+            "ja": "彼女がここにいれば答えが分かるだろうに。"
+          },
+          {
+            "label": "were to（未来の仮定）",
+            "en": "If the sun were to disappear, all life would end.",
+            "ja": "仮に太陽が消えたら、すべての生命は終わるだろう。"
+          }
+        ],
+        "summary": [
+          "仮定法の be 動詞 → 主語に関係なく were",
+          "If I were you ＝ 私があなたなら",
+          "口語の was より試験は were"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "subjunctive-05",
@@ -152,7 +261,33 @@
         "if 節が had left なので、主節は would have ＋ 過去分詞だから",
         "早く出れば実際に乗れるので、直説法の will を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "過去の事実と反対を言うときは、過去からさらに1つずらして過去完了を使う。主節は would have ＋ 過去分詞で、「あの時～していただろう」と過去を振り返る形。日本語の「～していたら…だったのに」の後悔の気持ちと一緒に覚えるとよい。",
+        "uses": [
+          {
+            "label": "could have（できたのに）",
+            "en": "If you had told me, I could have helped you.",
+            "ja": "言ってくれていたら手伝えたのに。"
+          },
+          {
+            "label": "否定（～しなかったら）",
+            "en": "If he hadn't been careful, he would have fallen.",
+            "ja": "彼が注意していなかったら転んでいただろう。"
+          },
+          {
+            "label": "might have",
+            "en": "If we had taken a taxi, we might have been on time.",
+            "ja": "タクシーに乗っていたら間に合ったかもしれない。"
+          }
+        ],
+        "summary": [
+          "If S had 過去分詞, S would have 過去分詞",
+          "＝ 過去の事実と反対の想像",
+          "could / might have もある"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "subjunctive-06",
@@ -175,7 +310,33 @@
         "実際に知っていたのは過去のことなので、過去形にするから",
         "「知られている」という受け身なので、過去分詞を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "as if の後の時制は、主節と同じ時か、それより前かで決まる。主節と同じ時なら過去形、前なら過去完了で、主節の時制（talks / talked）には左右されない。本当にそう見える場合は as if ＋ 直説法も使うが、試験では「実際は違う」の仮定法が中心。",
+        "uses": [
+          {
+            "label": "前のこと → 過去完了",
+            "en": "He talks as if he had lived in Paris.",
+            "ja": "彼はまるでパリに住んでいたかのように話す。"
+          },
+          {
+            "label": "主節が過去でも過去形",
+            "en": "She acted as if she were the leader.",
+            "ja": "彼女はまるでリーダーであるかのように振る舞った。"
+          },
+          {
+            "label": "as though（同じ意味）",
+            "en": "It feels as though spring has already come.",
+            "ja": "もう春が来たかのように感じる。"
+          }
+        ],
+        "summary": [
+          "as if ＋ 過去形 ＝ 主節と同じ時",
+          "as if ＋ had 過去分詞 ＝ 主節より前",
+          "主節の時制に引きずられない"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "subjunctive-07",
@@ -198,7 +359,33 @@
         "仮定法の文なので、条件を表す if で始めるから",
         "「～以外は」と例外を示す前置詞 except を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "without ～ は if 節の代わりに名詞1つで仮定を表す。時は主節の形で決まり、would ＋ 原形なら今、would have ＋ 過去分詞なら過去の話。without 自体は時制を持たないので、主節を必ず確認する。",
+        "uses": [
+          {
+            "label": "今の話",
+            "en": "Without water, nothing could live.",
+            "ja": "水がなければ、何も生きられないだろう。"
+          },
+          {
+            "label": "If it were not for（今）",
+            "en": "If it were not for your advice, I would be lost.",
+            "ja": "あなたの助言がなければ途方に暮れるだろう。"
+          },
+          {
+            "label": "with（～があれば）",
+            "en": "With a little more effort, you could pass the test.",
+            "ja": "もう少し努力すればテストに合格できるだろう。"
+          }
+        ],
+        "summary": [
+          "without ～ ＝ ～がなければ（if 節の代わり）",
+          "時は主節で判断する",
+          "with ～ ＝ ～があれば"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "subjunctive-08",
@@ -221,7 +408,33 @@
         "雨が「降らない限り」という条件なので、unless を使うから",
         "空所の後に for があり、but for ～ で「～がなければ」だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "but for ～ は without ～ と同じ「～がなければ」で、少しかたい書き言葉。but がここでは「～を除いて」という前置詞の働きをしている。but for, without, if it were not for, if it had not been for を同じ意味のグループとしてまとめて覚える。",
+        "uses": [
+          {
+            "label": "今の話の but for",
+            "en": "But for the internet, our lives would be very different.",
+            "ja": "インターネットがなければ、私たちの生活はずいぶん違うだろう。"
+          },
+          {
+            "label": "If it had not been for",
+            "en": "If it had not been for the rain, the game would have been a success.",
+            "ja": "雨がなかったら試合は大成功だっただろう。"
+          },
+          {
+            "label": "倒置形",
+            "en": "Had it not been for your help, I would have failed.",
+            "ja": "あなたの助けがなかったら失敗していただろう。"
+          }
+        ],
+        "summary": [
+          "but for ～ ＝ without ～ ＝ ～がなければ",
+          "今：If it were not for ～",
+          "過去：If it had not been for ～"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "subjunctive-09",
@@ -244,7 +457,33 @@
         "主語の every player は単数なので、is を使うから",
         "「時間通りに来ている」状態なので、進行形の being を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "demand, insist, suggest, recommend, require など「要求・提案」の動詞の that 節は、まだ実現していない内容なので原形を使う（仮定法現在）。イギリス英語では should ＋ 原形が多い。主節が過去でも時制の一致を受けないのがポイント。",
+        "uses": [
+          {
+            "label": "suggest that",
+            "en": "The doctor suggested that he get more rest.",
+            "ja": "医者は彼にもっと休むよう勧めた。"
+          },
+          {
+            "label": "should を使う形",
+            "en": "They insisted that we should stay for dinner.",
+            "ja": "彼らは私たちに夕食までいるようにと言い張った。"
+          },
+          {
+            "label": "It is essential that",
+            "en": "It is essential that everyone be on time.",
+            "ja": "全員が時間を守ることが不可欠だ。"
+          }
+        ],
+        "summary": [
+          "要求・提案の動詞 ＋ that S（should）原形",
+          "主節が過去でも原形のまま",
+          "It is necessary / essential that も同じ"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "subjunctive-10",
@@ -267,7 +506,33 @@
         "これから勉強したいという願いなので、would を使うから",
         "過去の事実と反対の願いなので、I wish の後は過去完了だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "I wish の後の時制も「願っている時」が基準。今願っていて、内容が過去のことなら過去完了。日本語の「～しておけばよかった」の後悔は、ほぼこの形で表せる。英作文でも使いやすい表現。",
+        "uses": [
+          {
+            "label": "今の願い（過去形）",
+            "en": "I wish I knew her phone number.",
+            "ja": "彼女の電話番号を知っていればいいのに。"
+          },
+          {
+            "label": "wished（過去に願った）",
+            "en": "He wished he had listened to his parents.",
+            "ja": "彼は両親の言うことを聞いておけばよかったと思った。"
+          },
+          {
+            "label": "would（未来・相手への不満）",
+            "en": "I wish it would stop raining.",
+            "ja": "雨がやんでくれればいいのに。"
+          }
+        ],
+        "summary": [
+          "I wish ＋ had 過去分詞 ＝ ～しておけばよかった",
+          "過去への後悔は過去完了",
+          "I wish ＋ would ＝ ～してくれたらなあ"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "subjunctive-11",
@@ -290,7 +555,33 @@
         "地図がないという事実を述べるので、直説法の is not を使うから",
         "迷ったのは過去のことなので、現在完了 has not been を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "If it had not been for ～ は「～が存在しなかったら」を言う決まった形。it は形式的な主語で、for 以下が「存在」の中身。今の話なら If it were not for、過去なら If it had not been for と、主節の would / would have で時を合わせる。",
+        "uses": [
+          {
+            "label": "今の話",
+            "en": "If it were not for the sun, we could not live.",
+            "ja": "太陽がなければ私たちは生きられない。"
+          },
+          {
+            "label": "倒置形",
+            "en": "Had it not been for the map, we would have gotten lost.",
+            "ja": "地図がなかったら道に迷っていただろう。"
+          },
+          {
+            "label": "without で言い換え",
+            "en": "Without the map, we would have gotten lost.",
+            "ja": "地図がなかったら道に迷っていただろう。"
+          }
+        ],
+        "summary": [
+          "今：If it were not for ～",
+          "過去：If it had not been for ～",
+          "＝ without ～ / but for ～"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "subjunctive-12",
@@ -320,7 +611,33 @@
         "今の事実と反対なので、if 節は過去形、主節は would ＋ 原形だから",
         "以前は番号を知っていたという過去の事実なので knew だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "日本語の「～すれば…するのに」は、実際はそうではないことを含んでいるので仮定法過去になる。直説法 If I know ～, I will call ～ にすると「知っているかもしれない」という意味になってしまう。now があっても if 節は過去形、というのが混乱しやすい点。",
+        "uses": [
+          {
+            "label": "直説法との違い",
+            "en": "If I find his number, I will call him.",
+            "ja": "彼の番号が見つかったら電話するよ。"
+          },
+          {
+            "label": "could を使う",
+            "en": "If I knew his address, I could send him a card.",
+            "ja": "住所を知っていればカードを送れるのに。"
+          },
+          {
+            "label": "仮定法過去完了",
+            "en": "If I had known his number, I would have called him.",
+            "ja": "番号を知っていたら電話したのに。"
+          }
+        ],
+        "summary": [
+          "If S 過去形, S would ＋ 原形",
+          "now の話でも if 節は過去形",
+          "実際は「知らない」が隠れている"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "subjunctive-13",
@@ -348,7 +665,33 @@
         "as if の後は、いつのことでも必ず過去完了にするから",
         "幽霊を見た経験を表すので、完了形の have seen を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "as if の時制は「主節の動詞と比べて同じ時か前か」で判断する。looked（顔をしていた）より前に幽霊を見たので had seen。日本語の「見たかのような」の「た」に引っ張られず、主節を基準に時間の前後を考える。",
+        "uses": [
+          {
+            "label": "同じ時なら過去形",
+            "en": "She looked as if she were tired.",
+            "ja": "彼女は疲れているかのように見えた。"
+          },
+          {
+            "label": "現在の主節＋過去完了",
+            "en": "You look as if you had seen a ghost.",
+            "ja": "まるで幽霊でも見たような顔をしているね。"
+          },
+          {
+            "label": "as if ＋ to 不定詞",
+            "en": "He opened his mouth as if to say something.",
+            "ja": "彼は何か言おうとするかのように口を開いた。"
+          }
+        ],
+        "summary": [
+          "as if ＋ had 過去分詞 ＝ 主節より前",
+          "as if ＋ 過去形 ＝ 主節と同じ時",
+          "基準は主節の動詞"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "subjunctive-14",
@@ -372,7 +715,33 @@
         "仮定法の主節は would ＋ 原形なので、would buy は正しいから",
         "money は不可算名詞なので、enough を付けられないから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "if 節と主節の時制がそろっているかを確かめるのが、仮定法の正誤問題の基本。この文は if 節も last year も過去なので、主節も would have bought にそろえる。ただし混合仮定法のように主節に now があれば would ＋ 原形が正しい場合もあるので、時を表す語を必ず確認する。",
+        "uses": [
+          {
+            "label": "正しい形",
+            "en": "If I had had enough money, I would have bought the car last year.",
+            "ja": "十分なお金があったら、去年その車を買っていただろう。"
+          },
+          {
+            "label": "混合仮定法（今の結果）",
+            "en": "If I had bought the car last year, I would have no money now.",
+            "ja": "去年その車を買っていたら、今お金がなかっただろう。"
+          },
+          {
+            "label": "had had の否定",
+            "en": "If I hadn't had a cold, I would have joined the trip.",
+            "ja": "風邪をひいていなかったら旅行に参加していただろう。"
+          }
+        ],
+        "summary": [
+          "過去の仮定 → 主節は would have 過去分詞",
+          "時を表す語（last year / now）を確認",
+          "had had は have の過去完了で正しい"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "subjunctive-15",
@@ -395,7 +764,33 @@
         "仮定法では be 動詞を were にして前に出すから",
         "If I had known の if を省くと、had が主語の前に出るから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "仮定法の if は省略でき、そのとき had / were / should が主語の前に出て疑問文と同じ語順になる。かたい書き言葉でよく使われ、入試では「文頭の Had / Were / Should ＋ 主語」を見たら if の省略を疑う。否定は Had I not known のように not を後ろに置く。",
+        "uses": [
+          {
+            "label": "Were の倒置",
+            "en": "Were I in your position, I would accept the offer.",
+            "ja": "私があなたの立場なら、その申し出を受けるだろう。"
+          },
+          {
+            "label": "Should の倒置",
+            "en": "Should you need any help, please call me.",
+            "ja": "万一助けが必要なら、電話してください。"
+          },
+          {
+            "label": "否定の倒置",
+            "en": "Had I not missed the bus, I would have been on time.",
+            "ja": "バスに乗り遅れなかったら間に合っていただろう。"
+          }
+        ],
+        "summary": [
+          "If S had 過去分詞 → Had S 過去分詞",
+          "If S were → Were S",
+          "否定は Had S not 過去分詞"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "subjunctive-16",
@@ -418,7 +813,33 @@
         "主節は now の話で今の事実と反対なので、would ＋ 原形だから",
         "仮定法の主節はいつでも would ＋ 原形にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "混合仮定法は「過去にこうしていたら、今こうなっているのに」と、if 節と主節で時がずれる形。if 節は過去完了、主節は would ＋ 原形。主節の now, today などが目印で、時制をそろえる問題と区別して読むことが大切。",
+        "uses": [
+          {
+            "label": "今の性質から過去へ",
+            "en": "If he were more careful, he wouldn't have made that mistake.",
+            "ja": "彼がもっと慎重な人なら、あのミスはしなかっただろう。"
+          },
+          {
+            "label": "過去の選択と今",
+            "en": "If I had chosen science, I would be a doctor now.",
+            "ja": "理系を選んでいたら、今ごろ医者になっているだろう。"
+          },
+          {
+            "label": "否定の混合",
+            "en": "If we hadn't met, my life would be very different today.",
+            "ja": "私たちが出会っていなかったら、今の人生はずいぶん違うだろう。"
+          }
+        ],
+        "summary": [
+          "If S had 過去分詞, S would ＋ 原形（now）",
+          "＝ あの時～していたら、今…なのに",
+          "now / today が目印"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "subjunctive-17",
@@ -445,7 +866,33 @@
         "仮定法なので、主節は will ではなく would にするから",
         "If it should rain の if を省くと、should が主語の前に出るから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "If S should ～ は「万一～なら」と、可能性が低いと話し手が考えていることを表す。ほかの仮定法と違い、主節に will や命令文を使ってもよいのが特徴。倒置の Should S ～ は案内文やビジネス文書でよく見かける。",
+        "uses": [
+          {
+            "label": "If S should ＋ 命令文",
+            "en": "If you should see him, please give him this letter.",
+            "ja": "万一彼に会ったら、この手紙を渡してください。"
+          },
+          {
+            "label": "were to（仮の話）",
+            "en": "If I were to live again, I would be a pianist.",
+            "ja": "もし生まれ変わったら、ピアニストになるだろう。"
+          },
+          {
+            "label": "Should の倒置（文書）",
+            "en": "Should you have any questions, feel free to contact us.",
+            "ja": "ご質問がございましたら、お気軽にご連絡ください。"
+          }
+        ],
+        "summary": [
+          "If S should ～ ＝ 万一～なら",
+          "if を省くと Should S ～",
+          "主節は will / 命令文も可"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "subjunctive-18",
@@ -469,7 +916,33 @@
         "government は複数扱いなので、take にすべきだから",
         "これからのことなので、未来形の will take にすべきだから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "It's time ＋ 過去形は「もう～している時間なのに、まだしていない」という軽い不満や催促を表す。現実とずれているので仮定法過去を使う。high は「とっくに」、about は「そろそろ」と気持ちの強さを変える。It's time to do と言い換えることもできる。",
+        "uses": [
+          {
+            "label": "about time（そろそろ）",
+            "en": "It's about time we went home.",
+            "ja": "そろそろ家に帰る時間だ。"
+          },
+          {
+            "label": "It's time to do",
+            "en": "It's time to go to bed.",
+            "ja": "寝る時間だよ。"
+          },
+          {
+            "label": "It's time for 人 to do",
+            "en": "It's time for you to make a decision.",
+            "ja": "あなたが決断すべき時だ。"
+          }
+        ],
+        "summary": [
+          "It's (high) time ＋ S 過去形",
+          "＝ もう～してよい時なのに（まだ）",
+          "high ＝ とっくに / about ＝ そろそろ"
+        ],
+        "section": 4
+      }
     }
   ]
 }

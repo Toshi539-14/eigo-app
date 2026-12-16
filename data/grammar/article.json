@@ -60,7 +60,33 @@
         "助言1つを表すので、母音の前の an を付けるから",
         "some があるので、後ろの名詞は単数形にするから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "日本語では数えられそうでも、英語では「形の区切りがない中身」は不可算名詞になる。advice, information, news, homework, furniture, baggage などは入試の定番。数えたいときは a piece of を使い、量は some / much / a lot of で表す。",
+        "uses": [
+          {
+            "label": "a piece of で数える",
+            "en": "She gave me a useful piece of advice.",
+            "ja": "彼女は役に立つ助言を1つくれた。"
+          },
+          {
+            "label": "information も同じ",
+            "en": "I need more information about the event.",
+            "ja": "そのイベントについてもっと情報が必要だ。"
+          },
+          {
+            "label": "動詞 advise",
+            "en": "My teacher advised me to read more.",
+            "ja": "先生はもっと本を読むよう私に助言した。"
+          }
+        ],
+        "summary": [
+          "advice は不可算 → a も -s も付けない",
+          "数えるなら a piece of advice",
+          "動詞は advise（つづりに注意）"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "article-02",
@@ -83,7 +109,33 @@
         "毎日乗る決まったバスなので、the を付けるから",
         "交通手段は by ＋ 無冠詞の名詞で表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "by の後の交通・通信手段は「具体的な1台」ではなく「その手段」を言っているので無冠詞。同じバスでも具体的に乗る1台なら on the bus / in a car と冠詞が付く。徒歩は on foot と言い、by foot とはしないのが基本。",
+        "uses": [
+          {
+            "label": "通信手段も by",
+            "en": "Please send the document by email.",
+            "ja": "書類をメールで送ってください。"
+          },
+          {
+            "label": "具体的な乗り物 → 冠詞",
+            "en": "I left my umbrella on the bus.",
+            "ja": "バスに傘を置き忘れた。"
+          },
+          {
+            "label": "徒歩は on foot",
+            "en": "She goes to school on foot.",
+            "ja": "彼女は歩いて通学している。"
+          }
+        ],
+        "summary": [
+          "by ＋ 無冠詞の名詞 ＝ 手段",
+          "具体的な1台なら on the bus / in a car",
+          "徒歩は on foot"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "article-03",
@@ -106,7 +158,33 @@
         "太陽は1つしかなく、どれか誰でも分かるので the を付けるから",
         "文の最初の名詞には、必ず the を付けるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "the は「聞き手もどれか分かる」ときに付く。太陽・月・地球・世界のように1つしかないものは、説明なしで誰でも分かるので the が付く。ただし形容詞で「ある状態の」と種類を言うときは a full moon のように a が付くことがある。",
+        "uses": [
+          {
+            "label": "1つしかないもの",
+            "en": "The earth goes around the sun.",
+            "ja": "地球は太陽の周りを回っている。"
+          },
+          {
+            "label": "状況で1つに決まる",
+            "en": "Could you open the window?",
+            "ja": "窓を開けてもらえますか。"
+          },
+          {
+            "label": "種類を言う a",
+            "en": "We saw a full moon last night.",
+            "ja": "昨夜は満月を見た。"
+          }
+        ],
+        "summary": [
+          "唯一のもの → the（the sun, the moon）",
+          "the ＝ 聞き手もどれか分かる",
+          "様子を言うと a full moon も"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "article-04",
@@ -129,7 +207,33 @@
         "駅で待った特定の時間なので、the を付けるから",
         "時間の単位を表す名詞には、必ず an を付けるから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "a / an はつづりではなく発音の最初の音で決まる。hour, honest, honor は h を読まないので an。逆に university, one, European は母音字で始まっても「ユ」「ワ」の子音で始まるので a になる。略語も読み方で決め、an MP3 player のようになる。",
+        "uses": [
+          {
+            "label": "母音字でも a",
+            "en": "She is a university student.",
+            "ja": "彼女は大学生だ。"
+          },
+          {
+            "label": "h を読まない語",
+            "en": "He is an honest person.",
+            "ja": "彼は正直な人だ。"
+          },
+          {
+            "label": "略語は読み方で",
+            "en": "I bought an MP3 player.",
+            "ja": "MP3プレーヤーを買った。"
+          }
+        ],
+        "summary": [
+          "a / an は最初の「音」で決まる",
+          "an hour / an honest ～",
+          "a university / a one-way ticket"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "article-05",
@@ -152,7 +256,33 @@
         "「たくさん」は a lot で表すから",
         "家具の値段をたずねているので、How much を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "furniture は机やいすなど違う形のものをまとめて「家具類」と呼ぶ語なので、1つの形を持たず不可算になる。同じ発想の語に baggage / luggage（荷物類）、equipment（機器類）、money（お金）がある。個々の物は a chair, a desk と言えば数えられる。",
+        "uses": [
+          {
+            "label": "a piece of で数える",
+            "en": "This is a beautiful piece of furniture.",
+            "ja": "これは美しい家具だ。"
+          },
+          {
+            "label": "baggage も同じ",
+            "en": "How much baggage do you have?",
+            "ja": "荷物はどれくらいありますか。"
+          },
+          {
+            "label": "可算名詞なら many",
+            "en": "How many chairs did you buy?",
+            "ja": "いすを何脚買いましたか。"
+          }
+        ],
+        "summary": [
+          "furniture ＝ 家具類 → 不可算",
+          "量をたずねる → How much",
+          "baggage / equipment も同じ仲間"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "article-06",
@@ -175,7 +305,33 @@
         "information は不可算名詞で、a lot of が付いても単数扱いだから",
         "There の後の be 動詞は、いつも is にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "不可算名詞は「1つのかたまり」として扱うので、どれだけ量が多くても動詞は単数で受ける。a lot of の後の名詞で単複が決まるので、a lot of books なら are、a lot of information なら is。入試では There is / are の選択でよく問われる。",
+        "uses": [
+          {
+            "label": "可算なら複数",
+            "en": "There are a lot of books on this shelf.",
+            "ja": "この棚にはたくさんの本がある。"
+          },
+          {
+            "label": "news も単数",
+            "en": "The news was surprising to everyone.",
+            "ja": "その知らせはみんなを驚かせた。"
+          },
+          {
+            "label": "much を使う",
+            "en": "There isn't much information about it.",
+            "ja": "それについての情報はあまりない。"
+          }
+        ],
+        "summary": [
+          "不可算名詞は単数扱い",
+          "a lot of の後の名詞で is / are を決める",
+          "news も単数（The news is ～）"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "article-07",
@@ -198,7 +354,33 @@
         "「探している」は現在完了進行形なので、has を使うから",
         "police は警察官の集まりを表し、常に複数扱いだから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "police は「警察官たちの集まり」をいつも複数で考える語で、a police とも言わない。1人なら a police officer。同じ仲間に cattle（牛）、people（人々）がある。family のように単数・複数どちらにもなる集合名詞と区別して覚える。",
+        "uses": [
+          {
+            "label": "1人の警察官",
+            "en": "A police officer helped me find the way.",
+            "ja": "警察官が道を探すのを手伝ってくれた。"
+          },
+          {
+            "label": "people も複数扱い",
+            "en": "Many people were waiting outside.",
+            "ja": "たくさんの人が外で待っていた。"
+          },
+          {
+            "label": "cattle も複数扱い",
+            "en": "The cattle are kept on a large farm.",
+            "ja": "その牛は大きな農場で飼われている。"
+          }
+        ],
+        "summary": [
+          "police は常に複数扱い（are）",
+          "1人なら a police officer",
+          "cattle / people も同じ仲間"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "article-08",
@@ -221,7 +403,33 @@
         "自分の腕でつかんだので、with my を使うから",
         "腕は2本あるうちの1本なので、an を付けるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "英語では「まず人に何をしたか」を言い、次に「体のどこか」を前置詞＋the で付け足す。所有格 my arm ではなく the arm になるのは、すでに「私の」と分かっているから。前置詞は動作で変わり、つかむは by、たたくは on、見るは in を使う。",
+        "uses": [
+          {
+            "label": "pat 人 on the 部分",
+            "en": "She patted me on the shoulder.",
+            "ja": "彼女は私の肩を軽くたたいた。"
+          },
+          {
+            "label": "look 人 in the 部分",
+            "en": "He looked me in the eye.",
+            "ja": "彼は私の目をじっと見た。"
+          },
+          {
+            "label": "take 人 by the 部分",
+            "en": "The mother took her son by the hand.",
+            "ja": "母親は息子の手を取った。"
+          }
+        ],
+        "summary": [
+          "動詞 ＋ 人 ＋ 前置詞 ＋ the ＋ 体の部分",
+          "つかむ by / たたく on / 見る in",
+          "所有格でなく the"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "article-09",
@@ -244,7 +452,33 @@
         "不可算名詞 advice を1つと数えるには、a piece of を使うから",
         "たくさん助言したいので、many を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "不可算名詞は「入れ物・形・単位」を付けて数える。piece は形が決まっていないもの全般に使える便利な単位。ほかに a cup of tea, a glass of water, a sheet of paper, a loaf of bread など、物によって単位が決まっている。",
+        "uses": [
+          {
+            "label": "紙は sheet",
+            "en": "Could you give me a sheet of paper?",
+            "ja": "紙を1枚もらえますか。"
+          },
+          {
+            "label": "飲み物は容器で",
+            "en": "I'd like a glass of water, please.",
+            "ja": "水を1杯ください。"
+          },
+          {
+            "label": "複数は単位を複数に",
+            "en": "She gave me two pieces of advice.",
+            "ja": "彼女は私に2つの助言をくれた。"
+          }
+        ],
+        "summary": [
+          "不可算名詞 → a piece of ～ で数える",
+          "a cup of / a glass of / a sheet of",
+          "複数は pieces of（名詞はそのまま）"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "article-10",
@@ -267,7 +501,33 @@
         "交通手段と同じく、by の後は無冠詞にするから",
         "前に出た hour を指しているので、the を付けるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "by the ＋ 単位は「～を1つの単位として」というイメージで、料金や売り方の基準を表す。the が付くのは「時間という単位」を1つに決めているから。「1時間につき」は per hour / an hour とも言え、こちらは a / an を使うので区別する。",
+        "uses": [
+          {
+            "label": "by the kilogram",
+            "en": "These apples are sold by the kilogram.",
+            "ja": "このりんごはキロ単位で売られている。"
+          },
+          {
+            "label": "by the day",
+            "en": "You can rent a bike by the day.",
+            "ja": "自転車は1日単位で借りられる。"
+          },
+          {
+            "label": "an hour（～につき）",
+            "en": "The parking lot costs 300 yen an hour.",
+            "ja": "その駐車場は1時間300円だ。"
+          }
+        ],
+        "summary": [
+          "by the ＋ 単位 ＝ ～単位で",
+          "by the hour / by the kilogram",
+          "「～につき」は a / an / per"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "article-11",
@@ -290,7 +550,33 @@
         "family は police と同じく、常に複数扱いだから",
         "all と複数の risers があり、一人ひとりに注目した複数扱いだから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "family, team, class, audience などの集合名詞は、「1つのまとまり」として見れば単数、「メンバー一人ひとり」として見れば複数扱い。数を言う large / small は単数、全員の行動や性質を言うときは複数が自然。主語の後の all や補語の形が手がかりになる。",
+        "uses": [
+          {
+            "label": "まとまりなら単数",
+            "en": "My family is large.",
+            "ja": "私の家族は大家族だ。"
+          },
+          {
+            "label": "数える families",
+            "en": "Three families live in this building.",
+            "ja": "この建物には3家族が住んでいる。"
+          },
+          {
+            "label": "team の複数扱い",
+            "en": "The team are all wearing new uniforms.",
+            "ja": "チームのメンバーはみんな新しいユニフォームを着ている。（イギリス英語の言い方。アメリカ英語では is が多い）"
+          }
+        ],
+        "summary": [
+          "まとまり → 単数 / メンバー → 複数",
+          "My family is large.（家族の規模）",
+          "My family are all ～.（一人ひとり）"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "article-12",
@@ -318,7 +604,33 @@
         "不可算名詞は数えられないので、two を付けずに使うから",
         "piece は不可算名詞なので、-s を付けずに使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "不可算名詞を数えるとき、複数になるのは単位の piece の方で、furniture 自体は最後まで形を変えない。日本語の「2点」「1件」などの数え方に近い発想。英作文では many furnitures と書きやすいので注意する。",
+        "uses": [
+          {
+            "label": "一般的な家具の話",
+            "en": "We need some new furniture for the office.",
+            "ja": "事務所に新しい家具がいくつか必要だ。"
+          },
+          {
+            "label": "情報の数え方",
+            "en": "Here are two pieces of information.",
+            "ja": "ここに情報が2つある。"
+          },
+          {
+            "label": "荷物の数え方",
+            "en": "I have three pieces of baggage.",
+            "ja": "荷物が3つある。"
+          }
+        ],
+        "summary": [
+          "two pieces of furniture",
+          "複数になるのは piece の方",
+          "furnitures は×"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "article-13",
@@ -342,7 +654,33 @@
         "homework は可算名詞だが、a lot of の後は単数にするから",
         "homework は不可算名詞なので、複数形の -s を付けないから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "homework は「家でする勉強という中身」を表すので不可算。数えたいときは assignment（課題）など可算の別の語を使う。housework, work, research なども同じく不可算で、英作文の頻出ミスになる。",
+        "uses": [
+          {
+            "label": "much で量を言う",
+            "en": "I don't have much homework today.",
+            "ja": "今日は宿題があまりない。"
+          },
+          {
+            "label": "可算の assignment",
+            "en": "We have three assignments this week.",
+            "ja": "今週は課題が3つある。"
+          },
+          {
+            "label": "research も不可算",
+            "en": "She did a lot of research on the topic.",
+            "ja": "彼女はそのテーマについてたくさん調査した。"
+          }
+        ],
+        "summary": [
+          "homework は不可算 → -s を付けない",
+          "数えるなら assignments",
+          "housework / research も同じ"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "article-14",
@@ -368,7 +706,33 @@
         "go to school は目的を表すので無冠詞で、食事名も普通無冠詞だから",
         "朝食は毎日食べる決まった食事なので、the を付けるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "school, bed, church などは、建物そのものではなく「本来の目的・働き」を言うときに無冠詞になる。go to school ＝ 勉強しに行く、go to bed ＝ 寝る。建物として言うなら go to the school（学校という場所へ）。食事名も「食事という行為」なので普通は無冠詞だが、形容詞が付くと a big breakfast になる。",
+        "uses": [
+          {
+            "label": "建物として言う the",
+            "en": "My mother went to the school to meet my teacher.",
+            "ja": "母は先生に会うために学校へ行った。"
+          },
+          {
+            "label": "go to bed",
+            "en": "I usually go to bed at eleven.",
+            "ja": "たいてい11時に寝る。"
+          },
+          {
+            "label": "形容詞付きの食事",
+            "en": "We had a big breakfast at the hotel.",
+            "ja": "ホテルでたっぷりの朝食を食べた。"
+          }
+        ],
+        "summary": [
+          "本来の目的 → 無冠詞（go to school）",
+          "建物として → the school",
+          "食事名は無冠詞（a big breakfast は例外）"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "article-15",
@@ -391,7 +755,33 @@
         "「使うこと」と動作を表すので、動名詞 using を使うから",
         "great は形容詞なので、後ろに a ＋ 名詞を置くから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "of ＋ 抽象名詞は「その性質を持っている」という意味で、形容詞と同じ働きをする。of use ＝ useful、of importance ＝ important、of value ＝ valuable。great や no を付けて程度を表せ、of no use ＝ useless になる。かたい書き言葉で、言い換え問題によく出る。",
+        "uses": [
+          {
+            "label": "of importance",
+            "en": "This matter is of great importance.",
+            "ja": "この問題はとても重要だ。"
+          },
+          {
+            "label": "of no use",
+            "en": "This old map is of no use now.",
+            "ja": "この古い地図は今では役に立たない。"
+          },
+          {
+            "label": "with ＋ 抽象名詞 ＝ 副詞",
+            "en": "She solved the problem with ease.",
+            "ja": "彼女はその問題を簡単に解いた。"
+          }
+        ],
+        "summary": [
+          "of ＋ 抽象名詞 ＝ 形容詞",
+          "of use ＝ useful（役に立つ）",
+          "with ease ＝ easily（副詞）"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "article-16",
@@ -414,7 +804,33 @@
         "Mr. は母音の音で始まるので、an を使うから",
         "何人もいる佐藤さんの一部なので、Some of を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "固有名詞は普通冠詞を付けないが、a を付けると「～という人」「～のような人」「～の作品」など、たくさんの中の1つという見方に変わる。話し手が知らない人を紹介するときの a Mr. Sato は、ていねいな電話や受付の英語でよく使われる。",
+        "uses": [
+          {
+            "label": "～のような人",
+            "en": "He wants to be an Einstein.",
+            "ja": "彼はアインシュタインのような人になりたいと思っている。"
+          },
+          {
+            "label": "～の作品・製品",
+            "en": "The museum bought a Picasso.",
+            "ja": "美術館はピカソの作品を1点買った。"
+          },
+          {
+            "label": "the ＋ 家族名（～家）",
+            "en": "The Tanakas live next door.",
+            "ja": "田中さん一家は隣に住んでいる。"
+          }
+        ],
+        "summary": [
+          "a ＋ 人名 ＝ ～という人",
+          "a ＋ 人名 ＝ ～のような人・～の作品",
+          "the ＋ 名字s ＝ ～家の人々"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "article-17",
@@ -438,7 +854,33 @@
         "牧草地は特定されていないので、a field にすべきだから",
         "graze は自動詞なので、in は不要だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "cattle は牛の群れを表す集合名詞で、単数形を持たず常に複数扱い。1頭なら a cow や a bull など別の語を使う。police と同じく「見た目は単数形、意味はいつも複数」のグループとしてまとめて覚える。",
+        "uses": [
+          {
+            "label": "数を付ける",
+            "en": "The farm has about fifty cattle.",
+            "ja": "その農場には約50頭の牛がいる。"
+          },
+          {
+            "label": "1頭は cow",
+            "en": "A cow is drinking water by the river.",
+            "ja": "1頭の牛が川のそばで水を飲んでいる。"
+          },
+          {
+            "label": "police と同じ",
+            "en": "The police are investigating the case.",
+            "ja": "警察はその事件を捜査している。"
+          }
+        ],
+        "summary": [
+          "cattle は常に複数扱い（are）",
+          "cattles は×、1頭なら a cow",
+          "police / people と同じ仲間"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "article-18",
@@ -465,7 +907,33 @@
         "often は be 動詞の前に置くので、often are の順にするから",
         "the ＋ 国民を表す形容詞は国民全体を表し、複数扱いだから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "the ＋ 国民を表す形容詞で「その国の人々全体」を表し、複数扱いになる。-ese や -ss で終わる国民名（Japanese, Chinese, Swiss）は1人でも複数でも形が同じ。the ＋ 形容詞で「～な人々」を表す用法（the rich, the young）と同じ仕組み。",
+        "uses": [
+          {
+            "label": "the ＋ 形容詞 ＝ 人々",
+            "en": "We should help the poor.",
+            "ja": "貧しい人々を助けるべきだ。"
+          },
+          {
+            "label": "-s を付ける国民名",
+            "en": "The Americans love baseball.",
+            "ja": "アメリカ人は野球が大好きだ。"
+          },
+          {
+            "label": "1人の日本人",
+            "en": "She is a Japanese student.",
+            "ja": "彼女は日本人の学生だ。"
+          }
+        ],
+        "summary": [
+          "the Japanese ＝ 日本人全体（複数扱い）",
+          "the ＋ 形容詞 ＝ ～な人々",
+          "be said to be ～ ＝ ～だと言われている"
+        ],
+        "section": 5
+      }
     }
   ]
 }

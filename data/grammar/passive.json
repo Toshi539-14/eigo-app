@@ -64,7 +64,39 @@
         "今も寺があるので、現在の受動態 is built を使うから",
         "ago は現在完了と一緒に使うので、has built にするから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "受動態の時制は be動詞の部分が担当し、後ろの過去分詞は変わらない（is built／was built／will be built／has been built）。まず主語が「する側」か「される側」かを確かめ、次に時を表す語（ago）で be動詞の形を決める、という2段階で解くとミスが減る。誰が建てたかは分からない・重要でないので by ～ が省略されている。",
+        "uses": [
+          {
+            "label": "現在の受動態",
+            "en": "This temple is visited by many tourists.",
+            "ja": "この寺は多くの観光客が訪れる。"
+          },
+          {
+            "label": "未来の受動態",
+            "en": "The new bridge will be completed next year.",
+            "ja": "新しい橋は来年完成する予定だ。"
+          },
+          {
+            "label": "現在完了の受動態",
+            "en": "The castle has been repaired many times.",
+            "ja": "その城は何度も修理されてきた。"
+          },
+          {
+            "label": "by の省略",
+            "en": "My bike was stolen yesterday.",
+            "ja": "昨日自転車を盗まれた。"
+          }
+        ],
+        "summary": [
+          "受動態の時制は be動詞で表す",
+          "過去 ＝ was／were＋過去分詞",
+          "行為者が不明・不要なら by は省略",
+          "主語がする側か、される側かを先に確認"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "passive-02",
@@ -87,7 +119,39 @@
         "spoken は speak の過去形で、過去の事実を表すから",
         "英語は「話される」側なので、be ＋過去分詞の spoken だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "能動態に戻すと People speak English in many countries. で、主語が「一般の人々」なので受動態では by people が省略されている。受動態は be＋過去分詞なので、speak-spoke-spoken の不規則変化を正確に覚えていることが前提になる。be の後ろに過去形 spoke を置く誤りは、活用があいまいな生徒によく見られる。",
+        "uses": [
+          {
+            "label": "能動態",
+            "en": "People speak English in many countries.",
+            "ja": "多くの国で人々は英語を話す。"
+          },
+          {
+            "label": "否定文",
+            "en": "Japanese is not widely spoken outside Japan.",
+            "ja": "日本語は日本の外ではあまり話されていない。"
+          },
+          {
+            "label": "疑問詞の疑問文",
+            "en": "What language is spoken in Brazil?",
+            "ja": "ブラジルでは何語が話されていますか。"
+          },
+          {
+            "label": "助動詞の受動態",
+            "en": "This word can be used in many ways.",
+            "ja": "この語はいろいろな使い方ができる。"
+          }
+        ],
+        "summary": [
+          "受動態 ＝ be＋過去分詞（spoken）",
+          "一般の人が行為者なら by people は省略",
+          "speak - spoke - spoken を確認",
+          "能動態に戻すと主語は they／people"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "passive-03",
@@ -110,7 +174,39 @@
         "in は「～の中に」で、歴史の中に入りこむ意味だから",
         "be interested in で、in は関心が向かう中身を表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "be interested in のように感情や状態を表す受動態は、動作というより形容詞に近く、by 以外の前置詞と結びつく。in は「関心が向かう中身の中に入っている」イメージで説明できる。また、興味を持つ人は interested、興味を引き起こす物事は interesting という区別も同時に確認したい。",
+        "uses": [
+          {
+            "label": "be covered with",
+            "en": "The mountain is covered with snow.",
+            "ja": "その山は雪でおおわれている。"
+          },
+          {
+            "label": "be made of（材料）",
+            "en": "This desk is made of wood.",
+            "ja": "この机は木でできている。"
+          },
+          {
+            "label": "be satisfied with",
+            "en": "She was satisfied with the result.",
+            "ja": "彼女はその結果に満足した。"
+          },
+          {
+            "label": "interesting（物事）",
+            "en": "Japanese history is interesting to me.",
+            "ja": "日本の歴史は私にとって面白い。"
+          }
+        ],
+        "summary": [
+          "be interested in ＝ ～に興味がある",
+          "be covered with・be made of など熟語で",
+          "人は interested、物事は interesting",
+          "by 以外の前置詞をとる受動態を覚える"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "passive-04",
@@ -133,7 +229,39 @@
         "was の後ろには動詞の原形を置くことができるから",
         "surprised は「驚いた」という過去形なので、過去の文に合うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "surprise は「驚く」ではなく「驚かせる」という他動詞なので、人が驚くときは「驚かされる」の受動態 be surprised になる。驚きの原因となる物事は「驚かせる側」なので surprising。excite・disappoint・bore・tire など感情を表す動詞はすべて同じ考え方で、-ed か -ing かを主語との関係で選ぶ。",
+        "uses": [
+          {
+            "label": "surprising（驚かせる側）",
+            "en": "The news was surprising.",
+            "ja": "その知らせは驚くべきものだった。"
+          },
+          {
+            "label": "be surprised to do",
+            "en": "I was surprised to hear the news.",
+            "ja": "その知らせを聞いて驚いた。"
+          },
+          {
+            "label": "disappointed",
+            "en": "I was disappointed with my test score.",
+            "ja": "テストの点数にがっかりした。"
+          },
+          {
+            "label": "boring と bored",
+            "en": "The lecture was so boring that I felt bored.",
+            "ja": "講義がとても退屈だったので退屈してしまった。"
+          }
+        ],
+        "summary": [
+          "surprise ＝「驚かせる」（他動詞）",
+          "人が驚く → surprised（させられる）",
+          "驚きの原因 → surprising（させる）",
+          "be surprised at ～／to do"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "passive-05",
@@ -156,7 +284,39 @@
         "受動態の疑問文でも、be動詞の後ろは過去分詞のままだから",
         "Was が過去なので、write の過去形の written にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "受動態の疑問文は be動詞を主語の前に出すだけで、後ろの過去分詞は変わらない。一般動詞の疑問文のように did を使ったり、原形に戻したりする誤りが多い。行為者を尋ねるときは Who was this letter written by?（かたい言い方では By whom was ～?）となり、文末に by が残る点も確認したい。",
+        "uses": [
+          {
+            "label": "疑問詞＋受動態",
+            "en": "When was this letter written?",
+            "ja": "この手紙はいつ書かれたのですか。"
+          },
+          {
+            "label": "Who ～ by?",
+            "en": "Who was this picture painted by?",
+            "ja": "この絵は誰によって描かれたのですか。"
+          },
+          {
+            "label": "否定文",
+            "en": "This letter was not written by my grandmother.",
+            "ja": "この手紙は祖母が書いたものではない。"
+          },
+          {
+            "label": "助動詞の疑問文",
+            "en": "Can this ticket be used on weekends?",
+            "ja": "このチケットは週末も使えますか。"
+          }
+        ],
+        "summary": [
+          "疑問文：be動詞＋主語＋過去分詞 ～?",
+          "be動詞の後ろは過去分詞のまま",
+          "Who ～ by? ＝ 誰によって～されたか",
+          "否定文は be動詞の後に not"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "passive-06",
@@ -182,7 +342,39 @@
         "by my mother は made の前に置いて、行為者を強調するから",
         "made は make の過去形なので、was と合わせて過去を表すから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "能動態→受動態の書きかえは「O を主語に、動詞を be＋過去分詞に、S を by＋目的格に」の3ステップ。受動態を使う理由の1つは情報の流れで、話題（このケーキ）を文頭に、新しい情報（作ったのは母）を文末に置くと自然な英語になる。made by（作った人）と made from／of（材料）の前置詞の違いもあわせて確認したい。",
+        "uses": [
+          {
+            "label": "能動態",
+            "en": "My mother made this cake.",
+            "ja": "母がこのケーキを作った。"
+          },
+          {
+            "label": "by＋目的格",
+            "en": "This cake was made by her.",
+            "ja": "このケーキは彼女が作った。"
+          },
+          {
+            "label": "made from（原料）",
+            "en": "This cake is made from rice flour.",
+            "ja": "このケーキは米粉から作られている。"
+          },
+          {
+            "label": "made in（場所）",
+            "en": "This watch was made in Switzerland.",
+            "ja": "この腕時計はスイス製だ。"
+          }
+        ],
+        "summary": [
+          "能動の O → 受動の主語",
+          "動詞 → be＋過去分詞、S → by＋目的格",
+          "新しい情報（行為者）が文末に来る",
+          "made by（人）／made from（原料）"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "passive-07",
@@ -205,7 +397,39 @@
         "来春開館するので、すでに完成した was built だから",
         "being は動名詞で、「建てること」を表すから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "進行形（be＋～ing）と受動態（be＋過去分詞）を重ねると、be が2回出てくるので2つ目が being になり is being built となる。同じように完了形と受動態を重ねると has been built。組み立ては「時制の形を先に決め、最後に過去分詞を置く」と教えると生徒が迷わない。",
+        "uses": [
+          {
+            "label": "過去進行形の受動態",
+            "en": "The road was being repaired when we passed by.",
+            "ja": "私たちが通ったとき、道路は工事中だった。"
+          },
+          {
+            "label": "現在完了の受動態",
+            "en": "The library has just been built.",
+            "ja": "図書館はちょうど完成したところだ。"
+          },
+          {
+            "label": "未来の受動態",
+            "en": "The library will be opened next spring.",
+            "ja": "図書館は来春開館する。"
+          },
+          {
+            "label": "助動詞の受動態",
+            "en": "This room must be cleaned every day.",
+            "ja": "この部屋は毎日掃除されなければならない。"
+          }
+        ],
+        "summary": [
+          "進行形の受動態 ＝ be being＋過去分詞",
+          "現在完了の受動態 ＝ have been＋過去分詞",
+          "助動詞の受動態 ＝ 助動詞＋be＋過去分詞",
+          "主語が「される側」なら being built"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "passive-08",
@@ -228,7 +452,39 @@
         "laugh at は2語で1つの他動詞なので、受動態でも at を残すから",
         "at は「人前で」という場所を表す前置詞だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "laugh at（～を笑う）のような群動詞は、カタマリで1つの他動詞として働くので、受動態にしても前置詞を残す。その結果 be laughed at by ～ のように前置詞が2つ並ぶが、at は動詞の一部なので消してはいけない。空所補充では「動詞の後に前置詞が欠けていないか」を確認する習慣をつけさせたい。",
+        "uses": [
+          {
+            "label": "look after",
+            "en": "The children were looked after by their aunt.",
+            "ja": "子どもたちはおばに面倒を見てもらった。"
+          },
+          {
+            "label": "run over",
+            "en": "The cat was almost run over by a car.",
+            "ja": "そのネコはもう少しで車にひかれるところだった。"
+          },
+          {
+            "label": "look up to",
+            "en": "He is looked up to by all his students.",
+            "ja": "彼は教え子みんなから尊敬されている。"
+          },
+          {
+            "label": "make fun of",
+            "en": "Nobody likes to be made fun of.",
+            "ja": "からかわれるのが好きな人はいない。"
+          }
+        ],
+        "summary": [
+          "群動詞（laugh at）は1つの他動詞",
+          "受動態でも前置詞を残す：be laughed at",
+          "be laughed at by ～ と前置詞が並ぶ",
+          "look after・run over なども同じ"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "passive-09",
@@ -251,7 +507,39 @@
         "見知らぬ人と会話したので、「～と」の with を使うから",
         "to は by a stranger の前に付く方向の前置詞だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "「話しかけられた」は日本語では自然なので、英語にすると speak to の to を落としやすい。能動態 A stranger spoke to me. に戻して、to がカタマリの一部であることを確認させるとよい。to by と前置詞が並ぶのは正しい形で、deal with・rely on・think of なども同じように前置詞を残す。",
+        "uses": [
+          {
+            "label": "能動態",
+            "en": "A stranger spoke to me on the bus.",
+            "ja": "バスで見知らぬ人が話しかけてきた。"
+          },
+          {
+            "label": "deal with",
+            "en": "This problem must be dealt with quickly.",
+            "ja": "この問題はすぐに対処されなければならない。"
+          },
+          {
+            "label": "rely on",
+            "en": "He is relied on by everyone in the office.",
+            "ja": "彼は職場のみんなから頼りにされている。"
+          },
+          {
+            "label": "think of",
+            "en": "She is highly thought of in her company.",
+            "ja": "彼女は会社で高く評価されている。"
+          }
+        ],
+        "summary": [
+          "speak to ＝ ～に話しかける（群動詞）",
+          "受動態：be spoken to (by ～)",
+          "to by と前置詞が並んでも正しい",
+          "deal with・rely on も前置詞を残す"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "passive-10",
@@ -274,7 +562,39 @@
         "made は過去形なので、未来を表す to 不定詞を続けるから",
         "使役 make の受動態では、原形の前に to が必要になるから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "使役の make や知覚動詞 see・hear の「O＋原形」は、受動態にすると to が復活する。made と clean が直接ぶつかると、どこまでが受動態か分かりにくくなるので to で区切る、と説明できる。知覚動詞の O＋～ing は受動態でも ～ing のまま。使役の let は受動態にせず、be allowed to で表す。",
+        "uses": [
+          {
+            "label": "知覚動詞 see（to が復活）",
+            "en": "She was seen to enter the building.",
+            "ja": "彼女はその建物に入るところを見られた。"
+          },
+          {
+            "label": "知覚動詞＋～ing",
+            "en": "He was seen running out of the store.",
+            "ja": "彼は店から走り出るところを見られた。"
+          },
+          {
+            "label": "let の代わりに be allowed to",
+            "en": "I was allowed to use my father's car.",
+            "ja": "父の車を使うことを許された。"
+          },
+          {
+            "label": "知覚動詞 hear",
+            "en": "He was heard to say that he would quit.",
+            "ja": "彼は辞めると言っているのを聞かれた。"
+          }
+        ],
+        "summary": [
+          "make O 原形 → be made to do",
+          "see／hear O 原形 → be seen／heard to do",
+          "～ing はそのまま：be seen running",
+          "let は受動態にせず be allowed to"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "passive-11",
@@ -297,7 +617,34 @@
         "古い寺は有名である理由なので、理由を表す for を使うから",
         "「～に知られている」という相手を表すので、to を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "be known の後ろの前置詞は意味で選ぶ。for は有名である理由、as は「～として」で主語＝後ろの名詞の関係、to は知られている相手・範囲を表す。見分けるコツは「主語＝後ろの名詞」が成り立てば as、成り立たず理由なら for。Kyoto ≠ its old temples なので as にはならない。",
+        "uses": [
+          {
+            "label": "be known as",
+            "en": "Kyoto is known as the old capital of Japan.",
+            "ja": "京都は日本の古都として知られている。"
+          },
+          {
+            "label": "be known to",
+            "en": "His name is known to every student in the school.",
+            "ja": "彼の名前は学校の生徒全員に知られている。"
+          },
+          {
+            "label": "be famous for",
+            "en": "This town is famous for its hot springs.",
+            "ja": "この町は温泉で有名だ。"
+          }
+        ],
+        "summary": [
+          "be known for ～ ＝ ～で有名だ（理由）",
+          "be known as ～ ＝ ～として（主語＝～）",
+          "be known to ～ ＝ ～に知られている（相手）",
+          "be famous for も同じ for"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "passive-12",
@@ -320,7 +667,39 @@
         "so の後ろは動詞の原形を置いて強調するから",
         "exciting は進行形で、映画が今上映中だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "判断の基準は「主語が感情を与える側か、感情を持つ側か」。物が主語なら -ing、人が主語なら -ed と覚えさせがちだが、人でも「人を退屈させる人」なら He is boring. になるので、機械的な覚え方は危ない。名詞を修飾するときも an exciting game（わくわくさせる試合）／excited fans（わくわくしたファン）と同じ考え方で選ぶ。",
+        "uses": [
+          {
+            "label": "excited（感情を持つ側）",
+            "en": "The fans were excited about the game.",
+            "ja": "ファンは試合にわくわくしていた。"
+          },
+          {
+            "label": "人でも -ing",
+            "en": "He's a boring person to talk to.",
+            "ja": "彼は話していて退屈な人だ。"
+          },
+          {
+            "label": "名詞を修飾する -ing",
+            "en": "We had an exciting time at the festival.",
+            "ja": "お祭りでわくわくする時間を過ごした。"
+          },
+          {
+            "label": "tiring と tired",
+            "en": "It was a tiring day, and I was very tired.",
+            "ja": "疲れる一日で、私はとても疲れた。"
+          }
+        ],
+        "summary": [
+          "感情を「させる」側 → ～ing（exciting）",
+          "感情を「させられる」側 → ～ed（excited）",
+          "人でも人を退屈させるなら boring",
+          "tiring day／tired person で確認"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "passive-13",
@@ -344,7 +723,39 @@
         "happen は他動詞で、受動態は is happened が正しいから",
         "happen は自動詞で目的語をとらず、受動態にできないから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "受動態は能動態の目的語を主語にした形なので、目的語をとらない自動詞（happen・occur・take place・appear・disappear・exist）は受動態にできない。日本語の「起こる」「行われる」は受け身に聞こえるため、was happened や was taken place と誤りやすい。「開催される」なら他動詞 hold の受動態 be held を使う。",
+        "uses": [
+          {
+            "label": "自動詞 occur",
+            "en": "A big earthquake occurred in the area.",
+            "ja": "その地域で大きな地震が起きた。"
+          },
+          {
+            "label": "自動詞 take place",
+            "en": "The festival takes place every August.",
+            "ja": "その祭りは毎年8月に行われる。"
+          },
+          {
+            "label": "他動詞 hold の受動態",
+            "en": "The meeting will be held next Monday.",
+            "ja": "会議は来週の月曜日に開かれる。"
+          },
+          {
+            "label": "自動詞 disappear",
+            "en": "Our cat disappeared one day.",
+            "ja": "うちのネコはある日いなくなった。"
+          }
+        ],
+        "summary": [
+          "happen・occur・take place は自動詞",
+          "自動詞は目的語がないので受動態×",
+          "「開催される」は be held（hold は他動詞）",
+          "was taken place・was happened は誤り"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "passive-14",
@@ -373,7 +784,39 @@
         "all over the world は known を説明するので is の前に置くから",
         "is known は「知っている」という能動の意味だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "be known to の to は「知識が届いている相手・範囲」を表し、行為者を示す by とは役割が違う。知っているのは人々だが、「知る」という動作をしたわけではなく状態なので by を使わない、と説明できる。all over the world は people を後ろから修飾しているので、語順は people all over the world になる。",
+        "uses": [
+          {
+            "label": "be known for",
+            "en": "The singer is known for her powerful voice.",
+            "ja": "その歌手は力強い歌声で知られている。"
+          },
+          {
+            "label": "be known as",
+            "en": "She is known as a kind teacher.",
+            "ja": "彼女は親切な先生として知られている。"
+          },
+          {
+            "label": "be unknown to",
+            "en": "The cause of the fire is still unknown to us.",
+            "ja": "火事の原因はまだ私たちには分かっていない。"
+          },
+          {
+            "label": "be familiar to",
+            "en": "This song is familiar to many Japanese people.",
+            "ja": "この歌は多くの日本人になじみがある。"
+          }
+        ],
+        "summary": [
+          "be known to 人 ＝ 人に知られている",
+          "to は「知られている範囲・相手」",
+          "all over the world は people を修飾",
+          "for（理由）・as（資格）と区別"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "passive-15",
@@ -396,7 +839,39 @@
         "城が建てたのは過去なので、having built で表すから",
         "have been は現在完了なので、城が今も残っていると示すから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "to do は述語動詞と同じ時、to have p.p. は述語動詞より前の時を表す（完了不定詞）。ここは「言われている（今）」と「建てられた（500年前）」で時がずれ、しかも城は建てられる側なので to have been built。It is said that 節の時制で判断でき、that 節が現在なら to be、過去なら to have been となる。",
+        "uses": [
+          {
+            "label": "It is said that ～",
+            "en": "It is said that the castle was built about 500 years ago.",
+            "ja": "その城は約500年前に建てられたと言われている。"
+          },
+          {
+            "label": "時のずれなし to be",
+            "en": "He is said to be the best player on the team.",
+            "ja": "彼はチームで一番の選手だと言われている。"
+          },
+          {
+            "label": "be believed to have p.p.",
+            "en": "The fire is believed to have started in the kitchen.",
+            "ja": "火事は台所から出たと考えられている。"
+          },
+          {
+            "label": "seem to have p.p.",
+            "en": "She seems to have lost weight.",
+            "ja": "彼女はやせたようだ。"
+          }
+        ],
+        "summary": [
+          "S is said to do ＝ S は～すると言われる",
+          "時がずれる → to have p.p.（完了不定詞）",
+          "受け身＋時のずれ → to have been p.p.",
+          "It is said that S＋過去形 と書きかえ"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "passive-16",
@@ -419,7 +894,39 @@
         "had が過去形なので、後ろも過去形の stolen にそろえるから",
         "かばんは「盗まれる」側なので、have O の後は過去分詞だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "have O p.p. は「O が～された状態を持つ」で、主語にとって迷惑なら「O を～される（被害）」、望んだことなら「O を～してもらう（使役）」になる。「かばんを盗まれた」を She was stolen her bag. とするのは誤りで、steal は物を目的語にとるので人を主語にした受動態は作れない。人を主語にするなら rob を使い、She was robbed of her bag. となる。",
+        "uses": [
+          {
+            "label": "使役（～してもらう）",
+            "en": "I had my hair cut yesterday.",
+            "ja": "昨日髪を切ってもらった。"
+          },
+          {
+            "label": "get O p.p.",
+            "en": "I got my bike fixed at the shop.",
+            "ja": "店で自転車を直してもらった。"
+          },
+          {
+            "label": "rob 人 of 物 の受動態",
+            "en": "She was robbed of her bag on the train.",
+            "ja": "彼女は電車でかばんを奪われた。"
+          },
+          {
+            "label": "have O 原形",
+            "en": "I had my brother carry the boxes.",
+            "ja": "弟に箱を運んでもらった。"
+          }
+        ],
+        "summary": [
+          "have O p.p. ＝ O を～される（被害）",
+          "同じ形で「O を～してもらう」（使役）も",
+          "人が主語の She was stolen ～ は×",
+          "rob なら She was robbed of her bag"
+        ],
+        "section": null
+      }
     },
     {
       "id": "passive-17",
@@ -443,7 +950,39 @@
         "will close は時制の一致で would close にするから",
         "that は関係代名詞で、the shop を先行詞にしているから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "say は that 節を目的語にとるので、People say that ～ を受動態にすると that 節が主語になるが、長い主語を避けて形式主語 It を置き It is said that ～ とする。The rumor を主語にすると「うわさが言われている」となり、that 節の居場所がなくなる。うわさを主語にしたいなら There is a rumor that ～ を使う。",
+        "uses": [
+          {
+            "label": "S is said to do",
+            "en": "The shop is said to close next month.",
+            "ja": "その店は来月閉店すると言われている。"
+          },
+          {
+            "label": "It is thought that",
+            "en": "It is thought that the plan will fail.",
+            "ja": "その計画は失敗すると考えられている。"
+          },
+          {
+            "label": "It is reported that",
+            "en": "It is reported that the singer will visit Japan next year.",
+            "ja": "その歌手は来年来日すると報じられている。"
+          },
+          {
+            "label": "There is a rumor that",
+            "en": "There is a rumor that the shop will close next month.",
+            "ja": "その店が来月閉店するといううわさがある。"
+          }
+        ],
+        "summary": [
+          "It is said that ～ ＝ ～と言われている",
+          "It は形式主語、中身は that 節",
+          "S is said to do に書きかえられる",
+          "うわさなら There is a rumor that ～"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "passive-18",
@@ -472,7 +1011,34 @@
         "take care of をカタマリとし、of を残して進行形の受動態にするから",
         "受動態では行為者の by の後に of を置くから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "組み立ては、能動態 Her grandmother is taking care of the baby. の目的語 the baby を主語にし、進行形の受動態 is being ＋過去分詞に take care of をカタマリのまま入れる。of by と前置詞が並ぶのは正しい形。並べかえ問題では、being の位置と of の置き忘れが失点しやすいポイント。",
+        "uses": [
+          {
+            "label": "能動態",
+            "en": "Her grandmother is taking care of the baby.",
+            "ja": "祖母が赤ちゃんの面倒を見ている。"
+          },
+          {
+            "label": "現在完了の受動態",
+            "en": "The baby has been taken care of by her grandmother since May.",
+            "ja": "赤ちゃんは5月から祖母に面倒を見てもらっている。"
+          },
+          {
+            "label": "look after の受動態",
+            "en": "The dog is looked after by my neighbor while I'm away.",
+            "ja": "私の留守中、犬は隣人に世話をしてもらっている。"
+          }
+        ],
+        "summary": [
+          "take care of はカタマリで1つの他動詞",
+          "進行形の受動態 ＝ be being p.p.",
+          "of by と前置詞が並んでも正しい",
+          "look after も同じ（be looked after）"
+        ],
+        "section": 3
+      }
     }
   ]
 }

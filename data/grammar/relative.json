@@ -64,7 +64,33 @@
         "「カナダに住む友達の」と所有を表すので whose だから",
         "「〜すること」を表す what で後ろをまとめるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "関係代名詞は「接続詞＋代名詞」の役目を1語でしている。I have a friend. ＋ He lives in Canada. の He が who に変わって2文がつながる、と元の2文に分けて見せると仕組みが伝わりやすい。空所の後ろが動詞で始まっていれば主語が欠けている＝主格、と判断できる。",
+        "uses": [
+          {
+            "label": "主格 which（物）",
+            "en": "I bought a bag which has many pockets.",
+            "ja": "ポケットがたくさんあるかばんを買った。"
+          },
+          {
+            "label": "主格 that",
+            "en": "Is there anyone that can speak Chinese?",
+            "ja": "中国語を話せる人はいますか。"
+          },
+          {
+            "label": "目的格 who(m)",
+            "en": "The man (whom) I met yesterday was very kind.",
+            "ja": "昨日会った男性はとても親切だった。"
+          }
+        ],
+        "summary": [
+          "先行詞が人＋後ろに主語がない→ who",
+          "空所の直後が動詞→主格",
+          "物なら which、どちらにも that"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "relative-02",
@@ -87,7 +113,33 @@
         "先行詞が物なので、主格の関係代名詞 which を使うから",
         "先行詞が物で、bought の目的語が欠けているので which だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "関係代名詞の後ろは、主語か目的語が1つ欠けた「不完全な文」になる。I bought ( ) at the station で bought の目的語がないので目的格。先行詞が物なので which（または that、省略も可）。場所の話でも where にしないことが、この単元最大のポイント。",
+        "uses": [
+          {
+            "label": "目的格の省略",
+            "en": "This is the book I bought yesterday.",
+            "ja": "これは私が昨日買った本だ。"
+          },
+          {
+            "label": "前置詞＋which",
+            "en": "This is the town in which I grew up.",
+            "ja": "ここは私が育った町だ。"
+          },
+          {
+            "label": "主格 which",
+            "en": "The train which leaves at seven is an express.",
+            "ja": "7時に出る電車は急行だ。"
+          }
+        ],
+        "summary": [
+          "後ろの文の目的語がない→目的格",
+          "物なら which / that（省略可）",
+          "後ろが完全な文なら関係副詞"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "relative-03",
@@ -110,7 +162,33 @@
         "「女の子の父親」という所有の関係なので whose だから",
         "先行詞が人なので、人だけに使う whose を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "whose は「その〜の」という所有を表し、必ず直後に名詞が来る（whose father）。元の2文 I know a girl. ＋ Her father is a famous singer. の Her が whose に変わったと考える。先行詞が物でも whose を使えるので、「空所の直後が冠詞のない名詞」なら whose を疑うとよい。",
+        "uses": [
+          {
+            "label": "物が先行詞の whose",
+            "en": "I live in a house whose roof is red.",
+            "ja": "私は屋根が赤い家に住んでいる。"
+          },
+          {
+            "label": "of which で表す",
+            "en": "I live in a house the roof of which is red.",
+            "ja": "私は屋根が赤い家に住んでいる。"
+          },
+          {
+            "label": "whose＋名詞が目的語",
+            "en": "She is the writer whose novel I read last week.",
+            "ja": "彼女は、私が先週その小説を読んだ作家だ。"
+          }
+        ],
+        "summary": [
+          "whose＋名詞＝その〜の（所有）",
+          "空所の直後に冠詞のない名詞→ whose",
+          "先行詞が人でも物でも whose"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "relative-04",
@@ -133,7 +211,38 @@
         "先行詞がなくても、物を表すなら Which でよいから",
         "he が人なので、人を表す Who を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "what は先行詞を自分の中に含み、「〜すること・もの」（＝ the thing(s) which）という名詞のカタマリを作る。だから what の前に名詞（先行詞）はない。後ろは不完全な文で、接続詞 that（後ろは完全な文）とはここで見分ける。文頭の空所で、動詞 was の前までが主語になるなら what を考える。",
+        "uses": [
+          {
+            "label": "目的語になる what 節",
+            "en": "I can't believe what I heard.",
+            "ja": "聞いたことが信じられない。"
+          },
+          {
+            "label": "補語になる what 節",
+            "en": "This is exactly what I wanted.",
+            "ja": "これはまさに私が欲しかったものだ。"
+          },
+          {
+            "label": "what is more（さらに）",
+            "en": "The hotel was clean, and what is more, it was cheap.",
+            "ja": "そのホテルは清潔で、さらに安かった。"
+          },
+          {
+            "label": "接続詞 that との比較",
+            "en": "That he told a lie was clear to everyone.",
+            "ja": "彼がうそをついたことは誰の目にも明らかだった。"
+          }
+        ],
+        "summary": [
+          "what＝the thing which（先行詞を含む）",
+          "what の前に名詞はない",
+          "what＋不完全な文／that＋完全な文"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "relative-05",
@@ -156,7 +265,33 @@
         "先行詞が場所を表すときは、必ず where を使うから",
         "父が生まれた話なので、人を表す who を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "関係副詞は後ろの文の中で「場所や時を表す副詞」の代わりをする。副詞は文に必須ではないので、後ろは完全な文になる。where は in which / at which と書きかえられる。先行詞が場所だから where、ではなく「後ろが完全な文か」で判断するのが鉄則。",
+        "uses": [
+          {
+            "label": "関係副詞 when",
+            "en": "I remember the day when we first met.",
+            "ja": "初めて会った日を覚えている。"
+          },
+          {
+            "label": "前置詞＋which",
+            "en": "This is the town in which my father was born.",
+            "ja": "ここは父が生まれた町だ。"
+          },
+          {
+            "label": "先行詞の省略",
+            "en": "This is where my father was born.",
+            "ja": "ここが父の生まれた場所だ。"
+          }
+        ],
+        "summary": [
+          "場所の先行詞＋完全な文→ where",
+          "where ＝ in which / at which",
+          "先行詞が場所でも不完全な文なら which"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "relative-06",
@@ -186,7 +321,33 @@
         "目的格の関係代名詞が省略され、名詞の後に S＋V が続くから",
         "関係代名詞は省略できないので、I は文頭に置くから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "目的格の関係代名詞は省略できる。見抜き方は「名詞の直後に主語＋動詞が続く」こと（the bag I have wanted）。日本語の「私が欲しかったかばん」と語順が逆になるので、整序問題では名詞を先に置き、その後に説明の文を続ける。主格の関係代名詞は省略できない点も確認しておく。",
+        "uses": [
+          {
+            "label": "前置詞が文末に残る省略",
+            "en": "This is the friend I often talk about.",
+            "ja": "これは私がよく話題にする友達だ。"
+          },
+          {
+            "label": "that を使う場合",
+            "en": "He is the only person that knows the truth.",
+            "ja": "彼は真実を知っている唯一の人だ。"
+          },
+          {
+            "label": "主格は省略できない",
+            "en": "I have a friend who speaks French.",
+            "ja": "フランス語を話す友達がいる。"
+          }
+        ],
+        "summary": [
+          "目的格の関係代名詞は省略できる",
+          "名詞＋主語＋動詞→間に関係代名詞",
+          "主格は省略できない"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "relative-07",
@@ -209,7 +370,33 @@
         "forty years ago という時の表現があるので when を使うから",
         "built の目的語が欠けた不完全な文なので、関係代名詞 which だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "built は他動詞で「何を」建てたかが必要。後ろの文で built の目的語が欠けているので関係代名詞 which。先行詞が house（場所）でも、後ろが不完全な文なら where は使えない。where は「〜で」という副詞の代わりなので、後ろには主語も目的語もそろった完全な文が必要。",
+        "uses": [
+          {
+            "label": "後ろが完全な文→ where",
+            "en": "This is the house where my grandfather lived.",
+            "ja": "これは祖父が住んでいた家だ。"
+          },
+          {
+            "label": "前置詞＋which",
+            "en": "This is the house in which my grandfather lived.",
+            "ja": "これは祖父が住んでいた家だ。"
+          },
+          {
+            "label": "which＋前置詞（文末）",
+            "en": "This is the house which my grandfather lived in.",
+            "ja": "これは祖父が住んでいた家だ。"
+          }
+        ],
+        "summary": [
+          "後ろが不完全な文→関係代名詞",
+          "後ろが完全な文→関係副詞",
+          "先行詞が場所でも where とは限らない"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "relative-08",
@@ -232,7 +419,38 @@
         "「理由」を表す名詞節を作るには what を使うから",
         "「どのように休んだか」を尋ねるので how を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "the reason の後は関係副詞 why。why は for which と同じで、後ろは完全な文になる。the reason why の the reason か why のどちらかは省略してよく、That is why 〜（そういうわけで〜）は頻出表現。That is because 〜（それは〜だからだ）との違いも合わせて押さえておく。",
+        "uses": [
+          {
+            "label": "for which",
+            "en": "Tell me the reason for which you were late.",
+            "ja": "遅れた理由を教えて。"
+          },
+          {
+            "label": "That is why（結果）",
+            "en": "I missed the bus. That is why I was late.",
+            "ja": "バスに乗り遅れた。だから遅刻したのだ。"
+          },
+          {
+            "label": "That is because（原因）",
+            "en": "I was late. That is because I missed the bus.",
+            "ja": "遅刻した。それはバスに乗り遅れたからだ。"
+          },
+          {
+            "label": "関係副詞 how",
+            "en": "This is how I learned to swim.",
+            "ja": "このようにして私は泳げるようになった。"
+          }
+        ],
+        "summary": [
+          "the reason＋完全な文→ why",
+          "why ＝ for which",
+          "That is why 結果／That is because 原因"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "relative-09",
@@ -255,7 +473,33 @@
         "非制限用法で、前の文の内容全体を受けるので which だから",
         "先行詞 a ghost は物なので、which を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "非制限用法の which は、直前の名詞だけでなく前の文の内容全体を受けられる。「彼が幽霊を見たと言ったこと」を which で受け、「そしてそれを誰も信じなかった」と前から訳すと自然。非制限用法（コンマの後）では that は使えないので、コンマを見たら that をまず消す。",
+        "uses": [
+          {
+            "label": "非制限用法 who",
+            "en": "I have two sisters, who live in Tokyo.",
+            "ja": "私には姉が2人いて、2人とも東京に住んでいる。"
+          },
+          {
+            "label": "非制限用法 where",
+            "en": "We visited Kyoto, where we saw many temples.",
+            "ja": "私たちは京都を訪れ、そこで多くの寺を見た。"
+          },
+          {
+            "label": "非制限用法 which（名詞を受ける）",
+            "en": "He gave me a watch, which was made in Switzerland.",
+            "ja": "彼は腕時計をくれたが、それはスイス製だった。"
+          }
+        ],
+        "summary": [
+          "コンマ＋which＝前の文の内容も受けられる",
+          "非制限用法に that は使えない",
+          "前から「そしてそれは〜」と訳す"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "relative-10",
@@ -278,7 +522,33 @@
         "前置詞の後の関係代名詞は、人でも物でも which だから",
         "are の主語の位置なので、主格の who を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "コンマの後で2つの節をつなぐには、接続詞か関係詞が必要。both of them は代名詞なのでつなぐ力がなく、both of whom なら関係代名詞がつなぎの役目をする。前置詞 of の後なので目的格 whom（物なら which）。all / some / none / most / one of whom / which も同じ形。",
+        "uses": [
+          {
+            "label": "all of which（物）",
+            "en": "She has three cats, all of which are white.",
+            "ja": "彼女は猫を3匹飼っていて、すべて白い。"
+          },
+          {
+            "label": "none of whom",
+            "en": "I invited ten friends, none of whom came.",
+            "ja": "友達を10人招待したが、誰も来なかった。"
+          },
+          {
+            "label": "接続詞＋them で書きかえ",
+            "en": "Ms. Tanaka has two sons, and both of them are doctors.",
+            "ja": "田中さんには息子が2人いて、2人とも医者だ。"
+          }
+        ],
+        "summary": [
+          "数量表現＋of whom（人）/ of which（物）",
+          "them だと2文をつなげない",
+          "＝ and＋数量表現＋of them"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "relative-11",
@@ -301,7 +571,33 @@
         "先行詞 the way は物なので、which を使うから",
         "「彼が解いたこと」をまとめるので what を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "方法を表す the way と how は一緒に使わない（×the way how）。「〜する方法」は the way だけ、how だけ、the way that / the way in which のどれかで表す。solved the problem は完全な文なので which 単独は入らず、前置詞を付けた in which なら入る。",
+        "uses": [
+          {
+            "label": "how だけ",
+            "en": "That's not how he solved the problem.",
+            "ja": "それは彼がその問題を解いたやり方ではない。"
+          },
+          {
+            "label": "the way だけ",
+            "en": "I like the way she speaks.",
+            "ja": "私は彼女の話し方が好きだ。"
+          },
+          {
+            "label": "the way that",
+            "en": "That's the way that I learned English.",
+            "ja": "そうやって私は英語を学んだ。"
+          }
+        ],
+        "summary": [
+          "×the way how（並べて使わない）",
+          "the way / how / the way in which",
+          "完全な文の前の which には前置詞が要る"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "relative-12",
@@ -324,7 +620,38 @@
         "「どんなに〜しても」という譲歩なので However を使うから",
         "人を表し comes の主語になるので、主格の Whoever だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "whoever は「〜する人は誰でも」（＝ anyone who）で、whoever の節全体が名詞のカタマリとして文の主語になる。節の中で comes の主語の働きをしているので主格の whoever。複合関係詞は「名詞節（〜は誰でも）」と「譲歩（誰が〜しても）」の2つの使い方があり、文中の役割で見分ける。",
+        "uses": [
+          {
+            "label": "whoever（譲歩）",
+            "en": "Whoever calls, tell them I'm out.",
+            "ja": "誰が電話してきても、留守だと言って。"
+          },
+          {
+            "label": "whatever（名詞節）",
+            "en": "You can eat whatever you like.",
+            "ja": "好きなものを何でも食べていいよ。"
+          },
+          {
+            "label": "whichever",
+            "en": "Take whichever seat you want.",
+            "ja": "どれでも好きな席に座ってください。"
+          },
+          {
+            "label": "wherever",
+            "en": "My dog follows me wherever I go.",
+            "ja": "私の犬はどこへでも私についてくる。"
+          }
+        ],
+        "summary": [
+          "whoever＝anyone who（〜する人は誰でも）",
+          "節の中の役割で格を決める",
+          "譲歩：誰が〜しても＝no matter who"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "relative-13",
@@ -348,7 +675,33 @@
         "comfortable は人の気持ちなので、ホテルには使えないから",
         "stay は自動詞で後ろが完全な文なので、which ではなく where だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "stay は自動詞で「〜に滞在する」には stay at / in が必要。we stayed で文が完成しているので、関係副詞 where（＝ at which）を使う。which を残すなら which we stayed at と前置詞が要る。「後ろの動詞が自動詞か他動詞か」を確かめるのが、関係代名詞と関係副詞を見分ける近道。",
+        "uses": [
+          {
+            "label": "前置詞＋which",
+            "en": "The hotel at which we stayed was very comfortable.",
+            "ja": "私たちが泊まったホテルはとても快適だった。"
+          },
+          {
+            "label": "which＋前置詞（文末）",
+            "en": "The hotel which we stayed at was very comfortable.",
+            "ja": "私たちが泊まったホテルはとても快適だった。"
+          },
+          {
+            "label": "他動詞なら which",
+            "en": "The hotel which we booked online was very comfortable.",
+            "ja": "ネットで予約したホテルはとても快適だった。"
+          }
+        ],
+        "summary": [
+          "自動詞 stay で文が完成→ where",
+          "＝ at which / which 〜 at",
+          "他動詞（book 等）なら which"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "relative-14",
@@ -378,7 +731,33 @@
         "that は関係代名詞で、more practice を説明するから",
         "what と that はどちらも「〜ということ」で入れ替えられるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "What I want to say は「私が言いたいこと」という名詞のカタマリで、文の主語になっている。is の後の that 節は「〜ということ」で補語。what の後は say の目的語が欠けた不完全な文、that の後は完全な文、という対比がこの1文で確認できる良い例。",
+        "uses": [
+          {
+            "label": "what 節が目的語",
+            "en": "I'll tell you what I saw yesterday.",
+            "ja": "昨日見たことを話そう。"
+          },
+          {
+            "label": "The thing which で書きかえ",
+            "en": "The thing which I want to say is that you need more practice.",
+            "ja": "私が言いたいのは、あなたにはもっと練習が必要だということだ。"
+          },
+          {
+            "label": "what is called（いわゆる）",
+            "en": "He is what is called a walking dictionary.",
+            "ja": "彼はいわゆる生き字引だ。"
+          }
+        ],
+        "summary": [
+          "What S＋V ＝ S が〜すること（主語）",
+          "what の後は不完全／that の後は完全",
+          "What I want to say is that 〜"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "relative-15",
@@ -401,7 +780,33 @@
         "no longer の後は「〜ということ」を表す接続詞 that だから",
         "先行詞がないので、物を表す which を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "what he was は「昔の彼（の姿・人柄）」、what he is は「今の彼」。what が was / is の補語の代わりをしていて、「彼がそうであったもの」が直訳。no longer what he was は「もはや昔の彼ではない」という頻出表現。what he has（彼の財産）と対比させる文もよく出る。",
+        "uses": [
+          {
+            "label": "what S is（今の〜）",
+            "en": "My parents made me what I am today.",
+            "ja": "今の私があるのは両親のおかげだ。"
+          },
+          {
+            "label": "what S used to be",
+            "en": "The town is not what it used to be.",
+            "ja": "その町は昔の面影がない。"
+          },
+          {
+            "label": "what S is と what S has",
+            "en": "A person's worth lies in what they are, not in what they have.",
+            "ja": "人の価値は財産ではなく人柄にある。"
+          }
+        ],
+        "summary": [
+          "what S was / used to be＝昔の S",
+          "what S is＝今の S（人柄）",
+          "no longer what he was＝もはや昔の彼ではない"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "relative-16",
@@ -424,7 +829,33 @@
         "後ろに副詞 hard が続く譲歩は However で表すから",
         "「いつ挑戦しても」という意味なので Whenever を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "however は直後に形容詞・副詞を置き、「however＋形容詞・副詞＋S＋V」で「どんなに〜でも」という譲歩を表す（＝ no matter how）。However hard you may try の語順がポイントで、hard を後ろに回さない。may は譲歩の文でよく使われるが、なくても意味は同じ。",
+        "uses": [
+          {
+            "label": "no matter how で書きかえ",
+            "en": "No matter how hard you try, you can't master a language in a month.",
+            "ja": "どんなに努力しても、1か月で言語を習得することはできない。"
+          },
+          {
+            "label": "however＋形容詞",
+            "en": "However tired you are, you must finish this.",
+            "ja": "どんなに疲れていても、これは終わらせなければならない。"
+          },
+          {
+            "label": "whatever（譲歩）",
+            "en": "Whatever happens, I will support you.",
+            "ja": "何が起きても、あなたを支える。"
+          }
+        ],
+        "summary": [
+          "however＋形容詞・副詞＋S＋V＝どんなに〜でも",
+          "＝ no matter how",
+          "However hard の語順を崩さない"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "relative-17",
@@ -448,7 +879,33 @@
         "I thought の後は過去完了にするので、was が誤りだから",
         "「私たち全員」は all us で表すので、all of us が誤りだから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "関係詞の直後に I thought / I believe などが挟まる形では、それをカッコに入れて外すと格が分かる。The man ( ) was honest となり、was の主語が欠けているので主格 who。I thought の目的語だと勘違いして whom を選ぶのが典型的な誤り。元の文 I thought (that) he was honest. の he が who になった、と説明するとよい。",
+        "uses": [
+          {
+            "label": "I believe が挟まる形",
+            "en": "She is the person who I believe will win the race.",
+            "ja": "彼女はレースに勝つと私が信じている人だ。"
+          },
+          {
+            "label": "目的格の場合",
+            "en": "He is the man whom I thought you wanted to meet.",
+            "ja": "彼は、あなたが会いたがっていると私が思っていた人だ。"
+          },
+          {
+            "label": "関係代名詞 as",
+            "en": "This is the same watch as I lost last week.",
+            "ja": "これは先週なくしたのと同じ種類の腕時計だ。"
+          }
+        ],
+        "summary": [
+          "I thought 等をカッコに入れて外す",
+          "後ろの動詞の主語なら主格 who",
+          "×whom（I thought の目的語ではない）"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "relative-18",
@@ -478,7 +935,33 @@
         "to a musician は「音楽家になるために」という目的の不定詞だから",
         "what の前には先行詞が必要なので、musician を先行詞にするから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "A is to B what C is to D は「A と B の関係は C と D の関係と同じ」という what の慣用表現。what C is to D が is の補語で、「C が D にとってのもの」が直訳。日本語にするときは「練習と音楽家の関係は…」と関係を並べて訳すと自然。C is to D の部分が文頭に来る語順もある。",
+        "uses": [
+          {
+            "label": "文頭に置く語順",
+            "en": "What training is to an athlete, practice is to a musician.",
+            "ja": "トレーニングとスポーツ選手の関係は、練習と音楽家の関係と同じだ。"
+          },
+          {
+            "label": "同じ内容を別の語で",
+            "en": "Reading is to the mind what exercise is to the body.",
+            "ja": "読書と心の関係は、運動と体の関係と同じだ。"
+          },
+          {
+            "label": "what is better（さらによいことに）",
+            "en": "The food was good, and what is better, it was cheap.",
+            "ja": "料理はおいしく、さらによいことに安かった。"
+          }
+        ],
+        "summary": [
+          "A is to B what C is to D",
+          "＝ AとBの関係はCとDの関係と同じ",
+          "what C is to D が補語"
+        ],
+        "section": 2
+      }
     }
   ]
 }

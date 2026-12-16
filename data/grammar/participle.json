@@ -64,7 +64,33 @@
         "名詞の前には、形容詞として動詞の原形を置けるから",
         "the baby に合わせて、三単現の sleeps で修飾するから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "名詞を修飾する分詞は「その名詞を主語にして文を作る」と判断できる。The baby is sleeping. と言えるので現在分詞。sleep は自動詞なので「眠られる」という受け身はなく、slept が名詞を修飾することはない。自動詞の過去分詞は fallen leaves（落ち葉）のように「〜してしまった」という完了の意味になる。",
+        "uses": [
+          {
+            "label": "後ろから修飾する現在分詞",
+            "en": "The baby sleeping on the sofa is my niece.",
+            "ja": "ソファで眠っている赤ちゃんは私のめいだ。"
+          },
+          {
+            "label": "自動詞の過去分詞（完了）",
+            "en": "The street was covered with fallen leaves.",
+            "ja": "通りは落ち葉で覆われていた。"
+          },
+          {
+            "label": "後ろから修飾する過去分詞",
+            "en": "I have a bag made in Italy.",
+            "ja": "イタリア製のかばんを持っている。"
+          }
+        ],
+        "summary": [
+          "名詞が「する」側→現在分詞（-ing）",
+          "分詞1語なら名詞の前に置く",
+          "自動詞の過去分詞＝完了（fallen leaves）"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "participle-02",
@@ -87,7 +113,33 @@
         "車は人に「使われた」側なので、過去分詞で修飾するから",
         "名詞の前は原形 use で「使う車」を表せるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "car と use の関係を文にすると The car was used.（車は使われた）なので過去分詞。a used car は「中古車」として定着した表現でもある。現在分詞か過去分詞かは「名詞がその動作をする側か、される側か」の一点で決まるので、まず名詞を主語にした文を作らせるのが指導のコツ。",
+        "uses": [
+          {
+            "label": "現在分詞（能動）",
+            "en": "A barking dog kept me awake all night.",
+            "ja": "ほえる犬のせいで一晩中眠れなかった。"
+          },
+          {
+            "label": "過去分詞（受動）",
+            "en": "Be careful of the broken glass.",
+            "ja": "割れたガラスに気をつけて。"
+          },
+          {
+            "label": "後ろから修飾する過去分詞",
+            "en": "English is a language spoken in many countries.",
+            "ja": "英語は多くの国で話されている言語だ。"
+          }
+        ],
+        "summary": [
+          "名詞が「される」側→過去分詞",
+          "a used car＝中古車（使われた車）",
+          "名詞を主語にした文で能動か受動か判断"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "participle-03",
@@ -110,7 +162,33 @@
         "「話すための女の子」という形容詞的用法の to talk だから",
         "主語が The girl なので、三単現の talks を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "分詞が with Ken over there のような語句を伴って2語以上になると、名詞の後ろに置く。これは「長い説明は後ろ」という英語の原則どおり。後ろに置かれた分詞は「関係代名詞＋be動詞」が省略された形と考えられ、The girl (who is) talking with Ken と書きかえると能動か受動かも確かめられる。",
+        "uses": [
+          {
+            "label": "1語なら前から修飾",
+            "en": "Look at that smiling girl.",
+            "ja": "あのほほえんでいる女の子を見て。"
+          },
+          {
+            "label": "関係代名詞で書きかえ",
+            "en": "The girl who is talking with Ken is my cousin.",
+            "ja": "ケンと話している女の子は私のいとこだ。"
+          },
+          {
+            "label": "過去分詞の後置修飾",
+            "en": "The pictures taken by my father are on the wall.",
+            "ja": "父が撮った写真が壁に飾ってある。"
+          }
+        ],
+        "summary": [
+          "分詞＋語句（2語以上）→名詞の後ろ",
+          "＝関係代名詞＋be動詞の省略",
+          "名詞が「する」側なので talking"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "participle-04",
@@ -133,7 +211,38 @@
         "主語が The movie なので、三単現の bores を使うから",
         "映画は人を退屈「させる」側なので boring を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "bore はもともと「（人を）退屈させる」という他動詞。だから退屈させる側（映画・授業）は boring、させられる側（人）は bored になる。日本語では「私は退屈した」と能動的に言うので生徒は混乱しやすい。動詞の元の意味「〜させる」に戻して考えると判断がぶれない。",
+        "uses": [
+          {
+            "label": "させられる側（人）",
+            "en": "I was bored during the long meeting.",
+            "ja": "長い会議の間、退屈していた。"
+          },
+          {
+            "label": "interesting / interested",
+            "en": "The story was interesting, so I was interested in the writer.",
+            "ja": "話がおもしろかったので、作者に興味を持った。"
+          },
+          {
+            "label": "disappointed",
+            "en": "We were disappointed with the result.",
+            "ja": "私たちはその結果にがっかりした。"
+          },
+          {
+            "label": "人でも「させる」側",
+            "en": "He is a boring speaker.",
+            "ja": "彼は話のつまらない人だ。"
+          }
+        ],
+        "summary": [
+          "感情の動詞は「〜させる」が元の意味",
+          "させる側（物・事）→ -ing",
+          "させられる側（人）→ 過去分詞"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "participle-05",
@@ -156,7 +265,33 @@
         "主語が This なので、三単現の writes を使うから",
         "手紙は「書かれた」側なので、過去分詞で後ろから修飾するから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "letter と write の関係は The letter was written.（手紙は書かれた）なので過去分詞。written in English by a student from Brazil と語句が続くので、名詞の後ろに置く。後ろに by＋人があるのは受け身のサインで、過去分詞を選ぶ大きな手がかりになる。",
+        "uses": [
+          {
+            "label": "現在分詞の後置修飾",
+            "en": "The student writing on the board is Ken.",
+            "ja": "黒板に書いている生徒はケンだ。"
+          },
+          {
+            "label": "関係代名詞で書きかえ",
+            "en": "This is a letter which was written by a student from Brazil.",
+            "ja": "これはブラジル出身の生徒が書いた手紙だ。"
+          },
+          {
+            "label": "前から修飾する過去分詞",
+            "en": "Please send us a written report.",
+            "ja": "書面の報告書を送ってください。"
+          }
+        ],
+        "summary": [
+          "名詞が「される」側→過去分詞",
+          "by＋人 があれば受け身のサイン",
+          "語句を伴うので名詞の後ろに置く"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "participle-06",
@@ -183,7 +318,33 @@
         "Who is standing で進行形の疑問文を作るから",
         "standing by the window は文末に置く分詞構文だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "man と stand の関係は The man is standing.（男性が立っている）なので現在分詞。by the window を伴うので名詞の後ろに置く。疑問文 Who is the man …? の中でも、the man standing by the window が1つの大きな名詞のカタマリとして動くことを確認させると、整序問題で迷わなくなる。",
+        "uses": [
+          {
+            "label": "過去分詞の後置修飾",
+            "en": "The window broken by the storm hasn't been fixed yet.",
+            "ja": "嵐で割れた窓はまだ直されていない。"
+          },
+          {
+            "label": "前から修飾する現在分詞",
+            "en": "Don't wake up the sleeping cat.",
+            "ja": "眠っている猫を起こさないで。"
+          },
+          {
+            "label": "SVC の分詞",
+            "en": "She stood waiting for the bus.",
+            "ja": "彼女はバスを待ちながら立っていた。"
+          }
+        ],
+        "summary": [
+          "名詞＋-ing＋語句＝〜している名詞",
+          "名詞と分詞で1つの名詞のカタマリ",
+          "the man standing 〜 ＝ who is standing"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "participle-07",
@@ -206,7 +367,38 @@
         "自転車は「修理される」側なので have＋O＋過去分詞を使うから",
         "昨日の出来事なので、過去形の repaired を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "have＋O＋過去分詞は、O と過去分詞の間に「O が〜される」という受け身の関係がある（My bike was repaired.）。自分でしたのではなく、お店などにしてもらった（使役）か、嫌なことをされた（被害）かは文脈で判断する。O が人で、その人が動作をするなら have＋人＋原形になる。",
+        "uses": [
+          {
+            "label": "被害の have＋O＋過去分詞",
+            "en": "I had my wallet stolen on the train.",
+            "ja": "電車で財布を盗まれた。"
+          },
+          {
+            "label": "get＋O＋過去分詞",
+            "en": "I got my hair cut yesterday.",
+            "ja": "昨日髪を切ってもらった。"
+          },
+          {
+            "label": "have＋人＋原形",
+            "en": "I had my brother fix my bike.",
+            "ja": "兄に自転車を直してもらった。"
+          },
+          {
+            "label": "make oneself understood",
+            "en": "I couldn't make myself understood in English.",
+            "ja": "英語で自分の言いたいことが通じなかった。"
+          }
+        ],
+        "summary": [
+          "have＋O＋過去分詞＝O を〜してもらう／される",
+          "O と過去分詞は受け身の関係",
+          "人に〜させる：have＋人＋原形"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "participle-08",
@@ -229,7 +421,38 @@
         "使役動詞と同じく、keep＋O＋原形の形をとるから",
         "keep は O の後に to不定詞をとる動詞だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "keep＋O＋分詞は「O を〜の状態にしておく」。O と分詞の間に主語・述語の関係があり、you are waiting と能動なので waiting。keep you waiting は「お待たせする」の決まった言い方で、謝罪の場面でよく出る。O が「される」側なら Keep the door locked. のように過去分詞になる。",
+        "uses": [
+          {
+            "label": "keep＋O＋過去分詞",
+            "en": "Keep the door locked at night.",
+            "ja": "夜はドアに鍵をかけておきなさい。"
+          },
+          {
+            "label": "leave＋O＋-ing",
+            "en": "Don't leave the water running.",
+            "ja": "水を出しっぱなしにしないで。"
+          },
+          {
+            "label": "find＋O＋-ing",
+            "en": "I found my cat sleeping on my bed.",
+            "ja": "猫が私のベッドで寝ているのを見つけた。"
+          },
+          {
+            "label": "SVC の keep -ing",
+            "en": "He kept talking for an hour.",
+            "ja": "彼は1時間話し続けた。"
+          }
+        ],
+        "summary": [
+          "keep＋O＋-ing＝O を〜させておく",
+          "O と分詞の関係で -ing か過去分詞か",
+          "keep you waiting＝お待たせする"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "participle-09",
@@ -252,7 +475,33 @@
         "「見るために」という目的を表す不定詞だから",
         "見たのは主節より前なので、完了形の分詞構文を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "分詞構文の意味上の主語は主節の主語と同じ。ここでは our town が丘から「見られる」側なので、Being seen の Being を省略して Seen で始める。分詞構文の問題は、まず主節の主語を見つけて、その主語とカンマ前の動詞が能動か受動かを確かめるのが見抜き方。",
+        "uses": [
+          {
+            "label": "能動の分詞構文",
+            "en": "Walking along the beach, I found a beautiful shell.",
+            "ja": "浜辺を歩いていると、きれいな貝を見つけた。"
+          },
+          {
+            "label": "受動の分詞構文（理由）",
+            "en": "Written in easy English, this book is good for beginners.",
+            "ja": "やさしい英語で書かれているので、この本は初心者向けだ。"
+          },
+          {
+            "label": "接続詞で書きかえ",
+            "en": "When it is seen from the hill, our town looks like a toy town.",
+            "ja": "丘から見ると、私たちの町はおもちゃの町のように見える。"
+          }
+        ],
+        "summary": [
+          "主節の主語が「される」側→過去分詞で始める",
+          "(Being) Seen の Being は省略",
+          "まず主節の主語を見つける"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "participle-10",
@@ -275,7 +524,33 @@
         "be動詞と同じく、not は分詞の後ろに置くから",
         "分詞構文の否定は、not を分詞の直前に置くから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "分詞構文の否定は、not を分詞の直前に置いて Not -ing とする。不定詞・動名詞と同じく、not は否定したい語の前に置くのが英語の基本。分詞構文の意味は文脈で決まり、ここは「分からなかったので」という理由。Not knowing は理由を表す形として特によく使われる。",
+        "uses": [
+          {
+            "label": "Never -ing",
+            "en": "Never having been abroad, she was nervous on the plane.",
+            "ja": "一度も海外に行ったことがなかったので、彼女は機内で緊張していた。"
+          },
+          {
+            "label": "接続詞で書きかえ",
+            "en": "Because I didn't know what to do next, I asked my teacher.",
+            "ja": "次に何をすべきか分からなかったので、先生に尋ねた。"
+          },
+          {
+            "label": "付帯状況",
+            "en": "She walked home, singing her favorite song.",
+            "ja": "彼女は好きな歌を歌いながら歩いて帰った。"
+          }
+        ],
+        "summary": [
+          "分詞構文の否定：Not＋-ing",
+          "not は否定したい語の直前に置く",
+          "Not knowing 〜＝〜が分からなかったので"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "participle-11",
@@ -298,7 +573,33 @@
         "「腕を組むために」という目的を表す不定詞だから",
         "過去の出来事なので、過去形の folded を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "付帯状況の with は「with＋O＋分詞」で「O を〜した状態で」。O と分詞の間に主語・述語の関係があり、Her arms are folded.（腕が組まれている）なので過去分詞。with one's eyes closed / with one's legs crossed など体の部分はほぼ過去分詞になる。O が動作をしているなら with the engine running のように -ing。",
+        "uses": [
+          {
+            "label": "with＋O＋-ing",
+            "en": "Don't leave the car with the engine running.",
+            "ja": "エンジンをかけたまま車を離れないで。"
+          },
+          {
+            "label": "with＋O＋過去分詞（体の部分）",
+            "en": "He listened to the music with his eyes closed.",
+            "ja": "彼は目を閉じて音楽を聴いた。"
+          },
+          {
+            "label": "with＋O＋前置詞句",
+            "en": "She spoke with a smile on her face.",
+            "ja": "彼女は顔に笑みを浮かべて話した。"
+          }
+        ],
+        "summary": [
+          "with＋O＋分詞＝O を〜した状態で",
+          "O が「される」側→過去分詞",
+          "体の部分（arms, eyes, legs）は過去分詞"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "participle-12",
@@ -321,7 +622,38 @@
         "名前は「呼ばれる」側なので hear＋O＋過去分詞を使うから",
         "過去の出来事なので、過去形の called を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "知覚動詞＋O＋C の C は、O との関係で形が決まる。My name was called.（名前が呼ばれる）なので過去分詞。O が動作をする側なら原形（全体を見聞きした）か -ing（動作の途中を見聞きした）。騒がしい駅で「呼ばれるのが聞こえた」のように、O が物のときは受け身の関係になりやすい。",
+        "uses": [
+          {
+            "label": "知覚動詞＋O＋-ing",
+            "en": "I heard someone calling my name.",
+            "ja": "誰かが私の名前を呼んでいるのが聞こえた。"
+          },
+          {
+            "label": "知覚動詞＋O＋原形",
+            "en": "I saw him cross the street.",
+            "ja": "彼が通りを渡るのを見た。"
+          },
+          {
+            "label": "feel＋O＋-ing",
+            "en": "I felt the ground shaking.",
+            "ja": "地面が揺れているのを感じた。"
+          },
+          {
+            "label": "see＋O＋過去分詞",
+            "en": "We watched the old building torn down.",
+            "ja": "私たちは古い建物が取り壊されるのを見ていた。"
+          }
+        ],
+        "summary": [
+          "知覚動詞＋O＋過去分詞＝O が〜されるのを",
+          "O が「する」側→原形 / -ing",
+          "O と C の関係（能動・受動）で決める"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "participle-13",
@@ -345,7 +677,33 @@
         "知らせは人を驚かせる側なので、surprised ではなく surprising だから",
         "news は複数形なので、was ではなく were にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "surprise は「驚かせる」という他動詞。知らせは人を驚かせる側なので surprising、驚かされる人は surprised。主語が物・出来事なら -ing、人なら過去分詞、とまず主語を確認する。誤り指摘では、日本語の「驚いた」に引っぱられた surprised がよくねらわれる。",
+        "uses": [
+          {
+            "label": "人が主語（させられる側）",
+            "en": "Everyone was surprised at the news.",
+            "ja": "誰もがその知らせに驚いた。"
+          },
+          {
+            "label": "exciting / excited",
+            "en": "The game was exciting, and the fans were excited.",
+            "ja": "試合はわくわくするもので、ファンは興奮していた。"
+          },
+          {
+            "label": "名詞を修飾する -ing",
+            "en": "It was a surprising result.",
+            "ja": "それは驚くべき結果だった。"
+          }
+        ],
+        "summary": [
+          "物・出来事が主語→ surprising",
+          "人が主語→ surprised",
+          "surprise はもともと「驚かせる」"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "participle-14",
@@ -371,7 +729,33 @@
         "having finished は「終えている最中」を表す進行形だから",
         "分詞構文でも主語は省けないので、he を文頭に置くから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "完了形の分詞構文 Having done は、主節の動詞より前に起こったことを表す。宿題を終えた→テレビを見た、という時間の順番をはっきり示したいときに使う。After he had finished … を分詞構文にすると、接続詞と主語を消して had を having にした形になる。",
+        "uses": [
+          {
+            "label": "完了形の受動",
+            "en": "Having been built 300 years ago, the bridge needs repairs.",
+            "ja": "300年前に造られたので、その橋は修理が必要だ。"
+          },
+          {
+            "label": "否定の完了形",
+            "en": "Not having eaten breakfast, I was hungry before noon.",
+            "ja": "朝食を食べていなかったので、昼前にお腹がすいた。"
+          },
+          {
+            "label": "単純形（同時）",
+            "en": "Hearing the news, she began to cry.",
+            "ja": "その知らせを聞いて、彼女は泣き出した。"
+          }
+        ],
+        "summary": [
+          "Having done＝主節より前のこと",
+          "＝After S had done 〜",
+          "単純な -ing は主節と同じ時"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "participle-15",
@@ -394,7 +778,33 @@
         "主節の主語 we に合わせて、分詞構文の主語を省くから",
         "天気が「許す」側で、主語を残した独立分詞構文だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "Weather permitting は、主語 weather を残した独立分詞構文（＝ If the weather permits）。分詞構文の主語が主節の主語（we）と違うので、分詞の前に主語を残している。天気が「許す」側なので現在分詞。天気予報や行事の案内でそのまま使われる決まった言い方として覚えさせるとよい。",
+        "uses": [
+          {
+            "label": "There being 〜",
+            "en": "There being no bus, we had to walk home.",
+            "ja": "バスがなかったので、歩いて帰らなければならなかった。"
+          },
+          {
+            "label": "It being 〜",
+            "en": "It being a holiday, the streets were crowded.",
+            "ja": "休日だったので、通りは混んでいた。"
+          },
+          {
+            "label": "接続詞で書きかえ",
+            "en": "If the weather permits, we will have the sports festival tomorrow.",
+            "ja": "天気がよければ、明日体育祭を行います。"
+          }
+        ],
+        "summary": [
+          "Weather permitting＝天気がよければ",
+          "主語が主節と違う→分詞の前に残す",
+          "＝If the weather permits"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "participle-16",
@@ -417,7 +827,33 @@
         "書いたのは主節より前なので、完了形 Having written を使うから",
         "「書くために」という目的を表す不定詞だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "主節の主語 the email は「書かれた」側なので、Being written の Being を省いて Written で始める。意味は「急いで書かれたので」という理由。分詞構文の主語は主節の主語と同じ、という原則から、文頭の空所は主節の主語との関係で能動・受動を決める。",
+        "uses": [
+          {
+            "label": "能動の分詞構文（理由）",
+            "en": "Feeling tired, I went to bed early.",
+            "ja": "疲れていたので、早く寝た。"
+          },
+          {
+            "label": "受動の分詞構文（時）",
+            "en": "Left alone, the child began to cry.",
+            "ja": "1人にされると、その子は泣き出した。"
+          },
+          {
+            "label": "接続詞で書きかえ",
+            "en": "Because it was written in a hurry, the email had several mistakes.",
+            "ja": "急いで書かれたので、そのメールにはいくつか誤りがあった。"
+          }
+        ],
+        "summary": [
+          "主節の主語が「される」側→過去分詞",
+          "Being は省略されるのが普通",
+          "分詞構文の主語＝主節の主語"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "participle-17",
@@ -441,7 +877,33 @@
         "曜日の前には on が必要なので、On Sunday にするから",
         "期間を表すので、all day の前に for が必要だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "分詞構文は主節の主語と同じなら主語を消すが、違うときは分詞の前に残す（独立分詞構文）。「日曜日だった」の主語は曜日を表す it なので It being Sunday。主語を残さないと、主節の the shop が Sunday だったことになってしまう。誤り指摘では、主語の不一致（懸垂分詞）がねらわれる。",
+        "uses": [
+          {
+            "label": "天候の It",
+            "en": "It being rainy, we stayed inside all day.",
+            "ja": "雨だったので、私たちは1日中家の中にいた。"
+          },
+          {
+            "label": "There being",
+            "en": "There being nothing to do, we went home early.",
+            "ja": "することがなかったので、早く家に帰った。"
+          },
+          {
+            "label": "接続詞で書きかえ",
+            "en": "Because it was Sunday, the shop near my house was closed.",
+            "ja": "日曜日だったので、近所の店は閉まっていた。"
+          }
+        ],
+        "summary": [
+          "分詞の主語≠主節の主語→主語を残す",
+          "曜日・天候は It being 〜",
+          "主語を消すと主節の主語の意味になる"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "participle-18",
@@ -468,7 +930,38 @@
         "判断されるのは彼なので、文全体を受け身にするから",
         "judging from は主語が一致しなくてよい慣用的な分詞構文だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "judging from 〜 は「〜から判断すると」という慣用的な分詞構文。判断するのは話し手や一般の人なので、主節の主語と一致しなくてもよい特別な形。generally speaking / frankly speaking / considering 〜 なども同じ仲間で、熟語としてそのまま覚えるのが早い。",
+        "uses": [
+          {
+            "label": "generally speaking",
+            "en": "Generally speaking, Japanese trains are very punctual.",
+            "ja": "一般的に言って、日本の電車は時間に正確だ。"
+          },
+          {
+            "label": "frankly speaking",
+            "en": "Frankly speaking, I don't agree with you.",
+            "ja": "率直に言って、私はあなたに賛成しない。"
+          },
+          {
+            "label": "considering 〜",
+            "en": "Considering his age, he runs very fast.",
+            "ja": "年齢を考えると、彼は走るのがとても速い。"
+          },
+          {
+            "label": "speaking of 〜",
+            "en": "Speaking of soccer, did you watch last night's game?",
+            "ja": "サッカーと言えば、昨夜の試合を見た？"
+          }
+        ],
+        "summary": [
+          "judging from 〜＝〜から判断すると",
+          "慣用的な分詞構文は主語の一致が不要",
+          "generally / frankly speaking も同じ仲間"
+        ],
+        "section": 5
+      }
     }
   ]
 }

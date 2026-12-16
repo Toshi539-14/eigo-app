@@ -64,7 +64,39 @@
         "discuss は他動詞なので、直後に目的語 the problem を置けるから",
         "discuss は自動詞なので、about なしでも後ろに名詞を置けるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "日本語の「～について話し合う」の「について」に引きずられて about を足すのが典型的なミス。discuss・mention・marry・enter・approach・resemble は「前置詞がいりそうで要らない他動詞」としてまとめて覚えさせるとよい。ただし名詞の discussion は about をとる（a discussion about ～）ので、動詞と名詞で形が違う点も混同しやすい。",
+        "uses": [
+          {
+            "label": "他動詞 mention",
+            "en": "She didn't mention the price of the ticket.",
+            "ja": "彼女はチケットの値段には触れなかった。"
+          },
+          {
+            "label": "他動詞 marry",
+            "en": "He married a woman from Kyoto.",
+            "ja": "彼は京都出身の女性と結婚した。"
+          },
+          {
+            "label": "名詞 discussion",
+            "en": "We had a long discussion about the school trip.",
+            "ja": "私たちは修学旅行について長い話し合いをした。"
+          },
+          {
+            "label": "自動詞 talk about",
+            "en": "Let's talk about our plans for the weekend.",
+            "ja": "週末の予定について話そう。"
+          }
+        ],
+        "summary": [
+          "discuss ＝「～について話し合う」で about 不要",
+          "talk・speak は自動詞 → about が必要",
+          "名詞 discussion なら about を付けてよい",
+          "mention・marry・enter も前置詞なし"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "basics-02",
@@ -87,7 +119,39 @@
         "赤ちゃんは寝かされているので、過去分詞 laid で受け身にするから",
         "lie は「～を横たえる」という他動詞で、ing 形が lying だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "lie（自動詞）は lie-lay-lain-lying、lay（他動詞）は lay-laid-laid-laying と変化し、「lie の過去形」と「lay の原形」が同じ lay になるのが混乱のもと。見抜き方は、空所の直後に目的語（名詞）があるかどうか。あれば lay の仲間、なければ lie の仲間と判断できる。",
+        "uses": [
+          {
+            "label": "他動詞 lay（置く・寝かせる）",
+            "en": "She laid the baby gently on the bed.",
+            "ja": "彼女は赤ちゃんをそっとベッドに寝かせた。"
+          },
+          {
+            "label": "lie の過去形 lay",
+            "en": "I lay awake all night thinking about the test.",
+            "ja": "テストのことを考えて一晩中眠れずに横になっていた。"
+          },
+          {
+            "label": "lie（位置する）",
+            "en": "The village lies at the foot of the mountain.",
+            "ja": "その村は山のふもとにある。"
+          },
+          {
+            "label": "lie（うそをつく）",
+            "en": "He lied to his parents about his grades.",
+            "ja": "彼は成績について両親にうそをついた。"
+          }
+        ],
+        "summary": [
+          "lie（自）横になる：lie-lay-lain-lying",
+          "lay（他）～を置く：lay-laid-laid-laying",
+          "後ろに目的語があれば lay、なければ lie",
+          "lie「うそをつく」は lie-lied-lied"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "basics-03",
@@ -110,7 +174,39 @@
         "good は副詞としても使えるので、動詞 tastes を修飾できるから",
         "taste は SVC をとり、C には主語の状態を表す形容詞が入るから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "taste・smell・sound・look・feel などの感覚動詞は「主語＝C」の関係を作る SVC の動詞で、C は主語の性質を述べるので形容詞になる。日本語訳の「おいしく」「よさそうに」に釣られて副詞を選ぶのが典型的なミス。確認方法は be動詞に置きかえてみることで、The soup is good. が成り立てば C だと分かる。",
+        "uses": [
+          {
+            "label": "look ＋形容詞",
+            "en": "You look tired today.",
+            "ja": "今日は疲れているように見えるね。"
+          },
+          {
+            "label": "sound ＋形容詞",
+            "en": "That sounds interesting.",
+            "ja": "それは面白そうだね。"
+          },
+          {
+            "label": "smell ＋形容詞",
+            "en": "These flowers smell sweet.",
+            "ja": "この花は甘い香りがする。"
+          },
+          {
+            "label": "look like ＋名詞",
+            "en": "It looks like a cat, but it's a fox.",
+            "ja": "ネコのように見えるけれど、キツネだよ。"
+          }
+        ],
+        "summary": [
+          "look・sound・smell・taste・feel は SVC",
+          "C は主語の状態 → 形容詞を置く",
+          "be動詞に置きかえて通じれば C",
+          "後ろが名詞なら look like ～ の形"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "basics-04",
@@ -133,7 +229,39 @@
         "物を相手に渡す動詞なので、人の前に to を置くから",
         "give to は「～に与える」なので、人に物をあげる意味になるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "SVOO は「動詞＋人＋物」の語順で、物を先に出すと「物＋to／for＋人」の SVO に書きかえられる。to か for かは、相手がいないと成り立たない動作（give・send・show・lend・teach）なら to、相手がいなくてもできる動作（buy・make・cook・find）なら for。なお、物が it などの代名詞のときは SVOO にせず bought it for me とするのがふつう。",
+        "uses": [
+          {
+            "label": "for を使う書きかえ",
+            "en": "My father bought a new bike for me.",
+            "ja": "父は私に新しい自転車を買ってくれた。"
+          },
+          {
+            "label": "to を使う動詞 give",
+            "en": "She gave her brother a watch.",
+            "ja": "彼女は弟に腕時計をあげた。"
+          },
+          {
+            "label": "SVOO の show",
+            "en": "Could you show me your ticket?",
+            "ja": "切符を見せていただけますか。"
+          },
+          {
+            "label": "物が代名詞のとき",
+            "en": "I liked the scarf, so I bought it for my mother.",
+            "ja": "そのスカーフが気に入ったので母に買った。"
+          }
+        ],
+        "summary": [
+          "SVOO は「動詞＋人＋物」の語順",
+          "物を先に出すと「物＋to／for＋人」",
+          "buy・make・cook は for、give・send は to",
+          "人の前に to／for を置いたら SVOO は×"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "basics-05",
@@ -156,7 +284,39 @@
         "solved の目的語が必要なので、名詞の ease を置くから",
         "SVC の C の位置なので、ly の付いた語を入れるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "文の骨組み（S・V・O・C）がそろったあとに付け足すものはすべて M（修飾語）で、動詞を説明する M は副詞になる。多くの副詞は形容詞＋ly（easy→easily）だが、hard・fast のように形容詞と同じ形の副詞や、friendly・lovely のように ly でも形容詞の語があるので、形だけで判断しないよう注意。hardly は「ほとんど～ない」で hard の副詞形ではない。",
+        "uses": [
+          {
+            "label": "形容詞を説明する副詞",
+            "en": "The test was surprisingly easy.",
+            "ja": "そのテストは驚くほど簡単だった。"
+          },
+          {
+            "label": "文全体を説明する副詞",
+            "en": "Luckily, nobody was hurt in the accident.",
+            "ja": "幸い、その事故でけが人はいなかった。"
+          },
+          {
+            "label": "形容詞と同じ形の副詞",
+            "en": "She studied hard for the entrance exam.",
+            "ja": "彼女は入試に向けて一生懸命勉強した。"
+          },
+          {
+            "label": "ly でも形容詞",
+            "en": "The hotel staff were very friendly.",
+            "ja": "ホテルの従業員はとても親切だった。"
+          }
+        ],
+        "summary": [
+          "文の要素がそろったら、残りは M（修飾語）",
+          "動詞を説明する M は副詞（easily）",
+          "hard・fast は形容詞と副詞が同じ形",
+          "friendly・lovely は ly でも形容詞"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "basics-06",
@@ -181,7 +341,39 @@
         "news は複数形なので、動詞は made で s を付けないから",
         "make O C で、C には her の状態を表す形容詞 happy を置くから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "SVOC の目印は、O と C の間に「O は C だ（She is happy）」という主語と述語の関係があること。SVOO なら O と O は別物（her ≠ the news）なので区別できる。無生物主語の make O C は「その知らせで彼女はとても幸せになった」と訳すと自然で、和訳問題の得点源になる。",
+        "uses": [
+          {
+            "label": "make O ＋名詞",
+            "en": "They made him captain of the team.",
+            "ja": "彼らは彼をチームのキャプテンにした。"
+          },
+          {
+            "label": "keep O C",
+            "en": "Regular exercise keeps you healthy.",
+            "ja": "定期的な運動は健康を保ってくれる。"
+          },
+          {
+            "label": "call O C",
+            "en": "We call our cat Mochi.",
+            "ja": "うちではネコをモチと呼んでいる。"
+          },
+          {
+            "label": "make O ＋原形（使役）",
+            "en": "A short walk will make you feel better.",
+            "ja": "少し歩けば気分がよくなるよ。"
+          }
+        ],
+        "summary": [
+          "make O C ＝「O を C にする」",
+          "O と C の間に「O は C だ」の関係",
+          "C には形容詞・名詞（副詞は×）",
+          "無生物主語は「～で…になる」と訳す"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "basics-07",
@@ -204,7 +396,39 @@
         "find O to do の形なので、to の後に kind を置くから",
         "find は SVOO をとるので、2つ目の目的語に名詞を置くから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "find O C は「（実際に接してみて）O が C だと分かる・思う」で、find that S V の文に書きかえられる。O の後ろに「主語と述語」が隠れていることを見抜けば、C に形容詞が入ると判断できる。find O だけなら「O を見つける」の SVO になるので、後ろに C があるかどうかで意味が変わる点も押さえたい。",
+        "uses": [
+          {
+            "label": "that 節に書きかえ",
+            "en": "We found that the new teacher was kind.",
+            "ja": "新しい先生は親切だと分かった。"
+          },
+          {
+            "label": "SVO（見つける）",
+            "en": "I found a wallet on the street.",
+            "ja": "道で財布を見つけた。"
+          },
+          {
+            "label": "形式目的語 it",
+            "en": "I found it hard to wake up at five.",
+            "ja": "5時に起きるのはつらいと分かった。"
+          },
+          {
+            "label": "find O ＋名詞",
+            "en": "I found the book a great help.",
+            "ja": "その本はとても役に立つと分かった。"
+          }
+        ],
+        "summary": [
+          "find O C ＝「O が C だと分かる」",
+          "find that S V に書きかえられる",
+          "C は形容詞・名詞。副詞 kindly は×",
+          "find O だけなら「O を見つける」"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "basics-08",
@@ -227,7 +451,39 @@
         "reach は他動詞なので、前置詞なしで直後に Osaka を置けるから",
         "get は SVO の動詞で、後ろに地名を直接置けるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "「着く」は reach＋場所（他動詞）、arrive at／in＋場所、get to＋場所の3通りで、前置詞の有無が問われる。arrive は駅や空港など地点には at、都市や国など広い場所には in がふつう。home は「家へ」という副詞なので、get home・arrive home・reach home のように前置詞を付けない点もよく狙われる。",
+        "uses": [
+          {
+            "label": "arrive at（地点）",
+            "en": "We arrived at the airport two hours early.",
+            "ja": "私たちは2時間早く空港に着いた。"
+          },
+          {
+            "label": "arrive in（広い場所）",
+            "en": "They arrived in London on Monday.",
+            "ja": "彼らは月曜日にロンドンに着いた。"
+          },
+          {
+            "label": "get to",
+            "en": "How long does it take to get to the stadium?",
+            "ja": "競技場に着くのにどれくらいかかりますか。"
+          },
+          {
+            "label": "home は副詞",
+            "en": "What time did you get home last night?",
+            "ja": "昨夜は何時に帰宅したの？"
+          }
+        ],
+        "summary": [
+          "reach＋場所（前置詞なし）",
+          "arrive at／in＋場所、get to＋場所",
+          "地点は at、都市・国など広い場所は in",
+          "home は副詞 → get home・arrive home"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "basics-09",
@@ -250,7 +506,39 @@
         "explain は自動詞なので、後ろに前置詞が必要だから",
         "explain は SVOO をとれないので、相手は to me で表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "explain・suggest・introduce・describe・say は、日本語では「人に～を」と言えても SVOO がとれない動詞で、相手は to＋人で表す。目的語が短ければ explain the rule to me、how 節のように長ければ explain to me how ～ と相手を先に出す。正誤問題では explain me や suggest me が頻出なので、tell・show（SVOO 可）とセットで対比させると定着しやすい。",
+        "uses": [
+          {
+            "label": "explain 物 to 人",
+            "en": "She explained the rules to the new members.",
+            "ja": "彼女は新しいメンバーにルールを説明した。"
+          },
+          {
+            "label": "suggest 物 to 人",
+            "en": "My teacher suggested a good book to me.",
+            "ja": "先生が私に良い本を勧めてくれた。"
+          },
+          {
+            "label": "introduce 人 to 人",
+            "en": "Let me introduce my friend to you.",
+            "ja": "あなたに友達を紹介させてください。"
+          },
+          {
+            "label": "say to 人",
+            "en": "He said nothing to me about the plan.",
+            "ja": "彼はその計画について私に何も言わなかった。"
+          }
+        ],
+        "summary": [
+          "explain は SVOO 不可：explain me は×",
+          "相手は to＋人で表す",
+          "suggest・introduce・say も同じ仲間",
+          "目的語が長いと explain to 人＋目的語"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "basics-10",
@@ -273,7 +561,39 @@
         "leave O to do で「O に～させておく」形になるから",
         "open は動詞の原形なので、leave O の後に原形を置くから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "leave O C は「O を C の状態のまま放っておく」で、C には形容詞・～ing・過去分詞が入る。open は形容詞（開いている）と動詞（開ける）が同じ形なので、ここでは the door is open の形容詞だと気づけるかがポイント。似た keep O C は「意識してその状態を保つ」、leave O C は「手を加えずそのままにする」という違いがある。",
+        "uses": [
+          {
+            "label": "leave O alone",
+            "en": "Please leave me alone for a while.",
+            "ja": "しばらく一人にしておいてください。"
+          },
+          {
+            "label": "leave O ～ing",
+            "en": "He left the engine running while he went into the shop.",
+            "ja": "彼は店に入る間、エンジンをかけっぱなしにした。"
+          },
+          {
+            "label": "leave O ＋過去分詞",
+            "en": "Don't leave your bike unlocked.",
+            "ja": "自転車にかぎをかけずに置いておかないで。"
+          },
+          {
+            "label": "keep O C",
+            "en": "Keep the door closed during class.",
+            "ja": "授業中はドアを閉めておいてください。"
+          }
+        ],
+        "summary": [
+          "leave O C ＝「O を C のままにしておく」",
+          "the door is open の関係 → 形容詞 open",
+          "C には形容詞・～ing・過去分詞も入る",
+          "keep は意識して保つ、leave は放置"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "basics-11",
@@ -296,7 +616,39 @@
         "turn ＋形容詞で「～になる」の SVC になり、leaves ＝ red だから",
         "turn は SVO の動詞で、red を目的語にとるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "「～になる」を表す SVC の動詞は become・get・turn・go・grow・come・fall などで、後ろに直接形容詞を置く。turn は色や状態の変化、go は悪い方向への変化（go bad）、grow は少しずつの変化、fall は fall asleep・fall ill など決まった形で使う。become to は誤りだが、come to do・get to do（～するようになる）は正しい形なので混同に注意。",
+        "uses": [
+          {
+            "label": "go（悪い変化）",
+            "en": "The milk went bad in the heat.",
+            "ja": "暑さで牛乳が腐った。"
+          },
+          {
+            "label": "grow（少しずつ）",
+            "en": "The sky grew darker as the storm came closer.",
+            "ja": "嵐が近づくにつれて空はだんだん暗くなった。"
+          },
+          {
+            "label": "fall asleep",
+            "en": "The baby fell asleep in my arms.",
+            "ja": "赤ちゃんは私の腕の中で眠ってしまった。"
+          },
+          {
+            "label": "come to do",
+            "en": "I came to like vegetables as I got older.",
+            "ja": "年をとるにつれて野菜が好きになった。"
+          }
+        ],
+        "summary": [
+          "「～になる」：become・get・turn・go・grow",
+          "後ろの形容詞は主語の状態（leaves＝red）",
+          "go は悪化、fall asleep など決まった形も",
+          "「～するようになる」は come to do"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "basics-12",
@@ -319,7 +671,39 @@
         "料理を作る人を表すので、行為者の by を使うから",
         "SVOO を SVO にすると、人の前には必ず for が付くから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "SVO＋for＋人は「人のために（人に代わって）」、SVO＋to＋人は「人に届けて完了する」動作に使う。見分けは「相手がいなくてもその動作ができるか」で、料理は一人でも作れるので for、give や send は受け取る相手が必要なので to。cook は SVOO もとれるので、I will cook you a special dinner. とも言える。",
+        "uses": [
+          {
+            "label": "SVOO の cook",
+            "en": "I will cook you a special dinner tonight.",
+            "ja": "今夜はあなたに特別な夕食を作るよ。"
+          },
+          {
+            "label": "make ＋物＋for",
+            "en": "She made a cake for her friend's birthday.",
+            "ja": "彼女は友達の誕生日にケーキを作った。"
+          },
+          {
+            "label": "send ＋物＋to",
+            "en": "I sent a postcard to my aunt in Hokkaido.",
+            "ja": "北海道のおばに絵はがきを送った。"
+          },
+          {
+            "label": "ask ＋物＋of",
+            "en": "May I ask a favor of you?",
+            "ja": "お願いをしてもいいですか。"
+          }
+        ],
+        "summary": [
+          "cook・make・buy・find＋物＋for＋人",
+          "give・send・lend・show＋物＋to＋人",
+          "ask は ask a favor of 人 の形",
+          "cook 人 物 の SVOO でも言える"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "basics-13",
@@ -343,7 +727,39 @@
         "As は「～なので」の意味しかなく、時を表せないから",
         "approach は自動詞で、前置詞は to ではなく at だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "approach は動詞では「～に近づく」という他動詞で、日本語の「に」に釣られて to を入れるのが典型的な誤り。ところが名詞の approach は an approach to ～（～への取り組み方）と to をとるので、動詞と名詞で形が違う点が混乱のもと。正誤問題では、enter・attend・resemble・discuss など「前置詞の要らない他動詞」の直後に前置詞が付いていないかをまず疑う。",
+        "uses": [
+          {
+            "label": "名詞 approach to",
+            "en": "We need a new approach to this problem.",
+            "ja": "この問題には新しい取り組み方が必要だ。"
+          },
+          {
+            "label": "他動詞 enter",
+            "en": "He entered the room without knocking.",
+            "ja": "彼はノックせずに部屋に入った。"
+          },
+          {
+            "label": "他動詞 resemble",
+            "en": "She resembles her mother in many ways.",
+            "ja": "彼女は多くの点で母親に似ている。"
+          },
+          {
+            "label": "他動詞 attend",
+            "en": "Over 200 people attended the meeting.",
+            "ja": "200人以上がその会議に出席した。"
+          }
+        ],
+        "summary": [
+          "approach＋場所（to は不要）",
+          "名詞 approach は to をとる",
+          "enter・resemble・attend も前置詞なし",
+          "「～に」の訳に釣られて前置詞を足さない"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "basics-14",
@@ -371,7 +787,39 @@
         "tell は SVOO をとるので、tell の後に人 me、物 the way の順だから",
         "tell は SVOC をとり、me ＝ the way の関係になるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "tell は「人に物を」の SVOO がとれ、tell me the way で「私に道を伝える」。teach は学問や技術を時間をかけて教える動詞なので、道案内には使わないのがふつう（地図で示したり連れて行ったりするなら show）。say は SVOO がとれず、say to 人 となる点も tell との対比で押さえておきたい。",
+        "uses": [
+          {
+            "label": "show 人 物",
+            "en": "Could you show me the way? I'm lost.",
+            "ja": "道を教えていただけますか。迷ってしまって。"
+          },
+          {
+            "label": "teach 人 物",
+            "en": "Ms. Sato teaches us math.",
+            "ja": "佐藤先生は私たちに数学を教えている。"
+          },
+          {
+            "label": "tell 人 that 節",
+            "en": "She told me that she was moving to Osaka.",
+            "ja": "彼女は大阪に引っ越すと私に言った。"
+          },
+          {
+            "label": "tell 人 to do",
+            "en": "My mother told me to clean my room.",
+            "ja": "母は私に部屋を掃除するように言った。"
+          }
+        ],
+        "summary": [
+          "tell 人 物 ＝「人に物を伝える」SVOO",
+          "道を教える：tell か show（teach は×）",
+          "teach は学問・技術を教えるとき",
+          "say は SVOO 不可：say to 人"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "basics-15",
@@ -394,7 +842,39 @@
         "lie の過去形は規則変化で lied になるから",
         "lay は「～を置く」という他動詞で、目的語がなくても使えるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "同じ lay でも「lie の過去形（自動詞）」なのか「lay の原形・現在形（他動詞）」なのかは、時制と目的語の有無で判断する。この文は fell と and で並ぶので過去の話で、後ろに目的語がないから lie の過去形 lay。He laid on the sofa は目的語がないので誤りで、「横になった」は lay down とも言う。",
+        "uses": [
+          {
+            "label": "lie down の過去",
+            "en": "I lay down on the grass and looked at the sky.",
+            "ja": "芝生に寝ころんで空を見上げた。"
+          },
+          {
+            "label": "lay の過去形 laid",
+            "en": "He laid his coat on the chair.",
+            "ja": "彼はコートをいすの上に置いた。"
+          },
+          {
+            "label": "lay eggs",
+            "en": "Our hens lay eggs almost every day.",
+            "ja": "うちのニワトリはほぼ毎日卵を産む。"
+          },
+          {
+            "label": "過去分詞 lain",
+            "en": "The letter had lain on the desk for weeks.",
+            "ja": "その手紙は何週間も机の上に置かれたままだった。"
+          }
+        ],
+        "summary": [
+          "lie（横になる）の過去形 ＝ lay",
+          "lay（置く）の過去形 ＝ laid（目的語あり）",
+          "lain は過去分詞：have／had の後だけ",
+          "lied は「うそをついた」"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "basics-16",
@@ -410,14 +890,46 @@
       ],
       "answer": 0,
       "point": "leave O ～ing",
-      "why": "leave O ～ing で「O を～している状態のままにする」。the water is running（水が流れている）の関係なので running。原形 run や to run は leave O の後ろに置けず、ran は過去形で C になれない。",
+      "why": "leave O ～ing で「O を～している状態のままにする」。the water is running（水が流れている）の関係なので running。原形 run は leave O の後ろに置けない。leave O to do は「O に～するのを任せる」（leave him to finish the work）という別の意味で、水が流れっぱなしの状態は表せない。ran は過去形で C になれない。",
       "reasons": [
         "leave O の後には動詞の原形を置いて「～させておく」だから",
         "leave O to do で「O に～させたままにする」形になるから",
         "running は動名詞で、leave の目的語になるから",
         "water is running の関係なので、leave O ～ing で流れたままだから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "SVOC の C に ～ing が入ると「O が～している状態」、過去分詞なら「O が～された状態」になる。選ぶ基準は O と C の関係が能動（水が流れている）か受け身（仕事が終えられていない）か。leave O ～ing は「出しっぱなし・つけっぱなし」の注意によく使われ、keep・find・see なども同じ形をとる。",
+        "uses": [
+          {
+            "label": "keep O ～ing",
+            "en": "I'm sorry to have kept you waiting.",
+            "ja": "お待たせしてすみません。"
+          },
+          {
+            "label": "find O ～ing",
+            "en": "I found my son sleeping on the sofa.",
+            "ja": "息子がソファで眠っているのを見つけた。"
+          },
+          {
+            "label": "leave O ＋過去分詞",
+            "en": "He left the work unfinished.",
+            "ja": "彼はその仕事をやりかけのままにした。"
+          },
+          {
+            "label": "see O ～ing（知覚）",
+            "en": "I saw a cat crossing the road.",
+            "ja": "ネコが道を渡っているのを見た。"
+          }
+        ],
+        "summary": [
+          "leave O ～ing ＝「O を～したままにする」",
+          "O と C は能動の関係（water is running）",
+          "受け身の関係なら過去分詞（unfinished）",
+          "keep・find・see も O ～ing をとる"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "basics-17",
@@ -441,7 +953,39 @@
         "keep O C の C には形容詞が来るので、close にするから",
         "窓は閉められた状態なので、C は過去分詞 closed にするから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "SVOC の C を ～ing にするか過去分詞にするかは、「O は～する」か「O は～される」かの関係で決まる。窓は自分で閉まるのではなく人に閉められるので closed。日本語の「閉めておく」には受け身の感覚がないため、能動の closing を選びやすい点に注意。正誤問題では C の ～ing と過去分詞の取り違えがよく狙われる。",
+        "uses": [
+          {
+            "label": "keep O ＋形容詞",
+            "en": "Keep your room clean.",
+            "ja": "部屋をきれいにしておきなさい。"
+          },
+          {
+            "label": "keep O ＋過去分詞",
+            "en": "Please keep your seat belt fastened.",
+            "ja": "シートベルトを締めたままにしてください。"
+          },
+          {
+            "label": "keep O ～ing",
+            "en": "She kept the baby laughing with funny faces.",
+            "ja": "彼女は変な顔をして赤ちゃんを笑わせ続けた。"
+          },
+          {
+            "label": "have O ＋過去分詞",
+            "en": "I had my hair cut yesterday.",
+            "ja": "昨日髪を切ってもらった。"
+          }
+        ],
+        "summary": [
+          "keep O C の C は O との関係で決める",
+          "O が「する」→ ～ing、「される」→ 過去分詞",
+          "窓は閉められる側 → closed",
+          "keep は意識して保つ、leave は放置"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "basics-18",
@@ -472,7 +1016,39 @@
         "make it easier は「うまくいく」という熟語の形だから",
         "for you は「あなたのために」で、make の目的語を説明するから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "SVOC の O に to 不定詞をそのまま置くと、make to read the article easier のように C が遠くなり文が崩れる。そこで O の位置に仮の it を置き、本当の目的語を後ろに回す。動詞の直後に it があり、その後に形容詞・名詞と to 不定詞（または that 節）が続いたら形式目的語を疑うとよい。",
+        "uses": [
+          {
+            "label": "find it C to do",
+            "en": "I found it difficult to answer his question.",
+            "ja": "彼の質問に答えるのは難しいと思った。"
+          },
+          {
+            "label": "think it C to do",
+            "en": "I think it important to listen to others.",
+            "ja": "人の話を聞くことは大切だと思う。"
+          },
+          {
+            "label": "make it a rule to do",
+            "en": "He makes it a rule to walk for thirty minutes every day.",
+            "ja": "彼は毎日30分歩くことにしている。"
+          },
+          {
+            "label": "it ＋ that 節",
+            "en": "I think it strange that she didn't call me.",
+            "ja": "彼女が電話してこなかったのは変だと思う。"
+          }
+        ],
+        "summary": [
+          "SVOC の O が長い → 仮の目的語 it",
+          "make／find／think it C to do",
+          "for 人 は to do の意味上の主語",
+          "無生物主語は「～があれば…」と訳す"
+        ],
+        "section": 5
+      }
     }
   ]
 }

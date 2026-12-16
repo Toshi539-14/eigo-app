@@ -59,7 +59,33 @@
         "過去にずらすときは、仮定法と同じく were を使うから",
         "that 節の中の動詞は、原形にするから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "間接話法は、話した人の言葉を「伝える人」の視点で言い直す形。主語は he に、時制は said の時点に合わせて1つ過去にずれる。英語では「言った時点での今」を過去形で表すので、日本語訳では「空腹だ」と現在のように訳してよい。",
+        "uses": [
+          {
+            "label": "過去 → 過去完了",
+            "en": "Kenji said that he had eaten lunch.",
+            "ja": "ケンジは昼食を食べたと言った。"
+          },
+          {
+            "label": "can → could",
+            "en": "She said that she could play the piano.",
+            "ja": "彼女はピアノが弾けると言った。"
+          },
+          {
+            "label": "that の省略",
+            "en": "He said he was tired.",
+            "ja": "彼は疲れていると言った。"
+          }
+        ],
+        "summary": [
+          "主節が過去 → 従属節も1つ過去へ",
+          "人称は伝える人の視点で変える",
+          "訳は「言った時の今」で自然に"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "speech-02",
@@ -82,7 +108,33 @@
         "主節が過去の told なので、will を過去形 would にするから",
         "仮定法の「～だろうに」を表すので、would を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "助動詞も時制の一致を受け、will → would, can → could, may → might になる。must と should, ought to は過去形がないのでそのまま使うことが多い。you が me に、I が he に変わるなど人称の変化も同時に起こる点に注意する。",
+        "uses": [
+          {
+            "label": "can → could",
+            "en": "She told me that she could come.",
+            "ja": "彼女は来られると私に言った。"
+          },
+          {
+            "label": "may → might",
+            "en": "He said that it might rain.",
+            "ja": "彼は雨が降るかもしれないと言った。"
+          },
+          {
+            "label": "must はそのまま",
+            "en": "The teacher said that we must be quiet.",
+            "ja": "先生は静かにしなければならないと言った。"
+          }
+        ],
+        "summary": [
+          "will → would / can → could / may → might",
+          "must・should はそのまま使える",
+          "人称（I / you）も伝える人の視点で"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "speech-03",
@@ -105,7 +157,33 @@
         "「話す」は speak で、人を目的語に取れるから",
         "母が会話の中で言ったので、talk を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "tell は「人に情報や指示を伝える」動詞なので、人を直接目的語にとる。say は「言葉を口に出す」ことに重点があり、人を言うなら say to 人。命令・依頼は tell / ask ＋ 人 ＋ to do、提案は suggest で表す。",
+        "uses": [
+          {
+            "label": "ask 人 to do（依頼）",
+            "en": "She asked me to open the window.",
+            "ja": "彼女は私に窓を開けてくれるよう頼んだ。"
+          },
+          {
+            "label": "tell 人 that 節",
+            "en": "He told me that he was busy.",
+            "ja": "彼は忙しいと私に言った。"
+          },
+          {
+            "label": "say to 人",
+            "en": "She said to me, \"Clean your room.\"",
+            "ja": "彼女は私に「部屋を掃除しなさい」と言った。"
+          }
+        ],
+        "summary": [
+          "tell ＋ 人 ＋ to do ＝ 人に～するよう言う",
+          "say は人を目的語にとれない（say to 人）",
+          "依頼なら ask ＋ 人 ＋ to do"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-04",
@@ -128,7 +206,33 @@
         "「どの料理が好きか」と選ばせるので、which を使うから",
         "Yes/No でたずねる内容なので、if（whether）＋ S＋V だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "Yes/No で答える疑問文を伝えるときは、疑問詞がないので if か whether を「～かどうか」の接続詞として補う。後ろは S＋V の普通の語順。whether の後には or not を付けられるが、if のすぐ後に or not は置かない。",
+        "uses": [
+          {
+            "label": "whether ～ or not",
+            "en": "She asked me whether or not I was coming.",
+            "ja": "彼女は私が来るのかどうかを尋ねた。"
+          },
+          {
+            "label": "wonder if",
+            "en": "I wonder if he will come.",
+            "ja": "彼は来るかなあ。"
+          },
+          {
+            "label": "直接話法",
+            "en": "He said to me, \"Do you like sushi?\"",
+            "ja": "彼は私に「すしは好き？」と言った。"
+          }
+        ],
+        "summary": [
+          "Yes/No 疑問文 → ask 人 if / whether S V",
+          "語順は普通の S＋V",
+          "whether or not はOK、if or not は×"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-05",
@@ -151,7 +255,33 @@
         "主語が he なので、動詞に三単現の s を付けるから",
         "文の一部になった疑問は、疑問詞の後を S＋V の順にするから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "疑問文が文の中に組み込まれると、もう相手に直接たずねている文ではないので、語順は普通の文に戻る。do / does / did も消える。文全体が疑問文かどうかは最初の Do you know で決まり、中の部分は S＋V と分けて考える。",
+        "uses": [
+          {
+            "label": "Yes/No なら if",
+            "en": "Do you know if the shop is open?",
+            "ja": "その店が開いているか知っていますか。"
+          },
+          {
+            "label": "疑問詞が主語",
+            "en": "Do you know who broke the window?",
+            "ja": "誰が窓を割ったか知っていますか。"
+          },
+          {
+            "label": "do you think 型",
+            "en": "Where do you think he lives?",
+            "ja": "彼はどこに住んでいると思いますか。"
+          }
+        ],
+        "summary": [
+          "間接疑問 ＝ 疑問詞 ＋ S ＋ V",
+          "do / does / did は消える",
+          "think 型は疑問詞が文頭へ"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-06",
@@ -174,7 +304,33 @@
         "told me の後は原形不定詞なので、to を付けないから",
         "to は前置詞なので、後ろの動詞を -ing 形にするから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "命令文には主語も時制もないので、tell ＋ 人 ＋ to do で「誰に」「何をするよう」を示す。否定は not を to の直前に置き、not to do で1つのまとまりにする。お願いの命令文（Please ～）なら ask を使うと気持ちまで伝わる。",
+        "uses": [
+          {
+            "label": "肯定の命令文",
+            "en": "My father told me to go to bed early.",
+            "ja": "父は私に早く寝るように言った。"
+          },
+          {
+            "label": "依頼 → ask",
+            "en": "She asked me not to tell anyone.",
+            "ja": "彼女は誰にも言わないでと私に頼んだ。"
+          },
+          {
+            "label": "強い命令 → order",
+            "en": "The officer ordered them to stop.",
+            "ja": "警官は彼らに止まるよう命じた。"
+          }
+        ],
+        "summary": [
+          "否定の命令 → tell 人 not to do",
+          "not は to の直前",
+          "Please ～ → ask 人 to do"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-07",
@@ -197,7 +353,33 @@
         "伝える日から見て、発言した日の前日は the day before だから",
         "時制が過去にずれるので、yesterday は tomorrow に反転するから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "時や場所の語は「話した日・場所」が基準なので、伝える日が違えば言い換える。yesterday → the day before、today → that day、tomorrow → the next day、here → there、this → that が代表的。ただし同じ日のうちに伝えるなら yesterday のままでよく、機械的に変えるのではなく「いつ伝えるか」で判断する。",
+        "uses": [
+          {
+            "label": "tomorrow → the next day",
+            "en": "She said that she would leave the next day.",
+            "ja": "彼女は翌日出発すると言った。"
+          },
+          {
+            "label": "ago → before",
+            "en": "He said he had moved there two years before.",
+            "ja": "彼はその2年前にそこへ引っ越したと言った。"
+          },
+          {
+            "label": "here → there",
+            "en": "She told me she liked living there.",
+            "ja": "彼女はそこに住むのが気に入っていると言った。"
+          }
+        ],
+        "summary": [
+          "yesterday → the day before",
+          "tomorrow → the next day",
+          "this → that / here → there"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "speech-08",
@@ -220,7 +402,33 @@
         "疑問文の語順のまま、時制だけ過去完了にずらすから",
         "鍵を置いた結果が今も続くので、現在完了にするから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "疑問詞のある疑問文を伝えるときは、疑問詞をそのまま接続詞として使い、後ろを S＋V にする。did は消え、その過去の意味は時制の一致で過去完了に移る。語順と時制の2つを同時に変える必要があるので、片方だけ直した選択肢がひっかけになる。",
+        "uses": [
+          {
+            "label": "現在 → 過去",
+            "en": "She asked me what I wanted.",
+            "ja": "彼女は私に何が欲しいのかと尋ねた。"
+          },
+          {
+            "label": "疑問詞が主語",
+            "en": "He asked who had taken his key.",
+            "ja": "彼は誰が鍵を持っていったのかと尋ねた。"
+          },
+          {
+            "label": "how ＋ 形容詞",
+            "en": "She asked me how old I was.",
+            "ja": "彼女は私に何歳かと尋ねた。"
+          }
+        ],
+        "summary": [
+          "ask 人 ＋ 疑問詞 ＋ S ＋ V",
+          "did は消えて過去完了へ",
+          "語順と時制を両方チェック"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-09",
@@ -243,7 +451,33 @@
         "彼女が話した内容なので、talk の後に that 節を続けるから",
         "suggest の後の that 節は、時制の一致で原形になるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "Let's ～ は命令でも疑問でもない「提案」なので、伝え方の動詞も suggest / propose を使う。that 節の中は should ＋ 原形か原形（仮定法現在）。suggest は suggest 人 to do の形をとらない点も入試で頻出。",
+        "uses": [
+          {
+            "label": "should を入れる形",
+            "en": "He suggested that we should take a break.",
+            "ja": "彼は休憩しようと提案した。"
+          },
+          {
+            "label": "suggest ～ing",
+            "en": "She suggested going to the beach.",
+            "ja": "彼女は海に行こうと提案した。"
+          },
+          {
+            "label": "Let's not → suggest not",
+            "en": "He suggested that we not go out.",
+            "ja": "彼は外出しないでおこうと提案した。"
+          }
+        ],
+        "summary": [
+          "Let's ～ → suggest that we (should) 原形",
+          "suggest ～ing でも言える",
+          "suggest 人 to do は×"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-10",
@@ -266,7 +500,33 @@
         "光は昔から今までずっと速いので、現在完了にするから",
         "先生の話は推量なので、would を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "時制の一致は「言った時点に合わせる」ためのルールなので、いつでも成り立つ真理や今も変わらない習慣、歴史上の事実（過去形のまま）はずらさなくてよい。ずらしてもまちがいではない場合もあるが、試験では真理は現在形が正解になる。",
+        "uses": [
+          {
+            "label": "今も続く習慣",
+            "en": "She told me that she walks to school every day.",
+            "ja": "彼女は毎日歩いて通学していると私に言った。"
+          },
+          {
+            "label": "歴史上の事実",
+            "en": "We learned that World War II ended in 1945.",
+            "ja": "第二次世界大戦は1945年に終わったと習った。"
+          },
+          {
+            "label": "ことわざ",
+            "en": "My grandmother said that time is money.",
+            "ja": "祖母は時は金なりと言った。"
+          }
+        ],
+        "summary": [
+          "不変の真理 → 現在形のまま",
+          "今も続く習慣・状態も現在形でよい",
+          "歴史上の事実 → 過去形のまま"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "speech-11",
@@ -294,7 +554,33 @@
         "ask＋人＋疑問詞＋S＋V の順で、尋ねた時より前なので過去完了だから",
         "本を買った経験を表すので、完了形の had bought を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "間接疑問の語順と時制の一致を組み合わせた並べかえ。日本語の「買ったのか」は尋ねた時点よりさらに前なので、過去完了 had bought にする。並べかえでは ask の後に「人」→「疑問詞」→「S＋V」の順を先に組み立てると迷わない。",
+        "uses": [
+          {
+            "label": "直接話法",
+            "en": "He said to me, \"Where did you buy the book?\"",
+            "ja": "彼は私に「その本をどこで買ったの？」と言った。"
+          },
+          {
+            "label": "when の間接疑問",
+            "en": "She asked me when I would come back.",
+            "ja": "彼女は私にいつ戻るのかと尋ねた。"
+          },
+          {
+            "label": "why の間接疑問",
+            "en": "He asked me why I was late.",
+            "ja": "彼は私になぜ遅れたのかと尋ねた。"
+          }
+        ],
+        "summary": [
+          "ask ＋ 人 ＋ 疑問詞 ＋ S ＋ V",
+          "尋ねた時より前 → 過去完了",
+          "did は使わない"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-12",
@@ -323,7 +609,33 @@
         "tell の後は人を置かず、すぐ not to do を続けるから",
         "否定の命令は tell 人 not to do で、not は to の前に置くから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "否定の命令文 Don't ～ は、伝えるときに tell 人 not to do になる。not の位置を to の後ろにする to not run は口語では見かけるが、試験では not to が正解。直接話法と間接話法を行き来できるようにしておくと書き換え問題に強くなる。",
+        "uses": [
+          {
+            "label": "warn（注意する）",
+            "en": "The teacher warned us not to be late.",
+            "ja": "先生は遅れないよう私たちに注意した。"
+          },
+          {
+            "label": "advise（助言する）",
+            "en": "The doctor advised him not to smoke.",
+            "ja": "医者は彼にたばこを吸わないよう助言した。"
+          },
+          {
+            "label": "肯定の命令",
+            "en": "The teacher told us to walk quietly.",
+            "ja": "先生は静かに歩くよう私たちに言った。"
+          }
+        ],
+        "summary": [
+          "Don't ～ → tell 人 not to do",
+          "not は to の前",
+          "warn / advise も同じ形"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-13",
@@ -347,7 +659,33 @@
         "間接疑問では、疑問詞の後を S＋V の語順にするから",
         "車は特定の1台なので、my car を the car にすべきだから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "日本語では疑問文の語順を気にしないため、英作文で where did I park のまま書いてしまう誤りが非常に多い。間接疑問になったら「疑問詞の後はただの文」と覚える。さらに過去の話なら時制の一致も確認する、という2段階で点検するとよい。",
+        "uses": [
+          {
+            "label": "正しい形",
+            "en": "He asked me where I had parked my car.",
+            "ja": "彼は私にどこに車を止めたのか尋ねた。"
+          },
+          {
+            "label": "Yes/No 疑問",
+            "en": "He asked me if I had a car.",
+            "ja": "彼は私に車を持っているか尋ねた。"
+          },
+          {
+            "label": "間接疑問（現在）",
+            "en": "I don't know where I parked my car.",
+            "ja": "どこに車を止めたか分からない。"
+          }
+        ],
+        "summary": [
+          "間接疑問は疑問詞 ＋ S ＋ V",
+          "did / does を残さない",
+          "過去の主節 → 時制の一致も確認"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "speech-14",
@@ -370,7 +708,33 @@
         "主節が過去なので、have been は過去形 was にするから",
         "「2回」と回数を言うときは、必ず過去完了を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "現在完了は「今」を基準にした形なので、基準が「言った時」になると過去完了に変わる。過去形も同じく過去完了になるため、間接話法の had 過去分詞はもとが過去形か現在完了かの2通りある。経験・完了・継続の意味はそのまま残る。",
+        "uses": [
+          {
+            "label": "過去形 → 過去完了",
+            "en": "He said that he had visited Kyoto in 2020.",
+            "ja": "彼は2020年に京都を訪れたと言った。"
+          },
+          {
+            "label": "継続",
+            "en": "She said that she had lived there for ten years.",
+            "ja": "彼女はそこに10年住んでいると言った。"
+          },
+          {
+            "label": "現在進行形 → 過去進行形",
+            "en": "He said that he was studying.",
+            "ja": "彼は勉強しているところだと言った。"
+          }
+        ],
+        "summary": [
+          "現在完了 → 過去完了",
+          "過去形 → 過去完了",
+          "進行形は be 動詞だけずらす"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "speech-15",
@@ -393,7 +757,33 @@
         "主語が she なので、be 動詞は is にするから",
         "主語が she で主節が過去なので、時制の一致で were になるから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "仮定法の過去形は「時」ではなく「現実との距離」を表す過去形なので、時制の一致でさらにずらす必要がない。ずらすと過去の事実と反対という別の意味になってしまう。would / could / might / should などもそのまま残す。",
+        "uses": [
+          {
+            "label": "I wish もそのまま",
+            "en": "She said that she wished she were taller.",
+            "ja": "彼女はもっと背が高ければいいのにと言った。"
+          },
+          {
+            "label": "仮定法過去完了もそのまま",
+            "en": "He said that if he had known, he would have helped.",
+            "ja": "彼は知っていたら手伝ったのにと言った。"
+          },
+          {
+            "label": "should はそのまま",
+            "en": "She said that we should leave early.",
+            "ja": "彼女は早く出発すべきだと言った。"
+          }
+        ],
+        "summary": [
+          "仮定法は時制の一致を受けない",
+          "were / would はそのまま",
+          "ずらすと意味が変わる"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "speech-16",
@@ -416,7 +806,33 @@
         "助動詞は時制の一致を受けないので、shall のままだから",
         "窓を開けるのは彼なので主語は he、shall は should にするから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "Shall I ～? は「私が～しましょうか」、Shall we ～? は「一緒に～しましょうか」と申し出・提案をする表現。伝えるときは ask if 主語 should ～ にするが、Shall we ～? は Let's と同じく suggest で表すこともできる。主語を伝える人の視点で変えるのを忘れない。",
+        "uses": [
+          {
+            "label": "Shall we ～? → suggest",
+            "en": "She suggested that we go to the movies.",
+            "ja": "彼女は一緒に映画に行こうと提案した。"
+          },
+          {
+            "label": "offer to do（申し出）",
+            "en": "He offered to carry my bag.",
+            "ja": "彼は私のかばんを運ぼうかと申し出た。"
+          },
+          {
+            "label": "直接話法",
+            "en": "He said to me, \"Shall I open the window?\"",
+            "ja": "彼は私に「窓を開けましょうか」と言った。"
+          }
+        ],
+        "summary": [
+          "Shall I ～? → ask 人 if 主語 should ～",
+          "Shall we ～? → suggest that we ～",
+          "申し出は offer to do でも"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "speech-17",
@@ -446,7 +862,33 @@
         "過去完了の否定では、not を had の前に置くから",
         "last night は時制の一致を受けないので、そのまま残すから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "時制の一致と時の語の変化を同時に使う並べかえ。last night は「言った日の前の晩」なので the night before に変わり、時制は言った時より前なので過去完了になる。日本語訳の「その前の晩」がヒントになっている。",
+        "uses": [
+          {
+            "label": "last week → the week before",
+            "en": "She said that she had been sick the week before.",
+            "ja": "彼女はその前の週は病気だったと言った。"
+          },
+          {
+            "label": "tonight → that night",
+            "en": "He said that he would call me that night.",
+            "ja": "彼はその夜電話すると言った。"
+          },
+          {
+            "label": "now → then",
+            "en": "She said that she was busy then.",
+            "ja": "彼女はそのとき忙しいと言った。"
+          }
+        ],
+        "summary": [
+          "last night → the night before",
+          "tonight → that night / now → then",
+          "言った時より前 → 過去完了"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "speech-18",
@@ -470,7 +912,33 @@
         "say は人を直接目的語に取れないので、tell me にするから",
         "say の後は that を省略するので、that he が誤りだから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "say の後には「言った内容」が来て、tell の後には「伝える相手」が来る、と目的語の違いで整理するとわかりやすい。say me も tell that ～ も誤り。talk / speak は「話をする」行為に重点があり、that 節を続けない。",
+        "uses": [
+          {
+            "label": "said to me",
+            "en": "He said to me that he wanted to become a pilot.",
+            "ja": "彼はパイロットになりたいと私に言った。"
+          },
+          {
+            "label": "tell 人 ＋ 名詞",
+            "en": "She told us a funny story.",
+            "ja": "彼女は私たちにおもしろい話をしてくれた。"
+          },
+          {
+            "label": "talk to 人 about",
+            "en": "I talked to my teacher about my future.",
+            "ja": "私は先生と将来について話した。"
+          }
+        ],
+        "summary": [
+          "say ＋ 内容 / say to 人",
+          "tell ＋ 人 ＋ 内容",
+          "said me は×"
+        ],
+        "section": 0
+      }
     }
   ]
 }

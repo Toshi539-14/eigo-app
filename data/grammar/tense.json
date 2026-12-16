@@ -63,7 +63,39 @@
         "今も住んでいるので、現在進行形 am living で表すから",
         "住んでいるのは今のことなので、現在形 live を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "現在完了は「過去に始まったことが今につながっている」ことを1つの形で表す。日本語の「住んでいる」は現在形でも、英語では since（起点）や for（期間）があれば現在完了にする。live のような状態動詞は have lived、study のような動作動詞の継続は have been studying（現在完了進行形）がふつう。",
+        "uses": [
+          {
+            "label": "経験",
+            "en": "I have visited Okinawa three times.",
+            "ja": "沖縄には3回行ったことがある。"
+          },
+          {
+            "label": "完了・結果",
+            "en": "She has already left the office.",
+            "ja": "彼女はもう会社を出てしまった。"
+          },
+          {
+            "label": "継続（for ＋期間）",
+            "en": "We have known each other for twenty years.",
+            "ja": "私たちは20年来の知り合いだ。"
+          },
+          {
+            "label": "現在完了進行形",
+            "en": "It has been raining since this morning.",
+            "ja": "今朝からずっと雨が降っている。"
+          }
+        ],
+        "summary": [
+          "since＋過去の起点 → 現在完了（継続）",
+          "for＋期間でも継続を表す",
+          "「住んでいる」でも起点があれば完了形",
+          "動作の継続は have been ～ing"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "tense-02",
@@ -86,7 +118,39 @@
         "goes は3人称単数で、今していることを表す形だから",
         "usually はふだんの習慣を表すので、現在形を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "現在形は「昨日も今日も明日も同じ」という幅のある時間を表し、進行形は「今だけ・一時的」を表す。この文は usually（ふだんの習慣）と today（今日だけの例外）を対比させているのがポイント。always・often・every day などの頻度を表す語は現在形の目印だが、always＋進行形は「～してばかりいる」という不満の言い方になる。",
+        "uses": [
+          {
+            "label": "変わらない事実",
+            "en": "Water boils at 100 degrees Celsius.",
+            "ja": "水はセ氏100度で沸騰する。"
+          },
+          {
+            "label": "一時的な状態（進行形）",
+            "en": "I'm staying at my uncle's house this week.",
+            "ja": "今週はおじの家に泊まっている。"
+          },
+          {
+            "label": "always＋進行形（不満）",
+            "en": "He is always complaining about his job.",
+            "ja": "彼はいつも仕事の文句ばかり言っている。"
+          },
+          {
+            "label": "時刻表の未来",
+            "en": "The train leaves at 7:15 tomorrow morning.",
+            "ja": "電車は明朝7時15分に出発する。"
+          }
+        ],
+        "summary": [
+          "現在形 ＝ ふだんの習慣・変わらない事実",
+          "現在進行形 ＝ 今だけ・一時的な動作",
+          "usually・every day は現在形の目印",
+          "always＋進行形は「～してばかり」"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "tense-03",
@@ -109,7 +173,39 @@
         "主語が複数なので、動詞は s の付かない swim にするから",
         "Look! は「今まさに」の動作を示すので、現在進行形を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "進行形は動作の「途中」を切り取るイメージで、Look! や Listen! は「今目の前で起きている」ことを示す合図になる。know・like・belong などの状態動詞はもともと途中という考えがないので進行形にしない。また、予定がすでに決まっている近い未来も現在進行形で表せる。",
+        "uses": [
+          {
+            "label": "Listen! ＋進行形",
+            "en": "Listen! Someone is knocking on the door.",
+            "ja": "聞いて！誰かがドアをノックしている。"
+          },
+          {
+            "label": "近い未来の予定",
+            "en": "We are leaving for Hawaii tomorrow.",
+            "ja": "私たちは明日ハワイへ出発する。"
+          },
+          {
+            "label": "過去進行形",
+            "en": "They were swimming when it started to rain.",
+            "ja": "雨が降り始めたとき、彼らは泳いでいた。"
+          },
+          {
+            "label": "変化の途中",
+            "en": "It's getting warmer day by day.",
+            "ja": "日ごとに暖かくなってきている。"
+          }
+        ],
+        "summary": [
+          "Look!／Listen! は「今まさに」の合図",
+          "現在進行形 ＝ be＋～ing で動作の途中",
+          "状態動詞（know, like）は進行形にしない",
+          "決まった近い未来の予定にも使う"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "tense-04",
@@ -132,7 +228,39 @@
         "昨夜より前に終えたので、過去完了 had を使うから",
         "When の疑問文は、いつも did で始めるルールだから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "現在完了は「今」に視点を置く形なので、When ～?・yesterday・ago・last ～・in 2020 など過去の一点を特定する語とは一緒に使えない。When は「いつ」と一点を尋ねるので、答えも過去の一点になり過去形が合う。「今までに～したか」と経験を聞くなら Have you ever ～?、期間を聞くなら How long have you ～? を使う。",
+        "uses": [
+          {
+            "label": "ago と過去形",
+            "en": "I saw him two weeks ago.",
+            "ja": "2週間前に彼に会った。"
+          },
+          {
+            "label": "経験を尋ねる",
+            "en": "Have you ever been to Hokkaido?",
+            "ja": "北海道に行ったことはありますか。"
+          },
+          {
+            "label": "When ＋過去形",
+            "en": "When did you start learning English?",
+            "ja": "いつ英語を習い始めたのですか。"
+          },
+          {
+            "label": "期間を尋ねる",
+            "en": "How long have you lived in this city?",
+            "ja": "この市にどれくらい住んでいますか。"
+          }
+        ],
+        "summary": [
+          "When ～? は過去の一点 → 過去形",
+          "現在完了は When・ago・last ～ と使えない",
+          "「今までに」は Have you ever ～?",
+          "期間を聞くなら How long have you ～?"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "tense-05",
@@ -155,7 +283,39 @@
         "時を表す副詞節の中では、未来のことも現在形で表すから",
         "when の後ろはいつも現在形になるルールだから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "時や条件を表す副詞節の中では、未来のことも現在形で表す。主節の will で「未来の話」だと分かるので、副詞節でくり返す必要がない、と説明すると生徒に伝わりやすい。when・after・before・until・as soon as・by the time・if・unless が目印で、完了の意味なら現在完了を使う。",
+        "uses": [
+          {
+            "label": "as soon as",
+            "en": "I'll text you as soon as I get home.",
+            "ja": "家に着いたらすぐにメッセージを送るね。"
+          },
+          {
+            "label": "until",
+            "en": "Let's wait here until the rain stops.",
+            "ja": "雨がやむまでここで待とう。"
+          },
+          {
+            "label": "副詞節の現在完了",
+            "en": "You can go out after you have finished your homework.",
+            "ja": "宿題を終えたら出かけてもいいよ。"
+          },
+          {
+            "label": "名詞節（いつ～か）",
+            "en": "I don't know when he will come back.",
+            "ja": "彼がいつ戻ってくるのか分からない。"
+          }
+        ],
+        "summary": [
+          "時・条件の副詞節では未来も現在形",
+          "when・after・until・as soon as・if など",
+          "完了の意味なら現在完了（have done）",
+          "名詞節（いつ～か）なら will を使う"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "tense-06",
@@ -180,7 +340,39 @@
         "just は副詞なので、動詞 finished の後に置くから",
         "have は「持っている」の意味で、宿題を持っているから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "just・already は have と過去分詞の間、yet は否定文・疑問文の文末に置くのが基本。紛らわしいのが just now（ついさっき）で、これは過去の一点を表すので現在完了ではなく過去形と使う。「ちょうど～したところ」は今とつながっているので現在完了、と時の感覚で区別させたい。",
+        "uses": [
+          {
+            "label": "already（もう）",
+            "en": "The movie has already started.",
+            "ja": "映画はもう始まってしまった。"
+          },
+          {
+            "label": "yet（否定文：まだ）",
+            "en": "I haven't decided yet.",
+            "ja": "まだ決めていない。"
+          },
+          {
+            "label": "yet（疑問文：もう）",
+            "en": "Have you finished your report yet?",
+            "ja": "もうレポートを終えましたか。"
+          },
+          {
+            "label": "just now ＋過去形",
+            "en": "He left just now.",
+            "ja": "彼はついさっき出かけた。"
+          }
+        ],
+        "summary": [
+          "「ちょうど～したところ」＝ have just p.p.",
+          "just・already は have と過去分詞の間",
+          "yet は否定・疑問の文末",
+          "just now（ついさっき）は過去形と使う"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "tense-07",
@@ -203,7 +395,39 @@
         "映画が始まったのは過去なので、過去形 started で十分だから",
         "already は過去完了とだけ一緒に使う副詞だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "過去完了は「過去の基準点」があって初めて使える形で、By the time S＋過去形 や when S＋過去形 がその基準点になる。黒板に時間の線を引き、基準点より左（前）に起きたことを had p.p. で表すと図で理解できる。なお after や before で前後関係がはっきりしているときは、過去形を並べても誤りではない。",
+        "uses": [
+          {
+            "label": "経験",
+            "en": "I had never seen snow until I visited Sapporo.",
+            "ja": "札幌を訪れるまで雪を見たことがなかった。"
+          },
+          {
+            "label": "継続",
+            "en": "She had lived in Paris for five years before she came to Japan.",
+            "ja": "彼女は来日する前、パリに5年住んでいた。"
+          },
+          {
+            "label": "大過去",
+            "en": "I lost the watch my father had given me.",
+            "ja": "父がくれた腕時計をなくしてしまった。"
+          },
+          {
+            "label": "前後が明らかなとき",
+            "en": "He left before I arrived.",
+            "ja": "私が着く前に彼は帰った。"
+          }
+        ],
+        "summary": [
+          "過去完了 ＝ 過去の基準点よりさらに前",
+          "By the time S＋過去形 が基準点の目印",
+          "完了・経験・継続の3用法がある",
+          "前後が明らかなら過去形の並びでも可"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "tense-08",
@@ -226,7 +450,39 @@
         "belong は状態を表す動詞なので、進行形にせず現在形にするから",
         "belong は「～に属する」という他動詞で、to が目的語を導くから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "状態動詞は始まりと終わりがはっきりせず、「動作の途中」を表す進行形と相性が悪い。所有（have・own・belong to）、心理（know・like・want）、関係（resemble・contain）などが代表。ただし have が「食べる」、think が「考えをめぐらす」のように動作の意味になると進行形にできるので、意味で判断させる。",
+        "uses": [
+          {
+            "label": "have（食べる）は進行形可",
+            "en": "We are having lunch now.",
+            "ja": "私たちは今昼食をとっているところだ。"
+          },
+          {
+            "label": "think（考えている）",
+            "en": "I'm thinking about changing jobs.",
+            "ja": "転職を考えているところだ。"
+          },
+          {
+            "label": "状態動詞 resemble",
+            "en": "Tom resembles his father.",
+            "ja": "トムは父親に似ている。"
+          },
+          {
+            "label": "状態動詞 know",
+            "en": "I know her phone number.",
+            "ja": "彼女の電話番号を知っている。"
+          }
+        ],
+        "summary": [
+          "状態動詞（belong, know, like）は進行形×",
+          "belong to ＝「～に所属している」",
+          "have・think は動作の意味なら進行形可",
+          "自動詞 belong は受動態にもできない"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "tense-09",
@@ -249,7 +505,39 @@
         "知らないのは今なので、if 節も現在完了にするから",
         "if 節が「もし～なら」の副詞節なので、will を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "同じ if でも「もし～なら」の副詞節か、「～かどうか」の名詞節かで時制のルールが変わる。見分け方は、if 節を取り去って文が成り立つかどうか。I don't know だけでは目的語が欠けるので、if 節は know の目的語（名詞節）だと分かる。whether に言いかえられれば名詞節、と覚えておくと便利。",
+        "uses": [
+          {
+            "label": "副詞節の if（現在形）",
+            "en": "If it rains tomorrow, I'll stay home.",
+            "ja": "明日雨なら家にいるよ。"
+          },
+          {
+            "label": "whether（～かどうか）",
+            "en": "I wonder whether she will accept the offer.",
+            "ja": "彼女はその申し出を受けるだろうか。"
+          },
+          {
+            "label": "名詞節の when",
+            "en": "Do you know when the next bus will come?",
+            "ja": "次のバスがいつ来るか知っていますか。"
+          },
+          {
+            "label": "副詞節の when",
+            "en": "Please call me when the bus comes.",
+            "ja": "バスが来たら電話してください。"
+          }
+        ],
+        "summary": [
+          "if ＝「～かどうか」なら名詞節 → will 可",
+          "if ＝「もし～なら」なら副詞節 → 現在形",
+          "whether に言いかえられれば名詞節",
+          "when も「いつ～か」なら will を使う"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "tense-10",
@@ -272,7 +560,39 @@
         "has gone to は「行ったことがある」という経験を表すから",
         "has gone to は「行ってしまって今いない」という結果を表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "have gone to は「行ってしまって今ここにいない」という結果、have been to は「行って戻ってきた」経験を表す。そのため、今ここで話している I や you を主語にして have gone to と言うのはふつう不自然になる。have just been to は「行ってきたところだ」という完了の意味にもなる。",
+        "uses": [
+          {
+            "label": "経験",
+            "en": "I have been to Australia twice.",
+            "ja": "オーストラリアに2回行ったことがある。"
+          },
+          {
+            "label": "完了（行ってきたところ）",
+            "en": "I have just been to the post office.",
+            "ja": "ちょうど郵便局に行ってきたところだ。"
+          },
+          {
+            "label": "経験の疑問文",
+            "en": "Have you ever been to a sumo match?",
+            "ja": "相撲を見に行ったことはありますか。"
+          },
+          {
+            "label": "結果",
+            "en": "He has lost his key, so he can't get in.",
+            "ja": "彼は鍵をなくしてしまったので中に入れない。"
+          }
+        ],
+        "summary": [
+          "have gone to ＝ 行ってしまって今いない",
+          "have been to ＝ 行ったことがある（経験）",
+          "have just been to ＝ 行ってきたところ",
+          "I have gone to ～ はふつう使わない"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "tense-11",
@@ -295,7 +615,39 @@
         "会ってから今まで10年なので、今とつながる現在完了だから",
         "since の後ろが過去なので、主節は過去完了にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "「～してから…年になる」は複数の言い方があり、書きかえ問題で頻出。It has been ten years since ～、Ten years have passed since ～、We first met ten years ago. などが同じ内容を表す。主語が It のときは be動詞、年月が主語のときは pass を使う、と組み合わせを整理させたい。",
+        "uses": [
+          {
+            "label": "期間 have passed",
+            "en": "Ten years have passed since we first met.",
+            "ja": "初めて会ってから10年がたった。"
+          },
+          {
+            "label": "ago ＋過去形",
+            "en": "We first met ten years ago.",
+            "ja": "私たちは10年前に初めて会った。"
+          },
+          {
+            "label": "for ＋期間（継続）",
+            "en": "We have known each other for ten years.",
+            "ja": "私たちは10年来の知り合いだ。"
+          },
+          {
+            "label": "It is ～ since",
+            "en": "It is three years since he left Japan.",
+            "ja": "彼が日本を離れて3年になる。"
+          }
+        ],
+        "summary": [
+          "It has been 期間 since S＋過去形",
+          "期間 have passed since ～ でも同じ意味",
+          "for 期間（継続）／ago（過去形）で書きかえ",
+          "since の後ろは過去形（始まりの一点）"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "tense-12",
@@ -318,7 +670,39 @@
         "have は状態動詞なので、進行形にせず have にするから",
         "今も食事中なので、現在進行形 am having を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "過去進行形は「過去のある時点で動作の途中だった」ことを表し、長く続く動作（進行形）に短い出来事（過去形）が割り込む図で説明すると分かりやすい。when 節の短い出来事が基準点になる。have は「持っている」なら状態動詞だが、「食べる」の意味なら動作動詞なので進行形にできる。",
+        "uses": [
+          {
+            "label": "while ＋進行形",
+            "en": "While I was walking home, I met an old friend.",
+            "ja": "歩いて帰る途中で旧友に会った。"
+          },
+          {
+            "label": "2つの動作の同時進行",
+            "en": "I was cooking while my wife was cleaning the room.",
+            "ja": "妻が部屋を掃除している間、私は料理をしていた。"
+          },
+          {
+            "label": "現在進行形の have",
+            "en": "I'm having lunch now. Can I call you back?",
+            "ja": "今昼食中なんだ。かけ直してもいい？"
+          },
+          {
+            "label": "状態の have",
+            "en": "She has two brothers.",
+            "ja": "彼女には兄弟が2人いる。"
+          }
+        ],
+        "summary": [
+          "過去進行形 ＝ 過去のある時点で～していた",
+          "長い動作（進行形）に短い出来事（過去形）",
+          "have は「食べる」なら進行形にできる",
+          "while の中は進行形になりやすい"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "tense-13",
@@ -342,7 +726,39 @@
         "my umbrella は数えられないので、冠詞が必要だから",
         "ago は今と切れた過去を表すので、現在完了とは使えないから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "現在完了は視点が「今」にあるので、ago・yesterday・last week のように過去の一点を指す語とは一緒に使えない。逆に two days ago を消せば、I have lost my umbrella（なくして今も手元にない）は正しい結果の現在完了になる。正誤問題では、動詞の形を見る前にまず時を表す語句を探すのが近道。",
+        "uses": [
+          {
+            "label": "ago ＋過去形",
+            "en": "I lost my umbrella two days ago.",
+            "ja": "2日前に傘をなくした。"
+          },
+          {
+            "label": "結果の現在完了",
+            "en": "I have lost my umbrella, so I need a new one.",
+            "ja": "傘をなくしたので新しいのが必要だ。"
+          },
+          {
+            "label": "since（継続の否定）",
+            "en": "I haven't seen him since last summer.",
+            "ja": "去年の夏から彼に会っていない。"
+          },
+          {
+            "label": "for ＋期間",
+            "en": "I have had this umbrella for five years.",
+            "ja": "この傘を5年使っている。"
+          }
+        ],
+        "summary": [
+          "ago・yesterday・last ～ は過去形と使う",
+          "現在完了は「今」が視点、過去の一点は×",
+          "ago を消せば have lost で結果を表せる",
+          "正誤問題はまず時を表す語を探す"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "tense-14",
@@ -371,7 +787,39 @@
         "it は「その試合」を指すので、三単現の s を付けるから",
         "rains は「毎日降る」という習慣を表す現在形だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "if・unless・in case などの条件を表す副詞節では、未来のことも現在形で表す。主節の will be put off は「will＋受動態」で、put off（延期する）がカタマリで1つの他動詞として受動態になっている。tense-09 の「～かどうか」の if（名詞節）とは区別させたい。",
+        "uses": [
+          {
+            "label": "unless（～しない限り）",
+            "en": "Unless it stops raining, the game will be canceled.",
+            "ja": "雨がやまない限り、試合は中止になるだろう。"
+          },
+          {
+            "label": "in case（～するといけないから）",
+            "en": "Take an umbrella in case it rains.",
+            "ja": "雨が降るといけないから傘を持っていきなさい。"
+          },
+          {
+            "label": "時の副詞節 before",
+            "en": "Before you leave, please turn off the lights.",
+            "ja": "出る前に電気を消してください。"
+          },
+          {
+            "label": "名詞節の if",
+            "en": "I wonder if it will be sunny tomorrow.",
+            "ja": "明日は晴れるだろうか。"
+          }
+        ],
+        "summary": [
+          "if・unless の副詞節では未来も現在形",
+          "主節は will で未来を表す",
+          "put off ＝ 延期する（受動態 be put off）",
+          "「～かどうか」の if 節は will を使う"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "tense-15",
@@ -394,7 +842,39 @@
         "練習したのは過去のことなので、過去形 practiced で表せるから",
         "母親が帰る前に練習が終わっていたので、had を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "過去完了進行形は、現在完了進行形の基準点を「今」から「過去の一点」へずらしたもの。基準点が now なら have been ～ing、過去なら had been ～ing と、基準点の位置で have と had が決まる。for ～（期間）と when S＋過去形（基準点）がセットで出てきたら、過去完了進行形を疑うとよい。",
+        "uses": [
+          {
+            "label": "現在完了進行形",
+            "en": "She has been practicing the piano for two hours.",
+            "ja": "彼女は2時間ずっとピアノを練習している。"
+          },
+          {
+            "label": "過去完了（状態の継続）",
+            "en": "He had been sick for a week when he finally saw a doctor.",
+            "ja": "彼は1週間具合が悪くて、ようやく医者に診てもらった。"
+          },
+          {
+            "label": "理由を表す過去完了進行形",
+            "en": "His eyes were red because he had been crying.",
+            "ja": "彼はずっと泣いていたので目が赤かった。"
+          },
+          {
+            "label": "未来完了進行形",
+            "en": "By next April, I will have been working here for ten years.",
+            "ja": "来年の4月で、ここで働いて10年になる。"
+          }
+        ],
+        "summary": [
+          "過去完了進行形 ＝ had been ～ing",
+          "過去の基準点までずっと～し続けていた",
+          "for 期間＋when S＋過去形 が目印",
+          "基準点が今なら have been ～ing"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "tense-16",
@@ -417,7 +897,34 @@
         "by next March は時の副詞節なので、will は使わないから",
         "By next March という未来の時点までの継続なので未来完了だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "未来完了は「未来のある時点から振り返る」形で、完了・経験・継続の3つの用法がある。by ～（～までに）や by the time ～ が基準点の目印。until（～までずっと）は継続、by（～までに）は期限で意味が違うので、この区別もセットで確認したい。",
+        "uses": [
+          {
+            "label": "完了",
+            "en": "I will have finished the report by Friday.",
+            "ja": "金曜日までにはレポートを書き終えているだろう。"
+          },
+          {
+            "label": "経験",
+            "en": "If I visit Kyoto again, I will have been there five times.",
+            "ja": "もう一度京都を訪れたら、5回行ったことになる。"
+          },
+          {
+            "label": "until（～までずっと）",
+            "en": "Please stay here until I come back.",
+            "ja": "私が戻るまでここにいてください。"
+          }
+        ],
+        "summary": [
+          "未来完了 ＝ will have p.p.",
+          "未来の基準点までの完了・経験・継続",
+          "by ～（～までに）が目印",
+          "until は「～までずっと」で意味が違う"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "tense-17",
@@ -441,7 +948,39 @@
         "since の後ろは名詞なので、節を続けられないから",
         "small children は複数なので、a を付けられないから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "since の後ろの節は「いつから」という始まりの一点を表すので過去形にし、主節は「その時から今まで」の現在完了にする。since は前置詞として名詞も続けられる（since childhood）。また since には「～なので」という理由の意味もあるので、主節の時制や文脈で見分けさせたい。",
+        "uses": [
+          {
+            "label": "since ＋名詞",
+            "en": "I have known her since childhood.",
+            "ja": "彼女とは子どものころからの知り合いだ。"
+          },
+          {
+            "label": "since ＋節（年月が主語）",
+            "en": "Three years have passed since he moved to Osaka.",
+            "ja": "彼が大阪に引っ越して3年がたった。"
+          },
+          {
+            "label": "理由の since",
+            "en": "Since it was late, we took a taxi.",
+            "ja": "遅かったので、私たちはタクシーに乗った。"
+          },
+          {
+            "label": "ever since",
+            "en": "We met in high school and have been friends ever since.",
+            "ja": "高校で出会い、それ以来ずっと友達だ。"
+          }
+        ],
+        "summary": [
+          "since S V の V は過去形（始まりの一点）",
+          "主節は現在完了で「その時から今まで」",
+          "since＋名詞（since childhood）も可",
+          "since には「～なので」の意味もある"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "tense-18",
@@ -470,7 +1009,39 @@
         "言ったのは過去で、読んだのはそれより前なので過去完了だから",
         "already は文の最後に置いて「もう」を表すから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "主節の動詞が過去になると、that 節の時制も1つ過去へずれる（時制の一致）。現在→過去、過去・現在完了→過去完了、will→would の対応を表にすると整理しやすい。直接話法 She said, \"I have already read the book.\" を間接話法にした形だと考えてもよい。ただし不変の真理や今も変わらない事実は現在形のままでよい。",
+        "uses": [
+          {
+            "label": "will → would",
+            "en": "He said that he would call me later.",
+            "ja": "彼はあとで電話すると言った。"
+          },
+          {
+            "label": "現在 → 過去",
+            "en": "She said that she was tired.",
+            "ja": "彼女は疲れていると言った。"
+          },
+          {
+            "label": "不変の真理は現在形",
+            "en": "Our teacher told us that light travels faster than sound.",
+            "ja": "光は音より速く進むと先生は教えてくれた。"
+          },
+          {
+            "label": "直接話法",
+            "en": "She said to me, \"I have already read the book.\"",
+            "ja": "彼女は私に「その本はもう読んだ」と言った。"
+          }
+        ],
+        "summary": [
+          "主節が過去 → that 節も時制を1つずらす",
+          "現在→過去、過去・現在完了→過去完了",
+          "will → would になる",
+          "不変の真理は現在形のままでよい"
+        ],
+        "section": 6
+      }
     }
   ]
 }

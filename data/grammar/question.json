@@ -60,7 +60,33 @@
         "疑問詞の後ろでは動詞を主語の前に出すので、lives he にするから",
         "主語が he なので、三単現の s が付く lives を選べばよいから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "間接疑問は疑問文が文の部品（目的語など）として埋めこまれたもの。文全体の疑問は Do you know で表しているので、中の部分は疑問文の形をやめて普通の語順に戻す。do / does / did も消えるので、時制や三単現は動詞（lives）で表す点に注意。",
+        "uses": [
+          {
+            "label": "be動詞の間接疑問",
+            "en": "Can you tell me where the station is?",
+            "ja": "駅がどこか教えてくれますか。"
+          },
+          {
+            "label": "過去の間接疑問",
+            "en": "I don't remember what she said.",
+            "ja": "彼女が何と言ったか覚えていない。"
+          },
+          {
+            "label": "if（〜かどうか）",
+            "en": "I'm not sure if he is at home.",
+            "ja": "彼が家にいるかどうか分からない。"
+          }
+        ],
+        "summary": [
+          "間接疑問＝疑問詞＋S＋V（普通の語順）",
+          "do / does / did は消え、時制は動詞で表す",
+          "疑問詞がないときは if / whether"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "question-02",
@@ -83,7 +109,33 @@
         "付加疑問の主語は it を使うと決まっているので、isn't it だから",
         "前の文が be動詞の肯定文なので、付加疑問は否定の aren't you だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "付加疑問は「〜ですよね？」と確認や同意を求める形で、前が肯定なら否定、否定なら肯定にする。動詞は前の文の be動詞・助動詞・do をそのまま使い、主語は代名詞にする。下げ調子で言うと「確認」、上げ調子で言うと「本当に疑問」というニュアンスになる。",
+        "uses": [
+          {
+            "label": "一般動詞の文",
+            "en": "You play the guitar, don't you?",
+            "ja": "ギターを弾くんですよね？"
+          },
+          {
+            "label": "助動詞の文",
+            "en": "Your brother can drive, can't he?",
+            "ja": "お兄さんは運転できますよね？"
+          },
+          {
+            "label": "名詞の主語は代名詞に",
+            "en": "The test was difficult, wasn't it?",
+            "ja": "テストは難しかったですよね？"
+          }
+        ],
+        "summary": [
+          "肯定文＋否定の付加疑問",
+          "be動詞・助動詞・do は前の文に合わせる",
+          "主語は代名詞にする"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "question-03",
@@ -106,7 +158,33 @@
         "前の文が didn't を使った否定文なので、付加疑問は肯定の did she だから",
         "パーティーにいたかを尋ねるので、be動詞の was she にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "否定文の付加疑問は肯定にする。時制は前の文の動詞（didn't＝過去）にそろえる。答え方も要注意で、She didn't go, did she? に「行かなかった」と答えるなら No, she didn't.、「実は行った」なら Yes, she did. になる。",
+        "uses": [
+          {
+            "label": "be動詞の否定文",
+            "en": "You aren't busy now, are you?",
+            "ja": "今忙しくないですよね？"
+          },
+          {
+            "label": "完了形の否定文",
+            "en": "He hasn't finished his homework, has he?",
+            "ja": "彼は宿題を終えていないよね？"
+          },
+          {
+            "label": "答え方",
+            "en": "A: She didn't go, did she?  B: No, she didn't.",
+            "ja": "A: 彼女は行かなかったよね？ B: うん、行かなかった。"
+          }
+        ],
+        "summary": [
+          "否定文＋肯定の付加疑問",
+          "時制・動詞の種類は前の文に合わせる",
+          "答えは中身が否定なら No"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "question-04",
@@ -129,7 +207,33 @@
         "日本語の「はい」に合わせて Yes と言い、否定文を続けるから",
         "否定で聞かれたら否定で答えるので、No, I don't にするから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "英語の Yes / No は「質問の形」ではなく「答えの中身が肯定か否定か」で決まる。日本語は相手の言葉に「その通り」なら「はい」なので、否定疑問ではずれが起きる。生徒には「Yes の後は肯定文、No の後は否定文しか来ない」と教えるとよい。",
+        "uses": [
+          {
+            "label": "中身が否定",
+            "en": "A: Don't you like coffee?  B: No, I don't.",
+            "ja": "A: コーヒーは好きじゃないの？ B: うん、好きじゃない。"
+          },
+          {
+            "label": "付加疑問への答え",
+            "en": "A: You aren't hungry, are you?  B: Yes, I am.",
+            "ja": "A: おなかすいてないよね？ B: いや、すいてるよ。"
+          },
+          {
+            "label": "Why don't you ...?",
+            "en": "Why don't you join us?",
+            "ja": "一緒にどう？"
+          }
+        ],
+        "summary": [
+          "Yes＋肯定文、No＋否定文",
+          "質問の形ではなく答えの中身で決める",
+          "日本語の「はい／いいえ」と逆になることがある"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "question-05",
@@ -152,7 +256,33 @@
         "Let's 〜 の付加疑問は shall we? と決まっているから",
         "Let's は未来のことなので、will の代わりに shall を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "Let's ... の付加疑問は shall we?、命令文の付加疑問は will you? と決まっている。Let's は相手と自分を含む誘いなので we、命令文は相手への依頼なので you、と主語で考えると覚えやすい。命令文には won't you? で「〜してくれない？」とやわらかく勧める形もある。",
+        "uses": [
+          {
+            "label": "命令文＋will you",
+            "en": "Open the window, will you?",
+            "ja": "窓を開けてくれる？"
+          },
+          {
+            "label": "命令文＋won't you",
+            "en": "Have some tea, won't you?",
+            "ja": "お茶をどうぞ。"
+          },
+          {
+            "label": "Shall we ...?",
+            "en": "Shall we go for a walk?",
+            "ja": "散歩に行きましょうか。"
+          }
+        ],
+        "summary": [
+          "Let's ～, shall we?",
+          "命令文, will you?（won't you? も可）",
+          "Let's は we、命令文は you で考える"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "question-06",
@@ -175,7 +305,33 @@
         "否定文の all は none と同じ意味になり、一人もいないとなるから",
         "not は passed を否定するので、「全員合格しなかった」になるから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "not＋all / every / always / both は「全部が〜というわけではない」という部分否定。「全部」を否定するだけなので、一部はそうである。全体否定は no / none / never / neither / not ... any で表す。和訳問題でよく出るので、「〜というわけではない」の訳をセットで覚える。",
+        "uses": [
+          {
+            "label": "not always",
+            "en": "Rich people are not always happy.",
+            "ja": "お金持ちが必ずしも幸せとは限らない。"
+          },
+          {
+            "label": "not both",
+            "en": "I don't know both of them.",
+            "ja": "2人とも知っているわけではない。"
+          },
+          {
+            "label": "全体否定 none",
+            "en": "None of the students passed the test.",
+            "ja": "その生徒たちの誰も合格しなかった。"
+          }
+        ],
+        "summary": [
+          "not＋all / every / always / both＝部分否定",
+          "「～というわけではない」と訳す",
+          "全体否定：none / no / never / neither"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "question-07",
@@ -198,7 +354,33 @@
         "ask は「尋ねる」で、人に場所を尋ねる質問だから",
         "場所を答えさせる質問なので、疑問詞を前に出す do you think だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "「どこに行ったと思う？」のように、聞きたいのが場所や人などの中身なら、疑問詞を文頭に出して疑問詞＋do you think＋S＋V にする。think / believe / suppose / imagine など「思う」系の動詞がこの形をとる。know は「知っているか」を Yes / No で聞くので、疑問詞は文頭に出ない。",
+        "uses": [
+          {
+            "label": "know の間接疑問",
+            "en": "Do you know where he went after school?",
+            "ja": "放課後彼がどこへ行ったか知っていますか。"
+          },
+          {
+            "label": "What do you think",
+            "en": "What do you think he wants for his birthday?",
+            "ja": "彼は誕生日に何が欲しいと思う？"
+          },
+          {
+            "label": "suppose",
+            "en": "When do you suppose they will arrive?",
+            "ja": "彼らはいつ着くと思いますか。"
+          }
+        ],
+        "summary": [
+          "疑問詞＋do you think＋S＋V？",
+          "think / believe / suppose / imagine 型",
+          "know は Do you know＋疑問詞＋S＋V？"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "question-08",
@@ -221,7 +403,33 @@
         "swim は一般動詞なので、付加疑問は does he を使うから",
         "付加疑問はいつも肯定の形にするので、can he にするから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "hardly / scarcely（ほとんど〜ない）、seldom / rarely（めったに〜ない）、few / little（ほとんどない）は準否定語で、not がなくても否定文としてあつかう。付加疑問では否定文あつかいなので肯定にする。hardly を「難しく」と誤解しやすいので、hard（一生懸命・難しい）と区別させる。",
+        "uses": [
+          {
+            "label": "hard との違い",
+            "en": "He works hard.",
+            "ja": "彼は一生懸命働く。"
+          },
+          {
+            "label": "seldom の付加疑問",
+            "en": "She seldom gets angry, does she?",
+            "ja": "彼女はめったに怒らないよね？"
+          },
+          {
+            "label": "can hardly",
+            "en": "I can hardly believe it.",
+            "ja": "それはほとんど信じられない。"
+          }
+        ],
+        "summary": [
+          "hardly / scarcely＝ほとんど～ない（準否定語）",
+          "準否定語の文は否定文あつかい",
+          "付加疑問は肯定（can he?）"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "question-09",
@@ -244,7 +452,33 @@
         "主語は milk なので、milk を指す it を使って isn't it にするから",
         "little で否定あつかいだが、主語の代名詞は it なので is it だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "There is 構文の付加疑問は there を主語として、isn't there? / is there? にする。さらに little / few は「ほとんどない」という否定の意味なので、否定文あつかいで肯定の付加疑問になる。a little / a few（少しある）なら肯定文なので否定の付加疑問、という対比が入試で出る。",
+        "uses": [
+          {
+            "label": "a little（肯定）",
+            "en": "There is a little milk left, isn't there?",
+            "ja": "牛乳は少し残っているよね？"
+          },
+          {
+            "label": "There are の付加疑問",
+            "en": "There are many people here, aren't there?",
+            "ja": "ここには人がたくさんいますね。"
+          },
+          {
+            "label": "few（否定あつかい）",
+            "en": "Few students knew the answer, did they?",
+            "ja": "答えを知っている生徒はほとんどいなかったよね？"
+          }
+        ],
+        "summary": [
+          "There is ～, isn't there?",
+          "little / few は否定あつかい→肯定の付加疑問",
+          "a little / a few は肯定あつかい"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "question-10",
@@ -267,7 +501,33 @@
         "後ろが I didn't という否定なので、No を使うから",
         "否定疑問に答えるときは、内容に関係なく No を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "否定疑問 Didn't you ...? には、中身が否定（見ていない）なら No, I didn't.、肯定（見た）なら Yes, I did. と答える。日本語の「はい、見ていません」に引っぱられて Yes と言わないこと。会話文問題では、答えの後に続く文（I was out all day）が中身を判断する手がかりになる。",
+        "uses": [
+          {
+            "label": "中身が肯定",
+            "en": "A: Didn't you see my email?  B: Yes, I did. Thanks.",
+            "ja": "A: メール見なかった？ B: いや、見たよ。ありがとう。"
+          },
+          {
+            "label": "否定疑問の驚き",
+            "en": "Aren't you coming with us?",
+            "ja": "一緒に来ないの？"
+          },
+          {
+            "label": "Isn't it ...?",
+            "en": "Isn't it a beautiful day?",
+            "ja": "いい天気じゃない？"
+          }
+        ],
+        "summary": [
+          "否定疑問の答えも中身で Yes / No",
+          "中身が否定→No, I didn't.",
+          "答えの後の文が判断の手がかり"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "question-11",
@@ -290,7 +550,33 @@
         "「どちらも〜ない」の意味なので、neither を使うから",
         "「誰にも会っていない」ので、none を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "either / both / any は not と組み合わせて意味が変わる。not ... either（2つ）・not ... any（3つ以上）は「どれも〜ない」の全体否定、not ... both・not ... all は「全部が〜わけではない」の部分否定。neither / none はそれ自体が否定なので not をつけない。",
+        "uses": [
+          {
+            "label": "neither（not なし）",
+            "en": "I have met neither of them.",
+            "ja": "私はそのどちらにも会ったことがない。"
+          },
+          {
+            "label": "部分否定 not both",
+            "en": "I didn't read both books, only the first one.",
+            "ja": "両方の本を読んだわけではなく、1冊目だけだ。"
+          },
+          {
+            "label": "3人以上 not any",
+            "en": "I haven't met any of my classmates' parents.",
+            "ja": "クラスメートの親には誰にも会っていない。"
+          }
+        ],
+        "summary": [
+          "not ... either＝どちらも～ない（全体否定）",
+          "not ... both＝両方が～わけではない（部分否定）",
+          "neither / none は not と一緒に使わない"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "question-12",
@@ -313,7 +599,33 @@
         "セミコロンの前後は同じ内容になるので、always を使うから",
         "後半が「ほとんどいつも時間どおり」なので「めったに〜ない」の seldom だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "seldom / rarely は「頻度」がほぼゼロ、hardly / scarcely は「程度」がほぼゼロを表す準否定語。どちらも not がないのに否定の意味なので、文脈との矛盾で選ばせる問題が多い。頻度を表す副詞の位置は一般動詞の前・be動詞と助動詞の後ろ。",
+        "uses": [
+          {
+            "label": "rarely",
+            "en": "My father rarely watches TV.",
+            "ja": "父はめったにテレビを見ない。"
+          },
+          {
+            "label": "be動詞の後ろ",
+            "en": "She is seldom late for school.",
+            "ja": "彼女はめったに学校に遅刻しない。"
+          },
+          {
+            "label": "文頭で倒置",
+            "en": "Seldom have I seen him so happy.",
+            "ja": "彼があんなにうれしそうなのはめったに見たことがない。"
+          }
+        ],
+        "summary": [
+          "seldom / rarely＝めったに～ない（頻度）",
+          "hardly / scarcely＝ほとんど～ない（程度）",
+          "位置：一般動詞の前、be動詞・助動詞の後ろ"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "question-13",
@@ -340,7 +652,33 @@
         "間接疑問は副詞節なので、will は使わず文の最初の do に回すから",
         "Do you know で尋ね、間接疑問の中は疑問詞＋S＋V の語順にするから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "間接疑問は名詞節なので、「時・条件の副詞節は現在形」のルールは当てはまらず、未来のことは will を使う。what time / how many / which book のように疑問詞が名詞とかたまりになるときは、かたまりごと前に置いてから S＋V を続ける。",
+        "uses": [
+          {
+            "label": "how many＋名詞",
+            "en": "Do you know how many students came?",
+            "ja": "何人の生徒が来たか知っていますか。"
+          },
+          {
+            "label": "which＋名詞",
+            "en": "I don't know which bus goes to the airport.",
+            "ja": "どのバスが空港に行くか分からない。"
+          },
+          {
+            "label": "未来の will",
+            "en": "Tell me when you will be free.",
+            "ja": "いつ空いているか教えて。"
+          }
+        ],
+        "summary": [
+          "Do you know＋疑問詞のかたまり＋S＋V？",
+          "間接疑問は名詞節なので will が使える",
+          "what time / how many はかたまりで前へ"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "question-14",
@@ -364,7 +702,33 @@
         "now があるので、doing ではなく現在形の does にするから",
         "now は文頭に置く副詞なので、文の最後には置けないから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "I wonder ... は「〜だろうか」と自分に問いかける言い方だが、文全体は平叙文なので、中の疑問詞以下は普通の語順にする。間接疑問の文末は文全体で決まり、I wonder ... はピリオド、Do you know ...? はクエスチョンマーク。英作文で頻出のミスなので、主語と動詞の順を指で確認させるとよい。",
+        "uses": [
+          {
+            "label": "I wonder if",
+            "en": "I wonder if she remembers me.",
+            "ja": "彼女は私のことを覚えているだろうか。"
+          },
+          {
+            "label": "I wonder why",
+            "en": "I wonder why he left so early.",
+            "ja": "彼はなぜそんなに早く帰ったのだろう。"
+          },
+          {
+            "label": "疑問詞が主語",
+            "en": "I wonder who broke the window.",
+            "ja": "誰が窓を割ったのだろう。"
+          }
+        ],
+        "summary": [
+          "I wonder＋疑問詞＋S＋V.（普通の語順）",
+          "文全体が平叙文なら文末はピリオド",
+          "疑問詞が主語ならそのまま V が続く"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "question-15",
@@ -387,7 +751,33 @@
         "the last の後ろは目的を表すので、for＋動名詞の for telling だから",
         "「最後に〜した人」という意味なので、to不定詞を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "the last person to do は「（並べたとき）〜しそうな人の最後」＝「最も〜しそうにない人」。否定語を使わずに強い否定を表す慣用表現で、関係詞節を使った the last person that would 〜 も同じ意味。和訳で「最後の人」と直訳すると不自然になるのが入試のポイント。",
+        "uses": [
+          {
+            "label": "関係詞を使う形",
+            "en": "He is the last person that would break a promise.",
+            "ja": "彼は約束を破るような人ではない。"
+          },
+          {
+            "label": "the last thing",
+            "en": "Failing the exam was the last thing I expected.",
+            "ja": "試験に落ちるなんて全く予想していなかった。"
+          },
+          {
+            "label": "文字どおりの意味",
+            "en": "She was the last person to leave the office.",
+            "ja": "彼女は最後に会社を出た人だった。"
+          }
+        ],
+        "summary": [
+          "the last＋名詞＋to do＝最も～しそうにない",
+          "否定語なしで強い否定を表す",
+          "文字どおり「最後に～した人」の場合もある"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "question-16",
@@ -410,7 +800,33 @@
         "後半と合うのは「決して〜でない」の意味の anything but だから",
         "「〜以外誰も…ない」の意味なので、none but を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "but は「〜以外」という意味の前置詞として使われる。anything but は「〜以外なら何でも」→「決して〜ではない」、nothing but は「〜以外何もない」→「〜にすぎない、ただ〜だけ」、all but は「〜以外全部」→「ほとんど〜」。but＝except と置きかえて考えると意味が導ける。",
+        "uses": [
+          {
+            "label": "nothing but",
+            "en": "He did nothing but complain.",
+            "ja": "彼は文句ばかり言っていた。"
+          },
+          {
+            "label": "all but",
+            "en": "The work is all but finished.",
+            "ja": "仕事はほとんど終わっている。"
+          },
+          {
+            "label": "far from",
+            "en": "The result was far from perfect.",
+            "ja": "結果は完璧にはほど遠かった。"
+          }
+        ],
+        "summary": [
+          "anything but＝決して～ではない",
+          "nothing but＝～にすぎない、all but＝ほとんど",
+          "but＝except（～以外）と考える"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "question-17",
@@ -436,7 +852,33 @@
         "who は painted の主語なので、think の直後に painted が来るから",
         "who は painted の目的語なので、who の後ろに do you think を置くから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "疑問詞が主語のとき（Who painted this picture?）に do you think を入れると、Who do you think painted ...? となり、think の後ろにいきなり動詞が来る。主語が抜けているように見えるが、疑問詞 who が主語の役割をしているので、he などを補うと誤り。整序では「動詞の前に主語を入れたくなる」ところがねらわれる。",
+        "uses": [
+          {
+            "label": "疑問詞が目的語",
+            "en": "What do you think she bought?",
+            "ja": "彼女は何を買ったと思う？"
+          },
+          {
+            "label": "疑問詞が主語（物）",
+            "en": "What do you think caused the accident?",
+            "ja": "何が事故を起こしたと思いますか。"
+          },
+          {
+            "label": "believe",
+            "en": "Who do you believe is right?",
+            "ja": "誰が正しいと思いますか。"
+          }
+        ],
+        "summary": [
+          "疑問詞が主語：Who do you think＋V？",
+          "think の直後に動詞が来ても正しい",
+          "he / she などの主語を補わない"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "question-18",
@@ -460,7 +902,33 @@
         "過去の出来事なので、came ではなく had come にするから",
         "hardly は「一生懸命に」の意味で、動詞の前に置くから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "hardly / scarcely / seldom / few / little は単独で否定の意味を持つので、not / no / nobody / never と重ねると二重否定になる。「ほとんど誰も〜ない」は hardly anybody / almost nobody、「ほとんど何も〜ない」は hardly anything / almost nothing。any 系と組み合わせる、と覚えさせる。",
+        "uses": [
+          {
+            "label": "hardly anything",
+            "en": "I ate hardly anything this morning.",
+            "ja": "今朝はほとんど何も食べなかった。"
+          },
+          {
+            "label": "almost nobody",
+            "en": "Almost nobody knew the answer.",
+            "ja": "ほとんど誰も答えを知らなかった。"
+          },
+          {
+            "label": "hardly ever",
+            "en": "He hardly ever eats vegetables.",
+            "ja": "彼はめったに野菜を食べない。"
+          }
+        ],
+        "summary": [
+          "hardly＋any 系（hardly anybody / anything）",
+          "hardly＋no 系は否定の重複で誤り",
+          "almost nobody / almost nothing でも言える"
+        ],
+        "section": 5
+      }
     }
   ]
 }

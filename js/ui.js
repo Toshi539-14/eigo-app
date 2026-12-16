@@ -27,6 +27,21 @@ export function toast(msg) {
   setTimeout(() => t.remove(), 2200);
 }
 
+// 下から出てくるパネル（閉じると消える）
+export function sheet(title, html) {
+  document.querySelector('.sheet-bg')?.remove();
+  const bg = document.createElement('div');
+  bg.className = 'sheet-bg';
+  bg.innerHTML = `<div class="sheet" role="dialog" aria-label="${esc(title)}">
+    <div class="sheet-head"><b>${esc(title)}</b><button class="ghost" data-close aria-label="閉じる">✕</button></div>
+    <div class="sheet-body">${html}</div></div>`;
+  const close = () => { bg.remove(); window.removeEventListener('hashchange', close); };
+  bg.addEventListener('click', e => { if (e.target === bg || e.target.closest('[data-close]')) close(); });
+  window.addEventListener('hashchange', close);
+  document.body.appendChild(bg);
+  return bg;
+}
+
 export function speak(text) {
   if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();

@@ -42,6 +42,16 @@ for uid in idx['grammar']:
             rs = q.get('reasons', [])
             if len(rs) != 4 or len(set(rs)) != 4 or not (0 <= q.get('reasonAnswer', -1) < 4):
                 errors.append(f'{qid}: 根拠の選択肢（4つ）か reasonAnswer がおかしい')
+        m = q.get('more')
+        if m is not None:
+            us = m.get('uses', [])
+            if not m.get('detail') or not (2 <= len(us) <= 4) or any(not (x.get('label') and x.get('en') and x.get('ja')) for x in us):
+                errors.append(f'{qid}: まとめ（more）の detail か uses がおかしい')
+            if not (2 <= len(m.get('summary', [])) <= 4):
+                errors.append(f'{qid}: まとめ（more）の summary は2〜4行')
+            sec = m.get('section')
+            if sec is not None and not (isinstance(sec, int) and 0 <= sec < len(u.get('sections', []))):
+                errors.append(f'{qid}: まとめ（more）の section が範囲外')
         t = q.get('type')
         if t == 'mc':
             if len(q.get('choices', [])) != 4 or not (0 <= q['answer'] < 4):

@@ -4,7 +4,7 @@ import * as C from './content.js';
 import * as srs from './srs.js';
 import * as sync from './sync.js';
 
-import { $main, $sync, esc, bold, md, toast, lvbar, markTag, render, go } from './ui.js';
+import { $main, $sync, esc, bold, md, toast, lvbar, markTag, render, go, sheet, speak } from './ui.js';
 import * as subs from './subs.js';
 import * as W from './writing.js';
 import * as S from './speaking.js';
@@ -275,6 +275,29 @@ function norm(s) {
   return s.toLowerCase().replace(/[.,!?;:"“”]/g, '').replace(/’/g, "'").replace(/\s+/g, ' ').trim();
 }
 
+// 問題の「まとめ」：詳しい解説・ほかの用法・要点・単元の解説の該当部分
+function showMore(q) {
+  const m = q.more || {};
+  const u = C.unitById[q.unit];
+  const sec = Number.isInteger(m.section) ? u.sections[m.section] : null;
+  const bg = sheet(q.point, `
+    <div class="muted small">${esc(u.title)}</div>
+    ${q.reasons ? `<div class="result ok" style="margin-top:8px"><div class="small"><b>根拠：</b>${esc(q.reasons[q.reasonAnswer])}</div></div>` : ''}
+    <h3>詳しい解説</h3>
+    <p>${esc(m.detail || q.why)}</p>
+    ${m.detail ? `<details><summary class="small">この問題の解説（短いほう）</summary><p class="small">${esc(q.why)}</p></details>` : ''}
+    ${m.uses?.length ? `<h3>ほかの用法・関連する形</h3>
+      ${m.uses.map(x => `<div class="card" style="margin:8px 0;padding:10px 12px">
+        <div class="small"><span class="mark vague">${esc(x.label)}</span></div>
+        <div class="row between" style="gap:8px;margin-top:4px"><b style="font-weight:600">${esc(x.en)}</b><button class="ghost" data-say="${esc(x.en)}" aria-label="読み上げ" style="padding:4px 8px">🔊</button></div>
+        <div class="muted small">${esc(x.ja)}</div></div>`).join('')}` : ''}
+    ${m.summary?.length ? `<h3>まとめ</h3><div class="lesson" style="margin:0"><ul style="margin:0;padding-left:1.2em">${m.summary.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+    ${sec ? `<details style="margin-top:12px"><summary><b>📘 単元の解説：${esc(sec.h)}</b></summary><div class="lesson">${md(sec.body)}</div></details>` : ''}
+    <a class="btn sub block" href="#/unit/${q.unit}" style="margin-top:12px">「${esc(u.title)}」の解説ページへ</a>
+  `);
+  bg.querySelectorAll('[data-say]').forEach(b => b.onclick = () => speak(b.dataset.say));
+}
+
 function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
   const typeLabel = { mc: /\( ?\)/.test(q.q) ? '空所に入るものを選んでください' : '正しいものを選んでください', order: '日本語に合うように並べかえてください', error: '誤りのある部分を選んでください' }[q.type];
   let body = '';
@@ -290,12 +313,15 @@ function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
   } else if (q.type === 'error') {
     body = `<div class="parts">${q.parts.map((p, i) => `<button data-i="${i}"><span class="n">${'①②③④⑤'[i]}</span>${esc(p)}</button>`).join(' ')}</div>`;
   }
-  el.innerHTML = `<div class="muted small">${typeLabel}</div>${body}<div id="reason"></div><div id="res"></div>`;
+  el.innerHTML = `<div class="row between" style="gap:8px"><span class="muted small">${typeLabel}</span><button class="morebtn locked" id="moreBtn">📖 まとめ</button></div>${body}<div id="reason"></div><div id="res"></div>`;
+  const $more = el.querySelector('#moreBtn');
+  $more.onclick = () => $more.classList.contains('locked') ? toast('答えたあとに見られます') : showMore(q);
 
   let answered = false;
   const askReason = opts.reasons && Array.isArray(q.reasons) && q.reasons.length > 1;
   const showResult = (ok, correctText, rok) => {
     onAnswer(ok, rok);
+    $more.classList.remove('locked');
     const both = ok && rok !== false;
     const why = `<div class="small" style="margin-top:6px"><b>ポイント：</b>${esc(q.point)}</div><div style="margin-top:4px">${esc(q.why)}</div>`;
     const head = rok === null || rok === undefined
@@ -308,8 +334,10 @@ function renderQuestion(el, q, onAnswer, onNext, opts = {}) {
         ${ok && opts.collapseWhy ? '' : `<div>正解：<b>${esc(correctText)}</b></div>`}
         ${rok === false ? `<div class="small" style="margin-top:4px">正しい根拠：<b>${esc(q.reasons[q.reasonAnswer])}</b></div>` : ''}
         ${opts.collapseWhy ? `<details><summary>解説を見る</summary>${why}</details>` : why}
+        <button class="sub block" id="more2" style="margin-top:8px">📖 詳しい解説・ほかの用法</button>
       </div>
       <button class="block" id="next">次へ</button>`;
+    el.querySelector('#more2').onclick = () => showMore(q);
     el.querySelector('#next').onclick = e => { e.target.disabled = true; onNext(); };
     el.querySelector('#next').scrollIntoView({ behavior: 'smooth', block: 'center' });
   };
@@ -610,12 +638,14 @@ function quizPage(_, params) {
           <div class="small" style="margin:6px 0">${esc(r.q.q)}</div>
           <div class="small"><b>正解：</b>${esc(r.q.type === 'mc' ? r.q.choices[r.q.answer] : r.q.type === 'order' ? r.q.answer : r.q.fix)}</div>
           ${r.q.reasons ? `<div class="small"><b>根拠：</b>${esc(r.q.reasons[r.q.reasonAnswer])}</div>` : ''}
-          <div class="small">${esc(r.q.why)}</div></details>`).join('')}
+          <div class="small">${esc(r.q.why)}</div>
+          <button class="sub" data-more="${r.q.id}" style="margin-top:6px">📖 まとめを見る</button></details>`).join('')}
         <a class="btn sub block" href="#/quiz?ids=${wrong.map(r => r.q.id).join(',')}">間違えた問題をもう一度</a></div>` : ''}
       ${params.flow ? `<a class="btn block" href="#/explain/${uid}">次：生徒に説明する練習へ</a>` : ''}
       ${uid && !params.flow ? `<a class="btn sub block" href="#/unit/${uid}">解説に戻る</a>` : ''}
       <a class="btn ${params.flow ? 'ghost' : ''} block" href="#/">今日のメニューへ</a>
     `, 'grammar');
+    document.querySelectorAll('[data-more]').forEach(b => b.onclick = () => showMore(C.questionById[b.dataset.more]));
   };
   next();
 }

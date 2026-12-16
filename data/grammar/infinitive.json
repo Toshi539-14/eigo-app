@@ -64,7 +64,38 @@
         "「本を借りるために」と目的を表す副詞的用法なので to borrow だから",
         "books を後ろから説明する形容詞的用法の不定詞が必要だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "to はもともと「〜の方へ向かう」矢印のイメージで、目的の用法はその感覚がいちばん素直に出たもの。見抜き方は、to の前までで文が完成しているか（I went to the city library で完結）を確かめること。完結していれば副詞的用法で、動作動詞の後なら「目的」と考えてよい。目的をはっきりさせたいときは in order to / so as to を使う。",
+        "uses": [
+          {
+            "label": "名詞的用法",
+            "en": "My goal is to read one English book a month.",
+            "ja": "私の目標は月に1冊英語の本を読むことだ。"
+          },
+          {
+            "label": "形容詞的用法",
+            "en": "I have a lot of homework to finish tonight.",
+            "ja": "今夜仕上げるべき宿題がたくさんある。"
+          },
+          {
+            "label": "副詞的用法（感情の原因）",
+            "en": "We were glad to see our old teacher again.",
+            "ja": "昔の先生にまた会えてうれしかった。"
+          },
+          {
+            "label": "副詞的用法（結果）",
+            "en": "The shy boy grew up to be a popular singer.",
+            "ja": "その内気な少年は成長して人気歌手になった。"
+          }
+        ],
+        "summary": [
+          "to の前で文が完結→副詞的用法",
+          "動作動詞の後の to do＝「〜するために」",
+          "目的を強調：in order to / so as to"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "infinitive-02",
@@ -87,7 +118,33 @@
         "「飲むために」という目的を表す副詞的用法の不定詞だから",
         "can の後は動詞の原形を置くので drink を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "形容詞的用法では、名詞と不定詞の間に「動詞と目的語」「主語と動詞」などの関係が隠れている。something cold to drink は drink something cold（冷たいものを飲む）の関係。-thing の語は「-thing＋形容詞＋to do」の語順になることも入試の定番で、cold something とは言わない。",
+        "uses": [
+          {
+            "label": "主語の関係",
+            "en": "He was the first student to arrive at school.",
+            "ja": "彼は学校に最初に着いた生徒だった。"
+          },
+          {
+            "label": "同格の関係",
+            "en": "She made a decision to study abroad.",
+            "ja": "彼女は留学するという決心をした。"
+          },
+          {
+            "label": "前置詞が残る形",
+            "en": "I need a pen to write with.",
+            "ja": "書くためのペンが必要だ。"
+          }
+        ],
+        "summary": [
+          "名詞＋to do＝「〜するための／〜すべき」",
+          "-thing＋形容詞＋to do の語順",
+          "名詞と to do の隠れた関係を確かめる"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "infinitive-03",
@@ -110,7 +167,38 @@
         "主語が It なので、三単現の gets を使うから",
         "It は形式主語で、真の主語「睡眠をとること」を to不定詞で表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "英語は長い主語（頭でっかち）を嫌うので、主語の位置に仮の It を置き、本当の主語 to get … を後ろに回す。It is＋形容詞＋( ) の形を見たら、まず to不定詞（または that 節）が入ると考えてよい。It が「それ」と訳せず、後ろの to 以下を指していれば形式主語。",
+        "uses": [
+          {
+            "label": "形式目的語 it",
+            "en": "I found it hard to wake up early in winter.",
+            "ja": "冬に早起きするのは難しいと分かった。"
+          },
+          {
+            "label": "主語の位置そのまま",
+            "en": "To learn a new language takes a lot of time.",
+            "ja": "新しい言語を学ぶには多くの時間がかかる。"
+          },
+          {
+            "label": "補語になる名詞的用法",
+            "en": "My dream is to become a nurse.",
+            "ja": "私の夢は看護師になることだ。"
+          },
+          {
+            "label": "意味上の主語 for",
+            "en": "It is difficult for me to speak in front of people.",
+            "ja": "私にとって人前で話すのは難しい。"
+          }
+        ],
+        "summary": [
+          "It is 形容詞 to do：It は仮の主語",
+          "本当の主語は後ろの to 以下",
+          "SVOC では形式目的語 it（find it 〜 to do）"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "infinitive-04",
@@ -133,7 +221,38 @@
         "夕食前に済ませた過去のことなので、過去形 cleaned を使うから",
         "部屋を掃除している最中を表すので、現在分詞 cleaning を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "使役動詞 make は「（嫌でも）〜させる」という強制の意味。O がすぐその動作をする直結のイメージなので、間に距離を表す to を置かない。使役動詞はニュアンスで使い分け、make＝強制、have＝頼んで・当然の役目としてやってもらう、let＝許可。get は同じ意味でも get＋O＋to do と to が必要なので要注意。",
+        "uses": [
+          {
+            "label": "let＋O＋原形（許可）",
+            "en": "My parents let me go to the concert alone.",
+            "ja": "両親は私が1人でコンサートに行くのを許してくれた。"
+          },
+          {
+            "label": "have＋O＋原形（依頼）",
+            "en": "I had the mechanic check the brakes.",
+            "ja": "整備士にブレーキを点検してもらった。"
+          },
+          {
+            "label": "get＋O＋to do",
+            "en": "I got my brother to help me with the move.",
+            "ja": "兄に引っ越しを手伝ってもらった。"
+          },
+          {
+            "label": "知覚動詞＋O＋原形",
+            "en": "I saw a boy cross the road.",
+            "ja": "少年が道を渡るのを見た。"
+          }
+        ],
+        "summary": [
+          "make＋O＋原形＝（強制的に）O に〜させる",
+          "have＝依頼 / let＝許可 / get は to do",
+          "受動態では to が復活：be made to do"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "infinitive-05",
@@ -156,7 +275,38 @@
         "「聞くために驚いた」という目的を表す副詞的用法だから",
         "was に時制をそろえて、過去形 heard を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "感情は先にあり、その原因を後ろの to do で説明する、という順番のイメージ。glad, sad, sorry, surprised, disappointed など感情を表す形容詞の直後に空所があれば、まず「〜して」の to do を考える。同じ副詞的用法でも、must be などの判断の後なら「〜するなんて」（判断の根拠）になる。",
+        "uses": [
+          {
+            "label": "判断の根拠",
+            "en": "He must be rich to own three cars.",
+            "ja": "車を3台も持っているなんて、彼は金持ちに違いない。"
+          },
+          {
+            "label": "目的",
+            "en": "She went to the station to meet her aunt.",
+            "ja": "彼女はおばを迎えに駅へ行った。"
+          },
+          {
+            "label": "形容詞を限定",
+            "en": "This question is easy to answer.",
+            "ja": "この問題は答えやすい。"
+          },
+          {
+            "label": "結果",
+            "en": "My grandmother lived to be ninety-five.",
+            "ja": "祖母は95歳まで生きた。"
+          }
+        ],
+        "summary": [
+          "感情の形容詞＋to do＝「〜して」（原因）",
+          "must be 〜 to do＝「〜するなんて」（根拠）",
+          "前にある語で副詞的用法の意味を決める"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "infinitive-06",
@@ -181,7 +331,38 @@
         "know は to不定詞を目的語にとるので know to say what の語順だから",
         "「what＋to不定詞」で「何を言うべきか」という名詞のカタマリになるから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "「疑問詞＋to do」は should の意味を含み、I didn't know what I should say. と書きかえられる。全体で1つの名詞のカタマリなので、know や tell などの目的語になる。整序問題では what to say のように疑問詞と to をくっつけて先に作ると組み立てやすい。なお why to do という形はふつう使わない。",
+        "uses": [
+          {
+            "label": "how to",
+            "en": "Can you show me how to use this app?",
+            "ja": "このアプリの使い方を教えてくれますか。"
+          },
+          {
+            "label": "where to",
+            "en": "We haven't decided where to go this summer.",
+            "ja": "この夏どこに行くかまだ決めていない。"
+          },
+          {
+            "label": "when to",
+            "en": "Please tell me when to start.",
+            "ja": "いつ始めればいいか教えてください。"
+          },
+          {
+            "label": "which＋名詞＋to",
+            "en": "I couldn't decide which bus to take.",
+            "ja": "どのバスに乗ればいいか決められなかった。"
+          }
+        ],
+        "summary": [
+          "疑問詞＋to do＝「〜すべきか」",
+          "名詞のカタマリ（目的語・主語・補語）",
+          "＝疑問詞＋S＋should＋原形"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "infinitive-07",
@@ -204,7 +385,38 @@
         "「あなたにとって親切だ」という意味なので to を使うから",
         "kind of で「ちょっと」という意味のまとまった表現だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "for と of の違いは、形容詞が「行為」を評価しているか「人」を評価しているか。kind, nice, careless, rude, foolish, wise などは人の性格をほめたり責めたりする語なので of＋人。見分けテストは「人＋be＋形容詞」が言えるか：You were kind. は言えるので of、*I am difficult (to …) とは言えないので for。",
+        "uses": [
+          {
+            "label": "for＋人（行為の評価）",
+            "en": "It is difficult for me to read this kanji.",
+            "ja": "私がこの漢字を読むのは難しい。"
+          },
+          {
+            "label": "of＋人（性質の評価）",
+            "en": "It was careless of him to leave his bag on the train.",
+            "ja": "電車にかばんを置き忘れるなんて彼は不注意だった。"
+          },
+          {
+            "label": "too … for 人 to do",
+            "en": "This box is too heavy for me to carry.",
+            "ja": "この箱は重すぎて私には運べない。"
+          },
+          {
+            "label": "名詞＋for 人 to do",
+            "en": "There is no need for you to worry.",
+            "ja": "あなたが心配する必要はない。"
+          }
+        ],
+        "summary": [
+          "人の性質の形容詞（kind 等）→ of＋人",
+          "行為の評価（easy 等）→ for＋人",
+          "テスト：「人 is 形容詞」と言えれば of"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "infinitive-08",
@@ -227,7 +439,38 @@
         "不定詞の否定は、not を to の直前に置くから",
         "to は前置詞なので、後ろは -ing 形の being にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "英語の not は「否定したい部分の直前」に置くのが基本。「遅れないように言った」で否定したいのは to be late の部分なので、to の前に not を置く。tell / ask / advise＋O＋not to do、try not to、in order not to、so as not to などは同じ形。口語では to not be も見られるが、入試では not to が正解。",
+        "uses": [
+          {
+            "label": "try not to",
+            "en": "I tried not to laugh during the ceremony.",
+            "ja": "式の間、笑わないようにした。"
+          },
+          {
+            "label": "ask＋O＋not to",
+            "en": "The librarian asked us not to talk loudly.",
+            "ja": "図書館員は私たちに大声で話さないよう頼んだ。"
+          },
+          {
+            "label": "in order not to",
+            "en": "She left early in order not to miss the bus.",
+            "ja": "バスに乗り遅れないように彼女は早めに出た。"
+          },
+          {
+            "label": "意味上の主語＋not to",
+            "en": "It is important for you not to give up.",
+            "ja": "あなたがあきらめないことが大切だ。"
+          }
+        ],
+        "summary": [
+          "不定詞の否定は not to do",
+          "tell / ask＋O＋not to do",
+          "not は否定する部分の直前に置く"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "infinitive-09",
@@ -250,7 +493,38 @@
         "2時間ずっと待っていたので、進行の意味の waiting を使うから",
         "使役動詞 make を受動態にすると、原形の前に to が必要になるから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "能動態では made him wait のように O と原形が直結しているが、受動態では O が主語として前に出て、made と原形の間がつながらなくなる。そこで方向を示す to を補って be made to do になる、と説明するとよい。知覚動詞も同じで be seen to do / be heard to do。let は受動態にせず be allowed to do で表すのが普通。",
+        "uses": [
+          {
+            "label": "知覚動詞の受動態",
+            "en": "The boy was seen to leave the room.",
+            "ja": "その少年は部屋を出るのを見られた。"
+          },
+          {
+            "label": "能動態の make",
+            "en": "The coach made us run ten laps.",
+            "ja": "コーチは私たちに10周走らせた。"
+          },
+          {
+            "label": "let の代わりに be allowed to",
+            "en": "We were allowed to use dictionaries during the test.",
+            "ja": "テスト中、辞書を使うことを許された。"
+          },
+          {
+            "label": "知覚動詞＋-ing の受動態",
+            "en": "He was seen walking in the park.",
+            "ja": "彼は公園を歩いているのを見られた。"
+          }
+        ],
+        "summary": [
+          "能動：make＋O＋原形",
+          "受動：be made to do（to が復活）",
+          "知覚動詞も be seen / heard to do"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "infinitive-10",
@@ -273,7 +547,39 @@
         "too … to の後には動名詞 swimming を置くから",
         "too の後の形容詞は、原形不定詞 swim in で説明するから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "主語 This river は不定詞 swim in の意味上の目的語になっている。元に戻すと swim in this river なので、in が必要で、主語と同じものを指す it は重ねない。too … to / enough to / easy to do などは「主語が不定詞の目的語になる」型で、it を足すミスがよく出る。so … that 構文に書きかえると、that 節は完全な文なので it が必要になる点と対比させると分かりやすい。",
+        "uses": [
+          {
+            "label": "enough to",
+            "en": "The water is warm enough to swim in.",
+            "ja": "水は泳げるほど温かい。"
+          },
+          {
+            "label": "難易の形容詞＋to do",
+            "en": "This book is easy to read.",
+            "ja": "この本は読みやすい。"
+          },
+          {
+            "label": "too … for 人 to do",
+            "en": "This box is too heavy for me to lift.",
+            "ja": "この箱は重すぎて私には持ち上げられない。"
+          },
+          {
+            "label": "so … that で書きかえ",
+            "en": "This river is so dangerous that we can't swim in it.",
+            "ja": "この川はとても危険なので泳げない。"
+          }
+        ],
+        "summary": [
+          "too 〜 to do＝〜すぎて…できない",
+          "主語＝不定詞の目的語なら it を重ねない",
+          "元の形（swim in the river）で前置詞を確認",
+          "so 〜 that 節なら it が必要"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "infinitive-11",
@@ -296,7 +602,33 @@
         "the first などが付いた名詞は、to不定詞で後ろから説明するから",
         "「メダルを取るために」という目的を表す副詞的用法だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "the first / the last / the only / 最上級などが付いた名詞は、「〜した（する）最初の人」の意味で to不定詞が後ろから説明するのが自然。名詞と不定詞は主語の関係（the first woman won a medal）。the last＋名詞＋to do は「最も〜しそうにない人」という意味にもなり、入試で和訳がよく問われる。",
+        "uses": [
+          {
+            "label": "the last＋名詞＋to do",
+            "en": "He is the last person to break a promise.",
+            "ja": "彼は決して約束を破るような人ではない。"
+          },
+          {
+            "label": "the only＋名詞＋to do",
+            "en": "She was the only student to answer the question correctly.",
+            "ja": "その問題に正しく答えたのは彼女だけだった。"
+          },
+          {
+            "label": "関係代名詞で書きかえ",
+            "en": "She was the first woman in her town who won an Olympic medal.",
+            "ja": "彼女は町で初めてオリンピックのメダルを取った女性だった。"
+          }
+        ],
+        "summary": [
+          "the first / last / only＋名詞＋to do",
+          "名詞と to do は主語の関係",
+          "the last 〜 to do＝最も〜しそうにない"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "infinitive-12",
@@ -324,7 +656,33 @@
         "as to で「〜について」という意味の前置詞句を作るから",
         "so は結果を表し「勉強したので合格した」となるから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "ただの to do は目的以外にも結果・原因などいろいろな意味になるので、in order to / so as to を使うと「目的」だと一目で分かる。否定は so as not to / in order not to で、not の位置は to の直前。so that S can〜 でも同じ目的を表せるので、書きかえ問題でよく組み合わされる。",
+        "uses": [
+          {
+            "label": "in order to",
+            "en": "In order to catch the first train, I got up at five.",
+            "ja": "始発電車に乗るために5時に起きた。"
+          },
+          {
+            "label": "so as not to",
+            "en": "I spoke quietly so as not to wake the baby.",
+            "ja": "赤ちゃんを起こさないように小声で話した。"
+          },
+          {
+            "label": "so that S can",
+            "en": "He studied hard so that he could pass the exam.",
+            "ja": "彼は試験に合格できるよう一生懸命勉強した。"
+          }
+        ],
+        "summary": [
+          "so as to / in order to＝〜するために",
+          "否定：so as not to / in order not to",
+          "＝ so that S can 〜 で書きかえ可"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "infinitive-13",
@@ -348,7 +706,38 @@
         "過去の話なので、to play ではなく played にするから",
         "when の後は現在形にするので、moved が誤りだから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "名詞＋to do の関係を確かめるには、名詞を不定詞の後ろに戻してみる。play friends では「友達を遊ぶ」になって成り立たず、play with friends なら自然。だから friends to play with と前置詞を残す。a house to live in / a chair to sit on / someone to talk to も同じ理屈で、誤り指摘では前置詞の抜けがねらわれる。",
+        "uses": [
+          {
+            "label": "前置詞が残る形",
+            "en": "We are looking for a house to live in.",
+            "ja": "私たちは住む家を探している。"
+          },
+          {
+            "label": "目的語の関係",
+            "en": "I have a lot of homework to do.",
+            "ja": "やるべき宿題がたくさんある。"
+          },
+          {
+            "label": "主語の関係",
+            "en": "I need someone to help me.",
+            "ja": "手伝ってくれる人が必要だ。"
+          },
+          {
+            "label": "同格の関係",
+            "en": "He has the ability to speak three languages.",
+            "ja": "彼は3か国語を話す能力がある。"
+          }
+        ],
+        "summary": [
+          "名詞を後ろに戻して関係を確かめる",
+          "play with friends → friends to play with",
+          "a house to live in / a chair to sit on"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "infinitive-14",
@@ -371,7 +760,33 @@
         "「how＋to不定詞」で「どのように〜すればよいか」を表すから",
         "「市役所に行くために」という目的の副詞的用法だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "how to do は「どのように〜すればよいか」＝「〜の仕方」。tell me how to get to 〜 は「〜への行き方を教えて」の定番表現で、tell＋人＋もの（how to …）の SVOO になっている。how I can get to … と節で書いても同じ意味。how の後に主語がないなら to do、主語があるなら S＋V、と見分ける。",
+        "uses": [
+          {
+            "label": "what to",
+            "en": "I don't know what to buy for her birthday.",
+            "ja": "彼女の誕生日に何を買えばいいか分からない。"
+          },
+          {
+            "label": "where to",
+            "en": "Let me know where to put these boxes.",
+            "ja": "これらの箱をどこに置けばいいか教えて。"
+          },
+          {
+            "label": "whether to",
+            "en": "I can't decide whether to go or stay.",
+            "ja": "行くべきかとどまるべきか決められない。"
+          }
+        ],
+        "summary": [
+          "how to do＝〜の仕方、どう〜すればよいか",
+          "tell＋人＋how to do（SVOO）",
+          "how の後：主語なし→to do／あり→S＋V"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "infinitive-15",
@@ -394,7 +809,33 @@
         "last week は過去なので、現在完了の形を使うから",
         "seem の後は動名詞が来て、過去のことなら having been だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "不定詞はふつう述語動詞と「同じ時」か「それより後」を表す。述語動詞より前のことを言いたいときに to have done を使う。It seems that 節に書きかえて、that 節の時制が述語動詞より前（was / has been）なら完了不定詞、と判断する。seemed to have done なら It seemed that … had done になる。",
+        "uses": [
+          {
+            "label": "同じ時（単純不定詞）",
+            "en": "She seems to be busy today.",
+            "ja": "彼女は今日忙しいようだ。"
+          },
+          {
+            "label": "過去の述語＋完了不定詞",
+            "en": "He seemed to have lost his way.",
+            "ja": "彼は道に迷ってしまったようだった。"
+          },
+          {
+            "label": "be said to have done",
+            "en": "This castle is said to have been built 400 years ago.",
+            "ja": "この城は400年前に建てられたと言われている。"
+          }
+        ],
+        "summary": [
+          "to have done＝述語動詞より前の時",
+          "seem to have done＝前に〜だったようだ",
+          "It seems that 〜 で時のずれを確認"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "infinitive-16",
@@ -418,7 +859,33 @@
         "期限を表すときは by ではなく until を使うから",
         "necessary は行為への評価なので、意味上の主語は for で表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "necessary や important は「その行為が必要・大切だ」という行為の評価なので for＋人。*You are necessary to submit … とは言えないことが of を使えない証拠。necessary は人を主語にとらないので、You need to … や It is necessary that you (should) … と言いかえる形も覚えておくとよい。",
+        "uses": [
+          {
+            "label": "that 節で書きかえ",
+            "en": "It is necessary that you submit the report by Friday.",
+            "ja": "金曜までにレポートを提出する必要がある。"
+          },
+          {
+            "label": "of＋人（性質の評価）",
+            "en": "It was rude of him to ignore your question.",
+            "ja": "あなたの質問を無視するなんて彼は失礼だった。"
+          },
+          {
+            "label": "動詞＋for＋人＋to do",
+            "en": "We waited for the rain to stop.",
+            "ja": "私たちは雨がやむのを待った。"
+          }
+        ],
+        "summary": [
+          "necessary / important → for＋人",
+          "×You are necessary to 〜（人主語は不可）",
+          "＝It is necessary that S (should) 原形"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "infinitive-17",
@@ -445,7 +912,38 @@
         "to tell the truth は文全体にかかる独立不定詞で、文頭に置くから",
         "to tell the truth は the movie を説明する形容詞的用法だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "独立不定詞は文全体にかかる決まり文句で、話し手の態度（正直に言うと、言うまでもなく）を最初に示す。意味上の主語は話し手なので、主節の主語とそろえる必要はない。文頭に置いてコンマで区切るのが基本で、熟語としてそのまま覚えるのが早い。",
+        "uses": [
+          {
+            "label": "to be honest",
+            "en": "To be honest, I didn't like the food very much.",
+            "ja": "正直に言うと、その料理はあまり好きではなかった。"
+          },
+          {
+            "label": "needless to say",
+            "en": "Needless to say, health is more important than money.",
+            "ja": "言うまでもなく、健康はお金より大切だ。"
+          },
+          {
+            "label": "strange to say",
+            "en": "Strange to say, nobody noticed the mistake.",
+            "ja": "奇妙なことに、誰もその間違いに気づかなかった。"
+          },
+          {
+            "label": "to begin with",
+            "en": "To begin with, we don't have enough time.",
+            "ja": "まず第一に、時間が足りない。"
+          }
+        ],
+        "summary": [
+          "独立不定詞＝文全体にかかる決まり文句",
+          "to tell the truth＝実を言うと",
+          "文頭に置き、コンマで区切る"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "infinitive-18",
@@ -468,7 +966,38 @@
         "走った結果を表すので、程度を表す enough to を使うから",
         "only to は「〜するためだけに」と目的を強めた形だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "結果の不定詞は、左から右へ時間の流れどおりに「〜して、（その結果）…」と訳す。only to do は「〜したが、結局…しただけだった」という期待はずれの結果で、直前にコンマがあることが多い。never to do は「そして二度と〜しなかった」。目的の to do と迷ったら「〜するために」と訳して不自然にならないか確かめる。",
+        "uses": [
+          {
+            "label": "never to do",
+            "en": "He left his hometown, never to return.",
+            "ja": "彼は故郷を離れ、二度と戻らなかった。"
+          },
+          {
+            "label": "grow up to be",
+            "en": "The quiet girl grew up to be a famous lawyer.",
+            "ja": "そのおとなしい少女は成長して有名な弁護士になった。"
+          },
+          {
+            "label": "wake up to find",
+            "en": "I woke up to find the ground covered with snow.",
+            "ja": "目が覚めると地面が雪に覆われていた。"
+          },
+          {
+            "label": "目的との比較",
+            "en": "He ran to the station to catch the last train.",
+            "ja": "彼は最終電車に乗るために駅まで走った。"
+          }
+        ],
+        "summary": [
+          "結果の不定詞は前から訳す",
+          "only to do＝〜したが結局…だった",
+          "never to do＝そして二度と〜しなかった"
+        ],
+        "section": 3
+      }
     }
   ]
 }

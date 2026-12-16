@@ -64,7 +64,39 @@
         "時間に余裕があるので「～する必要はない」の don't have to だから",
         "don't have to は「～してはいけない」という禁止を表すから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "must not は must（～せよ）が not ～（～しない）にかかって「しないことをせよ＝禁止」、don't have to は have to（～する必要がある）全体を打ち消して「する必要はない＝不要」になる。not がどこにかかるかの違いだと説明すると理解しやすい。選択問題では、後ろの文（ここでは「時間はたっぷりある」）が禁止の理由か不要の理由かで判断する。",
+        "uses": [
+          {
+            "label": "禁止 must not",
+            "en": "You must not use your phone during the test.",
+            "ja": "テスト中は携帯電話を使ってはいけない。"
+          },
+          {
+            "label": "不要 need not",
+            "en": "You need not worry about it.",
+            "ja": "そのことは心配しなくていい。"
+          },
+          {
+            "label": "不要 don't need to",
+            "en": "You don't need to bring lunch tomorrow.",
+            "ja": "明日は弁当を持ってこなくていい。"
+          },
+          {
+            "label": "過去の義務 had to",
+            "en": "We had to wait for an hour at the station.",
+            "ja": "駅で1時間待たなければならなかった。"
+          }
+        ],
+        "summary": [
+          "must not ＝ ～してはいけない（禁止）",
+          "don't have to ＝ ～する必要はない（不要）",
+          "need not／don't need to も不要",
+          "must の過去・未来は had to／will have to"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "modal-02",
@@ -87,7 +119,39 @@
         "will の後ろは to 不定詞なので、able to を置くから",
         "be able to は can より丁寧な言い方なので、ここで使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "助動詞は「動詞の前に1つだけ置ける特別な席」に入る語なので、2つ並べられない。ほかの助動詞と組み合わせたいときは、can→be able to、must→have to、may（許可）→be allowed to という代わりの形を使う。また、過去に1回だけ「できた」と言うときは could より was able to が自然、という点もあわせて押さえたい。",
+        "uses": [
+          {
+            "label": "will have to",
+            "en": "You will have to get up early tomorrow.",
+            "ja": "明日は早起きしなければならないだろう。"
+          },
+          {
+            "label": "may have to",
+            "en": "We may have to cancel the trip.",
+            "ja": "旅行を中止しなければならないかもしれない。"
+          },
+          {
+            "label": "was able to（1回できた）",
+            "en": "I was able to catch the last train.",
+            "ja": "なんとか終電に間に合った。"
+          },
+          {
+            "label": "have been able to",
+            "en": "I haven't been able to sleep well lately.",
+            "ja": "最近よく眠れていない。"
+          }
+        ],
+        "summary": [
+          "助動詞は2つ並べられない（will can ×）",
+          "can → be able to、must → have to",
+          "will be able to ＝ ～できるようになる",
+          "過去の1回の成功は was able to"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "modal-03",
@@ -110,7 +174,39 @@
         "need は「～する必要がある」で、家にいる必要があるから",
         "明かりという根拠から「～にちがいない」と推量するので must だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "must には「～しなければならない（義務）」と「～にちがいない（推量）」の2つの顔があり、後ろが be や状態動詞なら推量のことが多い。推量の確信度は must ＞ should ＞ may ＞ might の順で、must の反対（～のはずがない）は must not ではなく can't。前後に判断の根拠になる文（明かりがついている）があれば推量を疑うとよい。",
+        "uses": [
+          {
+            "label": "can't（はずがない）",
+            "en": "That can't be true.",
+            "ja": "それが本当のはずがない。"
+          },
+          {
+            "label": "may（かもしれない）",
+            "en": "She may be busy now.",
+            "ja": "彼女は今忙しいかもしれない。"
+          },
+          {
+            "label": "should（はずだ）",
+            "en": "The package should arrive tomorrow.",
+            "ja": "荷物は明日届くはずだ。"
+          },
+          {
+            "label": "義務の must",
+            "en": "You must wear a helmet when you ride a bike.",
+            "ja": "自転車に乗るときはヘルメットをかぶらなければならない。"
+          }
+        ],
+        "summary": [
+          "must be ～ ＝「～にちがいない」（推量）",
+          "推量 must の反対は can't（はずがない）",
+          "確信度：must ＞ should ＞ may ＞ might",
+          "根拠になる文があれば推量を疑う"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "modal-04",
@@ -133,7 +229,39 @@
         "should と同じ意味なので、should better の形になるから",
         "傘を持っていくのは過去のことなので、過去形 had を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "had better は形が過去形の had でも、意味は今・これからの「～したほうがいい」。should より強く「そうしないと困ったことになる」という警告の響きがあるため、目上の人に使うと命令的で失礼になりやすい。会話では You'd better ～ と短縮されることが多く、'd を would と取り違えないよう注意。",
+        "uses": [
+          {
+            "label": "否定 had better not",
+            "en": "You'd better not tell anyone about this.",
+            "ja": "このことは誰にも言わないほうがいい。"
+          },
+          {
+            "label": "穏やかな助言 should",
+            "en": "You should see a doctor.",
+            "ja": "医者に診てもらったほうがいいよ。"
+          },
+          {
+            "label": "ought to",
+            "en": "You ought to apologize to her.",
+            "ja": "彼女に謝るべきだ。"
+          },
+          {
+            "label": "短縮形 'd better",
+            "en": "We'd better leave now, or we'll miss the bus.",
+            "ja": "もう出ないとバスに乗り遅れるよ。"
+          }
+        ],
+        "summary": [
+          "had better＋原形 ＝ ～したほうがいい",
+          "形は過去形でも意味は今・これから",
+          "should より強い（しないとまずい）",
+          "目上の人には should などを使う"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "modal-05",
@@ -156,7 +284,39 @@
         "公園で遊ぶことに慣れていたので、be used to を使うから",
         "used to は「～に慣れている」という意味だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "used to＋原形は「以前は～した（今はもう違う）」と、今との対比を含む表現。形の似た be used to＋名詞／～ing（～に慣れている）と、受動態の be used to do（～するのに使われる）の3つが入試でよく混同を狙われる。見分けは、be動詞の有無と、to の後ろが原形か名詞・～ing か。",
+        "uses": [
+          {
+            "label": "状態の used to",
+            "en": "There used to be a bookstore on this corner.",
+            "ja": "以前はこの角に本屋があった。"
+          },
+          {
+            "label": "be used to ～ing（慣れている）",
+            "en": "I'm used to getting up early.",
+            "ja": "早起きには慣れている。"
+          },
+          {
+            "label": "be used to do（使われる）",
+            "en": "This knife is used to cut bread.",
+            "ja": "このナイフはパンを切るのに使われる。"
+          },
+          {
+            "label": "否定 didn't use to",
+            "en": "I didn't use to like coffee.",
+            "ja": "以前はコーヒーが好きではなかった。"
+          }
+        ],
+        "summary": [
+          "used to＋原形 ＝ 以前は～した（今は違う）",
+          "be used to＋名詞／～ing ＝ ～に慣れている",
+          "be used to do ＝ ～するのに使われる",
+          "否定・疑問は didn't use to／did ～ use to"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "modal-06",
@@ -183,7 +343,39 @@
         "must は一般動詞なので、not を付けて否定文を作るから",
         "「～してはいけない」という禁止は must not ＋原形で表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "禁止は must not＋原形で、not は助動詞の直後に置く（短縮形 mustn't）。禁止の言い方はほかに Don't ～、You can't ～、be not allowed to ～ などがあり、強さや場面で使い分ける。don't have to にすると「撮らなくてもよい」になり意味が逆転するので、和文英訳ではとくに注意させたい。",
+        "uses": [
+          {
+            "label": "can't（禁止）",
+            "en": "You can't park here.",
+            "ja": "ここに車を止めてはいけません。"
+          },
+          {
+            "label": "be not allowed to",
+            "en": "Students are not allowed to use smartphones in class.",
+            "ja": "生徒は授業中にスマートフォンを使ってはいけない。"
+          },
+          {
+            "label": "否定の命令文",
+            "en": "Don't run in the hallway.",
+            "ja": "廊下を走ってはいけません。"
+          },
+          {
+            "label": "不要 don't have to",
+            "en": "You don't have to take off your shoes here.",
+            "ja": "ここでは靴を脱がなくていいですよ。"
+          }
+        ],
+        "summary": [
+          "must not＋原形 ＝ ～してはいけない",
+          "not は助動詞の直後に置く",
+          "can't・be not allowed to も禁止",
+          "don't have to は「しなくてよい」"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "modal-07",
@@ -206,7 +398,39 @@
         "置き忘れたことを後悔しているので、should have left だから",
         "must have left は「置いていかなければならなかった」の意味だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "助動詞は過去形にしても過去の推量を表しきれないので、「助動詞＋have p.p.」で「今の判断」と「過去の出来事」の時間のずれを表す。判断しているのは今（鍵が見つからない）、判断の中身は過去（電車に置き忘れた）というイメージ。今の手がかりと過去の出来事が両方ある文なら、この形を疑うとよい。",
+        "uses": [
+          {
+            "label": "may have p.p.（～したかもしれない）",
+            "en": "He may have missed the bus.",
+            "ja": "彼はバスに乗り遅れたのかもしれない。"
+          },
+          {
+            "label": "can't have p.p.（～したはずがない）",
+            "en": "She can't have finished it so quickly.",
+            "ja": "彼女がそんなに早く終えたはずがない。"
+          },
+          {
+            "label": "should have p.p.（～すべきだった）",
+            "en": "I should have studied harder.",
+            "ja": "もっと勉強しておくべきだった。"
+          },
+          {
+            "label": "could have p.p.（～したかもしれない）",
+            "en": "You could have been hurt.",
+            "ja": "けがをしていたかもしれないよ。"
+          }
+        ],
+        "summary": [
+          "must have p.p. ＝ ～したにちがいない",
+          "判断は今、出来事は過去",
+          "may have p.p. ＝ ～したかもしれない",
+          "can't have p.p. ＝ ～したはずがない"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "modal-08",
@@ -229,7 +453,39 @@
         "今はない過去の状態を表すので、状態にも使える used to だから",
         "used to は過去の動作の繰り返しだけを表すから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "used to は動作にも状態にも使えるが、過去の習慣の would は動作の繰り返しにしか使えない。would は「よくやったなあ」と行動を思い出す表現なので、be・live・have のようにずっと続く状態には合わない。There used to be ～（昔は～があった）は「今はない」ことを含む定番表現として覚えさせたい。",
+        "uses": [
+          {
+            "label": "状態の used to",
+            "en": "I used to have long hair.",
+            "ja": "以前は髪が長かった。"
+          },
+          {
+            "label": "動作の used to",
+            "en": "We used to go camping every summer.",
+            "ja": "以前は毎年夏にキャンプに行っていた。"
+          },
+          {
+            "label": "動作の would",
+            "en": "On Sundays, my father would take us to the beach.",
+            "ja": "日曜日には父がよく海に連れて行ってくれたものだ。"
+          },
+          {
+            "label": "no longer（今はもう～ない）",
+            "en": "There is no longer a tree here.",
+            "ja": "ここにはもう木がない。"
+          }
+        ],
+        "summary": [
+          "There used to be ～ ＝ 昔は～があった",
+          "used to は動作にも状態にも使える",
+          "would は過去の動作の繰り返しだけ",
+          "be・live・have など状態には would ×"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "modal-09",
@@ -252,7 +508,39 @@
         "no は動詞の前に置いて「～しない」を表せるから",
         "had better の否定は、better の後に not を置き原形を続けるから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "had better はカタマリで1つの助動詞として働くので、否定の not は better の直後に置き、had not better とはしない。似た ought to の否定は ought not to で、not の位置が to の前になる点が紛らわしい。どちらも「助動詞のすぐ後に not」と考えると整理しやすい。",
+        "uses": [
+          {
+            "label": "肯定 had better",
+            "en": "You had better go to bed early tonight.",
+            "ja": "今夜は早く寝たほうがいい。"
+          },
+          {
+            "label": "ought not to",
+            "en": "You ought not to drive so fast.",
+            "ja": "そんなにスピードを出して運転すべきではない。"
+          },
+          {
+            "label": "should not",
+            "en": "You shouldn't skip breakfast.",
+            "ja": "朝食を抜くべきではない。"
+          },
+          {
+            "label": "短縮形 'd better not",
+            "en": "We'd better not be late again.",
+            "ja": "また遅刻しないほうがいい。"
+          }
+        ],
+        "summary": [
+          "had better not＋原形 ＝ ～しないほうがいい",
+          "not は better の直後（had not better ×）",
+          "ought to の否定は ought not to",
+          "had better の後ろに to は付けない"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "modal-10",
@@ -275,7 +563,39 @@
         "need have p.p. で「～する必要があった」を表すから",
         "should have p.p. は「～したにちがいない」という推量だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "should have p.p. は「すべきだったのに（実際はしなかった）」という非難・後悔で、裏に「しなかった」という事実がある。否定の shouldn't have p.p. は「すべきではなかったのに（実際はした）」。さらに「もう～したはずだ」という推量の意味もあるので、文脈で見分ける必要がある。",
+        "uses": [
+          {
+            "label": "後悔（自分）",
+            "en": "I should have left home earlier.",
+            "ja": "もっと早く家を出るべきだった。"
+          },
+          {
+            "label": "shouldn't have p.p.",
+            "en": "You shouldn't have said that to her.",
+            "ja": "彼女にあんなことを言うべきではなかった。"
+          },
+          {
+            "label": "推量（～したはずだ）",
+            "en": "The train should have arrived by now.",
+            "ja": "電車はもう着いているはずだ。"
+          },
+          {
+            "label": "ought to have p.p.",
+            "en": "You ought to have asked me first.",
+            "ja": "まず私に聞くべきだったのに。"
+          }
+        ],
+        "summary": [
+          "should have p.p. ＝ ～すべきだったのに",
+          "実際にはしなかった、という非難・後悔",
+          "shouldn't have p.p. ＝ ～すべきでなかった",
+          "「もう～したはずだ」の推量にもなる"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "modal-11",
@@ -298,7 +618,39 @@
         "一日中家にいたので「～したはずがない」の can't have だから",
         "can't have p.p. は「～できなかった」という能力の否定だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "can't have p.p. は「（過去に）～したはずがない」という強い否定の推量で、must have p.p.（～したにちがいない）の反対にあたる。couldn't have p.p. もほぼ同じ意味で使える。「～できなかった」という能力の否定は couldn't＋原形や wasn't able to で表すので、have p.p. の有無で区別させたい。",
+        "uses": [
+          {
+            "label": "couldn't have p.p.",
+            "en": "He couldn't have known the truth.",
+            "ja": "彼が真実を知っていたはずがない。"
+          },
+          {
+            "label": "must have p.p.",
+            "en": "He must have seen someone else.",
+            "ja": "彼は別の人を見たにちがいない。"
+          },
+          {
+            "label": "may not have p.p.",
+            "en": "She may not have heard the news.",
+            "ja": "彼女はその知らせを聞いていないのかもしれない。"
+          },
+          {
+            "label": "能力の否定 couldn't",
+            "en": "I couldn't answer the last question.",
+            "ja": "最後の問題に答えられなかった。"
+          }
+        ],
+        "summary": [
+          "can't have p.p. ＝ ～したはずがない",
+          "must have p.p. の反対の推量",
+          "couldn't have p.p. も同じ意味",
+          "「できなかった」は couldn't＋原形"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "modal-12",
@@ -321,7 +673,39 @@
         "祖父と行く義務があったので、must を使うから",
         "would は過去の状態を表すので、go と合うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "過去の習慣の would は「よく～したものだ」と懐かしく思い出す気持ちを含み、often・sometimes や When I was ～ などと一緒に使われることが多い。used to との違いは、would は動作だけ、used to は状態にも使える点。would にはほかにも依頼（Would you ～?）や時制の一致の用法があるので、文脈で判断させる。",
+        "uses": [
+          {
+            "label": "used to（動作）",
+            "en": "I used to go fishing with my grandfather.",
+            "ja": "以前は祖父と釣りに行っていた。"
+          },
+          {
+            "label": "状態は used to",
+            "en": "My grandfather used to live by the sea.",
+            "ja": "祖父は以前、海の近くに住んでいた。"
+          },
+          {
+            "label": "時制の一致の would",
+            "en": "He said he would come to the party.",
+            "ja": "彼はパーティーに来ると言った。"
+          },
+          {
+            "label": "丁寧な依頼",
+            "en": "Would you open the window?",
+            "ja": "窓を開けていただけますか。"
+          }
+        ],
+        "summary": [
+          "would (often)＋原形 ＝ よく～したものだ",
+          "過去の動作の繰り返し、思い出の気持ち",
+          "状態は used to（would ×）",
+          "would には依頼・時制の一致の用法も"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "modal-13",
@@ -345,7 +729,39 @@
         "new の前は a にすべきで、the は誤りだから",
         "will と can は意味が重なるので、can だけにすべきだから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "will と can はどちらも「助動詞の席」に入る語なので、2つ続けられない。未来の「できる」は will be able to、完了形なら have been able to、不定詞なら to be able to のように、can の代わりに be able to を使う。なお「使ってよい」という許可の意味なら、You can use ～ from next month. のように can だけでも未来のことを表せる。",
+        "uses": [
+          {
+            "label": "to be able to",
+            "en": "I want to be able to speak English fluently.",
+            "ja": "英語を流ちょうに話せるようになりたい。"
+          },
+          {
+            "label": "have been able to",
+            "en": "I haven't been able to contact her.",
+            "ja": "彼女とずっと連絡がとれていない。"
+          },
+          {
+            "label": "will have to",
+            "en": "You will have to show your ID at the entrance.",
+            "ja": "入口で身分証を見せる必要があるでしょう。"
+          },
+          {
+            "label": "許可の can（未来）",
+            "en": "You can borrow my bike tomorrow.",
+            "ja": "明日は私の自転車を借りていいよ。"
+          }
+        ],
+        "summary": [
+          "助動詞の連続（will can）は不可",
+          "未来の「できる」＝ will be able to",
+          "to be able to／have been able to も可",
+          "許可なら can だけでも未来を表せる"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "modal-14",
@@ -371,7 +787,39 @@
         "今「過去に～したはずがない」と判断するので cannot have p.p. だから",
         "have said は現在完了で、今まで言ったことがないことを表すから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "cannot have p.p. は「今の時点で、過去に～したはずがないと判断する」形で、cannot の後ろに過去形 said を直接置くことはできない。現在のことなら cannot be ～（～のはずがない）になる。語順の問題では such a＋名詞（such a thing）と so＋形容詞＋a＋名詞（so strange a thing）の違いもよく狙われる。",
+        "uses": [
+          {
+            "label": "must have p.p.",
+            "en": "She must have said something rude.",
+            "ja": "彼女は何か失礼なことを言ったにちがいない。"
+          },
+          {
+            "label": "may have p.p.",
+            "en": "She may have said so, but I don't remember.",
+            "ja": "彼女はそう言ったかもしれないが、覚えていない。"
+          },
+          {
+            "label": "現在の推量 cannot be",
+            "en": "She cannot be serious.",
+            "ja": "彼女が本気のはずがない。"
+          },
+          {
+            "label": "such a ＋形容詞＋名詞",
+            "en": "I have never seen such a beautiful sunset.",
+            "ja": "こんなに美しい夕日は見たことがない。"
+          }
+        ],
+        "summary": [
+          "cannot have p.p. ＝ ～したはずがない",
+          "今の判断 ＋ 過去の出来事",
+          "現在なら cannot be ～（はずがない）",
+          "such a＋名詞 の語順に注意"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "modal-15",
@@ -394,7 +842,39 @@
         "空席が多いので、チケットを買ったはずがないと考えるから",
         "needn't have p.p. は「買わなかったが必要もなかった」意味だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "needn't have p.p. は「～する必要はなかったのに（実際にはした）」で、実際にしたことが前提になる。一方 didn't need to do は「～する必要がなかった」で、実際にしたかどうかは文脈しだい（ふつうはしなかった）。need は否定文・疑問文で助動詞として働き、肯定文ではふつう need to do（本動詞）を使う。",
+        "uses": [
+          {
+            "label": "didn't need to",
+            "en": "I didn't need to buy a ticket, so I didn't.",
+            "ja": "チケットを買う必要がなかったので買わなかった。"
+          },
+          {
+            "label": "should have p.p.",
+            "en": "You should have booked a table.",
+            "ja": "席を予約しておくべきだったのに。"
+          },
+          {
+            "label": "本動詞 need to",
+            "en": "You need to finish this by Monday.",
+            "ja": "月曜日までにこれを終える必要がある。"
+          },
+          {
+            "label": "助動詞 needn't（現在）",
+            "en": "You needn't come if you're busy.",
+            "ja": "忙しいなら来なくていいよ。"
+          }
+        ],
+        "summary": [
+          "needn't have p.p. ＝ ～する必要はなかったのに",
+          "実際にはしてしまった、が前提",
+          "didn't need to は「必要がなかった」",
+          "need は否定文で助動詞になる"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "modal-16",
@@ -417,7 +897,34 @@
         "might as で「～と同じくらい～だ」という意味になるから",
         "長時間働いた根拠から「～するのももっともだ」の may well だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "may well には「①～するのももっともだ」と「②たぶん～だろう（may の強め）」の2つの意味があり、根拠の文があれば①になりやすい。may as well は「（ほかにすることもないし）～したほうがいい」で、主に自分たちの行動について言う。might as well A as B は「B するのは A するようなものだ」で、3つとも形が似ているので対比して覚えさせたい。",
+        "uses": [
+          {
+            "label": "may well（たぶん～だろう）",
+            "en": "It may well rain this afternoon.",
+            "ja": "午後はたぶん雨が降るだろう。"
+          },
+          {
+            "label": "may as well",
+            "en": "The bus has already gone. We may as well walk.",
+            "ja": "バスはもう行ってしまった。歩いたほうがいいね。"
+          },
+          {
+            "label": "might as well A as B",
+            "en": "You might as well throw your money away as spend it on that.",
+            "ja": "そんなものにお金を使うのは捨てるようなものだ。"
+          }
+        ],
+        "summary": [
+          "may well ＝ ～するのももっともだ",
+          "may well には「たぶん～だろう」もある",
+          "may as well ＝ ～したほうがいい",
+          "might as well A as B：B は A も同然"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "modal-17",
@@ -441,7 +948,39 @@
         "would は未来を表すので、過去の文では使えないから",
         "would は状態に使えないので、状態の live は used to にするから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "過去の習慣の would は、繰り返した動作を思い出す表現なので、live・be・have・know のような状態動詞には使えない。状態の過去の習慣は used to か、単純な過去形で表す。なお for 30 years のように期間を示すときは used to ではなく過去形 lived がふつう、という点も押さえておくとよい。",
+        "uses": [
+          {
+            "label": "状態の used to",
+            "en": "My grandfather used to live in this house.",
+            "ja": "祖父は以前この家に住んでいた。"
+          },
+          {
+            "label": "期間があれば過去形",
+            "en": "My grandfather lived in this house for thirty years.",
+            "ja": "祖父はこの家に30年住んでいた。"
+          },
+          {
+            "label": "動作の would",
+            "en": "He would sit on the porch and read for hours.",
+            "ja": "彼はよく縁側に座って何時間も本を読んだものだ。"
+          },
+          {
+            "label": "used to（状態 like）",
+            "en": "I used to like horror movies, but now I hate them.",
+            "ja": "以前はホラー映画が好きだったが、今は大嫌いだ。"
+          }
+        ],
+        "summary": [
+          "would は状態動詞（live, be）に使えない",
+          "状態の過去の習慣は used to",
+          "期間（for 30 years）付きなら過去形",
+          "would は動作の繰り返しにだけ使う"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "modal-18",
@@ -471,7 +1010,39 @@
         "rather は「むしろ」なので、would の前に置くから",
         "would は過去形なので、stay と go も過去の意味になるから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "would rather A than B は「B するよりむしろ A したい」で、A と B にはどちらも動詞の原形をそろえる。否定は would rather not＋原形。would rather の後ろに S＋過去形を続けると「（人に）～してほしい」という仮定法の言い方になる。同じ意味の prefer A to B では A・B が名詞・動名詞になるので、形の違いがよく問われる。",
+        "uses": [
+          {
+            "label": "would rather not",
+            "en": "I'd rather not talk about it.",
+            "ja": "そのことは話したくない。"
+          },
+          {
+            "label": "would rather S＋過去形",
+            "en": "I'd rather you didn't smoke here.",
+            "ja": "ここではたばこを吸わないでほしい。"
+          },
+          {
+            "label": "prefer A to B",
+            "en": "I prefer staying home to going out on rainy days.",
+            "ja": "雨の日は出かけるより家にいるほうが好きだ。"
+          },
+          {
+            "label": "prefer to do rather than do",
+            "en": "I prefer to walk rather than take the bus.",
+            "ja": "バスに乗るより歩くほうがいい。"
+          }
+        ],
+        "summary": [
+          "would rather A than B（A・B は原形）",
+          "否定は would rather not＋原形",
+          "prefer A to B は名詞・動名詞",
+          "would rather S＋過去形 ＝ ～してほしい"
+        ],
+        "section": 6
+      }
     }
   ]
 }

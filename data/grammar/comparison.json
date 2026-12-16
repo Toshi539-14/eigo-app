@@ -60,7 +60,39 @@
         "than があり2つを比べているので、比較級を使うから",
         "一番重いことを言いたいので、最上級を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "比較級はいつも「2つを1本の物差しに並べて、どちらが上か」を言う形。入試では than を見たらまず比較級、と反射的に判断してよい。-er か more かは語の長さで決まり、1音節語と -y で終わる2音節語は -er、それ以外の多くの2音節以上の語は more を使う。",
+        "uses": [
+          {
+            "label": "more ～ than（長い語）",
+            "en": "This novel is more interesting than the movie.",
+            "ja": "この小説は映画よりおもしろい。"
+          },
+          {
+            "label": "不規則変化",
+            "en": "Her cold is worse today than yesterday.",
+            "ja": "彼女の風邪は昨日より今日の方が悪い。"
+          },
+          {
+            "label": "less ～ than（劣勢比較）",
+            "en": "This route is less crowded than the main road.",
+            "ja": "この道は大通りほど混んでいない。"
+          },
+          {
+            "label": "than の後は代名詞＋動詞も可",
+            "en": "My sister runs faster than I do.",
+            "ja": "妹は私より速く走る。"
+          }
+        ],
+        "summary": [
+          "than があれば比較級",
+          "短い語は -er、長い語は more ～",
+          "-y は i に変えて -er（heavy → heavier）",
+          "more heavy のような二重の形は×"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "comparison-02",
@@ -83,7 +115,38 @@
         "not が付くと比べる意味が消えるので、原級に戻すから",
         "主語が単数なので、形容詞も単数の形 tall にするから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "as ～ as は「同じ目盛りに並ぶ」という物差しなので、間の形容詞・副詞は形を変えない。否定の not as ～ as は「同じ目盛りまで届かない」＝「～ほど…ない」となり、「同じではない」ではなく「下回る」の意味になる点が大事。not so ～ as という形もある。",
+        "uses": [
+          {
+            "label": "肯定（同じくらい）",
+            "en": "Ken is as tall as his father.",
+            "ja": "ケンは父親と同じくらいの背の高さだ。"
+          },
+          {
+            "label": "副詞の原級比較",
+            "en": "She can swim as fast as her coach.",
+            "ja": "彼女はコーチと同じくらい速く泳げる。"
+          },
+          {
+            "label": "not so ～ as",
+            "en": "This test was not so hard as I expected.",
+            "ja": "このテストは思ったほど難しくなかった。"
+          },
+          {
+            "label": "as ～ a 名詞 as",
+            "en": "He is as good a player as his brother.",
+            "ja": "彼は兄と同じくらい良い選手だ。"
+          }
+        ],
+        "summary": [
+          "as ＋ 原級 ＋ as ＝ 同じくらい",
+          "not as ～ as ＝ ～ほど…ない（下回る）",
+          "as の間は形を変えない"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "comparison-03",
@@ -106,7 +169,38 @@
         "the の後には形容詞の原級を置くから",
         "the と範囲を示す in Japan があるので、最上級を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "最上級は「グループの中で一番」なので、比べる範囲を in か of で示す。in は場所・集団（in Japan, in my class）、of は同じ種類の仲間や数（of all, of the three）。一番は1つに決まるので普通 the が付く。",
+        "uses": [
+          {
+            "label": "of ＋ 複数・数",
+            "en": "Ryo is the fastest of the three runners.",
+            "ja": "リョウは3人の走者の中で一番速い。"
+          },
+          {
+            "label": "most ＋ 長い語",
+            "en": "This is the most useful app I have ever used.",
+            "ja": "これは今まで使った中で一番便利なアプリだ。"
+          },
+          {
+            "label": "the second ＋ 最上級",
+            "en": "Osaka is the second largest city in this ranking.",
+            "ja": "大阪はこのランキングで2番目に大きい都市だ。"
+          },
+          {
+            "label": "最上級 ＋ 現在完了の経験",
+            "en": "That was the best meal I've ever had.",
+            "ja": "あれは今までで最高の食事だった。"
+          }
+        ],
+        "summary": [
+          "the ＋ 最上級 ＋ in / of ～",
+          "in ＋ 場所・集団、of ＋ 仲間・数",
+          "most large ×→ largest"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "comparison-04",
@@ -129,7 +223,38 @@
         "「もっと」を重ねると意味が強まるので、more を使うから",
         "much は量を表す語なので、difficult の程度に合うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "very は「程度が高い」と原級を強める語、much / far / even / still は「差が大きい」と比較級を強める語、と役割が違う。比較級は「差」を言う形なので、差の大きさを表す much 系でしか強められない。a little / a bit なら「少しだけ」と差が小さいことを表せる。",
+        "uses": [
+          {
+            "label": "far で強調",
+            "en": "The new phone is far lighter than the old one.",
+            "ja": "新しい電話は古いのよりずっと軽い。"
+          },
+          {
+            "label": "even（さらに）",
+            "en": "Today is even colder than yesterday.",
+            "ja": "今日は昨日よりさらに寒い。"
+          },
+          {
+            "label": "a little（少しだけ）",
+            "en": "I arrived a little earlier than usual.",
+            "ja": "いつもより少しだけ早く着いた。"
+          },
+          {
+            "label": "very は原級を強める",
+            "en": "This question is very difficult.",
+            "ja": "この問題はとても難しい。"
+          }
+        ],
+        "summary": [
+          "比較級の強調 → much / far / even / still",
+          "very は原級だけを強める",
+          "差が小さい → a little / a bit"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "comparison-05",
@@ -152,7 +277,33 @@
         "最上級の後の名詞には the を付けて特定するから",
         "町にある不特定の1軒なので、a を付けるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "one of ～ は「いくつかある中の1つ」なので、of の後は必ず複数名詞。主語になった場合、文の主語は one なので動詞は単数で受ける（One of the students is ...）。入試では名詞の単複と動詞の一致の両方がねらわれる。",
+        "uses": [
+          {
+            "label": "主語になる one of ～",
+            "en": "One of my friends lives in Canada.",
+            "ja": "友達の1人はカナダに住んでいる。"
+          },
+          {
+            "label": "最上級なしの one of",
+            "en": "She is one of the members of the team.",
+            "ja": "彼女はチームのメンバーの1人だ。"
+          },
+          {
+            "label": "最上級 ＋ 単数名詞",
+            "en": "This is the most popular restaurant in our town.",
+            "ja": "これは町で一番人気のレストランだ。"
+          }
+        ],
+        "summary": [
+          "one of the 最上級 ＋ 複数名詞",
+          "主語なら動詞は one に合わせて単数",
+          "「～の中の1つ」だから複数"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "comparison-06",
@@ -175,7 +326,33 @@
         "「よく」と程度を表すので、副詞 well をそのまま使うから",
         "tea か coffee の2つから選ぶので、比較級 better を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "like ～ better（より好き）、like ～ the best（一番好き）は、good ではなく well の比較変化を使う。選択肢が2つなら better、3つ以上なら best と、疑問文の後ろの数を数えるのが見抜き方。答えは I like tea better. のように better を残す。",
+        "uses": [
+          {
+            "label": "3つ以上なら best",
+            "en": "Which season do you like best, spring, summer, or fall?",
+            "ja": "春・夏・秋のうちどれが一番好き？"
+          },
+          {
+            "label": "prefer A to B",
+            "en": "I prefer tea to coffee.",
+            "ja": "コーヒーより紅茶の方が好きだ。"
+          },
+          {
+            "label": "答え方",
+            "en": "I like coffee better than tea.",
+            "ja": "紅茶よりコーヒーの方が好きだ。"
+          }
+        ],
+        "summary": [
+          "2つから選ぶ → better",
+          "3つ以上から選ぶ → best",
+          "well → better → best"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "comparison-07",
@@ -198,7 +375,33 @@
         "数えられる名詞の繰り返しを避けるときは one を使うから",
         "大阪には人が多いので、複数を受ける those を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "比較は「同じ種類のもの同士」を並べるのが鉄則。名詞を繰り返す代わりに、単数・不可算なら that、複数なら those を使う。one は「同じ種類の別の1つ」を指す可算名詞用、it は「まさにその同じもの」を指すので、比較対象の代役にはならない。",
+        "uses": [
+          {
+            "label": "複数なら those",
+            "en": "The prices here are lower than those in Tokyo.",
+            "ja": "ここの物価は東京の物価より安い。"
+          },
+          {
+            "label": "one（可算の別の1つ）",
+            "en": "This bag is cheaper than the one I saw yesterday.",
+            "ja": "このかばんは昨日見たかばんより安い。"
+          },
+          {
+            "label": "所有の形でそろえる",
+            "en": "My score was higher than Ken's.",
+            "ja": "私の点数はケンの点数より高かった。"
+          }
+        ],
+        "summary": [
+          "比べるのは同じ種類同士",
+          "単数・不可算 → that of ～",
+          "複数 → those of ～"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "comparison-08",
@@ -221,7 +424,33 @@
         "The 比較級 ～, the 比較級 … で「～するほど…」と連動させるから",
         "程度を強めるために、more を重ねて比較級にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "「the 比較級 ～, the 比較級 …」は「～すればするほど…」と2つの変化が連動する構文。ここの the は冠詞ではなく「その分だけ」という副詞。後半はもとの文 You will become good. の good が the better として前に出た形なので、語順に注意する。",
+        "uses": [
+          {
+            "label": "形容詞が前に出る",
+            "en": "The older he got, the wiser he became.",
+            "ja": "年をとるにつれて彼は賢くなった。"
+          },
+          {
+            "label": "名詞を伴う",
+            "en": "The more books you read, the more words you learn.",
+            "ja": "本を読めば読むほど、多くの単語を覚える。"
+          },
+          {
+            "label": "動詞を省略した短い形",
+            "en": "The sooner, the better.",
+            "ja": "早ければ早いほどよい。"
+          }
+        ],
+        "summary": [
+          "The 比較級 S V, the 比較級 S V",
+          "＝ ～すればするほど…",
+          "比較級は文の頭に出る"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "comparison-09",
@@ -244,7 +473,33 @@
         "three と3つ以上の数が出てくるので、最上級を使うから",
         "倍数は X times as 原級 as で、as の間は原級だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "倍数表現は as ～ as の前に「何倍」を置く形。2倍は twice、半分は half、3倍以上は three times のように times を使う。比較級で three times larger than とも言えるが、twice と half は as ～ as の形で使うのが基本。",
+        "uses": [
+          {
+            "label": "2倍は twice",
+            "en": "His room is twice as large as mine.",
+            "ja": "彼の部屋は私の部屋の2倍の広さだ。"
+          },
+          {
+            "label": "半分は half",
+            "en": "This bottle holds half as much water as that one.",
+            "ja": "このボトルはあのボトルの半分の量の水が入る。"
+          },
+          {
+            "label": "名詞を使う形",
+            "en": "This room is three times the size of mine.",
+            "ja": "この部屋は私の部屋の3倍の大きさだ。"
+          }
+        ],
+        "summary": [
+          "X times as 原級 as ～ ＝ ～のX倍",
+          "2倍 twice / 半分 half",
+          "the size of ～ の形もある"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "comparison-10",
@@ -267,7 +522,33 @@
         "than があるので比較級を使い、最上級の意味を表すから",
         "studies を修飾するので、-ly の付いた副詞を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "最上級の意味は、原級でも比較級でも書き換えられる。「ほかのどれも～ほど…でない」「ほかのどれよりも…だ」と、主語以外をすべて下に置く発想。入試の書き換え問題では、No other の後は単数名詞、than any other の後も単数名詞になる点がよくねらわれる。",
+        "uses": [
+          {
+            "label": "No other ～ as 原級 as",
+            "en": "No other student in the class studies as hard as Yui.",
+            "ja": "クラスのほかのどの生徒もユイほど熱心に勉強しない。"
+          },
+          {
+            "label": "比較級 than any other",
+            "en": "Yui studies harder than any other student in the class.",
+            "ja": "ユイはクラスのほかのどの生徒よりも熱心に勉強する。"
+          },
+          {
+            "label": "Nothing is 比較級 than",
+            "en": "Nothing is more important than health.",
+            "ja": "健康より大切なものはない。"
+          }
+        ],
+        "summary": [
+          "No other ＋ 単数 ～ 比較級 than A",
+          "＝ A が一番（最上級の書き換え）",
+          "as ～ as 版・any other 版もセットで"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "comparison-11",
@@ -290,7 +571,38 @@
         "「～より上」という位置関係なので、over を使うから",
         "「～にとって」優れているので、for を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "superior（優れた）、inferior（劣った）、senior（年上の）、junior（年下の）、prior（前の）などは、もとがラテン語の比較級なので to で相手を示す。-or で終わる語が多いのが目印。prefer A to B も同じ仲間として覚えるとよい。",
+        "uses": [
+          {
+            "label": "inferior to",
+            "en": "This copy is inferior to the original.",
+            "ja": "この複製は原本より劣っている。"
+          },
+          {
+            "label": "senior to",
+            "en": "She is three years senior to me.",
+            "ja": "彼女は私より3歳年上だ。"
+          },
+          {
+            "label": "prior to",
+            "en": "Please arrive prior to the meeting.",
+            "ja": "会議の前に到着してください。"
+          },
+          {
+            "label": "prefer A to B",
+            "en": "I prefer walking to driving.",
+            "ja": "車の運転より歩く方が好きだ。"
+          }
+        ],
+        "summary": [
+          "-or で終わるラテン比較級は than でなく to",
+          "superior / inferior / senior / junior など",
+          "prefer A to B も同じ発想"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "comparison-12",
@@ -319,7 +631,33 @@
         "最上級の意味なので、比較級の前にも the を付けるから",
         "any other は比べる相手を表すので、than の前に置くから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "than any other の後が単数になるのは、「ほかの湖を1つずつ取り出して比べても、どれよりも深い」という見方だから。主語の湖自身を比べる相手から外すため other が必要で、any lake だと自分とも比べることになり論理がおかしくなる。",
+        "uses": [
+          {
+            "label": "最上級で",
+            "en": "This lake is the deepest in Japan.",
+            "ja": "この湖は日本で一番深い。"
+          },
+          {
+            "label": "No other ～ 比較級",
+            "en": "No other lake in Japan is deeper than this one.",
+            "ja": "日本のほかのどの湖もこの湖より深くない。"
+          },
+          {
+            "label": "than all the other ＋ 複数",
+            "en": "This lake is deeper than all the other lakes in Japan.",
+            "ja": "この湖は日本のほかのすべての湖より深い。"
+          }
+        ],
+        "summary": [
+          "比較級 than any other ＋ 単数名詞",
+          "other で自分自身を除く",
+          "all the other なら複数名詞"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "comparison-13",
@@ -345,7 +683,33 @@
         "quickly は速さを比べる比較級の形だから",
         "as ～ as は2人を比べるので、後ろに比べる相手 she を置くから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "as ～ as S can は「その人にできる限界と同じところまで」というイメージ。文の時制に合わせて can / could を変えるのがポイントで、as ～ as possible なら時制を気にしなくてよい。修飾する相手が動詞なら副詞、名詞なら形容詞を使う。",
+        "uses": [
+          {
+            "label": "as ～ as possible",
+            "en": "Please reply as soon as possible.",
+            "ja": "できるだけ早く返事をください。"
+          },
+          {
+            "label": "名詞を伴う",
+            "en": "Try to read as many books as you can.",
+            "ja": "できるだけたくさんの本を読むようにしなさい。"
+          },
+          {
+            "label": "現在の文",
+            "en": "I'll explain it as clearly as I can.",
+            "ja": "できるだけわかりやすく説明します。"
+          }
+        ],
+        "summary": [
+          "as ～ as S can ＝ できるだけ～",
+          "過去なら could",
+          "＝ as ～ as possible"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "comparison-14",
@@ -369,7 +733,33 @@
         "比べる相手を示すには、than ではなく to を使うから",
         "「仙台の気候」と比べるべきなのに、町の名前と比べているから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "日本語では「仙台の気候は鹿児島より涼しい」で通じるため、英語でも比較対象がずれやすい。英作文の採点でも頻出の減点ポイント。than の前後を見比べて、同じ種類の名詞が並んでいるかを確認する習慣をつけるとよい。",
+        "uses": [
+          {
+            "label": "that of で受ける",
+            "en": "The climate of Sendai is cooler than that of Kagoshima.",
+            "ja": "仙台の気候は鹿児島の気候より涼しい。"
+          },
+          {
+            "label": "those of で受ける",
+            "en": "The streets in Kyoto are narrower than those in Osaka.",
+            "ja": "京都の道は大阪の道より狭い。"
+          },
+          {
+            "label": "所有格でそろえる",
+            "en": "Sendai's summer is cooler than Kagoshima's.",
+            "ja": "仙台の夏は鹿児島の夏より涼しい。"
+          }
+        ],
+        "summary": [
+          "than の前後は同じ種類の名詞",
+          "気候 vs 町 → ×",
+          "that of / those of で名詞の繰り返しを避ける"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "comparison-15",
@@ -392,7 +782,34 @@
         "「たった1,000円しか」と少なさを強調する no more than が合うから",
         "more があるので「1,000円より多く」持っている意味になるから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "no は「差がゼロ」を強く言う語なので、no more than は「多くない、それだけ」＝ only、no less than は「少なくない、それだけも」＝ as much / many as と、話し手の気持ちが入る。not more than（多くても＝at most）、not less than（少なくとも＝at least）は単なる範囲を言うだけで、気持ちは入らない。",
+        "uses": [
+          {
+            "label": "no less than（～も）",
+            "en": "He donated no less than one million yen.",
+            "ja": "彼は100万円も寄付した。"
+          },
+          {
+            "label": "not more than（多くても）",
+            "en": "The test takes not more than thirty minutes.",
+            "ja": "そのテストは長くても30分しかかからない。"
+          },
+          {
+            "label": "not less than（少なくとも）",
+            "en": "You need not less than eight hours of sleep.",
+            "ja": "少なくとも8時間の睡眠が必要だ。"
+          }
+        ],
+        "summary": [
+          "no more than ＝ only（たった）",
+          "no less than ＝ as much/many as（～も）",
+          "not more than ＝ at most",
+          "not less than ＝ at least"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "comparison-16",
@@ -415,7 +832,33 @@
         "フランス語に劣らずロシア語も、と並べるので no less だから",
         "ロシア語の方が難しく話せる量が少ないので、less を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "much less は「前の否定よりさらにありえない」ことを付け足す表現で、「AすらできないのだからBなんてなおさら」というイメージ。後ろには前半よりもっと難しい・ありえない内容が来る。現代英語では let alone の方がよく使われるので、言い換えも教えるとよい。",
+        "uses": [
+          {
+            "label": "let alone",
+            "en": "I can't afford a bike, let alone a car.",
+            "ja": "自転車も買えないのに、まして車なんて無理だ。"
+          },
+          {
+            "label": "still less",
+            "en": "She didn't even greet me, still less apologize.",
+            "ja": "彼女はあいさつもしなかったし、まして謝りなどしなかった。"
+          },
+          {
+            "label": "not to mention（言うまでもなく）",
+            "en": "He speaks English, not to mention Japanese.",
+            "ja": "日本語は言うまでもなく、彼は英語も話す。"
+          }
+        ],
+        "summary": [
+          "否定文 ＋ much / still less ～",
+          "＝ まして～ない",
+          "口語では let alone"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "comparison-17",
@@ -443,7 +886,34 @@
         "no more A than B は「B でないのと同様に A でない」の意味だから",
         "she と you を比べて、彼女の方が年上だと言っているから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "いわゆる「クジラ構文」。than の後には「誰が聞いても明らかにありえないこと」を置き、それと同じくらい主語の内容もありえない、と強く否定する。than の後は肯定形で書くが意味は否定になる点が最大の混乱ポイント。no less ～ than … は逆に「…と同様に～だ」と肯定になる。",
+        "uses": [
+          {
+            "label": "no less ～ than（肯定）",
+            "en": "She is no less talented than her sister.",
+            "ja": "彼女は姉に劣らず才能がある。"
+          },
+          {
+            "label": "not ～ any more than",
+            "en": "A bat is not a bird any more than a whale is a fish.",
+            "ja": "クジラが魚でないのと同様に、コウモリは鳥ではない。"
+          },
+          {
+            "label": "no more ～ than（動詞）",
+            "en": "I can no more swim than I can fly.",
+            "ja": "空を飛べないのと同様に、私は泳げない。"
+          }
+        ],
+        "summary": [
+          "A is no more B than C is D",
+          "＝ CがDでないのと同様にAもBでない",
+          "than の後は肯定形で書く",
+          "no less ～ than は「同様に～だ」"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "comparison-18",
@@ -467,7 +937,33 @@
         "コンサート「で」は in で表すので、at the concert が誤りだから",
         "300 の後に人を数えるときは persons を使うので、people が誤りだから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "as many as / as much as は、数や量が「そんなにも」と多いことを強調する。使い分けは後ろの名詞で決まり、people・students など可算なら many、money・water など不可算なら much。ただし金額（1,000 dollars）や時間・重さのように量として見るものは much を使う。",
+        "uses": [
+          {
+            "label": "as much as ＋ 金額",
+            "en": "The ticket cost as much as 20,000 yen.",
+            "ja": "チケットは2万円もした。"
+          },
+          {
+            "label": "as few as（～しか）",
+            "en": "As few as ten students came to the event.",
+            "ja": "そのイベントには10人しか生徒が来なかった。"
+          },
+          {
+            "label": "as many as ＋ 可算名詞",
+            "en": "As many as 500 runners joined the race.",
+            "ja": "500人もの走者がレースに参加した。"
+          }
+        ],
+        "summary": [
+          "数（可算）→ as many as ～",
+          "量・金額 → as much as ～",
+          "＝ ～も（多さの強調）"
+        ],
+        "section": 0
+      }
     }
   ]
 }

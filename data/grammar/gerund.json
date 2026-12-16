@@ -64,7 +64,38 @@
         "毎週末していることなので、進行形の -ing を使うから",
         "enjoy は動名詞を目的語にとる動詞だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "動名詞は「実際にしている・したことがある」行為、to不定詞は「これから向かう」行為というイメージの違いがカギ。enjoy は今している行為を楽しむので動名詞と相性がよい。動名詞だけをとる動詞は mind, enjoy, give up, avoid, finish, put off, practice, deny, consider など。「楽しむ・終える・避ける」はどれも、すでにある行為が前提になると説明すると覚えやすい。",
+        "uses": [
+          {
+            "label": "avoid -ing",
+            "en": "You should avoid eating too much before bed.",
+            "ja": "寝る前に食べすぎるのは避けたほうがいい。"
+          },
+          {
+            "label": "practice -ing",
+            "en": "She practices playing the piano every day.",
+            "ja": "彼女は毎日ピアノの練習をしている。"
+          },
+          {
+            "label": "suggest -ing",
+            "en": "He suggested going to the beach.",
+            "ja": "彼は海に行こうと提案した。"
+          },
+          {
+            "label": "不定詞をとる want",
+            "en": "I want to play tennis this weekend.",
+            "ja": "今週末はテニスがしたい。"
+          }
+        ],
+        "summary": [
+          "enjoy＋-ing（×enjoy to do）",
+          "動名詞＝現実の行為／不定詞＝これから",
+          "動名詞をとる：mind, enjoy, finish, avoid 等"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "gerund-02",
@@ -87,7 +118,38 @@
         "Thank you for の後は「〜するために」を表す to不定詞だから",
         "招待してくれている最中なので、進行形の -ing を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "前置詞の後ろには名詞しか置けないので、動詞を置きたいときは名詞の形＝動名詞にする。to不定詞も名詞の働きはするが、前置詞の後には置けない。Thank you for -ing は「〜してくれてありがとう」の定型。前置詞を見たら -ing、というのは誤り指摘でも並べ替えでも使える強い目印になる。",
+        "uses": [
+          {
+            "label": "be good at -ing",
+            "en": "She is good at drawing pictures.",
+            "ja": "彼女は絵を描くのが得意だ。"
+          },
+          {
+            "label": "instead of -ing",
+            "en": "Instead of taking the bus, I walked home.",
+            "ja": "バスに乗る代わりに歩いて帰った。"
+          },
+          {
+            "label": "after -ing",
+            "en": "After finishing lunch, we went shopping.",
+            "ja": "昼食を終えてから買い物に行った。"
+          },
+          {
+            "label": "How about -ing?",
+            "en": "How about going to the movies tonight?",
+            "ja": "今夜映画に行くのはどう？"
+          }
+        ],
+        "summary": [
+          "前置詞の後は必ず動名詞",
+          "前置詞の後に to不定詞は置けない",
+          "Thank you for -ing＝〜してくれてありがとう"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "gerund-03",
@@ -110,7 +172,38 @@
         "助動詞と同じく、hope の後には動詞の原形を置くから",
         "「会うために望む」という目的を表す副詞的用法だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "hope は「まだ実現していないことを望む」動詞なので、未来に向かう to不定詞と相性がよい。不定詞だけをとる動詞は want, hope, wish, decide, plan, expect, promise, refuse, agree, manage, afford, pretend など。hope は want と違って hope＋人＋to do の形がとれないので、「人に〜してほしい」は hope that 節で表す点もよく問われる。",
+        "uses": [
+          {
+            "label": "decide to do",
+            "en": "We decided to go camping next month.",
+            "ja": "来月キャンプに行くことに決めた。"
+          },
+          {
+            "label": "promise to do",
+            "en": "He promised to call me tonight.",
+            "ja": "彼は今夜電話すると約束した。"
+          },
+          {
+            "label": "hope that 節",
+            "en": "I hope (that) you will like this gift.",
+            "ja": "この贈り物を気に入ってもらえるといいな。"
+          },
+          {
+            "label": "expect＋人＋to do",
+            "en": "My parents expect me to go to college.",
+            "ja": "両親は私が大学へ行くことを期待している。"
+          }
+        ],
+        "summary": [
+          "hope＋to do（×hope -ing）",
+          "未来・意志の動詞は to不定詞をとる",
+          "×hope 人 to do → hope that S will 〜"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "gerund-04",
@@ -133,7 +226,33 @@
         "finish は動名詞を目的語にとる動詞だから",
         "今まさに書いている最中なので、進行形の -ing を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "finish は「すでに始めている行為を終わらせる」動詞なので、目的語は現実の行為を表す動名詞になる。stop も同じで stop -ing は「〜するのをやめる」。ただし stop to do は「〜するために立ち止まる」という目的の副詞的用法で、意味がまったく違うのでセットで教えるとよい。",
+        "uses": [
+          {
+            "label": "stop -ing",
+            "en": "Please stop talking during the test.",
+            "ja": "テスト中はおしゃべりをやめてください。"
+          },
+          {
+            "label": "stop to do（目的）",
+            "en": "He stopped to look at the map.",
+            "ja": "彼は地図を見るために立ち止まった。"
+          },
+          {
+            "label": "put off -ing",
+            "en": "Don't put off doing your homework.",
+            "ja": "宿題をするのを先延ばしにしてはいけない。"
+          }
+        ],
+        "summary": [
+          "finish＋-ing（×finish to do）",
+          "すでにしている行為を終える→動名詞",
+          "stop -ing やめる／stop to do 〜するために止まる"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "gerund-05",
@@ -156,7 +275,33 @@
         "「早起きすること」が主語なので、名詞の働きをする動名詞を使うから",
         "分詞構文で「早起きして」と理由を表すから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "動名詞は名詞の働きをするので主語になれ、動名詞の主語は単数扱い（is）になる。To get up early is … も文法的には可能だが、一般的な行為を主語にするときは動名詞が自然で、to不定詞を使うなら It is good to get up early. と形式主語にすることが多い。空所の後にすぐ is などの動詞があれば、空所は主語＝名詞のカタマリだと判断できる。",
+        "uses": [
+          {
+            "label": "目的語になる動名詞",
+            "en": "I like reading mystery novels.",
+            "ja": "推理小説を読むのが好きだ。"
+          },
+          {
+            "label": "補語になる動名詞",
+            "en": "My hobby is collecting old coins.",
+            "ja": "私の趣味は古い硬貨を集めることだ。"
+          },
+          {
+            "label": "前置詞の目的語",
+            "en": "He is proud of being a member of the team.",
+            "ja": "彼はチームの一員であることを誇りに思っている。"
+          }
+        ],
+        "summary": [
+          "動名詞＝「〜すること」（名詞の働き）",
+          "主語になる動名詞は単数扱い",
+          "空所＋is → 空所は主語（-ing）"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "gerund-06",
@@ -182,7 +327,38 @@
         "without は接続詞なので、後ろに主語と動詞の文が続くから",
         "without の後は to不定詞を置いて目的を表すから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "without は前置詞なので後ろは動名詞。「〜せずに」という否定の意味は without がすでに持っているので、後ろは anything / anyone など any- の語を使う（without saying nothing は二重否定で誤り）。never A without B-ing は「A すると必ず B する」という頻出の形。",
+        "uses": [
+          {
+            "label": "by -ing（手段）",
+            "en": "You can improve your English by reading every day.",
+            "ja": "毎日読むことで英語力を伸ばせる。"
+          },
+          {
+            "label": "on -ing（〜するとすぐ）",
+            "en": "On arriving at the station, I called my mother.",
+            "ja": "駅に着くとすぐに母に電話した。"
+          },
+          {
+            "label": "before -ing",
+            "en": "Before going to bed, I always brush my teeth.",
+            "ja": "寝る前に私はいつも歯をみがく。"
+          },
+          {
+            "label": "never A without B-ing",
+            "en": "They never meet without arguing.",
+            "ja": "彼らは会えば必ず言い争う。"
+          }
+        ],
+        "summary": [
+          "without -ing＝〜せずに",
+          "否定は without が持つ→後ろは any-",
+          "前置詞＋-ing：by / on / before / after"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "gerund-07",
@@ -205,7 +381,33 @@
         "来週の予定は進行形で表すので、-ing 形を使うから",
         "「あなたが見られる」という受け身なので be seen だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "look forward to の to は前置詞で、look forward to the party と名詞を置けることが証拠。「to の後に名詞を置けるか」で前置詞の to かどうかを見抜ける。be used to / object to / when it comes to / devote oneself to も同じ仲間で、入試では原形を置くひっかけが定番。",
+        "uses": [
+          {
+            "label": "be used to -ing",
+            "en": "He is used to getting up early.",
+            "ja": "彼は早起きに慣れている。"
+          },
+          {
+            "label": "when it comes to -ing",
+            "en": "When it comes to cooking, my father is the best.",
+            "ja": "料理のことになると父がいちばんだ。"
+          },
+          {
+            "label": "devote oneself to -ing",
+            "en": "She devoted herself to helping sick children.",
+            "ja": "彼女は病気の子どもたちを助けることに身をささげた。"
+          }
+        ],
+        "summary": [
+          "look forward to -ing（to は前置詞）",
+          "to の後に名詞が置ければ前置詞の to",
+          "仲間：be used to / object to"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "gerund-08",
@@ -228,7 +430,38 @@
         "Please の後は命令文なので、動詞は原形 mail にするから",
         "これから手紙を出すのを忘れないでという意味なので to do だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "remember to do は「これからすることを覚えておく」＝忘れずに〜する、remember -ing は「すでにしたことを覚えている」。to＝未来、-ing＝過去・現実という単元全体のイメージがそのまま当てはまる。Please / Don't forget / on your way など、まだしていない行為を示す手がかりを探すのが見抜き方。",
+        "uses": [
+          {
+            "label": "remember -ing（したことを覚えている）",
+            "en": "I remember visiting this temple as a child.",
+            "ja": "子どものころこの寺を訪れたことを覚えている。"
+          },
+          {
+            "label": "forget to do（し忘れる）",
+            "en": "I forgot to bring my umbrella.",
+            "ja": "傘を持ってくるのを忘れた。"
+          },
+          {
+            "label": "regret -ing（したことを後悔する）",
+            "en": "I regret not studying harder in high school.",
+            "ja": "高校でもっと勉強しなかったことを後悔している。"
+          },
+          {
+            "label": "regret to do（残念ながら〜する）",
+            "en": "We regret to tell you that the event has been canceled.",
+            "ja": "残念ながらイベントは中止になりました。"
+          }
+        ],
+        "summary": [
+          "remember to do＝忘れずに〜する（未来）",
+          "remember -ing＝〜したことを覚えている",
+          "to＝これから／-ing＝すでにした"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "gerund-09",
@@ -251,7 +484,33 @@
         "forget は動名詞しか目的語にとらない動詞だから",
         "will があるので、未来を表す to不定詞を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "forget -ing は「（過去に）〜したことを忘れる」で、will never forget -ing「〜したことを決して忘れない」の形でよく使われる。for the first time や過去の出来事を示す語句があれば、すでにした行為＝動名詞と判断できる。try や stop も -ing と to do で意味が変わるので、まとめて表にして教えると混乱しにくい。",
+        "uses": [
+          {
+            "label": "forget to do（し忘れる）",
+            "en": "Don't forget to lock the door.",
+            "ja": "忘れずにドアに鍵をかけてね。"
+          },
+          {
+            "label": "try -ing（試しにやってみる）",
+            "en": "Try pressing this button.",
+            "ja": "試しにこのボタンを押してみて。"
+          },
+          {
+            "label": "try to do（〜しようと努める）",
+            "en": "I tried to open the window, but it was stuck.",
+            "ja": "窓を開けようとしたが、動かなかった。"
+          }
+        ],
+        "summary": [
+          "forget -ing＝〜したことを忘れる（過去）",
+          "forget to do＝〜し忘れる（未来）",
+          "try -ing 試しに／try to do 努力する"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "gerund-10",
@@ -274,7 +533,38 @@
         "mind は動名詞を目的語にとる動詞だから",
         "「窓を開けている状態」を表す現在分詞だから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "mind はもともと「嫌だと思う・気にする」という意味。Would you mind -ing? は「〜するのは嫌ですか」＝「〜していただけませんか」という丁寧な依頼になる。そのため「いいですよ」と引き受けるときは No, not at all. / Of course not. と否定で答える点が会話問題でよく問われる。",
+        "uses": [
+          {
+            "label": "意味上の主語つき",
+            "en": "Would you mind my opening the window?",
+            "ja": "私が窓を開けてもかまいませんか。"
+          },
+          {
+            "label": "Do you mind if 〜?",
+            "en": "Do you mind if I sit here?",
+            "ja": "ここに座ってもかまいませんか。"
+          },
+          {
+            "label": "don't mind -ing",
+            "en": "I don't mind waiting for a few minutes.",
+            "ja": "数分待つのはかまいません。"
+          },
+          {
+            "label": "consider -ing",
+            "en": "She is considering changing jobs.",
+            "ja": "彼女は転職を考えている。"
+          }
+        ],
+        "summary": [
+          "mind＋-ing（×mind to do）",
+          "Would you mind -ing?＝〜していただけますか",
+          "承諾の答えは No, not at all."
+        ],
+        "section": 2
+      }
     },
     {
       "id": "gerund-11",
@@ -297,7 +587,38 @@
         "worth は他動詞で、後ろに動詞の原形を置くから",
         "be worth の後は動名詞を置いて「〜する価値がある」を表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "be worth -ing は「〜する価値がある」で、主語 This book が reading の意味上の目的語になっている（read this book）。そのため reading の後に it を重ねない。形は能動でも意味は受け身に近い、という点で need -ing と同じ仲間。It を主語にすると It is worth reading this book. の形になる。",
+        "uses": [
+          {
+            "label": "worth＋名詞",
+            "en": "This painting is worth a lot of money.",
+            "ja": "この絵には大きな価値がある。"
+          },
+          {
+            "label": "It is worth -ing",
+            "en": "It is worth visiting the museum at least once.",
+            "ja": "その博物館は一度は訪れる価値がある。"
+          },
+          {
+            "label": "worthwhile to do",
+            "en": "It is worthwhile to learn a second language.",
+            "ja": "第二言語を学ぶことは価値がある。"
+          },
+          {
+            "label": "need -ing（受け身の意味）",
+            "en": "These shoes need cleaning.",
+            "ja": "この靴は手入れが必要だ。"
+          }
+        ],
+        "summary": [
+          "be worth -ing＝〜する価値がある",
+          "主語が -ing の目的語→it を重ねない",
+          "×worth to do（worth の後は -ing）"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "gerund-12",
@@ -320,7 +641,33 @@
         "人前で話された経験なので、過去分詞 spoken を使うから",
         "今まさに話している最中なので、進行形の -ing を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "be used to の to は前置詞で「〜に慣れている」、後ろは名詞か動名詞。よく似た used to do（以前は〜したものだ）は助動詞のような働きで、後ろは原形。be動詞があるかどうかが最大の見分けポイント。「慣れる」という変化は get used to -ing で表す。",
+        "uses": [
+          {
+            "label": "used to do（以前は〜した）",
+            "en": "I used to live in Osaka.",
+            "ja": "以前は大阪に住んでいた。"
+          },
+          {
+            "label": "get used to -ing（慣れる）",
+            "en": "You'll soon get used to living alone.",
+            "ja": "すぐに一人暮らしに慣れますよ。"
+          },
+          {
+            "label": "be used to do（〜するのに使われる）",
+            "en": "This knife is used to cut bread.",
+            "ja": "このナイフはパンを切るのに使われる。"
+          }
+        ],
+        "summary": [
+          "be used to -ing＝〜するのに慣れている",
+          "used to do＝以前は〜した（be なし）",
+          "be used to do＝〜するのに使われる"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "gerund-13",
@@ -344,7 +691,33 @@
         "理由を表すときは for ではなく because を使うから",
         "「健康のために」は for ではなく to his health にするから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "give up は「すでに続けている習慣をやめる」動詞なので、現実の行為を表す動名詞をとる。to不定詞は「これから向かう」行為なので、やめる・終える系の動詞とは合わない。quit / stop も同じく -ing をとる。「〜しようと決める」なら decide to do と不定詞になる点と対比させるとよい。",
+        "uses": [
+          {
+            "label": "quit -ing",
+            "en": "She quit eating sweets for a month.",
+            "ja": "彼女は1か月甘いものを食べるのをやめた。"
+          },
+          {
+            "label": "stop -ing",
+            "en": "My father stopped smoking ten years ago.",
+            "ja": "父は10年前にたばこをやめた。"
+          },
+          {
+            "label": "decide to do",
+            "en": "He decided to give up drinking coffee.",
+            "ja": "彼はコーヒーを飲むのをやめることにした。"
+          }
+        ],
+        "summary": [
+          "give up＋-ing（×give up to do）",
+          "やめる系（give up, quit, stop）は -ing",
+          "続けてきた行為をやめる→動名詞"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "gerund-14",
@@ -370,7 +743,38 @@
         "at his joke が先に来て、laughing は文末に置くから",
         "cannot help -ing で「〜せずにはいられない」を表すから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "cannot help -ing の help は「手伝う」ではなく「避ける」の意味で、「〜することを避けられない」＝「〜せずにはいられない」。help の目的語なので動名詞になる。cannot help but do（原形）も同じ意味で使われる。動名詞の慣用表現は「なぜ -ing か」（目的語・前置詞の後）とセットで覚えると忘れにくい。",
+        "uses": [
+          {
+            "label": "cannot help but do",
+            "en": "I couldn't help but smile at the baby.",
+            "ja": "赤ちゃんを見てほほえまずにはいられなかった。"
+          },
+          {
+            "label": "It is no use -ing",
+            "en": "It is no use complaining about the weather.",
+            "ja": "天気について文句を言っても無駄だ。"
+          },
+          {
+            "label": "There is no -ing",
+            "en": "There is no telling what will happen tomorrow.",
+            "ja": "明日何が起こるかは分からない。"
+          },
+          {
+            "label": "feel like -ing",
+            "en": "I don't feel like going out tonight.",
+            "ja": "今夜は出かける気分ではない。"
+          }
+        ],
+        "summary": [
+          "cannot help -ing＝〜せずにはいられない",
+          "help＝避ける（目的語は -ing）",
+          "＝cannot help but＋原形"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "gerund-15",
@@ -393,7 +797,33 @@
         "写したのは否定した時より前なので、完了動名詞を使うから",
         "これから写すことを否定するので、to copy を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "動名詞も不定詞と同じく、述語動詞より前の時を表すときは完了形 having done にする。denied（過去）より前に copied したので having copied。ただし deny / remember / admit などは意味から前後関係が明らかなので、単純な動名詞 copying でも同じ意味で使われることがある。選択肢に deny＋to不定詞があれば、まずそれを消すのが近道。",
+        "uses": [
+          {
+            "label": "完了動名詞",
+            "en": "He is proud of having won the speech contest.",
+            "ja": "彼はスピーチコンテストで優勝したことを誇りにしている。"
+          },
+          {
+            "label": "受け身の動名詞",
+            "en": "I don't like being told what to do.",
+            "ja": "何をすべきか指図されるのは好きではない。"
+          },
+          {
+            "label": "動名詞の否定",
+            "en": "She apologized for not answering my email.",
+            "ja": "彼女は私のメールに返事をしなかったことを謝った。"
+          }
+        ],
+        "summary": [
+          "having done＝述語動詞より前のこと",
+          "deny＋-ing（×deny to do）",
+          "受け身は being done、否定は not -ing"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "gerund-16",
@@ -416,7 +846,38 @@
         "need はいつも to不定詞を目的語にとる動詞だから",
         "「洗っている最中」を表す進行形の意味だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "need の後の -ing は、形は能動なのに「〜される必要がある」という受け身の意味になる。主語（車）がその動作をされる側のときに使い、needs to be washed と同じ内容。人が主語で自分がする必要があるなら I need to wash the car. と能動の不定詞になる。主語が動作を「する」側か「される」側かを確かめるのが見抜き方。",
+        "uses": [
+          {
+            "label": "need to be done",
+            "en": "The car needs to be washed.",
+            "ja": "その車は洗う必要がある。"
+          },
+          {
+            "label": "need to do（能動）",
+            "en": "I need to wash the car this weekend.",
+            "ja": "今週末に車を洗う必要がある。"
+          },
+          {
+            "label": "be worth -ing",
+            "en": "This movie is worth seeing.",
+            "ja": "この映画は見る価値がある。"
+          },
+          {
+            "label": "have＋O＋過去分詞",
+            "en": "I'll have the car washed at the gas station.",
+            "ja": "ガソリンスタンドで車を洗ってもらおう。"
+          }
+        ],
+        "summary": [
+          "物＋need -ing＝〜される必要がある",
+          "＝ need to be done",
+          "人が主語なら need to do（能動）"
+        ],
+        "section": 6
+      }
     },
     {
       "id": "gerund-17",
@@ -440,7 +901,33 @@
         "受け身ではなく能動態にして、be treated を treat にするから",
         "object to の to は前置詞なので、後ろは動名詞にするから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "object to の to は前置詞（object to the plan と言える）なので後ろは動名詞。さらに「子ども扱いされる」は受け身なので、動名詞の受け身 being treated にする。誤り指摘では「前置詞の to」と「受け身」の2つを同時に見抜けるかがポイント。be opposed to -ing も同じ意味・同じ形。",
+        "uses": [
+          {
+            "label": "object to -ing（能動）",
+            "en": "Many residents objected to building a new road.",
+            "ja": "多くの住民が新しい道路の建設に反対した。"
+          },
+          {
+            "label": "be opposed to -ing",
+            "en": "They are opposed to raising taxes.",
+            "ja": "彼らは増税に反対している。"
+          },
+          {
+            "label": "前置詞＋being done",
+            "en": "She is tired of being compared with her sister.",
+            "ja": "彼女は姉と比べられることにうんざりしている。"
+          }
+        ],
+        "summary": [
+          "object to -ing（to は前置詞）",
+          "受け身の動名詞は being done",
+          "＝ be opposed to -ing"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "gerund-18",
@@ -468,7 +955,33 @@
         "医者なのは息子なので、意味上の主語 her son を being の前に置くから",
         "誇りに思っているのは息子なので、her son を文頭に置くから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "動名詞の動作をする人が文の主語と違うときは、-ing の直前に意味上の主語（所有格または目的格）を置く。主語の she が医者なのではなく息子が医者なので her son を being の前に置く。所有格（my）が正式、目的格（me）は口語的で、名詞の場合はそのまま置くことが多い。that 節で書きかえると関係が見えやすい。",
+        "uses": [
+          {
+            "label": "所有格の意味上の主語",
+            "en": "Do you mind my sitting here?",
+            "ja": "私がここに座ってもかまいませんか。"
+          },
+          {
+            "label": "目的格の意味上の主語",
+            "en": "I can't imagine him saying such a thing.",
+            "ja": "彼がそんなことを言うなんて想像できない。"
+          },
+          {
+            "label": "that 節で書きかえ",
+            "en": "She is proud that her son is a doctor.",
+            "ja": "彼女は息子が医者であることを誇りに思っている。"
+          }
+        ],
+        "summary": [
+          "意味上の主語は -ing の直前に置く",
+          "所有格（正式）／目的格（口語）",
+          "be proud of A -ing ＝ be proud that A 〜"
+        ],
+        "section": 4
+      }
     }
   ]
 }

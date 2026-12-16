@@ -60,7 +60,33 @@
         "前の文と同じ動詞をくり返すので、like を使うから",
         "好きな状態がずっと続いているので、完了形の have を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "So＋V＋S は「（あなたがそうなら）私もそうだ」という同意で、前の文の動詞の種類に合わせて be動詞・助動詞・do を選ぶ。一般動詞の現在形なら do / does、過去形なら did。So I do（その通りだ）のように語順が普通だと「本当にそうだ」と相手の発言を認める意味になり、区別が入試で出る。",
+        "uses": [
+          {
+            "label": "be動詞の文",
+            "en": "A: I'm hungry.  B: So am I.",
+            "ja": "A: おなかがすいた。B: 私も。"
+          },
+          {
+            "label": "過去の文",
+            "en": "A: I enjoyed the trip.  B: So did I.",
+            "ja": "A: 旅行楽しかった。B: 私も。"
+          },
+          {
+            "label": "普通の語順（同意）",
+            "en": "A: You look tired.  B: So I do.",
+            "ja": "A: 疲れているみたいだね。B: その通りだよ。"
+          }
+        ],
+        "summary": [
+          "So＋V＋S＝Sもそうだ（肯定に同意）",
+          "V は前の文に合わせる（be / do / 助動詞）",
+          "So S V（普通の語順）＝その通りだ"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "inversion-02",
@@ -83,7 +109,33 @@
         "否定文を受けて「私もできない」と言うので Neither を使うから",
         "「〜も」は too で表すので、Too can I にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "否定の文に「私も〜ない」と続けるときは Neither / Nor＋V＋S。neither 自体が否定語なので、Neither can't I とは言わない。I can't, either. と同じ意味で、口語では Me neither. も使われる。肯定の So ... I とセットで教えると整理しやすい。",
+        "uses": [
+          {
+            "label": "Nor を使う",
+            "en": "A: I don't like snakes.  B: Nor do I.",
+            "ja": "A: ヘビは好きじゃない。B: 私も。"
+          },
+          {
+            "label": "either を使う",
+            "en": "A: I don't like snakes.  B: I don't, either.",
+            "ja": "A: ヘビは好きじゃない。B: 私も好きじゃない。"
+          },
+          {
+            "label": "口語",
+            "en": "A: I've never been to Okinawa.  B: Me neither.",
+            "ja": "A: 沖縄に行ったことがない。B: 私も。"
+          }
+        ],
+        "summary": [
+          "否定に同意：Neither / Nor＋V＋S",
+          "neither に not をつけない（否定の重複）",
+          "I can't, either. ＝ Neither can I."
+        ],
+        "section": 1
+      }
     },
     {
       "id": "inversion-03",
@@ -106,7 +158,33 @@
         "come の前には be動詞が必要なので、過去の was を使うから",
         "come は過去形がない動詞なので、did を使って過去を表すから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "do / does / did を一般動詞の前に置くと「本当に、実際に」と動詞を強められる。話し言葉では do に強いアクセントを置く。相手の予想や疑いを打ち消すときによく使われ、命令文の前の Do（Do come in.＝ぜひ入って）も同じ強調の do。",
+        "uses": [
+          {
+            "label": "現在の強調",
+            "en": "I do want to see that movie.",
+            "ja": "その映画は本当に見たい。"
+          },
+          {
+            "label": "命令文の強調",
+            "en": "Do come and see us again.",
+            "ja": "ぜひまた遊びに来てね。"
+          },
+          {
+            "label": "疑いを打ち消す",
+            "en": "She does work hard, even if it doesn't look like it.",
+            "ja": "そう見えなくても、彼女は本当によく頑張っている。"
+          }
+        ],
+        "summary": [
+          "do / does / did＋原形＝本当に～する",
+          "時制は do の形で表し、後ろは原形",
+          "命令文の Do＝ぜひ～して"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "inversion-04",
@@ -129,7 +207,33 @@
         "窓を割った場所を強調するので、where を使うから",
         "Ken を It was と that ではさんで強調する強調構文だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "強調構文 It is X that ... は、文の中の X（主語・目的語・副詞句）にスポットライトを当てる形。強調するのが人なら who、物なら which も使えるが、that はどれにも使える。「〜なのは X だ」と訳し、It is と that を消して元の文に戻るかで確認する。",
+        "uses": [
+          {
+            "label": "人の強調に who",
+            "en": "It was my grandmother who taught me this song.",
+            "ja": "この歌を教えてくれたのは祖母だった。"
+          },
+          {
+            "label": "時の強調",
+            "en": "It was in 2019 that we first met.",
+            "ja": "私たちが初めて会ったのは2019年だった。"
+          },
+          {
+            "label": "疑問詞の強調",
+            "en": "What was it that made you so angry?",
+            "ja": "あなたをそんなに怒らせたのは何だったの？"
+          }
+        ],
+        "summary": [
+          "It is X that ...＝…なのは X だ",
+          "人なら who、物なら which も可",
+          "It is と that を消して文が戻れば強調構文"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "inversion-05",
@@ -152,7 +256,33 @@
         "バスが「来ている」最中なので、進行形の coming を使うから",
         "Here は単数を表すので、それに合わせて comes にするから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "Here / There を文頭に出すと「ほら、〜が来た」と相手の注意をひく。主語が名詞なら Here comes the bus. と倒置するが、代名詞のときは Here it comes. と倒置しない。この代名詞の例外が入試でねらわれる。場所の副詞句（On the hill stood ...）が文頭に来る倒置も同じ仲間。",
+        "uses": [
+          {
+            "label": "代名詞は倒置しない",
+            "en": "Look! Here it comes.",
+            "ja": "見て！来たよ。"
+          },
+          {
+            "label": "There＋V＋S",
+            "en": "There goes our train!",
+            "ja": "ああ、電車が行っちゃった！"
+          },
+          {
+            "label": "場所の副詞句の倒置",
+            "en": "On the hill stood an old church.",
+            "ja": "丘の上に古い教会が立っていた。"
+          }
+        ],
+        "summary": [
+          "Here / There＋V＋名詞の主語",
+          "代名詞なら倒置しない（Here it comes.）",
+          "場所の副詞句が前に出ても倒置が起こる"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "inversion-06",
@@ -175,7 +305,33 @@
         "東京に来て以来のことなので、Since を使うから",
         "主節と主語が同じなので、While の後の I was を省略できるから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "when / while / if / though などの副詞節では、主節と主語が同じで動詞が be のとき、「主語＋be」をまとめて省略できる。省略されたものは主節から補えることが条件。分詞構文（Being in Tokyo, ...）と似ているが、接続詞を残すことで意味がはっきりする。",
+        "uses": [
+          {
+            "label": "when＋分詞",
+            "en": "When asked about the plan, he said nothing.",
+            "ja": "計画について聞かれたとき、彼は何も言わなかった。"
+          },
+          {
+            "label": "though＋形容詞",
+            "en": "Though tired, she kept working.",
+            "ja": "疲れていたが、彼女は働き続けた。"
+          },
+          {
+            "label": "while＋-ing",
+            "en": "Be careful while driving at night.",
+            "ja": "夜に運転するときは気をつけなさい。"
+          }
+        ],
+        "summary": [
+          "副詞節の S＋be は省略できる",
+          "条件：主節と主語が同じ",
+          "例：when asked / though tired"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "inversion-07",
@@ -198,7 +354,33 @@
         "否定語 Never が文頭に出ると、後ろが疑問文の語順になるから",
         "強調したい seen を前に出し、seen I have の順にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "否定語（never / seldom / little / not only など）を文頭に出して強調すると、後ろは疑問文と同じ語順になる。「否定語が先に出たら、次は疑問文の形」と覚えるとよい。一般動詞なら do / does / did を補う（Never did I think ...）。",
+        "uses": [
+          {
+            "label": "一般動詞の過去",
+            "en": "Never did I imagine I would live abroad.",
+            "ja": "海外に住むなんて夢にも思わなかった。"
+          },
+          {
+            "label": "Seldom",
+            "en": "Seldom does he eat breakfast.",
+            "ja": "彼はめったに朝食を食べない。"
+          },
+          {
+            "label": "Not a ＋名詞",
+            "en": "Not a word did she say.",
+            "ja": "彼女は一言も言わなかった。"
+          }
+        ],
+        "summary": [
+          "否定語＋疑問文の語順",
+          "完了形：Never have I seen ～",
+          "一般動詞：Never did I ～"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "inversion-08",
@@ -221,7 +403,33 @@
         "倒置では一般動詞をそのまま主語の前に出すので speaks she だから",
         "強調するので、動詞を強める do を使い she does speak にするから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "Not only A but also B の Not only が文頭に来ると、Not only の直後の節だけが倒置する。but also の後ろは普通の語順で、also は動詞の前に入り込むことが多い。Not only ... but (also) は A・B の形をそろえるのが基本、という点も整序でよく問われる。",
+        "uses": [
+          {
+            "label": "倒置しない形",
+            "en": "She not only speaks English but also speaks Chinese.",
+            "ja": "彼女は英語だけでなく中国語も話す。"
+          },
+          {
+            "label": "be動詞の倒置",
+            "en": "Not only was he late, but he also forgot his textbook.",
+            "ja": "彼は遅刻しただけでなく、教科書も忘れた。"
+          },
+          {
+            "label": "as well as への書きかえ",
+            "en": "She speaks Chinese as well as English.",
+            "ja": "彼女は英語だけでなく中国語も話す。"
+          }
+        ],
+        "summary": [
+          "Not only＋疑問文の語順, but (S) also ～",
+          "倒置するのは Not only の節だけ",
+          "一般動詞なら does / did を補う"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "inversion-09",
@@ -244,7 +452,33 @@
         "「知らなかった」を強めるので、do を使って he did know にするから",
         "文頭の Little は否定の意味で倒置し、一般動詞なので did を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "文頭の Little は「ほとんど〜ない」ではなく「まったく〜ない」という強い否定で、know / think / dream / imagine など「知る・思う」系の動詞とよく使う。Little did he know that ... は物語文でも頻出の決まった言い方。He knew nothing about ... に書きかえられる。",
+        "uses": [
+          {
+            "label": "Little did I dream",
+            "en": "Little did I dream that I would win.",
+            "ja": "自分が勝つなんて夢にも思わなかった。"
+          },
+          {
+            "label": "書きかえ",
+            "en": "He didn't know at all that he was being watched.",
+            "ja": "彼は見張られているとはまったく知らなかった。"
+          },
+          {
+            "label": "Little did she think",
+            "en": "Little did she think the test would be so easy.",
+            "ja": "彼女はテストがそんなに簡単だとは思いもしなかった。"
+          }
+        ],
+        "summary": [
+          "文頭の Little＝まったく～ない",
+          "Little did S know / think / dream that ～",
+          "一般動詞なので did＋S＋原形"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "inversion-10",
@@ -267,7 +501,33 @@
         "that の前が形容詞なので、形容詞を強調した強調構文だから",
         "was と過去形になっているのが、強調構文の目印だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "強調構文と形式主語の見分け方は「It is と that を消してみる」。残りがそのまま完全な文になれば強調構文、形容詞や名詞が浮いてしまえば形式主語の文。強調構文の It is の後ろには名詞・副詞句・副詞節が来るが、形容詞は来ない、と覚えておくのも役に立つ。",
+        "uses": [
+          {
+            "label": "形式主語",
+            "en": "It is important that we keep our promises.",
+            "ja": "約束を守ることは大切だ。"
+          },
+          {
+            "label": "強調構文（主語）",
+            "en": "It was my sister that found the lost key.",
+            "ja": "なくしたかぎを見つけたのは姉だった。"
+          },
+          {
+            "label": "強調構文（理由の節）",
+            "en": "It was because he was sick that he missed school.",
+            "ja": "彼が学校を休んだのは病気だったからだ。"
+          }
+        ],
+        "summary": [
+          "It is と that を消して文が成り立てば強調構文",
+          "形容詞が浮けば形式主語の文",
+          "強調構文の X に形容詞は来ない"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "inversion-11",
@@ -290,7 +550,33 @@
         "「真夜中以来」と時の起点を表すので、since を使うから",
         "「帰ってきたこと」を表す名詞節なので、what を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "It was not until X that ... は、He didn't come home until midnight.（真夜中まで帰らなかった）の not until midnight を強調構文で前に出した形。「X になって初めて…した」と訳す。否定語 Not until を文頭に出す倒置の形（Not until midnight did he come home.）もあり、3つの書きかえが入試の定番。",
+        "uses": [
+          {
+            "label": "元の文",
+            "en": "My brother didn't come home until midnight.",
+            "ja": "兄は真夜中まで帰ってこなかった。"
+          },
+          {
+            "label": "倒置の形",
+            "en": "Not until midnight did my brother come home.",
+            "ja": "真夜中になって初めて兄は帰ってきた。"
+          },
+          {
+            "label": "後ろに節",
+            "en": "It was not until I left home that I understood my parents.",
+            "ja": "家を出て初めて私は両親のことが分かった。"
+          }
+        ],
+        "summary": [
+          "It is not until X that S V＝X して初めて S は V",
+          "not ... until の強調構文",
+          "Not until X＋疑問文の語順 でも言える"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "inversion-12",
@@ -313,7 +599,33 @@
         "if (it is) necessary の it is が省略された慣用的な形だから",
         "「必要なら」は動詞 need を使って表すから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "if necessary / if possible / if any などは「if (it is) 〜」の省略が決まり文句になったもの。分かりきった it is を言わないことで短く言える。同じ仲間に when necessary、as soon as possible などがある。英作文でも使える便利な形。",
+        "uses": [
+          {
+            "label": "if possible",
+            "en": "Please reply by Friday, if possible.",
+            "ja": "できれば金曜日までに返事をください。"
+          },
+          {
+            "label": "if any",
+            "en": "There are few mistakes, if any.",
+            "ja": "誤りはあったとしてもほとんどない。"
+          },
+          {
+            "label": "when necessary",
+            "en": "Ask for help when necessary.",
+            "ja": "必要なときは助けを求めなさい。"
+          }
+        ],
+        "summary": [
+          "if (it is) necessary の it is を省略",
+          "if possible / if any / when necessary",
+          "分かりきった部分は言わない"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "inversion-13",
@@ -339,7 +651,33 @@
         "Never が文頭に出ると、後ろは疑問文の語順 have I said になるから",
         "such は冠詞の後ろに置くので、a such thing の語順にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "Never を文頭に出すと「一度も〜ない」という否定が強く響く。普通の文 I have never said such a thing. との違いは強調の度合いで、スピーチや物語でよく使われる。整序問題では have / I の語順が決め手で、have が主語の前に来ることを確認する。",
+        "uses": [
+          {
+            "label": "普通の語順",
+            "en": "I have never said such a thing.",
+            "ja": "そんなことは一度も言ったことがない。"
+          },
+          {
+            "label": "過去形の倒置",
+            "en": "Never did I expect such a result.",
+            "ja": "そんな結果は全く予想していなかった。"
+          },
+          {
+            "label": "Never before",
+            "en": "Never before had I felt so nervous.",
+            "ja": "それまであんなに緊張したことはなかった。"
+          }
+        ],
+        "summary": [
+          "Never＋have＋S＋過去分詞",
+          "普通の語順より強い否定",
+          "such a＋名詞の語順も確認"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "inversion-14",
@@ -365,7 +703,33 @@
         "It was と that の間には主語しか置けないので、Tom は主語だから",
         "「〜のは」は形式主語 It で表し、that 以下が真の主語だから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "強調構文は「主語・目的語・副詞（句・節）」のどれでも強調できる。目的語を強調するときは that の後ろが目的語の抜けた形（I met ＿ yesterday）になるので、関係代名詞の文に似て見える。It was と that を消して文が戻るかで確認させるとよい。",
+        "uses": [
+          {
+            "label": "主語の強調",
+            "en": "It was Tom that called me yesterday.",
+            "ja": "昨日私に電話してきたのはトムだった。"
+          },
+          {
+            "label": "時の強調",
+            "en": "It was yesterday that I met Tom.",
+            "ja": "私がトムに会ったのは昨日だった。"
+          },
+          {
+            "label": "場所の強調",
+            "en": "It was at the station that I met Tom.",
+            "ja": "私がトムに会ったのは駅だった。"
+          }
+        ],
+        "summary": [
+          "It was＋強調する語句＋that＋残り",
+          "主語・目的語・時・場所を強調できる",
+          "It was と that を消すと元の文に戻る"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "inversion-15",
@@ -388,7 +752,33 @@
         "倒置では have を前に出すので、現在完了 have I arrived にするから",
         "No sooner が文頭で倒置し、had I arrived ... than の形になるから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "No sooner A than B は「A するより早く B が起きることはなかった」＝「A するとすぐに B」。A の方が先に起きたので過去完了、B は過去形になる。No sooner は否定語なので文頭に出すと倒置。Hardly / Scarcely ... when [before] も同じ意味で、than と when の組み合わせを取り違えないことが入試の要点。",
+        "uses": [
+          {
+            "label": "Hardly ... when",
+            "en": "Hardly had I arrived when the train left.",
+            "ja": "私が駅に着くとすぐに電車が出た。"
+          },
+          {
+            "label": "as soon as への書きかえ",
+            "en": "As soon as I arrived at the station, the train left.",
+            "ja": "駅に着くとすぐに電車が出た。"
+          },
+          {
+            "label": "倒置しない形",
+            "en": "I had no sooner arrived than the train left.",
+            "ja": "私が着くとすぐに電車が出た。"
+          }
+        ],
+        "summary": [
+          "No sooner had S 過去分詞 than S 過去形",
+          "＝A するとすぐに B（as soon as）",
+          "No sooner は than、Hardly は when"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "inversion-16",
@@ -411,7 +801,33 @@
         "仮定法では be動詞は were を使うので、Were を前に出すから",
         "完了形の倒置なので、現在完了の have を前に出すから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "仮定法の if 節では、if を省略して had / were / should を主語の前に出すことができる。改まった書き言葉の形で、入試では空所に Had や Were を入れる問題がよく出る。Had I known ＝ If I had known、Were I you ＝ If I were you、Should you need ＝ If you should need。",
+        "uses": [
+          {
+            "label": "Were の倒置",
+            "en": "Were I in your position, I would accept the offer.",
+            "ja": "もし私があなたの立場なら、その申し出を受けるだろう。"
+          },
+          {
+            "label": "Should の倒置",
+            "en": "Should you have any questions, please call us.",
+            "ja": "万一質問があれば、お電話ください。"
+          },
+          {
+            "label": "Had＋not の倒置",
+            "en": "Had it not been for your help, I would have failed.",
+            "ja": "あなたの助けがなかったら、私は失敗していただろう。"
+          }
+        ],
+        "summary": [
+          "If S had p.p. → Had S p.p.",
+          "If S were → Were S",
+          "If S should → Should S（万一～なら）"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "inversion-17",
@@ -435,7 +851,33 @@
         "「〜するとすぐに」は when ではなく than を使うから",
         "hardly は「一生懸命に」の意味で、文頭に置けないから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "Hardly / Scarcely had S p.p. when [before] ... は「〜するかしないかのうちに」＝「〜するとすぐに」。hardly は否定語なので文頭に来ると倒置。先に起きた方が過去完了、後の方が過去形になる。倒置させずに I had hardly sat down when ... と書くこともできる。",
+        "uses": [
+          {
+            "label": "倒置しない形",
+            "en": "I had hardly sat down when the phone rang.",
+            "ja": "座るとすぐに電話が鳴った。"
+          },
+          {
+            "label": "Scarcely ... before",
+            "en": "Scarcely had we started eating before the lights went out.",
+            "ja": "食べ始めるとすぐに停電した。"
+          },
+          {
+            "label": "as soon as",
+            "en": "As soon as I sat down, the phone rang.",
+            "ja": "座るとすぐに電話が鳴った。"
+          }
+        ],
+        "summary": [
+          "Hardly had S p.p. when S 過去形",
+          "＝～するとすぐに（as soon as）",
+          "Hardly / Scarcely は when か before"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "inversion-18",
@@ -459,7 +901,33 @@
         "倒置するのは how tired の部分で、how tired were they にするから",
         "Only after 〜 が文頭にあるので、主節を倒置する必要があるから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "Only＋副詞（句・節）を文頭に出すと「〜になって初めて」「〜だけ」と強い限定になり、否定語の仲間としてあつかわれて主節が倒置する。only after 節・only when 節の中は普通の語順で、倒置するのは主節だけ。It was not until ... that ... への書きかえも出る。",
+        "uses": [
+          {
+            "label": "Only then",
+            "en": "Only then did I realize my mistake.",
+            "ja": "そのとき初めて私は間違いに気づいた。"
+          },
+          {
+            "label": "Only when",
+            "en": "Only when you lose your health do you notice its value.",
+            "ja": "健康を失って初めてその価値に気づく。"
+          },
+          {
+            "label": "書きかえ",
+            "en": "It was not until the game ended that the players realized how tired they were.",
+            "ja": "試合が終わって初めて選手たちはどれほど疲れているか気づいた。"
+          }
+        ],
+        "summary": [
+          "Only＋副詞（句・節）が文頭→主節が倒置",
+          "only after / when 節の中は普通の語順",
+          "≒ It was not until ～ that ..."
+        ],
+        "section": 0
+      }
     }
   ]
 }

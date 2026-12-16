@@ -59,7 +59,33 @@
         "「〜だけど」と逆の内容が続くので、but を使うから",
         "後ろが it was raining という S＋V なので、接続詞 because を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "because と because of は意味は同じ「〜なので」でも、because は接続詞（後ろにS＋V）、because of は前置詞（後ろに名詞）。入試では空所の後ろに動詞があるかを確認するのが最初の一手。due to・owing to も because of と同じく前置詞のかたまり。",
+        "uses": [
+          {
+            "label": "because of＋名詞",
+            "en": "The game was put off because of the rain.",
+            "ja": "雨のため試合は延期された。"
+          },
+          {
+            "label": "due to＋名詞",
+            "en": "The train was late due to an accident.",
+            "ja": "事故のため電車が遅れた。"
+          },
+          {
+            "label": "so（結果）",
+            "en": "It was raining, so I stayed home.",
+            "ja": "雨が降っていたので、私は家にいた。"
+          }
+        ],
+        "summary": [
+          "because＋S＋V（接続詞）",
+          "because of / due to＋名詞（前置詞）",
+          "so は「だから」と結果を後ろに置く"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "conjunction-02",
@@ -82,7 +108,33 @@
         "急ぐ結果バスに乗り遅れるので、結果を表す so を使うから",
         "or は「または」の意味で、急ぐか乗り遅れるかを選ぶ文だから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "命令文＋and は「〜しなさい、そうすれば…」、命令文＋or は「〜しなさい、さもないと…」。or はもともと「〜か、そうでなければ」なので「急がなければ乗り遅れる」と考えると分かりやすい。If you don't hurry, ... / Unless you hurry, ... への書きかえが入試の定番。",
+        "uses": [
+          {
+            "label": "命令文＋and",
+            "en": "Practice every day, and you'll get better.",
+            "ja": "毎日練習しなさい、そうすれば上達しますよ。"
+          },
+          {
+            "label": "if を使った書きかえ",
+            "en": "If you don't hurry, you'll miss the bus.",
+            "ja": "急がないとバスに乗り遅れるよ。"
+          },
+          {
+            "label": "名詞句＋and",
+            "en": "One more step, and you'll reach the top.",
+            "ja": "もう一歩で頂上に着きますよ。"
+          }
+        ],
+        "summary": [
+          "命令文＋and ～＝～しなさい、そうすれば",
+          "命令文＋or ～＝～しなさい、さもないと",
+          "If you don't ～ / Unless ～ に書きかえ可"
+        ],
+        "section": 0
+      }
     },
     {
       "id": "conjunction-03",
@@ -105,7 +157,33 @@
         "家に着くまでずっと歩いていたので、until を使うから",
         "while は名詞の前にも S＋V の前にも置けるから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "while と during は意味が近いが、while は接続詞なので後ろに S＋V、during は前置詞なので後ろに名詞。while には「〜する一方で」という対比の意味もあり、長文読解ではこちらも重要。while の後ろでは主節と同じ主語＋be動詞がよく省略される（while walking home）。",
+        "uses": [
+          {
+            "label": "during＋名詞",
+            "en": "I met an old friend during my walk.",
+            "ja": "散歩中に旧友に会った。"
+          },
+          {
+            "label": "対比の while",
+            "en": "My sister likes dogs, while I prefer cats.",
+            "ja": "姉は犬が好きだが、一方で私は猫のほうが好きだ。"
+          },
+          {
+            "label": "S＋be の省略",
+            "en": "While walking home, I met an old friend.",
+            "ja": "歩いて帰る途中で旧友に会った。"
+          }
+        ],
+        "summary": [
+          "while＋S＋V（接続詞）、during＋名詞（前置詞）",
+          "while には「～する一方で」（対比）もある",
+          "while (I was) walking と省略できる"
+        ],
+        "section": 4
+      }
     },
     {
       "id": "conjunction-04",
@@ -128,7 +206,33 @@
         "時の副詞節の中では、未来のことでも現在形を使うから",
         "主語が I なので、動詞に s を付けない get にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "時・条件の副詞節では、未来のことでも現在形（完了なら現在完了形）を使う。「帰宅したら」の部分は時間を決めるための前提で、未来であることは主節の will が示しているから、と説明できる。when 節が know などの目的語（名詞節）になっているときは will を使うので、副詞節か名詞節かの判断が入試の分かれ目。",
+        "uses": [
+          {
+            "label": "副詞節で現在完了",
+            "en": "I'll lend you the book when I have finished it.",
+            "ja": "読み終えたらその本を貸してあげる。"
+          },
+          {
+            "label": "as soon as",
+            "en": "Text me as soon as you arrive.",
+            "ja": "着いたらすぐにメッセージを送って。"
+          },
+          {
+            "label": "名詞節の when は will",
+            "en": "I don't know when he will come back.",
+            "ja": "彼がいつ戻るか私は知らない。"
+          }
+        ],
+        "summary": [
+          "時・条件の副詞節は未来でも現在形",
+          "完了は現在完了形（when I have finished）",
+          "名詞節の when なら will を使う"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "conjunction-05",
@@ -151,7 +255,33 @@
         "「〜かどうか」を考えるので、whether を使うから",
         "that は関係代名詞で、前の I think を説明するから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "think / believe / know / hope などの後ろの that は「〜ということ」をまとめる名詞節の接続詞で、話し言葉ではよく省略される。that の後ろは主語も目的語もそろった完全な文で、ここが関係代名詞 what / which との違い。that 節は主語・目的語・補語のどの位置にも来られる。",
+        "uses": [
+          {
+            "label": "that の省略",
+            "en": "I hope you'll enjoy your stay.",
+            "ja": "滞在を楽しんでくださいね。"
+          },
+          {
+            "label": "主語の that 節（形式主語）",
+            "en": "It is true that he moved to Canada.",
+            "ja": "彼がカナダに引っ越したのは本当だ。"
+          },
+          {
+            "label": "感情の形容詞＋that",
+            "en": "I'm glad that you passed the test.",
+            "ja": "あなたがテストに合格してうれしい。"
+          }
+        ],
+        "summary": [
+          "think / know / hope＋that S V＝～ということ",
+          "that の後ろは完全な文（what は不完全）",
+          "目的語の that はよく省略される"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "conjunction-06",
@@ -174,7 +304,33 @@
         "「雨がやむまでずっと」待つ継続なので、接続詞 until を使うから",
         "雨がやまない限り待つので、unless を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "接続詞 until も前置詞と同じく「その時までずっと続く」。主節には wait / stay / keep など続く動作が来る。until 節は時の副詞節なので、未来のことでも現在形（the rain stops）を使う点も合わせて確認しておく。",
+        "uses": [
+          {
+            "label": "前置詞の until",
+            "en": "Let's wait here until noon.",
+            "ja": "正午までここで待とう。"
+          },
+          {
+            "label": "期限の by the time",
+            "en": "Finish your homework by the time I get back.",
+            "ja": "私が戻るまでに宿題を終えなさい。"
+          },
+          {
+            "label": "not ... until",
+            "en": "She didn't notice the mistake until her teacher pointed it out.",
+            "ja": "先生に指摘されて初めて、彼女は間違いに気づいた。"
+          }
+        ],
+        "summary": [
+          "until S V＝SがVするまでずっと",
+          "until 節は副詞節なので未来も現在形",
+          "期限なら by the time S V"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "conjunction-07",
@@ -197,7 +353,33 @@
         "「〜かどうか」は条件の副詞節なので、現在形で未来を表すから",
         "来月の予定はもう決まっているので、現在完了 has taken を使うから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "副詞節の現在形ルールは「時・条件を決める部分」だけの話で、know / ask / wonder などの目的語になる whether 節・if 節（〜かどうか）は名詞節なので、未来のことは素直に will を使う。同じ if でも「もし〜なら」は副詞節、「〜かどうか」は名詞節。どの動詞の目的語になっているかで判断する。",
+        "uses": [
+          {
+            "label": "if（〜かどうか）",
+            "en": "I wonder if it will snow tomorrow.",
+            "ja": "明日雪が降るだろうか。"
+          },
+          {
+            "label": "if（もし〜なら）",
+            "en": "If it snows tomorrow, we'll stay home.",
+            "ja": "明日雪が降ったら、家にいよう。"
+          },
+          {
+            "label": "whether A or B",
+            "en": "It doesn't matter whether you win or lose.",
+            "ja": "勝つか負けるかは重要ではない。"
+          }
+        ],
+        "summary": [
+          "whether / if 節（～かどうか）は名詞節",
+          "名詞節の未来は will を使う",
+          "「もし～なら」の if は副詞節→現在形"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "conjunction-08",
@@ -220,7 +402,33 @@
         "「〜なので」と理由を表す必要があるので、Since を使うから",
         "「〜しない限り」という否定の条件を表すので unless を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "unless は「〜という場合を除いて」なので、ほぼ if ... not に言いかえられる。ただし unless は「それ以外の唯一の例外」を強調するので、感情の理由（「〜しなかったら残念だ」）などには if ... not を使う。unless 節も条件の副詞節なので、未来でも現在形になる。",
+        "uses": [
+          {
+            "label": "if ... not への書きかえ",
+            "en": "If you don't have a passport, you can't travel abroad.",
+            "ja": "パスポートがなければ海外旅行はできない。"
+          },
+          {
+            "label": "unless＋現在形（未来）",
+            "en": "We'll go hiking unless it rains.",
+            "ja": "雨が降らない限りハイキングに行く。"
+          },
+          {
+            "label": "unless otherwise",
+            "en": "Unless otherwise noted, all prices include tax.",
+            "ja": "特に記載がない限り、価格はすべて税込みです。"
+          }
+        ],
+        "summary": [
+          "unless＝～しない限り（≒ if ... not）",
+          "unless 節も未来のことは現在形",
+          "否定が二重にならないよう注意"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "conjunction-09",
@@ -243,7 +451,33 @@
         "「〜しさえすれば」という条件を表すのは as long as だから",
         "「〜する範囲で」という範囲を表すので as far as を使うから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "as long as は「〜している間はずっと」が元の意味で、そこから「〜しさえすれば（それが条件）」になった。as far as は「〜の範囲まで」で、知識や距離の範囲を表す。どちらも「長さ」「遠さ」のイメージで区別すると覚えやすい。only if も条件を強く表す。",
+        "uses": [
+          {
+            "label": "時間の長さ",
+            "en": "You can stay here as long as you like.",
+            "ja": "好きなだけここにいていいよ。"
+          },
+          {
+            "label": "条件（〜さえすれば）",
+            "en": "Any answer is fine as long as you explain your reason.",
+            "ja": "理由を説明しさえすれば、どんな答えでもよい。"
+          },
+          {
+            "label": "距離の as far as",
+            "en": "We walked as far as the lake.",
+            "ja": "私たちは湖まで歩いた。"
+          }
+        ],
+        "summary": [
+          "as long as＝～さえすれば（条件・時間）",
+          "as far as＝～する範囲では（知識・距離）",
+          "as long as 節も現在形で未来を表す"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "conjunction-10",
@@ -266,7 +500,33 @@
         "「私が知っている場合に備えて」なので in case を使うから",
         "「たとえ私が知っていても」と譲歩を表すので even if を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "as far as は「〜の範囲が届くところまで」というイメージで、as far as I know（私の知る限り）、as far as I'm concerned（私に関する限り）のように「範囲の限定」を表す。as long as（条件・時間）と迷ったら「範囲」か「条件」かで判断する。to my knowledge も同じ意味の言い方。",
+        "uses": [
+          {
+            "label": "as far as I'm concerned",
+            "en": "As far as I'm concerned, the plan is fine.",
+            "ja": "私としては、その計画で問題ない。"
+          },
+          {
+            "label": "同じ意味の別表現",
+            "en": "To my knowledge, the shop is closed on Sundays.",
+            "ja": "私の知る限り、その店は日曜は休みだ。"
+          },
+          {
+            "label": "as far as I can see",
+            "en": "As far as I can see, there are no mistakes.",
+            "ja": "私の見た限り、間違いはない。"
+          }
+        ],
+        "summary": [
+          "as far as I know＝私の知る限り",
+          "as far as＝範囲、as long as＝条件",
+          "as far as I'm concerned＝私に関する限り"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "conjunction-11",
@@ -289,7 +549,33 @@
         "in case は「もし〜なら」と同じで、if の代わりに使えるから",
         "「雨が降る場合に備えて」と用心を表すのは in case だから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "in case は「〜の場合に備えて」で、まだ起きていないことへの準備を表す。if（もし〜なら…する）とは違い、雨が降らなくても傘は持っていく、という点がポイント。in case 節も副詞節なので現在形。前置詞の in case of＋名詞（〜の場合には）もセットで出る。",
+        "uses": [
+          {
+            "label": "前置詞の in case of",
+            "en": "In case of fire, use the stairs.",
+            "ja": "火事の場合は階段を使ってください。"
+          },
+          {
+            "label": "if との違い",
+            "en": "I'll take an umbrella if it rains.",
+            "ja": "雨が降ったら傘を持っていく。"
+          },
+          {
+            "label": "just in case",
+            "en": "Write down my number, just in case.",
+            "ja": "念のため、私の番号を書いておいて。"
+          }
+        ],
+        "summary": [
+          "in case S V＝～する場合に備えて",
+          "in case of＋名詞＝～の場合には",
+          "if は「起きたら」、in case は「起きる前の備え」"
+        ],
+        "section": 3
+      }
     },
     {
       "id": "conjunction-12",
@@ -312,7 +598,33 @@
         "時間がないことが原因なので、because of を使うから",
         "that は関係代名詞で、前の the problem を説明するから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "The problem is that ... / The point is that ... / The truth is that ... は「問題は〜ということだ」と、be動詞の後ろの補語を that 節にする定番の形。話し言葉では The problem is, ... とコンマで区切ることもある。英作文で「問題は〜」と書きたいときにそのまま使える。",
+        "uses": [
+          {
+            "label": "The point is that",
+            "en": "The point is that we need more practice.",
+            "ja": "大事なのは、私たちにはもっと練習が必要だということだ。"
+          },
+          {
+            "label": "The truth is that",
+            "en": "The truth is that I forgot about the meeting.",
+            "ja": "実は、会議のことを忘れていたんだ。"
+          },
+          {
+            "label": "補語の whether 節",
+            "en": "The question is whether we can finish on time.",
+            "ja": "問題は時間内に終えられるかどうかだ。"
+          }
+        ],
+        "summary": [
+          "The problem is that S V＝問題は～ということだ",
+          "that の後ろは完全な文",
+          "補語に whether 節も置ける"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "conjunction-13",
@@ -340,7 +652,33 @@
         "or not は必ず文の最後に置くので、important の後ろに回すから",
         "主語の「〜かどうか」は if でも表せるので、whether は省けるから"
       ],
-      "reasonAnswer": 1
+      "reasonAnswer": 1,
+      "more": {
+        "detail": "「〜かどうか」は whether でも if でも言えるが、if が使えるのはほぼ動詞の目的語の位置だけ。文の主語、補語、前置詞の後ろ、or not の直後では whether を使う。迷ったら whether を使えば安全、と生徒に伝えるとよい。",
+        "uses": [
+          {
+            "label": "目的語なら if も可",
+            "en": "I asked her if she was free on Sunday.",
+            "ja": "日曜日は空いているか彼女に聞いた。"
+          },
+          {
+            "label": "前置詞の後ろ",
+            "en": "We talked about whether we should change the plan.",
+            "ja": "計画を変えるべきかどうか話し合った。"
+          },
+          {
+            "label": "whether to do",
+            "en": "I can't decide whether to buy it.",
+            "ja": "それを買うかどうか決められない。"
+          }
+        ],
+        "summary": [
+          "主語・補語・前置詞の後ろは whether のみ",
+          "目的語なら whether / if どちらも可",
+          "whether to do＝～すべきかどうか"
+        ],
+        "section": 1
+      }
     },
     {
       "id": "conjunction-14",
@@ -364,7 +702,33 @@
         "試合は中止されるので受け身だが、will の後に be は要らないから",
         "条件の副詞節の中では、未来のことでも現在形を使うから"
       ],
-      "reasonAnswer": 3
+      "reasonAnswer": 3,
+      "more": {
+        "detail": "「時・条件の副詞節は現在形」は入試の誤文訂正で最もよく出るルール。If 節は「もし〜という状況なら」という前提を置くだけで、未来であることは主節の will が示している。ただし if 節の will が「意志（〜するつもりなら）」を表す場合は使えるなど、例外も教師として知っておくとよい。",
+        "uses": [
+          {
+            "label": "when 節も同じ",
+            "en": "When the bell rings, put your pens down.",
+            "ja": "チャイムが鳴ったら、ペンを置きなさい。"
+          },
+          {
+            "label": "unless 節も同じ",
+            "en": "We'll start the game unless it rains.",
+            "ja": "雨が降らない限り試合を始める。"
+          },
+          {
+            "label": "意志の will（例外）",
+            "en": "If you will help me, I'll finish sooner.",
+            "ja": "手伝ってくれるつもりなら、もっと早く終わるよ。"
+          }
+        ],
+        "summary": [
+          "If / When / Unless の副詞節は未来でも現在形",
+          "未来は主節の will で示す",
+          "意志の will（～してくれるなら）は例外"
+        ],
+        "section": 2
+      }
     },
     {
       "id": "conjunction-15",
@@ -387,7 +751,33 @@
         "now that は「今や〜なので」という1つの接続詞のかたまりだから",
         "that は関係代名詞で、now を後ろから説明しているから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "now that は「今やもう〜なので」と、状況が変わったことを理由にする接続詞。because と違い「以前とは違う新しい状況」がポイント。話し言葉では that を省略して Now you are ... とも言う。since や as（〜なので）と並べて理由を表す接続詞として整理するとよい。",
+        "uses": [
+          {
+            "label": "that の省略",
+            "en": "Now you mention it, I remember that day.",
+            "ja": "そう言われてみると、あの日のことを思い出した。"
+          },
+          {
+            "label": "理由の since",
+            "en": "Since it's late, let's go home.",
+            "ja": "遅いので家に帰ろう。"
+          },
+          {
+            "label": "状況の変化",
+            "en": "Now that the exams are over, we can relax.",
+            "ja": "試験が終わったので、もうのんびりできる。"
+          }
+        ],
+        "summary": [
+          "now that S V＝今や～なので",
+          "状況の変化による理由を表す",
+          "that は省略されることがある"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "conjunction-16",
@@ -410,7 +800,33 @@
         "「〜かどうかという望み」なので、whether を使うから",
         "「望みが持てること」を表すので、名詞節の what を使うから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "同格の that は「名詞＝that 以下の内容」と、前の名詞の中身を説明する。後ろが完全な文になるのが関係代名詞 that との違い。同格の that をとる名詞は fact / news / idea / hope / belief / possibility など「考え・情報」を表すものに限られる。",
+        "uses": [
+          {
+            "label": "the fact that",
+            "en": "The fact that she won surprised everyone.",
+            "ja": "彼女が勝ったという事実はみんなを驚かせた。"
+          },
+          {
+            "label": "the news that",
+            "en": "We heard the news that the school would close.",
+            "ja": "その学校が閉校するという知らせを聞いた。"
+          },
+          {
+            "label": "関係代名詞との比較",
+            "en": "The hope that he expressed was simple.",
+            "ja": "彼が口にした望みは単純だった。"
+          }
+        ],
+        "summary": [
+          "同格の that：名詞＝that 以下の内容",
+          "後ろは完全な文（関係代名詞は不完全）",
+          "fact / news / idea / hope / possibility"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "conjunction-17",
@@ -442,7 +858,33 @@
         "that は関係代名詞で book を説明するので、後ろに it は要らないから",
         "such は形容詞だけを強めるので、名詞 book の前の an は省くから"
       ],
-      "reasonAnswer": 0
+      "reasonAnswer": 0,
+      "more": {
+        "detail": "so と such の違いは「後ろに名詞があるか」。so は形容詞・副詞を強め（so interesting）、such は名詞のかたまりを強める（such an interesting book）。語順も重要で、such a(n)＋形容詞＋名詞、so＋形容詞＋a(n)＋名詞（so interesting a book）の2つがある。",
+        "uses": [
+          {
+            "label": "so ... that",
+            "en": "The book was so interesting that I couldn't stop reading.",
+            "ja": "その本はとても面白かったので、読むのをやめられなかった。"
+          },
+          {
+            "label": "so＋形容詞＋a＋名詞",
+            "en": "It was so interesting a book that I read it twice.",
+            "ja": "とても面白い本だったので2回読んだ。"
+          },
+          {
+            "label": "such＋複数名詞",
+            "en": "They were such kind people that I felt at home.",
+            "ja": "とても親切な人たちだったので、くつろげた。"
+          }
+        ],
+        "summary": [
+          "such (a) 形容詞＋名詞 that ～",
+          "so＋形容詞・副詞 that ～",
+          "so 形容詞 a 名詞 that の語順もある"
+        ],
+        "section": 5
+      }
     },
     {
       "id": "conjunction-18",
@@ -466,7 +908,33 @@
         "despite は前置詞なので、後ろに S＋V を置けないから",
         "despite の後には of が必要で、despite of にするから"
       ],
-      "reasonAnswer": 2
+      "reasonAnswer": 2,
+      "more": {
+        "detail": "despite / in spite of は前置詞なので、後ろに S＋V は来られない。直し方は3通りで、接続詞 although / though にする、despite＋動名詞にする、despite the fact that S V にする。誤文訂正では「意味は合っているのに品詞が違う」ものをまず疑う。",
+        "uses": [
+          {
+            "label": "although＋S＋V",
+            "en": "Although he was tired, he kept studying.",
+            "ja": "疲れていたが、彼は勉強を続けた。"
+          },
+          {
+            "label": "despite＋動名詞",
+            "en": "Despite being tired, he kept studying.",
+            "ja": "疲れていたにもかかわらず、彼は勉強を続けた。"
+          },
+          {
+            "label": "despite the fact that",
+            "en": "Despite the fact that he was tired, he kept studying.",
+            "ja": "疲れていたという事実にもかかわらず、彼は勉強を続けた。"
+          }
+        ],
+        "summary": [
+          "despite＋名詞・動名詞（S＋V は不可）",
+          "although / though＋S＋V",
+          "despite the fact that S V でも言える"
+        ],
+        "section": 4
+      }
     }
   ]
 }
