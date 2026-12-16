@@ -15,7 +15,47 @@
       100
     ],
     "lv": 2,
-    "hint": "冒頭で I agree / I disagree with this opinion. と立場を明確にしましょう。First, ... Second, ... で理由を2つ述べ、それぞれに具体例（通学時間、友人との会話など）を1文加えると語数が安定します。最後は For these reasons, ... で意見を言い換えてまとめます。"
+    "hint": "冒頭で I agree / I disagree with this opinion. と立場を明確にしましょう。First, ... Second, ... で理由を2つ述べ、それぞれに具体例（通学時間、友人との会話など）を1文加えると語数が安定します。最後は For these reasons, ... で意見を言い換えてまとめます。",
+    "hints": {
+      "plan": [
+        "主張：I agree（高校はオンライン授業を増やすべき）",
+        "理由1：通学時間がなくなり、その分勉強できる（例：片道1時間）",
+        "理由2：録画授業なら自分のペースで何度でも復習できる",
+        "まとめ：For these reasons, … と意見を言い換えて繰り返す",
+        "反対の立場なら：友人・先生と直接話す機会が減る／ネット環境に差がある"
+      ],
+      "phrases": [
+        {
+          "en": "save time on commuting",
+          "ja": "通学時間を節約する"
+        },
+        {
+          "en": "study at their own pace",
+          "ja": "自分のペースで勉強する"
+        },
+        {
+          "en": "watch recorded lessons again",
+          "ja": "録画された授業を見直す"
+        },
+        {
+          "en": "students who live far from school",
+          "ja": "学校から遠くに住む生徒"
+        },
+        {
+          "en": "communicate face to face",
+          "ja": "対面でコミュニケーションをとる（反対側）"
+        },
+        {
+          "en": "have a stable internet connection",
+          "ja": "安定したネット環境がある（反対側）"
+        },
+        {
+          "en": "For these reasons,",
+          "ja": "これらの理由から（まとめ）"
+        }
+      ],
+      "starter": "I agree that high schools in Japan should offer more online classes."
+    }
   },
   {
     "id": "eo-02",
@@ -33,7 +73,47 @@
       100
     ],
     "lv": 2,
-    "hint": "Yes/No型の質問なので I think that more people will ... / I do not think that ... で始めます。理由には電池技術の進歩や充電設備の整備など未来に向けた根拠を選ぶと説得力が増します。will を使った未来の表現と、because of ... / thanks to ... を活用しましょう。"
+    "hint": "Yes/No型の質問なので I think that more people will ... / I do not think that ... で始めます。理由には電池技術の進歩や充電設備の整備など未来に向けた根拠を選ぶと説得力が増します。will を使った未来の表現と、because of ... / thanks to ... を活用しましょう。",
+    "hints": {
+      "plan": [
+        "主張：I think that more people will drive electric cars.",
+        "理由1：環境。走行中にCO2を出さず、地球温暖化対策になる",
+        "理由2：技術の進歩で電池が安くなり、1回の充電で長く走れる",
+        "まとめ：For these reasons, … と将来の予想を言い換える",
+        "反対の立場なら：車の値段が高い／充電に時間がかかり、充電所も少ない"
+      ],
+      "phrases": [
+        {
+          "en": "do not produce any CO2 while driving",
+          "ja": "走行中にCO2を出さない"
+        },
+        {
+          "en": "fight global warming",
+          "ja": "地球温暖化と戦う"
+        },
+        {
+          "en": "thanks to advances in technology",
+          "ja": "技術の進歩のおかげで"
+        },
+        {
+          "en": "the price of batteries will go down",
+          "ja": "電池の価格が下がるだろう"
+        },
+        {
+          "en": "travel long distances on a single charge",
+          "ja": "1回の充電で長距離を走る"
+        },
+        {
+          "en": "build more charging stations",
+          "ja": "充電スタンドを増やす"
+        },
+        {
+          "en": "be more expensive than gasoline cars",
+          "ja": "ガソリン車より高い（反対側）"
+        }
+      ],
+      "starter": "I think that more people will drive electric cars in the future."
+    }
   },
   {
     "id": "eo-03",
@@ -51,7 +131,47 @@
       100
     ],
     "lv": 1,
-    "hint": "身近なテーマなので自分の経験を理由に使えます。ただし I like uniforms. のような感想ではなく、Uniforms can be expensive for families. のように一般論で書くのがコツです。結論では In conclusion, I (dis)agree that ... と冒頭の意見を繰り返します。"
+    "hint": "身近なテーマなので自分の経験を理由に使えます。ただし I like uniforms. のような感想ではなく、Uniforms can be expensive for families. のように一般論で書くのがコツです。結論では In conclusion, I (dis)agree that ... と冒頭の意見を繰り返します。",
+    "hints": {
+      "plan": [
+        "主張：I agree（制服の着用義務をやめるべき）",
+        "理由1：費用。制服は高く、成長で買い直すと家庭の負担になる",
+        "理由2：個性。服を自分で選ぶことで自己表現や判断力が育つ",
+        "まとめ：In conclusion, I agree that … と冒頭の意見を繰り返す",
+        "反対の立場なら：毎朝服を選ぶ手間がない／服装で差がつかず平等"
+      ],
+      "phrases": [
+        {
+          "en": "be a financial burden on families",
+          "ja": "家庭にとって経済的な負担になる"
+        },
+        {
+          "en": "express their individuality",
+          "ja": "個性を表現する"
+        },
+        {
+          "en": "choose what to wear",
+          "ja": "着る服を選ぶ"
+        },
+        {
+          "en": "dress for the weather",
+          "ja": "天候に合わせた服装をする"
+        },
+        {
+          "en": "create a sense of unity",
+          "ja": "一体感を生む（反対側）"
+        },
+        {
+          "en": "worry about what others are wearing",
+          "ja": "他人の服装を気にする（反対側）"
+        },
+        {
+          "en": "In conclusion,",
+          "ja": "結論として（まとめ）"
+        }
+      ],
+      "starter": "I agree that high schools should stop requiring students to wear school uniforms."
+    }
   },
   {
     "id": "eo-04",
@@ -69,7 +189,47 @@
       100
     ],
     "lv": 2,
-    "hint": "賛否どちらでも書けますが、反対側で書く場合は「高齢者」「災害時」など具体的な場面を挙げると理由が明確になります。Some people still ... / In case of ... などの表現が便利です。理由同士が重ならないよう観点を分けましょう。"
+    "hint": "賛否どちらでも書けますが、反対側で書く場合は「高齢者」「災害時」など具体的な場面を挙げると理由が明確になります。Some people still ... / In case of ... などの表現が便利です。理由同士が重ならないよう観点を分けましょう。",
+    "hints": {
+      "plan": [
+        "主張：I do not think that cash will disappear in Japan.",
+        "理由1：高齢者の中には、スマホなどの電子決済に慣れていない人が多い",
+        "理由2：災害時は停電で電子決済が使えず、現金が必要になる",
+        "まとめ：For these reasons, 現金は使われ続けると言い換える",
+        "賛成の立場なら：支払いが速く便利／盗難や紛失の危険が減る"
+      ],
+      "phrases": [
+        {
+          "en": "elderly people",
+          "ja": "高齢者"
+        },
+        {
+          "en": "are not familiar with cashless payments",
+          "ja": "キャッシュレス決済に慣れていない"
+        },
+        {
+          "en": "in case of a natural disaster",
+          "ja": "自然災害のときには"
+        },
+        {
+          "en": "during a power outage",
+          "ja": "停電中に"
+        },
+        {
+          "en": "Some people still prefer to pay in cash.",
+          "ja": "今も現金払いを好む人がいる"
+        },
+        {
+          "en": "pay quickly at the register",
+          "ja": "レジで素早く支払う（賛成側）"
+        },
+        {
+          "en": "reduce the risk of theft",
+          "ja": "盗難の危険を減らす（賛成側）"
+        }
+      ],
+      "starter": "I do not think that cash will disappear from Japan in the future."
+    }
   },
   {
     "id": "eo-05",
@@ -87,7 +247,47 @@
       100
     ],
     "lv": 1,
-    "hint": "意見→理由2つ→まとめの4段構成を守りましょう。賛成なら「社会経験」「地域とのつながり」、反対なら「勉強や部活の時間」「自発性が失われる」などが書きやすい観点です。It is important for students to ... の構文が使えます。"
+    "hint": "意見→理由2つ→まとめの4段構成を守りましょう。賛成なら「社会経験」「地域とのつながり」、反対なら「勉強や部活の時間」「自発性が失われる」などが書きやすい観点です。It is important for students to ... の構文が使えます。",
+    "hints": {
+      "plan": [
+        "主張：I agree（すべての高校生がボランティアをすべき）",
+        "理由1：社会経験。学校では学べないことを学び、視野が広がる",
+        "理由2：地域とのつながり。高齢者や地域の人と交流できる",
+        "まとめ：For these reasons, … と意見を言い換える",
+        "反対の立場なら：勉強や部活の時間が減る／強制では自発性が失われる"
+      ],
+      "phrases": [
+        {
+          "en": "gain valuable experience",
+          "ja": "貴重な経験を得る"
+        },
+        {
+          "en": "learn things they cannot learn at school",
+          "ja": "学校では学べないことを学ぶ"
+        },
+        {
+          "en": "broaden their horizons",
+          "ja": "視野を広げる"
+        },
+        {
+          "en": "connect with people in the local community",
+          "ja": "地域の人々とつながる"
+        },
+        {
+          "en": "take part in local events",
+          "ja": "地域の行事に参加する"
+        },
+        {
+          "en": "take time away from studying",
+          "ja": "勉強の時間を奪う（反対側）"
+        },
+        {
+          "en": "It is important for students to …",
+          "ja": "生徒が〜することは大切だ"
+        }
+      ],
+      "starter": "I agree that all high school students should do volunteer work."
+    }
   },
   {
     "id": "eo-06",
@@ -105,7 +305,47 @@
       100
     ],
     "lv": 2,
-    "hint": "the number of people ... increases（数が増える）と many people will ... を使い分けましょう。理由ではオンライン会議の普及や通勤時間の削減など具体的な利点・欠点を挙げます。Moreover, / In addition, で2つ目の理由をつなげると流れが自然です。"
+    "hint": "the number of people ... increases（数が増える）と many people will ... を使い分けましょう。理由ではオンライン会議の普及や通勤時間の削減など具体的な利点・欠点を挙げます。Moreover, / In addition, で2つ目の理由をつなげると流れが自然です。",
+    "hints": {
+      "plan": [
+        "主張：I think（在宅勤務をする人は今後増える）",
+        "理由1：技術。オンライン会議が普及し、どこでも仕事ができる",
+        "理由2：通勤時間がなくなり、家族や趣味の時間が増える",
+        "まとめ：For these reasons, … と言い換える",
+        "反対の立場なら：対面の方が意思疎通しやすい／家でできない仕事も多い"
+      ],
+      "phrases": [
+        {
+          "en": "hold online meetings",
+          "ja": "オンライン会議を開く"
+        },
+        {
+          "en": "spend less time commuting",
+          "ja": "通勤時間を減らす"
+        },
+        {
+          "en": "avoid crowded trains",
+          "ja": "満員電車を避ける"
+        },
+        {
+          "en": "achieve a better work-life balance",
+          "ja": "仕事と生活のバランスを良くする"
+        },
+        {
+          "en": "spend more time with their families",
+          "ja": "家族と過ごす時間を増やす"
+        },
+        {
+          "en": "communicate face to face",
+          "ja": "対面で意思疎通する（反対側）"
+        },
+        {
+          "en": "In addition,",
+          "ja": "さらに（2つ目の理由）"
+        }
+      ],
+      "starter": "I think that the number of people who work from home will increase in the future."
+    }
   },
   {
     "id": "eo-07",
@@ -123,7 +363,51 @@
       100
     ],
     "lv": 3,
-    "hint": "社会的なテーマでは「政府が禁止する」ことの影響を企業・消費者・環境の立場から考えます。反対の場合も環境問題を否定せず、Instead, recycling should be ... のように代案を示すと説得力が高まります。ban / reduce / plastic waste などの語を正確に使いましょう。"
+    "hint": "社会的なテーマでは「政府が禁止する」ことの影響を企業・消費者・環境の立場から考えます。反対の場合も環境問題を否定せず、Instead, recycling should be ... のように代案を示すと説得力が高まります。ban / reduce / plastic waste などの語を正確に使いましょう。",
+    "hints": {
+      "plan": [
+        "主張：I disagree（ペットボトル飲料の販売禁止に反対）",
+        "理由1：便利さ。持ち運びやすく、外出先や災害時の水分補給に必要",
+        "理由2：企業。飲料メーカーや店の売上が落ち、働く人が困る",
+        "まとめ：Instead, リサイクルを進めるべきと代案を示して締める",
+        "賛成の立場なら：プラスチックごみが減る／海の生き物を守れる"
+      ],
+      "phrases": [
+        {
+          "en": "be easy to carry around",
+          "ja": "持ち運びやすい"
+        },
+        {
+          "en": "stay hydrated",
+          "ja": "水分補給をする"
+        },
+        {
+          "en": "in an emergency",
+          "ja": "緊急時に"
+        },
+        {
+          "en": "drink manufacturers",
+          "ja": "飲料メーカー"
+        },
+        {
+          "en": "lose a lot of sales",
+          "ja": "売上を大きく失う"
+        },
+        {
+          "en": "promote recycling",
+          "ja": "リサイクルを推進する（代案）"
+        },
+        {
+          "en": "reduce plastic waste",
+          "ja": "プラスチックごみを減らす（賛成側）"
+        },
+        {
+          "en": "protect marine life",
+          "ja": "海の生き物を守る（賛成側）"
+        }
+      ],
+      "starter": "I disagree with the opinion that the government should ban the sale of drinks in plastic bottles."
+    }
   },
   {
     "id": "eo-08",
@@ -141,7 +425,47 @@
       100
     ],
     "lv": 2,
-    "hint": "賛成なら経済効果や文化交流、反対なら混雑やごみ問題などが理由になります。local businesses / cultural exchange / tourist spots などの語句を準備しておきましょう。最後に For these two reasons, ... で締めくくります。"
+    "hint": "賛成なら経済効果や文化交流、反対なら混雑やごみ問題などが理由になります。local businesses / cultural exchange / tourist spots などの語句を準備しておきましょう。最後に For these two reasons, ... で締めくくります。",
+    "hints": {
+      "plan": [
+        "主張：I think that Japan should accept more foreign tourists.",
+        "理由1：経済。観光客がお金を使い、地域の店やホテルが潤う",
+        "理由2：文化交流。外国の人と出会い、互いの文化を理解できる",
+        "まとめ：For these two reasons, … で締めくくる",
+        "反対の立場なら：観光地が混雑する／ごみやマナーの問題で住民が困る"
+      ],
+      "phrases": [
+        {
+          "en": "spend money at local businesses",
+          "ja": "地元の店でお金を使う"
+        },
+        {
+          "en": "boost the local economy",
+          "ja": "地域経済を活性化する"
+        },
+        {
+          "en": "create jobs",
+          "ja": "雇用を生み出す"
+        },
+        {
+          "en": "cultural exchange",
+          "ja": "文化交流"
+        },
+        {
+          "en": "learn about different cultures",
+          "ja": "異なる文化について学ぶ"
+        },
+        {
+          "en": "Popular tourist spots become overcrowded.",
+          "ja": "人気の観光地が混雑しすぎる（反対側）"
+        },
+        {
+          "en": "cause trouble for local residents",
+          "ja": "地元住民に迷惑をかける（反対側）"
+        }
+      ],
+      "starter": "I think that Japan should accept more foreign tourists."
+    }
   },
   {
     "id": "eo-09",
@@ -159,7 +483,47 @@
       100
     ],
     "lv": 3,
-    "hint": "新しいテーマですが構成は同じです。賛成なら「将来必要なスキル」、反対なら「自分で考える力が育たない」などが明確な理由になります。be allowed to ... / think for themselves などの表現を使い、理由ごとに具体例を1文添えましょう。"
+    "hint": "新しいテーマですが構成は同じです。賛成なら「将来必要なスキル」、反対なら「自分で考える力が育たない」などが明確な理由になります。be allowed to ... / think for themselves などの表現を使い、理由ごとに具体例を1文添えましょう。",
+    "hints": {
+      "plan": [
+        "主張：I agree（宿題でAIを使うことを認めるべき）",
+        "理由1：将来の仕事。これからはAIを上手に使う力が必要になる",
+        "理由2：分からない所をすぐ質問でき、理解が深まる（例：数学の解き方）",
+        "まとめ：For these reasons, … と意見を言い換える",
+        "反対の立場なら：自分で考える力が育たない／答えを写すだけで不公平"
+      ],
+      "phrases": [
+        {
+          "en": "be allowed to use AI tools",
+          "ja": "AIツールの使用を認められる"
+        },
+        {
+          "en": "skills needed in future jobs",
+          "ja": "将来の仕事で必要な技能"
+        },
+        {
+          "en": "get explanations right away",
+          "ja": "すぐに説明を得る"
+        },
+        {
+          "en": "understand difficult problems better",
+          "ja": "難しい問題をよりよく理解する"
+        },
+        {
+          "en": "use AI responsibly",
+          "ja": "AIを責任をもって使う"
+        },
+        {
+          "en": "think for themselves",
+          "ja": "自分の頭で考える（反対側）"
+        },
+        {
+          "en": "simply copy the answers",
+          "ja": "答えをただ写す（反対側）"
+        }
+      ],
+      "starter": "I agree that students should be allowed to use AI tools to help them with their homework."
+    }
   },
   {
     "id": "eo-10",
@@ -177,7 +541,47 @@
       100
     ],
     "lv": 1,
-    "hint": "「安全」は賛否どちらの理由にもなる観点です（緊急連絡ができる／危険なサイトに触れる）。自分の立場に合う使い方をしましょう。spend too much time on ... / contact their parents などの表現が役立ちます。"
+    "hint": "「安全」は賛否どちらの理由にもなる観点です（緊急連絡ができる／危険なサイトに触れる）。自分の立場に合う使い方をしましょう。spend too much time on ... / contact their parents などの表現が役立ちます。",
+    "hints": {
+      "plan": [
+        "主張：I agree（12歳未満は自分のスマホを持つべきでない）",
+        "理由1：健康。長時間使うと目が悪くなり、睡眠時間も減る",
+        "理由2：安全。危険なサイトや見知らぬ人とつながる恐れがある",
+        "まとめ：For these reasons, … と意見を繰り返す",
+        "反対の立場なら：緊急時に親と連絡がとれる／居場所が分かり安心"
+      ],
+      "phrases": [
+        {
+          "en": "spend too much time on smartphones",
+          "ja": "スマホに時間を使いすぎる"
+        },
+        {
+          "en": "damage their eyesight",
+          "ja": "視力を悪くする"
+        },
+        {
+          "en": "do not get enough sleep",
+          "ja": "十分な睡眠をとれない"
+        },
+        {
+          "en": "harmful websites",
+          "ja": "有害なサイト"
+        },
+        {
+          "en": "get into trouble online",
+          "ja": "ネット上のトラブルに巻き込まれる"
+        },
+        {
+          "en": "contact their parents in an emergency",
+          "ja": "緊急時に親に連絡する（反対側）"
+        },
+        {
+          "en": "know where their children are",
+          "ja": "子どもの居場所が分かる（反対側）"
+        }
+      ],
+      "starter": "I agree that children under the age of 12 should not have their own smartphones."
+    }
   },
   {
     "id": "eo-11",
@@ -195,7 +599,47 @@
       100
     ],
     "lv": 3,
-    "hint": "抽象度が高いテーマなので、まず理由を一般論で述べ、次の文で For example, ... と具体化する2文セットを意識しましょう。workers can rest more / companies may lose customers など、主語を明確にすると論理がはっきりします。"
+    "hint": "抽象度が高いテーマなので、まず理由を一般論で述べ、次の文で For example, ... と具体化する2文セットを意識しましょう。workers can rest more / companies may lose customers など、主語を明確にすると論理がはっきりします。",
+    "hints": {
+      "plan": [
+        "主張：I think（日本の企業は週休3日制を導入すべき）",
+        "理由1：健康。休みが増えて疲れがとれ、ストレスや病気が減る",
+        "理由2：生産性。よく休んだ社員は集中して効率よく働ける",
+        "各理由は一般論→For example, … の具体例の2文セットで書く",
+        "反対の立場なら：客への対応が減り売上が落ちる／1日の労働が長くなる"
+      ],
+      "phrases": [
+        {
+          "en": "Workers can rest more.",
+          "ja": "労働者がもっと休める"
+        },
+        {
+          "en": "reduce stress",
+          "ja": "ストレスを減らす"
+        },
+        {
+          "en": "improve productivity",
+          "ja": "生産性を高める"
+        },
+        {
+          "en": "concentrate on their work",
+          "ja": "仕事に集中する"
+        },
+        {
+          "en": "work more efficiently",
+          "ja": "より効率的に働く"
+        },
+        {
+          "en": "Companies may lose customers.",
+          "ja": "会社が客を失うかもしれない（反対側）"
+        },
+        {
+          "en": "For example,",
+          "ja": "たとえば（一般論を具体化する）"
+        }
+      ],
+      "starter": "I think that companies in Japan should introduce a four-day workweek."
+    }
   },
   {
     "id": "eo-12",
@@ -213,7 +657,47 @@
       100
     ],
     "lv": 3,
-    "hint": "「将来〜するか」型の質問です。賛成ならリモートワークや生活費の安さ、反対なら仕事の少なさや交通の不便さを理由にできます。It is cheaper to live in ... / There are fewer jobs in ... などの比較表現を活用しましょう。"
+    "hint": "「将来〜するか」型の質問です。賛成ならリモートワークや生活費の安さ、反対なら仕事の少なさや交通の不便さを理由にできます。It is cheaper to live in ... / There are fewer jobs in ... などの比較表現を活用しましょう。",
+    "hints": {
+      "plan": [
+        "主張：I think that more people will live in the countryside.",
+        "理由1：技術。リモートワークが広がり、都会に住む必要がなくなる",
+        "理由2：生活費。家賃が安く、広い家に住める",
+        "まとめ：For these reasons, … と言い換える",
+        "反対の立場なら：地方は仕事が少ない／交通や病院が不便"
+      ],
+      "phrases": [
+        {
+          "en": "work remotely",
+          "ja": "リモートで働く"
+        },
+        {
+          "en": "the cost of living",
+          "ja": "生活費"
+        },
+        {
+          "en": "It is cheaper to live in the countryside.",
+          "ja": "地方に住む方が安い"
+        },
+        {
+          "en": "live in a larger house",
+          "ja": "より広い家に住む"
+        },
+        {
+          "en": "enjoy a quiet life surrounded by nature",
+          "ja": "自然に囲まれた静かな生活を楽しむ"
+        },
+        {
+          "en": "There are fewer jobs in rural areas.",
+          "ja": "地方は仕事が少ない（反対側）"
+        },
+        {
+          "en": "Public transportation is inconvenient.",
+          "ja": "公共交通が不便だ（反対側）"
+        }
+      ],
+      "starter": "I think that more people will live in the countryside in the future."
+    }
   },
   {
     "id": "es-01",
@@ -226,7 +710,50 @@
       55
     ],
     "lv": 1,
-    "hint": "第1段落＝現状、第2段落＝利点、第3段落＝問題点と対策、という構成をそのまま3文程度にまとめます。具体例（修理や保管など）は convenient のような上位語にまとめましょう。本文の文をそのまま写さず、言い換え（reduce traffic → ease congestion など）を心がけます。"
+    "hint": "第1段落＝現状、第2段落＝利点、第3段落＝問題点と対策、という構成をそのまま3文程度にまとめます。具体例（修理や保管など）は convenient のような上位語にまとめましょう。本文の文をそのまま写さず、言い換え（reduce traffic → ease congestion など）を心がけます。",
+    "hints": {
+      "plan": [
+        "段落1＝世界の多くの都市でシェアサイクルが導入され、人気が出ている",
+        "段落2＝利点：渋滞・大気汚染が減る、自転車を持つ手間がない、運動になる",
+        "段落3＝問題：歩道への放置・事故の増加 → 対策：駐輪場と安全講習",
+        "圧縮：買う・保管・修理の話は convenient の1語にまとめる"
+      ],
+      "phrases": [
+        {
+          "en": "ease congestion",
+          "ja": "reduce traffic jams の言い換え：渋滞を緩和する"
+        },
+        {
+          "en": "improve air quality",
+          "ja": "reduce air pollution の言い換え：空気をきれいにする"
+        },
+        {
+          "en": "convenient",
+          "ja": "buying, storing, or repairing の心配がない、をまとめる語"
+        },
+        {
+          "en": "keep users healthy",
+          "ja": "a good form of exercise の言い換え：健康に良い"
+        },
+        {
+          "en": "park bicycles improperly",
+          "ja": "leave bicycles on sidewalks の言い換え：不適切に駐輪する"
+        },
+        {
+          "en": "provide more parking spaces and safety training",
+          "ja": "more parking areas / safety lessons の言い換え"
+        },
+        {
+          "en": "However,",
+          "ja": "利点から問題点へ切り替えるつなぎ語"
+        },
+        {
+          "en": "To address these issues,",
+          "ja": "To solve these problems の言い換え：対策を述べる"
+        }
+      ],
+      "starter": "Bike-sharing services, which let people rent and return bicycles easily with an app, are becoming common in many cities."
+    }
   },
   {
     "id": "es-02",
@@ -239,7 +766,50 @@
       55
     ],
     "lv": 1,
-    "hint": "利点が3つ並んでいる段落は、customers と restaurants の両者にとって良い、のように抽象化して1文にまとめると語数を節約できます。逆接の段落は However, ... で始め、懸念と対策を because / so that でつなぎましょう。"
+    "hint": "利点が3つ並んでいる段落は、customers と restaurants の両者にとって良い、のように抽象化して1文にまとめると語数を節約できます。逆接の段落は However, ... で始め、懸念と対策を because / so that でつなぎましょう。",
+    "hints": {
+      "plan": [
+        "段落1＝食品ロスが多い日本で、食べ残しを持ち帰れる店が出てきた",
+        "段落2＝利点：客はお金を無駄にせず、店はごみと費用が減り、意識も高まる",
+        "段落3＝問題：食中毒の心配 → 対策：保存方法を伝え当日中に食べてもらう",
+        "圧縮：利点3つは benefit both customers and restaurants にまとめる"
+      ],
+      "phrases": [
+        {
+          "en": "food waste",
+          "ja": "food is thrown away even though it can still be eaten の言い換え：食品ロス"
+        },
+        {
+          "en": "take their leftovers home",
+          "ja": "take home the food that they could not finish の言い換え"
+        },
+        {
+          "en": "benefit both customers and restaurants",
+          "ja": "利点3つをまとめる：客と店の両方に役立つ"
+        },
+        {
+          "en": "cut costs",
+          "ja": "lowers their costs の言い換え：費用を削減する"
+        },
+        {
+          "en": "raise awareness of the issue",
+          "ja": "become more aware of the problem の言い換え：問題意識を高める"
+        },
+        {
+          "en": "food poisoning",
+          "ja": "they might get sick の言い換え：食中毒"
+        },
+        {
+          "en": "explain how to store the food safely",
+          "ja": "give advice on how to store the food の言い換え"
+        },
+        {
+          "en": "However,",
+          "ja": "利点から懸念へ切り替えるつなぎ語"
+        }
+      ],
+      "starter": "To reduce food waste, some restaurants in Japan now let customers take their leftovers home."
+    }
   },
   {
     "id": "es-03",
@@ -252,7 +822,50 @@
       55
     ],
     "lv": 2,
-    "hint": "企業側の利点と高齢者側の利点を区別して整理しましょう。問題点は「体力」と「若手の昇進」の2点、対策は「柔軟な勤務形態」です。While ..., ... や Although ... を使うと利点と欠点を1文で対比でき、語数を調整しやすくなります。"
+    "hint": "企業側の利点と高齢者側の利点を区別して整理しましょう。問題点は「体力」と「若手の昇進」の2点、対策は「柔軟な勤務形態」です。While ..., ... や Although ... を使うと利点と欠点を1文で対比でき、語数を調整しやすくなります。",
+    "hints": {
+      "plan": [
+        "段落1＝65歳を過ぎても働く人が増え、この流れは今後も続く見込み",
+        "段落2＝利点：企業は経験と技能を得て人手不足を補い、高齢者は健康を保つ",
+        "段落3＝問題：体力面・若手の昇進機会減 → 対策：柔軟な勤務と新しい役割",
+        "圧縮：Although …, … で利点と問題点を1文で対比してもよい"
+      ],
+      "phrases": [
+        {
+          "en": "older people",
+          "ja": "people after the age of 65 の言い換え：高齢者"
+        },
+        {
+          "en": "remain in the workforce",
+          "ja": "continue working の言い換え：働き続ける"
+        },
+        {
+          "en": "experienced workers",
+          "ja": "knowledge and skills gained over many years の言い換え"
+        },
+        {
+          "en": "make up for the labor shortage",
+          "ja": "deal with the shortage of workers の言い換え：人手不足を補う"
+        },
+        {
+          "en": "physically demanding jobs",
+          "ja": "jobs that require a lot of physical strength の言い換え"
+        },
+        {
+          "en": "fewer opportunities for promotion",
+          "ja": "fewer chances to be promoted の言い換え：昇進の機会が減る"
+        },
+        {
+          "en": "flexible working hours",
+          "ja": "flexible work schedules の言い換え：柔軟な勤務時間"
+        },
+        {
+          "en": "Although …,",
+          "ja": "利点と問題点を1文で対比するつなぎ語"
+        }
+      ],
+      "starter": "An increasing number of people in Japan keep working after they turn 65."
+    }
   },
   {
     "id": "es-04",
@@ -265,7 +878,50 @@
       55
     ],
     "lv": 2,
-    "hint": "店側の利点（人件費・人手不足）と客側の利点（時間短縮）をそれぞれ短くまとめます。問題点は「使いにくさ」と「スキャン漏れ・盗難」、対策は「スタッフ配置」です。First / However / Therefore のようなつなぎ語で3段落の流れを明示しましょう。"
+    "hint": "店側の利点（人件費・人手不足）と客側の利点（時間短縮）をそれぞれ短くまとめます。問題点は「使いにくさ」と「スキャン漏れ・盗難」、対策は「スタッフ配置」です。First / However / Therefore のようなつなぎ語で3段落の流れを明示しましょう。",
+    "hints": {
+      "plan": [
+        "段落1＝客が自分で会計するセルフレジが、多くのスーパーで普及している",
+        "段落2＝利点：店は人手不足の中で人件費を節約、客は待ち時間が短い",
+        "段落3＝問題：高齢者に使いにくい・スキャン漏れや盗難 → 対策：店員を配置",
+        "圧縮：スキャン忘れと盗難は「代金が払われない商品」の1つにまとめる"
+      ],
+      "phrases": [
+        {
+          "en": "pay without a cashier",
+          "ja": "scan … and pay by themselves の言い換え：店員なしで支払う"
+        },
+        {
+          "en": "reduce labor costs",
+          "ja": "operate with fewer workers / save money の言い換え：人件費を減らす"
+        },
+        {
+          "en": "during a staff shortage",
+          "ja": "when it is difficult to find staff の言い換え：人手不足の中で"
+        },
+        {
+          "en": "shorter waiting times",
+          "ja": "lines move faster の言い換え：待ち時間が短い"
+        },
+        {
+          "en": "have difficulty using them",
+          "ja": "feel confused by the screens の言い換え：使うのに苦労する"
+        },
+        {
+          "en": "some items are not paid for",
+          "ja": "forget to scan / steal をまとめる：代金が払われない商品がある"
+        },
+        {
+          "en": "place staff near the machines",
+          "ja": "keep a few staff members near the machines の言い換え"
+        },
+        {
+          "en": "Therefore,",
+          "ja": "問題点から対策へつなぐ語"
+        }
+      ],
+      "starter": "Many supermarkets now have machines that allow shoppers to pay for their items without a cashier."
+    }
   },
   {
     "id": "es-05",
@@ -278,7 +934,50 @@
       55
     ],
     "lv": 2,
-    "hint": "利点は「健康」「近所づきあい」「子どもの学び」の3つです。語数が足りない場合以外は、health, community, education のように名詞で簡潔にまとめましょう。問題点と解決策は To solve these problems, ... の部分を必ず含めます。"
+    "hint": "利点は「健康」「近所づきあい」「子どもの学び」の3つです。語数が足りない場合以外は、health, community, education のように名詞で簡潔にまとめましょう。問題点と解決策は To solve these problems, ... の部分を必ず含めます。",
+    "hints": {
+      "plan": [
+        "段落1＝都市の集合住宅の住民が、空き地や屋上で共同の菜園を始めている",
+        "段落2＝利点：新鮮な野菜で健康、近所との交流、子どもの食の学び",
+        "段落3＝問題：手入れが続かない・土地不足 → 対策：当番表と学校・企業との協力",
+        "圧縮：利点3つは health, community, education の名詞でまとめる"
+      ],
+      "phrases": [
+        {
+          "en": "city residents",
+          "ja": "people who live in apartments の言い換え：都市の住民"
+        },
+        {
+          "en": "unused land or rooftops",
+          "ja": "empty land / the roofs of buildings の言い換え"
+        },
+        {
+          "en": "build relationships with neighbors",
+          "ja": "talk and get to know each other の言い換え：近所と関係を築く"
+        },
+        {
+          "en": "teach children about food",
+          "ja": "learn where food comes from の言い換え：子どもに食について教える"
+        },
+        {
+          "en": "maintain the garden",
+          "ja": "water the plants and remove weeds をまとめる：菜園を手入れする"
+        },
+        {
+          "en": "a lack of space",
+          "ja": "finding enough land can be difficult の言い換え：土地不足"
+        },
+        {
+          "en": "cooperate with local schools and businesses",
+          "ja": "work together with local schools and companies の言い換え"
+        },
+        {
+          "en": "To solve these problems,",
+          "ja": "対策を述べるつなぎ語（対策は必ず含める）"
+        }
+      ],
+      "starter": "In some cities, residents of apartment buildings have begun growing vegetables together on unused land or rooftops."
+    }
   },
   {
     "id": "es-06",
@@ -291,7 +990,50 @@
       55
     ],
     "lv": 3,
-    "hint": "3つの利点のうち2つを選ぶのではなく、すべてを短く含めるのが理想です（lighter bags, clearer lessons, useful skills など）。懸念点は「目の健康」と「学習以外の利用」、対策は「ルールと制限ソフト」です。本文の具体語を一般的な語に置き換える練習に最適です。"
+    "hint": "3つの利点のうち2つを選ぶのではなく、すべてを短く含めるのが理想です（lighter bags, clearer lessons, useful skills など）。懸念点は「目の健康」と「学習以外の利用」、対策は「ルールと制限ソフト」です。本文の具体語を一般的な語に置き換える練習に最適です。",
+    "hints": {
+      "plan": [
+        "段落1＝日本の多くの学校で生徒に1人1台タブレットを配り、授業が変化",
+        "段落2＝利点：荷物が軽い・映像で理解しやすい・将来に役立つIT技能",
+        "段落3＝懸念：目の健康・ゲームで遊ぶ → 対策：使用時間のルールと閲覧制限",
+        "圧縮：lighter bags, clearer lessons, useful skills のように短く並べる"
+      ],
+      "phrases": [
+        {
+          "en": "provide every student with a tablet",
+          "ja": "give each student a tablet computer の言い換え"
+        },
+        {
+          "en": "transform the way lessons are taught",
+          "ja": "greatly changed the way classes are taught の言い換え"
+        },
+        {
+          "en": "lighter school bags",
+          "ja": "no longer carry many heavy textbooks の言い換え"
+        },
+        {
+          "en": "make lessons easier to understand",
+          "ja": "share videos and pictures that help students understand の言い換え"
+        },
+        {
+          "en": "digital skills",
+          "ja": "how to use technology の言い換え：デジタル技能"
+        },
+        {
+          "en": "harm students' eyesight",
+          "ja": "cause eye problems の言い換え：視力に悪影響を与える"
+        },
+        {
+          "en": "limit screen time and website access",
+          "ja": "screen time のルール・閲覧制限ソフトをまとめる"
+        },
+        {
+          "en": "On the other hand,",
+          "ja": "利点から懸念へ切り替えるつなぎ語"
+        }
+      ],
+      "starter": "Many schools in Japan now provide every student with a tablet, and this has changed how lessons are taught."
+    }
   },
   {
     "id": "wb-01",
@@ -305,7 +1047,42 @@
     ],
     "words": null,
     "lv": 1,
-    "hint": "現在の事実に反する仮定なので、if節と主節の時制に注意しましょう。「もっと多くの本」は比較級の語順に気をつけます。"
+    "hint": "現在の事実に反する仮定なので、if節と主節の時制に注意しましょう。「もっと多くの本」は比較級の語順に気をつけます。",
+    "hints": {
+      "plan": [
+        "骨組み：主節は I would read …、条件は If I had … の2つの部分",
+        "文法：仮定法過去（If S 過去形, S would 原形）＝今の事実に反する仮定",
+        "比較：「もっと多くの本」は more books（many の比較級＋名詞）",
+        "注意：if 節には would を入れない／have は had にする"
+      ],
+      "phrases": [
+        {
+          "en": "have enough time",
+          "ja": "十分な時間がある（enough は名詞の前に置く）"
+        },
+        {
+          "en": "had",
+          "ja": "have の過去形（仮定法過去の if 節で使う）"
+        },
+        {
+          "en": "would read",
+          "ja": "読むだろう（主節の形）"
+        },
+        {
+          "en": "could read",
+          "ja": "読めるだろう（would の代わりにも使える）"
+        },
+        {
+          "en": "more books",
+          "ja": "もっと多くの本（many books の比較級）"
+        },
+        {
+          "en": "a lot more books",
+          "ja": "ずっと多くの本（差を強調するとき）"
+        }
+      ],
+      "starter": "If I (   ) enough time, I (   ) (   ) more books."
+    }
   },
   {
     "id": "wb-02",
@@ -319,7 +1096,46 @@
     ],
     "words": null,
     "lv": 1,
-    "hint": "「〜してから…になる」は複数の言い方があります。It is ... since ... と現在完了を使う形のどちらでも書けますが、since節の中の時制に注意しましょう。"
+    "hint": "「〜してから…になる」は複数の言い方があります。It is ... since ... と現在完了を使う形のどちらでも書けますが、since節の中の時制に注意しましょう。",
+    "hints": {
+      "plan": [
+        "骨組みA：It has been five years since I … （It is … since も可）",
+        "骨組みB：I have lived in this town for five years. でも同じ意味",
+        "時制：since の後は「引っ越した時点」なので過去形（moved）",
+        "注意：「〜に引っ越す」は move to ＋場所。this town に the は付けない"
+      ],
+      "phrases": [
+        {
+          "en": "move to this town",
+          "ja": "この町に引っ越してくる"
+        },
+        {
+          "en": "moved",
+          "ja": "move の過去形（since 節の中で使う）"
+        },
+        {
+          "en": "It has been five years since …",
+          "ja": "〜してから5年になる"
+        },
+        {
+          "en": "It is five years since …",
+          "ja": "同じ意味のもう一つの形"
+        },
+        {
+          "en": "have lived in this town",
+          "ja": "この町に（ずっと）住んでいる"
+        },
+        {
+          "en": "for five years",
+          "ja": "5年間"
+        },
+        {
+          "en": "It has already been …",
+          "ja": "もう〜になる（「もう」を出したいとき）"
+        }
+      ],
+      "starter": "It (   ) (   ) five years since I (   ) to this town."
+    }
   },
   {
     "id": "wb-03",
@@ -333,7 +1149,42 @@
     ],
     "words": null,
     "lv": 1,
-    "hint": "主語が長くなる文です。「男性」を関係詞節で後ろから修飾し、主語と動詞の対応を見失わないようにしましょう。「話しかける」は前置詞が必要です。"
+    "hint": "主語が長くなる文です。「男性」を関係詞節で後ろから修飾し、主語と動詞の対応を見失わないようにしましょう。「話しかける」は前置詞が必要です。",
+    "hints": {
+      "plan": [
+        "骨組み：The man was an old friend of my father's. が文の中心",
+        "文法：関係代名詞 who で The man を後ろから修飾（who spoke to me …）",
+        "語順：関係詞節の中は 動詞＋to me＋at the station＋yesterday",
+        "注意：主語は The man なので動詞は was。主語と動詞を離して見失わない"
+      ],
+      "phrases": [
+        {
+          "en": "the man who …",
+          "ja": "〜した男性（who は that でも可）"
+        },
+        {
+          "en": "speak to me",
+          "ja": "私に話しかける（talk to も可。to を忘れない）"
+        },
+        {
+          "en": "at the station",
+          "ja": "駅で"
+        },
+        {
+          "en": "yesterday",
+          "ja": "昨日（場所→時の順で最後に置く）"
+        },
+        {
+          "en": "an old friend of my father's",
+          "ja": "父の古い友人"
+        },
+        {
+          "en": "my father's old friend",
+          "ja": "父の古い友人（別の言い方）"
+        }
+      ],
+      "starter": "The man (   ) (   ) to me at the station yesterday (   ) an old friend of my father's."
+    }
   },
   {
     "id": "wb-04",
@@ -348,7 +1199,46 @@
     ],
     "words": null,
     "lv": 1,
-    "hint": "「〜することは」を動名詞で主語にできます。「最も良い方法の一つ」は one of the + 最上級 + 名詞の複数形 です。「〜する方法」の後ろの形にも注意。"
+    "hint": "「〜することは」を動名詞で主語にできます。「最も良い方法の一つ」は one of the + 最上級 + 名詞の複数形 です。「〜する方法」の後ろの形にも注意。",
+    "hints": {
+      "plan": [
+        "骨組み：Learning a foreign language is one of … ways.",
+        "文法：動名詞が主語（Learning …）→ 単数扱いなので is",
+        "最上級：one of the best ways（one of の後は複数形 ways）",
+        "「〜する方法」は ways to understand …（不定詞）か ways of understanding"
+      ],
+      "phrases": [
+        {
+          "en": "learning a foreign language",
+          "ja": "外国語を学ぶこと（動名詞の主語）"
+        },
+        {
+          "en": "one of the best ways",
+          "ja": "最も良い方法の一つ"
+        },
+        {
+          "en": "to understand",
+          "ja": "理解するための（way の後ろは to 不定詞）"
+        },
+        {
+          "en": "ways of understanding",
+          "ja": "理解する方法（of＋動名詞でも可）"
+        },
+        {
+          "en": "the culture of that country",
+          "ja": "その国の文化"
+        },
+        {
+          "en": "the country's culture",
+          "ja": "その国の文化（別の言い方）"
+        },
+        {
+          "en": "To learn a foreign language",
+          "ja": "主語を不定詞にした別の形"
+        }
+      ],
+      "starter": "(   ) a foreign language is one of the (   ) (   ) to understand the culture of that country."
+    }
   },
   {
     "id": "wb-05",
@@ -362,7 +1252,46 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "前半と後半で時制が異なります。「今でも」は still の位置に注意しましょう。「100年以上前」の語順も確認を。"
+    "hint": "前半と後半で時制が異なります。「今でも」は still の位置に注意しましょう。「100年以上前」の語順も確認を。",
+    "hints": {
+      "plan": [
+        "骨組み：前半「橋は建てられた」、後半「橋は使われている」",
+        "前半は過去の受動態 was built（〜ago は過去形と使う）",
+        "後半は現在の受動態 is used。but でつなぐ",
+        "still は be動詞の後（is still used）。100年以上前＝over 100 years ago"
+      ],
+      "phrases": [
+        {
+          "en": "be built",
+          "ja": "建てられる（受動態）"
+        },
+        {
+          "en": "more than 100 years ago",
+          "ja": "100年以上前に（over 100 years ago も可）"
+        },
+        {
+          "en": "be still used",
+          "ja": "今でも使われている（still は be動詞の後）"
+        },
+        {
+          "en": "by many people",
+          "ja": "多くの人によって"
+        },
+        {
+          "en": "..., but ...",
+          "ja": "〜だが…（前後で時制が変わってよい）"
+        },
+        {
+          "en": "even today",
+          "ja": "今日でも（still と一緒に使うと強調）"
+        },
+        {
+          "en": "this bridge",
+          "ja": "この橋（主語。後半は it で受ける）"
+        }
+      ],
+      "starter": "This bridge (   ) (   ) more than 100 years ago, but it (   ) still (   ) by many people."
+    }
   },
   {
     "id": "wb-06",
@@ -376,7 +1305,46 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "分詞構文を使う場合、主節の主語と分詞の意味上の主語が一致する必要があります。日本語の主語「雪」をそのまま主語にすると構文が崩れるので、主節の組み立て方を工夫しましょう。"
+    "hint": "分詞構文を使う場合、主節の主語と分詞の意味上の主語が一致する必要があります。日本語の主語「雪」をそのまま主語にすると構文が崩れるので、主節の組み立て方を工夫しましょう。",
+    "hints": {
+      "plan": [
+        "主語を「私」にそろえる：窓の外を見たのも、見たのも「私」",
+        "分詞構文 Looking out of the window, I saw ... で始める",
+        "「雪が激しく降っていた」は it was snowing heavily（過去進行形）",
+        "I saw (that) ... か I saw snow falling ... の形を選ぶ"
+      ],
+      "phrases": [
+        {
+          "en": "look out of the window",
+          "ja": "窓の外を見る（look out the window も可）"
+        },
+        {
+          "en": "Looking out of the window, I ...",
+          "ja": "窓の外を見ると、私は…（分詞構文）"
+        },
+        {
+          "en": "I saw that ...",
+          "ja": "…だと分かった・…が見えた"
+        },
+        {
+          "en": "it was snowing heavily",
+          "ja": "雪が激しく降っていた（hard も可）"
+        },
+        {
+          "en": "see snow falling heavily",
+          "ja": "雪が激しく降っているのを見る（知覚動詞＋O＋-ing）"
+        },
+        {
+          "en": "When I looked out of the window, ...",
+          "ja": "接続詞で書く場合（分詞構文を使わない書き方）"
+        },
+        {
+          "en": "heavy snow",
+          "ja": "大雪（名詞で表す場合）"
+        }
+      ],
+      "starter": "(   ) out of the window, I (   ) that it (   ) snowing heavily."
+    }
   },
   {
     "id": "wb-07",
@@ -390,7 +1358,42 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "比較級を強める語は very ではありません。「私が思っていたより」の部分の時制（過去完了も可）にも注意しましょう。"
+    "hint": "比較級を強める語は very ではありません。「私が思っていたより」の部分の時制（過去完了も可）にも注意しましょう。",
+    "hints": {
+      "plan": [
+        "骨組み：She played the piano well → 比較級 better にする",
+        "「ずっと」は比較級の前に much（far も可）。very は不可",
+        "「私が思っていたより」は than I (had) expected / thought",
+        "弾いた時点より前に思っていたので過去完了 had expected も可"
+      ],
+      "phrases": [
+        {
+          "en": "play the piano",
+          "ja": "ピアノを弾く（楽器は the）"
+        },
+        {
+          "en": "much better",
+          "ja": "ずっと上手に（far better も可）"
+        },
+        {
+          "en": "than I had expected",
+          "ja": "私が予想していたより（過去完了）"
+        },
+        {
+          "en": "than I thought",
+          "ja": "私が思っていたより（過去形でも可）"
+        },
+        {
+          "en": "well → better → best",
+          "ja": "well の比較級は better"
+        },
+        {
+          "en": "than expected",
+          "ja": "予想より（主語・動詞を省いた形）"
+        }
+      ],
+      "starter": "She played the piano (   ) (   ) than I (   ) (   )."
+    }
   },
   {
     "id": "wb-08",
@@ -404,7 +1407,42 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "「何をすべきか」は疑問詞＋to不定詞で表せます。理由を表す分詞構文にする場合、否定語の位置に注意しましょう。advice は数えられない名詞です。"
+    "hint": "「何をすべきか」は疑問詞＋to不定詞で表せます。理由を表す分詞構文にする場合、否定語の位置に注意しましょう。advice は数えられない名詞です。",
+    "hints": {
+      "plan": [
+        "骨組み：I asked my teacher for advice（主節）",
+        "理由は分詞構文：Not knowing ...（not は分詞の前）",
+        "「何をすべきか」は疑問詞＋to不定詞 what to do",
+        "advice は数えられない：an advice / advices は×"
+      ],
+      "phrases": [
+        {
+          "en": "Not knowing ...",
+          "ja": "〜がわからなかったので（否定の分詞構文）"
+        },
+        {
+          "en": "what to do",
+          "ja": "何をすべきか（疑問詞＋to不定詞）"
+        },
+        {
+          "en": "ask A for advice",
+          "ja": "Aに助言を求める"
+        },
+        {
+          "en": "ask A for some advice",
+          "ja": "少し助言を求める（some は可）"
+        },
+        {
+          "en": "Because I didn't know ...",
+          "ja": "接続詞で書く場合"
+        },
+        {
+          "en": "my teacher",
+          "ja": "先生（I asked the teacher も可）"
+        }
+      ],
+      "starter": "(   ) (   ) what to do, I asked my teacher (   ) (   )."
+    }
   },
   {
     "id": "wb-09",
@@ -419,7 +1457,46 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "形式主語 It is ... to ... の構文が使えます。「〜する習慣」は habit の後ろの形（of + 動名詞）に注意。「身につける」は get into / form などを検討しましょう。"
+    "hint": "形式主語 It is ... to ... の構文が使えます。「〜する習慣」は habit の後ろの形（of + 動名詞）に注意。「身につける」は get into / form などを検討しましょう。",
+    "hints": {
+      "plan": [
+        "骨組み：It is important to ...（形式主語）",
+        "「習慣を身につける」は get into the habit of -ing",
+        "habit of の後ろは動名詞 exercising（to exercise は×）",
+        "「健康のために」for your health、「少しでも」even a little"
+      ],
+      "phrases": [
+        {
+          "en": "It is important to ...",
+          "ja": "〜することが大切だ（形式主語）"
+        },
+        {
+          "en": "get into the habit of -ing",
+          "ja": "〜する習慣を身につける"
+        },
+        {
+          "en": "form a habit of -ing",
+          "ja": "〜する習慣をつくる（別の言い方）"
+        },
+        {
+          "en": "exercise every day",
+          "ja": "毎日運動する"
+        },
+        {
+          "en": "even a little",
+          "ja": "少しでも"
+        },
+        {
+          "en": "for your health",
+          "ja": "健康のために（一般論なので you / our）"
+        },
+        {
+          "en": "stay healthy",
+          "ja": "健康を保つ（to stay healthy と書き換えも可）"
+        }
+      ],
+      "starter": "It is important (   ) get into the habit (   ) (   ) every day, even a little, for your health."
+    }
   },
   {
     "id": "wb-10",
@@ -434,7 +1511,42 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "「〜しないように」は so as not to / in order not to / so that ... の形で表せます。so that を使うなら節内の助動詞と時制の一致に注意。「いつもより早く」の表現も確認しましょう。"
+    "hint": "「〜しないように」は so as not to / in order not to / so that ... の形で表せます。so that を使うなら節内の助動詞と時制の一致に注意。「いつもより早く」の表現も確認しましょう。",
+    "hints": {
+      "plan": [
+        "骨組み：He left home earlier than usual",
+        "目的は so as not to / in order not to be late（not は to の前）",
+        "so that で書くなら so that he wouldn't be late（時制の一致）",
+        "「いつもより早く」は earlier than usual。leave home に the は不要"
+      ],
+      "phrases": [
+        {
+          "en": "leave home",
+          "ja": "家を出る（home は副詞的に使うので the 不要）"
+        },
+        {
+          "en": "earlier than usual",
+          "ja": "いつもより早く"
+        },
+        {
+          "en": "so as not to ...",
+          "ja": "〜しないように（not の位置に注意）"
+        },
+        {
+          "en": "in order not to ...",
+          "ja": "〜しないように（同じ意味）"
+        },
+        {
+          "en": "so that he wouldn't ...",
+          "ja": "彼が〜しないように（過去なので would）"
+        },
+        {
+          "en": "be late for the meeting",
+          "ja": "会議に遅れる"
+        }
+      ],
+      "starter": "He left home (   ) than (   ) so as (   ) (   ) be late for the meeting."
+    }
   },
   {
     "id": "wb-11",
@@ -449,7 +1561,46 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "「〜のおかげで」を前置詞句で書くか、スマートフォンを主語にして enable/allow ... to ... の無生物主語構文で書くかを選びましょう。can の現在完了形は存在しないので「できるようになった」の表し方に注意。"
+    "hint": "「〜のおかげで」を前置詞句で書くか、スマートフォンを主語にして enable/allow ... to ... の無生物主語構文で書くかを選びましょう。can の現在完了形は存在しないので「できるようになった」の表し方に注意。",
+    "hints": {
+      "plan": [
+        "主語を選ぶ：Smartphones（無生物主語）か we（Thanks to ...）",
+        "無生物主語なら enable / allow 人 to 原形",
+        "「できるようになった」は現在完了 have enabled か can now",
+        "can の現在完了は×。have been able to / can now を使う"
+      ],
+      "phrases": [
+        {
+          "en": "enable us to ...",
+          "ja": "私たちが〜できるようにする"
+        },
+        {
+          "en": "allow us to ...",
+          "ja": "私たちが〜できるようにする（enable と同じ）"
+        },
+        {
+          "en": "thanks to smartphones",
+          "ja": "スマートフォンのおかげで"
+        },
+        {
+          "en": "get information",
+          "ja": "情報を手に入れる（information は数えない）"
+        },
+        {
+          "en": "anytime, anywhere",
+          "ja": "いつでもどこでも（at any time and in any place も可）"
+        },
+        {
+          "en": "we can now ...",
+          "ja": "今では〜できる（できるようになった）"
+        },
+        {
+          "en": "have become able to ...",
+          "ja": "〜できるようになった（少し硬い）"
+        }
+      ],
+      "starter": "Smartphones have (   ) us (   ) get information (   ), (   )."
+    }
   },
   {
     "id": "wb-12",
@@ -463,7 +1614,42 @@
     ],
     "words": null,
     "lv": 2,
-    "hint": "命令文の間接話法は tell + 人 + to do の形にするのが自然です。直接話法で書く場合と比べて、「明日」の表し方が変わる点にも注意しましょう。"
+    "hint": "命令文の間接話法は tell + 人 + to do の形にするのが自然です。直接話法で書く場合と比べて、「明日」の表し方が変わる点にも注意しましょう。",
+    "hints": {
+      "plan": [
+        "骨組み：The teacher told us to ...（命令の間接話法）",
+        "「持ってくる」は bring A to B",
+        "「明日の授業」は後で伝えるなら the next day、当日なら tomorrow",
+        "「辞書」は各自のものなので our dictionaries（複数）"
+      ],
+      "phrases": [
+        {
+          "en": "tell 人 to 原形",
+          "ja": "人に〜するように言う"
+        },
+        {
+          "en": "bring A to class",
+          "ja": "Aを授業に持ってくる（class は無冠詞が自然）"
+        },
+        {
+          "en": "our dictionaries",
+          "ja": "（私たち各自の）辞書"
+        },
+        {
+          "en": "the next day",
+          "ja": "翌日（間接話法での「明日」）"
+        },
+        {
+          "en": "tomorrow",
+          "ja": "明日（言われた当日に伝えるなら可）"
+        },
+        {
+          "en": "ask 人 to 原形",
+          "ja": "人に〜するよう頼む（tell より柔らかい）"
+        }
+      ],
+      "starter": "The teacher (   ) us (   ) bring our dictionaries to class (   ) (   ) day."
+    }
   },
   {
     "id": "wb-13",
@@ -477,7 +1663,42 @@
     ],
     "words": null,
     "lv": 3,
-    "hint": "「〜して初めて…する」は It is not until ... that ... の強調構文が定番です。「ありがたさ」は value / how important ... などで表しましょう。一般論なので主語の選び方にも注意。"
+    "hint": "「〜して初めて…する」は It is not until ... that ... の強調構文が定番です。「ありがたさ」は value / how important ... などで表しましょう。一般論なので主語の選び方にも注意。",
+    "hints": {
+      "plan": [
+        "骨組み：It is not until ... that ...（〜して初めて…する）",
+        "一般論なので主語は we / you（people でも可）。現在形で書く",
+        "until 節は we lose our health、that 節は we realize ...",
+        "「ありがたさ」は its value / how important it is"
+      ],
+      "phrases": [
+        {
+          "en": "It is not until ... that ...",
+          "ja": "〜して初めて…する（強調構文）"
+        },
+        {
+          "en": "lose one's health",
+          "ja": "健康を失う"
+        },
+        {
+          "en": "realize the value of ...",
+          "ja": "〜の価値に気づく"
+        },
+        {
+          "en": "realize how important it is",
+          "ja": "それがどれほど大切か気づく"
+        },
+        {
+          "en": "appreciate ...",
+          "ja": "〜のありがたみがわかる（別の言い方）"
+        },
+        {
+          "en": "We don't ... until ...",
+          "ja": "〜するまで…しない（強調構文を使わない形）"
+        }
+      ],
+      "starter": "It is not (   ) we lose our health (   ) we realize (   ) (   ) it is."
+    }
   },
   {
     "id": "wb-14",
@@ -491,7 +1712,42 @@
     ],
     "words": null,
     "lv": 3,
-    "hint": "if節は過去の事実の反対、主節は現在の事実の反対です。それぞれ異なる時制の仮定法を組み合わせます。「こんなに困って」の表現は be in such trouble などを検討しましょう。"
+    "hint": "if節は過去の事実の反対、主節は現在の事実の反対です。それぞれ異なる時制の仮定法を組み合わせます。「こんなに困って」の表現は be in such trouble などを検討しましょう。",
+    "hints": {
+      "plan": [
+        "if 節は過去の反対 → 仮定法過去完了 If I had 過去分詞",
+        "主節は今の反対 → 仮定法過去 I would (not) 原形",
+        "then（あのとき）と now（今）を入れて時のずれを示す",
+        "「助言に従う」は follow / take your advice（advice は数えない）"
+      ],
+      "phrases": [
+        {
+          "en": "If I had followed ...",
+          "ja": "もし〜に従っていたら（過去の反対）"
+        },
+        {
+          "en": "follow your advice",
+          "ja": "君の助言に従う（take your advice も可）"
+        },
+        {
+          "en": "I wouldn't be ... now",
+          "ja": "今〜ではないだろう（今の反対）"
+        },
+        {
+          "en": "be in such trouble",
+          "ja": "こんなに困っている"
+        },
+        {
+          "en": "have so many problems",
+          "ja": "こんなに多くの問題を抱えている（別の言い方）"
+        },
+        {
+          "en": "at that time / then",
+          "ja": "あのとき"
+        }
+      ],
+      "starter": "If I (   ) (   ) your advice then, I (   ) (   ) in such trouble now."
+    }
   },
   {
     "id": "wb-15",
@@ -505,7 +1761,46 @@
     ],
     "words": null,
     "lv": 3,
-    "hint": "「〜すること」は関係代名詞 what で表せます。「当たり前だと思う」は take ... for granted が使えますが、what と組み合わせたときの語順に注意しましょう。主語が長いので動詞の数（単数・複数）にも気をつけて。"
+    "hint": "「〜すること」は関係代名詞 what で表せます。「当たり前だと思う」は take ... for granted が使えますが、what と組み合わせたときの語順に注意しましょう。主語が長いので動詞の数（単数・複数）にも気をつけて。",
+    "hints": {
+      "plan": [
+        "主語「当たり前だと思っていることの多く」をまず作る",
+        "what we take for granted（take what for granted の what が前へ）",
+        "「多く」は Much of what ...（単数扱い → is）",
+        "動詞は受動態 is supported by。「実は」actually は is の後"
+      ],
+      "phrases": [
+        {
+          "en": "take A for granted",
+          "ja": "Aを当たり前だと思う"
+        },
+        {
+          "en": "what we take for granted",
+          "ja": "私たちが当たり前だと思っていること"
+        },
+        {
+          "en": "much of ...",
+          "ja": "〜の多く（数えない・単数扱い）"
+        },
+        {
+          "en": "many of the things we take for granted",
+          "ja": "当たり前だと思っている物事の多く（複数扱い → are）"
+        },
+        {
+          "en": "be supported by ...",
+          "ja": "〜に支えられている"
+        },
+        {
+          "en": "the efforts of many people",
+          "ja": "多くの人々の努力"
+        },
+        {
+          "en": "actually / in fact",
+          "ja": "実は"
+        }
+      ],
+      "starter": "Much of (   ) we take (   ) granted (   ) actually supported (   ) the efforts of many people."
+    }
   },
   {
     "id": "wb-16",
@@ -519,7 +1814,42 @@
     ],
     "words": null,
     "lv": 3,
-    "hint": "通常の否定文でも書けますが、否定の副詞（little など）を文頭に出すと倒置が起こります。倒置した場合の助動詞と動詞の形に注意しましょう。"
+    "hint": "通常の否定文でも書けますが、否定の副詞（little など）を文頭に出すと倒置が起こります。倒置した場合の助動詞と動詞の形に注意しましょう。",
+    "hints": {
+      "plan": [
+        "通常の文：Nobody dreamed that he would win the game.",
+        "倒置にするなら Little を文頭 → Little did anyone dream ...",
+        "倒置では did＋主語＋原形 dream（dreamed は×）",
+        "that 節は時制の一致で would win"
+      ],
+      "phrases": [
+        {
+          "en": "dream that ...",
+          "ja": "〜だと夢見る・夢にも思う"
+        },
+        {
+          "en": "Little did 主語 原形 ...",
+          "ja": "まったく〜しなかった（否定の倒置）"
+        },
+        {
+          "en": "Nobody dreamed that ...",
+          "ja": "誰も〜とは夢にも思わなかった（通常の語順）"
+        },
+        {
+          "en": "No one imagined that ...",
+          "ja": "誰も〜とは想像しなかった（別の言い方）"
+        },
+        {
+          "en": "he would win",
+          "ja": "彼が勝つだろう（時制の一致）"
+        },
+        {
+          "en": "win the game",
+          "ja": "その試合に勝つ（win the match も可）"
+        }
+      ],
+      "starter": "Little (   ) anyone (   ) that he (   ) win the game."
+    }
   },
   {
     "id": "jy-01",
@@ -532,7 +1862,51 @@
       80
     ],
     "lv": 1,
-    "hint": "最初の文で I think studying ... is better. と立場を示し、First / Second で理由を2つ述べます。選ばなかった方の欠点に触れると比較が明確になります。"
+    "hint": "最初の文で I think studying ... is better. と立場を示し、First / Second で理由を2つ述べます。選ばなかった方の欠点に触れると比較が明確になります。",
+    "hints": {
+      "plan": [
+        "主張：I think studying with friends is better.",
+        "理由1：わからない所を教え合える（例：数学の問題を説明し合う）",
+        "理由2：やる気が続く（例：試験前に図書館で一緒に勉強）",
+        "まとめ：For these two reasons, ... と主張を言い換える",
+        "反対の立場なら：一人だと集中できる・自分のペースで進められる"
+      ],
+      "phrases": [
+        {
+          "en": "help each other",
+          "ja": "助け合う"
+        },
+        {
+          "en": "explain ... to each other",
+          "ja": "〜を互いに説明し合う"
+        },
+        {
+          "en": "stay motivated",
+          "ja": "やる気を保つ"
+        },
+        {
+          "en": "understand ... more deeply",
+          "ja": "〜をより深く理解する"
+        },
+        {
+          "en": "concentrate on studying",
+          "ja": "勉強に集中する（反対の立場で）"
+        },
+        {
+          "en": "at one's own pace",
+          "ja": "自分のペースで（反対の立場で）"
+        },
+        {
+          "en": "get distracted",
+          "ja": "気が散る"
+        },
+        {
+          "en": "For these two reasons, ...",
+          "ja": "これら2つの理由から、…"
+        }
+      ],
+      "starter": "I think studying with friends is better for high school students than studying alone."
+    }
   },
   {
     "id": "jy-02",
@@ -545,7 +1919,51 @@
       100
     ],
     "lv": 2,
-    "hint": "賛否を明確にした上で、理由ごとに具体例を加えましょう。「社会経験」「お金の価値」「学業への影響」などが書きやすい観点です。最後に結論を言い換えて締めくくります。"
+    "hint": "賛否を明確にした上で、理由ごとに具体例を加えましょう。「社会経験」「お金の価値」「学業への影響」などが書きやすい観点です。最後に結論を言い換えて締めくくります。",
+    "hints": {
+      "plan": [
+        "主張：Yes（アルバイトをするべきだ）",
+        "理由1：社会経験になる（例：接客で敬語や責任感を学ぶ）",
+        "理由2：お金の価値がわかる（例：1時間働いて得る額を知る）",
+        "まとめ：学業と両立できる範囲で、と条件をつけて言い換え",
+        "反対の立場なら：勉強・部活の時間が減る、疲れて授業に集中できない"
+      ],
+      "phrases": [
+        {
+          "en": "have a part-time job",
+          "ja": "アルバイトをする"
+        },
+        {
+          "en": "gain work experience",
+          "ja": "仕事の経験を積む"
+        },
+        {
+          "en": "learn the value of money",
+          "ja": "お金の価値を学ぶ"
+        },
+        {
+          "en": "take responsibility",
+          "ja": "責任を持つ"
+        },
+        {
+          "en": "deal with customers",
+          "ja": "客に対応する"
+        },
+        {
+          "en": "balance work and study",
+          "ja": "仕事と勉強を両立させる"
+        },
+        {
+          "en": "have less time for studying",
+          "ja": "勉強の時間が減る（反対の立場で）"
+        },
+        {
+          "en": "In conclusion, ...",
+          "ja": "結論として、…"
+        }
+      ],
+      "starter": "I think high school students should have part-time jobs as long as they can keep up with their studies."
+    }
   },
   {
     "id": "jy-03",
@@ -558,7 +1976,51 @@
       80
     ],
     "lv": 1,
-    "hint": "経験を述べる問題では過去形を正しく使うことが最重要です。The most memorable school event for me was ... で書き始め、何をしたか→何を感じ・学んだかの順で書きましょう。文化祭・体育祭などの行事名は英語で説明を補うと伝わりやすくなります。"
+    "hint": "経験を述べる問題では過去形を正しく使うことが最重要です。The most memorable school event for me was ... で書き始め、何をしたか→何を感じ・学んだかの順で書きましょう。文化祭・体育祭などの行事名は英語で説明を補うと伝わりやすくなります。",
+    "hints": {
+      "plan": [
+        "書き出し：The most memorable school event for me was ...",
+        "行事の説明：いつ・何をする行事か（例：文化祭でクラス劇）",
+        "何をしたか（過去形）：役割・準備で苦労したこと",
+        "何を感じ・学んだか：協力の大切さ、自信がついた など",
+        "別の行事なら：体育祭（リレー）、修学旅行（京都）なども書きやすい"
+      ],
+      "phrases": [
+        {
+          "en": "school festival",
+          "ja": "文化祭"
+        },
+        {
+          "en": "sports day / sports festival",
+          "ja": "体育祭"
+        },
+        {
+          "en": "school trip",
+          "ja": "修学旅行"
+        },
+        {
+          "en": "put on a play",
+          "ja": "劇を上演する"
+        },
+        {
+          "en": "prepare for ...",
+          "ja": "〜の準備をする"
+        },
+        {
+          "en": "work together as a class",
+          "ja": "クラスで協力する"
+        },
+        {
+          "en": "I learned that ...",
+          "ja": "…ということを学んだ"
+        },
+        {
+          "en": "It was a great experience.",
+          "ja": "すばらしい経験だった"
+        }
+      ],
+      "starter": "The most memorable school event for me was the school festival in my second year."
+    }
   },
   {
     "id": "jy-04",
@@ -571,7 +2033,47 @@
       100
     ],
     "lv": 2,
-    "hint": "質問が仮定法なので、I would choose ... / I would like to ... と would を使って答えます。理由は「言語」「文化」「将来の目標」など具体的にしましょう。国名・都市名だけで終わらず、そこで何をしたいかを書きます。"
+    "hint": "質問が仮定法なので、I would choose ... / I would like to ... と would を使って答えます。理由は「言語」「文化」「将来の目標」など具体的にしましょう。国名・都市名だけで終わらず、そこで何をしたいかを書きます。",
+    "hints": {
+      "plan": [
+        "主張：I would choose Australia.（would を使う）",
+        "理由1：英語を使って生活し、話す力を伸ばしたい",
+        "理由2：スポーツ文化を体験したい（例：地元のクラブで練習）",
+        "まとめ：1年間で何を得たいかを would で言い直す",
+        "別の例：カナダ（多文化社会）、スペイン（言語と食文化）など"
+      ],
+      "phrases": [
+        {
+          "en": "I would choose ...",
+          "ja": "私なら〜を選ぶ"
+        },
+        {
+          "en": "I would like to ...",
+          "ja": "〜したい（仮定の答え）"
+        },
+        {
+          "en": "improve my English",
+          "ja": "英語力を伸ばす"
+        },
+        {
+          "en": "experience a different culture",
+          "ja": "異なる文化を体験する"
+        },
+        {
+          "en": "make friends with local people",
+          "ja": "地元の人と友達になる"
+        },
+        {
+          "en": "in my daily life",
+          "ja": "日常生活で"
+        },
+        {
+          "en": "It would be a great chance to ...",
+          "ja": "〜するよい機会になるだろう"
+        }
+      ],
+      "starter": "If I could live in any country for one year, I would choose Australia."
+    }
   },
   {
     "id": "jy-05",
@@ -584,7 +2086,51 @@
       120
     ],
     "lv": 2,
-    "hint": "比較級（more convenient, quieter など）を正確に使いましょう。理由→具体例のセットを2つ作ると語数を満たしやすくなります。While ..., I believe ... の形で反対側の利点を認めてから自分の立場を示すと文章に深みが出ます。"
+    "hint": "比較級（more convenient, quieter など）を正確に使いましょう。理由→具体例のセットを2つ作ると語数を満たしやすくなります。While ..., I believe ... の形で反対側の利点を認めてから自分の立場を示すと文章に深みが出ます。",
+    "hints": {
+      "plan": [
+        "主張：I prefer living in the countryside.",
+        "理由1：自然が多く静か（例：週末に山や川で過ごせる）",
+        "理由2：生活費が安い（例：広い家に住める）",
+        "まとめ：While 都会は便利, I believe ... と言い換え",
+        "反対の立場なら：交通が便利、店・仕事・イベントが多い"
+      ],
+      "phrases": [
+        {
+          "en": "live in the countryside",
+          "ja": "田舎に住む"
+        },
+        {
+          "en": "be surrounded by nature",
+          "ja": "自然に囲まれている"
+        },
+        {
+          "en": "quieter and less crowded",
+          "ja": "より静かで混んでいない"
+        },
+        {
+          "en": "the cost of living",
+          "ja": "生活費"
+        },
+        {
+          "en": "more convenient",
+          "ja": "より便利な（都会の利点）"
+        },
+        {
+          "en": "public transportation",
+          "ja": "公共交通機関"
+        },
+        {
+          "en": "have more job opportunities",
+          "ja": "仕事の機会が多い"
+        },
+        {
+          "en": "While ..., I believe ...",
+          "ja": "〜だが、私は…と思う"
+        }
+      ],
+      "starter": "While big cities are convenient, I prefer to live in the countryside."
+    }
   },
   {
     "id": "jy-06",
@@ -597,7 +2143,51 @@
       120
     ],
     "lv": 3,
-    "hint": "アイデアは1つに絞り、「何をするか→なぜ若者が集まるか→予想される効果」の順で展開しましょう。could / would / If ... , ... will ... などの表現で提案のトーンを出します。地元の具体的な事情に触れると説得力が増します。"
+    "hint": "アイデアは1つに絞り、「何をするか→なぜ若者が集まるか→予想される効果」の順で展開しましょう。could / would / If ... , ... will ... などの表現で提案のトーンを出します。地元の具体的な事情に触れると説得力が増します。",
+    "hints": {
+      "plan": [
+        "アイデア：駅前に無料のシェアオフィス（コワーキング）を作る",
+        "なぜ集まるか：リモートワークの若者が地方でも働ける",
+        "効果：移住者が増え、カフェなど新しい店もできる",
+        "まとめ：If our town ..., more young people will ... で締める",
+        "別のアイデア：若者向けの家賃補助、音楽フェスの開催 など"
+      ],
+      "phrases": [
+        {
+          "en": "attract young people",
+          "ja": "若者を呼び込む"
+        },
+        {
+          "en": "a shared office space",
+          "ja": "シェアオフィス"
+        },
+        {
+          "en": "work remotely",
+          "ja": "リモートで働く"
+        },
+        {
+          "en": "high-speed internet",
+          "ja": "高速インターネット"
+        },
+        {
+          "en": "move to a smaller town",
+          "ja": "小さな町に移り住む"
+        },
+        {
+          "en": "support for rent",
+          "ja": "家賃の補助"
+        },
+        {
+          "en": "bring new life to the town",
+          "ja": "町に活気をもたらす"
+        },
+        {
+          "en": "One thing our town could do is ...",
+          "ja": "町ができることの1つは…"
+        }
+      ],
+      "starter": "One thing my town could do to attract more young people is to open a free shared office space near the station."
+    }
   },
   {
     "id": "jy-07",
@@ -610,7 +2200,51 @@
       100
     ],
     "lv": 2,
-    "hint": "be required to ... / in addition to ... を正しく使いましょう。賛成なら「国際交流」「視野の広がり」、反対なら「英語の習得が先」「負担の増加」などが理由になります。理由が抽象的になりすぎないよう例を加えましょう。"
+    "hint": "be required to ... / in addition to ... を正しく使いましょう。賛成なら「国際交流」「視野の広がり」、反対なら「英語の習得が先」「負担の増加」などが理由になります。理由が抽象的になりすぎないよう例を加えましょう。",
+    "hints": {
+      "plan": [
+        "主張：Yes（第二外国語を必修にすべき）",
+        "理由1：交流の幅が広がる（例：中国語で観光客と話せる）",
+        "理由2：視野が広がる（例：言葉を通して文化の違いを知る）",
+        "まとめ：in addition to English を使って主張を言い換え",
+        "反対の立場なら：まず英語を身につけるべき、勉強の負担が増える"
+      ],
+      "phrases": [
+        {
+          "en": "be required to study ...",
+          "ja": "〜を学ぶことを義務づけられる"
+        },
+        {
+          "en": "in addition to English",
+          "ja": "英語に加えて"
+        },
+        {
+          "en": "a second foreign language",
+          "ja": "第二外国語"
+        },
+        {
+          "en": "communicate with people from other countries",
+          "ja": "他の国の人と意思疎通する"
+        },
+        {
+          "en": "broaden one's horizons",
+          "ja": "視野を広げる"
+        },
+        {
+          "en": "cultural differences",
+          "ja": "文化の違い"
+        },
+        {
+          "en": "increase students' workload",
+          "ja": "生徒の負担を増やす（反対の立場で）"
+        },
+        {
+          "en": "master English first",
+          "ja": "まず英語を身につける（反対の立場で）"
+        }
+      ],
+      "starter": "I think high school students should be required to study a second foreign language in addition to English."
+    }
   },
   {
     "id": "jy-08",
@@ -623,7 +2257,51 @@
       70
     ],
     "lv": 1,
-    "hint": "I recommend ... / If you visit ..., you should ... などの表現で始めます。場所の説明（どこにあるか、何ができるか）と魅力（なぜおすすめか）を分けて書きましょう。日本特有の語は短い説明を添えます。"
+    "hint": "I recommend ... / If you visit ..., you should ... などの表現で始めます。場所の説明（どこにあるか、何ができるか）と魅力（なぜおすすめか）を分けて書きましょう。日本特有の語は短い説明を添えます。",
+    "hints": {
+      "plan": [
+        "おすすめを1つ：I recommend ...（場所 or 体験）",
+        "場所の説明：どこにあるか、何ができるか（例：駅からバスで20分の温泉）",
+        "魅力：なぜおすすめか（景色・食べ物・日本らしさ）",
+        "日本特有の語は説明を添える（onsen, a hot spring）",
+        "まとめ：If you visit ..., you should ... で呼びかける"
+      ],
+      "phrases": [
+        {
+          "en": "I recommend ...",
+          "ja": "〜をおすすめします"
+        },
+        {
+          "en": "is located in / near ...",
+          "ja": "〜にある"
+        },
+        {
+          "en": "a hot spring (onsen)",
+          "ja": "温泉（説明を添える）"
+        },
+        {
+          "en": "a local festival",
+          "ja": "地元の祭り"
+        },
+        {
+          "en": "enjoy beautiful views of ...",
+          "ja": "〜の美しい景色を楽しむ"
+        },
+        {
+          "en": "try local food",
+          "ja": "地元の料理を食べてみる"
+        },
+        {
+          "en": "experience traditional Japanese culture",
+          "ja": "日本の伝統文化を体験する"
+        },
+        {
+          "en": "If you visit ..., you should ...",
+          "ja": "〜に来たら、ぜひ…してください"
+        }
+      ],
+      "starter": "I recommend visiting the hot spring town near my city."
+    }
   },
   {
     "id": "jy-09",
@@ -636,7 +2314,51 @@
       120
     ],
     "lv": 3,
-    "hint": "抽象的なテーマなので、自分や身近な人の具体的な経験を例に使うと書きやすくなります。learn from mistakes / gain confidence などの表現が役立ちます。反対の立場でも「失敗に価値がない」とは書かず、成功の価値を中心に論じましょう。"
+    "hint": "抽象的なテーマなので、自分や身近な人の具体的な経験を例に使うと書きやすくなります。learn from mistakes / gain confidence などの表現が役立ちます。反対の立場でも「失敗に価値がない」とは書かず、成功の価値を中心に論じましょう。",
+    "hints": {
+      "plan": [
+        "主張：I agree（失敗の方が価値がある場合がある）",
+        "理由1：失敗から学べる（例：部活の試合で負けて練習方法を変えた）",
+        "理由2：立ち直る力がつく（例：テストの失敗後に努力して点が上がった）",
+        "まとめ：失敗は成功への一歩、と言い換える",
+        "反対の立場なら：成功体験が自信になり、次の挑戦につながる"
+      ],
+      "phrases": [
+        {
+          "en": "learn from one's mistakes",
+          "ja": "失敗から学ぶ"
+        },
+        {
+          "en": "find out what went wrong",
+          "ja": "何がまずかったかを知る"
+        },
+        {
+          "en": "try a different approach",
+          "ja": "別のやり方を試す"
+        },
+        {
+          "en": "become stronger",
+          "ja": "強くなる"
+        },
+        {
+          "en": "never give up",
+          "ja": "あきらめない"
+        },
+        {
+          "en": "gain confidence",
+          "ja": "自信をつける（反対の立場でも使える）"
+        },
+        {
+          "en": "a step toward success",
+          "ja": "成功への一歩"
+        },
+        {
+          "en": "For example, ...",
+          "ja": "例えば、…"
+        }
+      ],
+      "starter": "I agree that, for young people, failure can be more valuable than success."
+    }
   },
   {
     "id": "jy-10",
@@ -649,6 +2371,50 @@
       120
     ],
     "lv": 3,
-    "hint": "賛成なら「速さ」「手軽さ」、反対なら「誤情報」「情報の偏り」などが理由になります。false information / reliable sources などの語句を使い、理由ごとに具体的な場面を示しましょう。結論で自分の考えを簡潔に言い直します。"
+    "hint": "賛成なら「速さ」「手軽さ」、反対なら「誤情報」「情報の偏り」などが理由になります。false information / reliable sources などの語句を使い、理由ごとに具体的な場面を示しましょう。結論で自分の考えを簡潔に言い直します。",
+    "hints": {
+      "plan": [
+        "主張：No（よい変化とは言えない）",
+        "理由1：誤った情報が広がりやすい（例：災害時のデマ）",
+        "理由2：見る情報が偏る（例：自分の好きな意見ばかり表示される）",
+        "まとめ：信頼できる情報源で確かめるべきだ、と言い換え",
+        "反対の立場なら：速く無料でニュースが手に入る、いつでも読める"
+      ],
+      "phrases": [
+        {
+          "en": "get news from social media",
+          "ja": "SNSでニュースを得る"
+        },
+        {
+          "en": "false information",
+          "ja": "誤った情報"
+        },
+        {
+          "en": "spread quickly",
+          "ja": "すぐに広がる"
+        },
+        {
+          "en": "reliable sources",
+          "ja": "信頼できる情報源"
+        },
+        {
+          "en": "check the facts",
+          "ja": "事実を確かめる"
+        },
+        {
+          "en": "see only one side of an issue",
+          "ja": "問題の一面しか見ない"
+        },
+        {
+          "en": "get news instantly",
+          "ja": "すぐにニュースを得る（賛成の立場で）"
+        },
+        {
+          "en": "On the other hand, ...",
+          "ja": "一方で、…"
+        }
+      ],
+      "starter": "I do not think it is a good change that many people now get news from social media."
+    }
   }
 ]

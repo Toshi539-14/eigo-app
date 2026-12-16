@@ -133,6 +133,27 @@ export function writingHome() {
 // =====================================================
 // 書く
 // =====================================================
+// ヒント欄：自分で考えてから、必要な分だけ1段ずつ開く
+const HINT_LABEL = {
+  wabun: ['① 文の組み立て', '② 使う語句', '③ 文の骨組み'],
+  'eiken-summary': ['① 段落ごとの要点', '② 言い換えの候補', '③ 書き出しの例'],
+  default: ['① 組み立てとアイデア', '② 使える表現', '③ 書き出しの1文'],
+};
+function hintCard(p) {
+  const h = p.hints;
+  const L = HINT_LABEL[p.cat] || HINT_LABEL.default;
+  if (!h) return p.hint ? `<details class="card"><summary><b>💡 書き方のヒント</b></summary><div class="small" style="margin-top:6px">${esc(p.hint)}</div></details>` : '';
+  const step = (k, label, body) => `<details class="hint-step" data-k="${k}" style="margin-top:8px"><summary><b>${label}</b></summary><div style="margin-top:6px">${body}</div></details>`;
+  return `<div class="card">
+    <div class="row between"><b>💡 ヒント</b><span class="muted small">まず自分で考えてから、1つずつ開きましょう</span></div>
+    ${step('plan', L[0], `${p.hint ? `<p class="small" style="margin:0 0 6px">${esc(p.hint)}</p>` : ''}<ul class="small" style="margin:0;padding-left:1.2em">${h.plan.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`)}
+    ${step('phrases', L[1], `<div class="muted small" style="margin-bottom:6px">タップすると答案に入ります</div>
+      <div class="chips">${h.phrases.map(x => `<button class="sub" data-ins="${esc(x.en)}" style="text-align:left;line-height:1.4"><span>${esc(x.en)}</span><br><span class="muted small">${esc(x.ja)}</span></button>`).join('')}</div>`)}
+    ${step('starter', L[2], `<div class="lesson"><div class="ex">${esc(h.starter)}</div></div>
+      <button class="sub block" data-ins="${esc(h.starter)}" style="margin-top:6px">この文を答案に入れる</button>`)}
+  </div>`;
+}
+
 export function writePage(pid, params) {
   const p = C.promptById[pid];
   if (!p) return go('#/writing');
@@ -151,8 +172,8 @@ export function writePage(pid, params) {
       ${p.points ? `<div class="small"><b>POINTS</b>　${p.points.map(esc).join('　/　')}</div>` : ''}
       ${p.passage ? `<div class="lesson">${p.passage.split(/\n\s*\n/).map(x => `<p style="font-size:15px">${esc(x)}</p>`).join('')}</div>` : ''}
       ${p.ja ? `<div class="lesson"><div class="ex">${esc(p.ja)}</div></div>` : ''}
-      <details style="margin-top:8px"><summary>書き方のヒント</summary><div class="small" style="margin-top:6px">${esc(p.hint)}</div></details>
     </div>
+    ${hintCard(p)}
     ${parent?.feedback ? `<details class="card"><summary><b>前回の添削を見る</b>（${esc(scoreText(parent))}）</summary>${renderFeedback(parent.feedback)}</details>` : ''}
     <textarea id="tx" spellcheck="false" autocapitalize="sentences" placeholder="ここに英語で書きましょう">${esc(initial)}</textarea>
     <div class="row between small"><span id="wc"></span><span class="muted" id="tm">0分</span></div>
@@ -160,6 +181,19 @@ export function writePage(pid, params) {
     <p class="muted small">提出すると書き換えはできません。添削のあとに「書き直す」で再提出できます。</p>
   `, 'writing');
   const tx = document.getElementById('tx'), wc = document.getElementById('wc'), tm = document.getElementById('tm');
+  // ヒント：開いた段階を記録し、表現をタップすると答案に入れる
+  const opened = new Set();
+  document.querySelectorAll('.hint-step').forEach(d => d.addEventListener('toggle', () => { if (d.open) opened.add(d.dataset.k); }));
+  document.querySelectorAll('[data-ins]').forEach(b => b.onclick = () => {
+    const t = b.dataset.ins, a = tx.selectionStart ?? tx.value.length, z = tx.selectionEnd ?? a;
+    const before = tx.value.slice(0, a), sep = before && !/\s$/.test(before) ? ' ' : '';
+    tx.value = before + sep + t + tx.value.slice(z);
+    tx.focus();
+    const pos = (before + sep + t).length;
+    tx.setSelectionRange(pos, pos);
+    tx.dispatchEvent(new Event('input'));
+    toast('答案に入れました');
+  });
   const update = () => {
     const n = subs.wordCount(tx.value);
     if (p.words) {
@@ -182,7 +216,7 @@ export function writePage(pid, params) {
     const sub = subs.submit({
       type: 'writing', ref: p.id, title: `${CAT[p.cat]}：${p.title}`, prompt: promptText(p), answer,
       parent: parent?.id || null,
-      meta: { cat: p.cat, words: n, minutes: Math.max(1, Math.round((Date.now() - started) / 60000)), units: p.units || [] },
+      meta: { cat: p.cat, words: n, minutes: Math.max(1, Math.round((Date.now() - started) / 60000)), units: p.units || [], hints: [...opened] },
     });
     localStorage.removeItem(draftKey);
     store.countItem();

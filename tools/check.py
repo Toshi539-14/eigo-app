@@ -70,6 +70,25 @@ for f in idx['vocab']:
         ids[w['id']] = f
 print(f'単語 {len(ids)}語')
 
+# ライティングのお題（ヒントがあれば形を点検）
+prompts = json.load(open('data/writing/prompts.json'))
+pids = set()
+for pr in prompts:
+    pid = pr.get('id')
+    if pid in pids:
+        errors.append(f'お題IDの重複 {pid}')
+    pids.add(pid)
+    h = pr.get('hints')
+    if h is not None:
+        if not (3 <= len(h.get('plan', [])) <= 5):
+            errors.append(f'{pid}: ヒントの組み立て（plan）は3〜5行')
+        ph = h.get('phrases', [])
+        if not (6 <= len(ph) <= 8) or any(not x.get('en') or not x.get('ja') for x in ph):
+            errors.append(f'{pid}: ヒントの表現（phrases）は6〜8個、en と ja が必要')
+        if not h.get('starter'):
+            errors.append(f'{pid}: ヒントの書き出し（starter）がない')
+print(f'ライティング {len(prompts)}題（ヒントあり {sum(1 for x in prompts if x.get("hints"))}題）')
+
 if errors:
     print('\n問題あり:')
     print('\n'.join(errors))
